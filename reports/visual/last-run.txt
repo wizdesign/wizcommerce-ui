@@ -1,0 +1,25 @@
+$ tsx scripts/visual-diff.ts
+Icons: 234/236 match → reports/visual/Icons/report.md
+WizActionChip: 32/126 match → reports/visual/WizActionChip/report.md
+WizAvatar: 5/28 match → reports/visual/WizAvatar/report.md
+WizBadge: 43/148 match → reports/visual/WizBadge/report.md
+WizButton: 262/324 match → reports/visual/WizButton/report.md
+WizCardBrand: 2/4 match → reports/visual/WizCardBrand/report.md
+WizCheckbox: 64/64 match → reports/visual/WizCheckbox/report.md
+[ELIFECYCLE] Command failed with signal SIGTERM.
+node:internal/modules/run_main:107
+    triggerUncaughtException(
+    ^
+
+page.goto: Target page, context or browser has been closed
+Call log:
+  - navigating to "http://127.0.0.1:6006/iframe.html?id=atoms-wizdivider-figma-variants--orientation-vertical&viewMode=story&globals=mode:light", waiting until "networkidle"
+
+    at shoot (/Users/toshibkanojia/Wizcommerce-ui/scripts/visual-diff.ts:98:14)
+    at <anonymous> (/Users/toshibkanojia/Wizcommerce-ui/scripts/visual-diff.ts:142:24) {
+  log: [
+    '  - navigating to "http://127.0.0.1:6006/iframe.html?id=atoms-wizdivider-figma-variants--orientation-vertical&viewMode=story&globals=mode:light", waiting until "networkidle"'
+  ]
+}
+
+Node.js v24.14.0

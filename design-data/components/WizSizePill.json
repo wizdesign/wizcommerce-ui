@@ -1,0 +1,963 @@
+{
+ "name": "WizSizePill",
+ "id": "1017:6",
+ "description": "WizSizePill — selectable size option on the PDP (e.g. 23′ × 23′).\nState: Default / Hover / Pressed / Focus / Selected / Disabled / Unavailable (sold out: strikethrough, text/disabled). Text: Label.\nHug × 36 px, padding 8/16 (spacing/2, spacing/4), radius 8, label Text/SM/Regular in every state; inside strokes so width never changes. Default: surface + 1 px border/strong. Selected: 2 px border/bold. Focus: 2 px border/focus.",
+ "defs": {
+  "Label": {
+   "type": "TEXT",
+   "default": "23′ × 23′"
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Default",
+   "options": [
+    "Default",
+    "Selected",
+    "Hover",
+    "Pressed",
+    "Focus",
+    "Disabled",
+    "Unavailable"
+   ]
+  }
+ },
+ "variants": [
+  {
+   "name": "State=Default",
+   "id": "1017:2",
+   "props": {
+    "State": "Default"
+   },
+   "tree": {
+    "n": "State=Default",
+    "t": "COMPONENT",
+    "w": 84,
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "topLeftRadius": "shape/radius/md",
+     "topRightRadius": "shape/radius/md",
+     "bottomLeftRadius": "shape/radius/md",
+     "bottomRightRadius": "shape/radius/md"
+    },
+    "radius": 8,
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#8c8c8a",
+      "v": "palette/border/strong"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 52,
+      "h": 20,
+      "x": 16,
+      "y": 8,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "23′ × 23′",
+      "style": "Text/SM/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Hover",
+   "id": "60550:351276",
+   "props": {
+    "State": "Hover"
+   },
+   "tree": {
+    "n": "State=Hover",
+    "t": "COMPONENT",
+    "w": 84,
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "topLeftRadius": "shape/radius/md",
+     "topRightRadius": "shape/radius/md",
+     "bottomLeftRadius": "shape/radius/md",
+     "bottomRightRadius": "shape/radius/md"
+    },
+    "radius": 8,
+    "fills": [
+     {
+      "c": "#f0f0ef",
+      "v": "palette/background/hover"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#333333",
+      "v": "palette/border/bold"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 52,
+      "h": 20,
+      "x": 16,
+      "y": 8,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "23′ × 23′",
+      "style": "Text/SM/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Pressed",
+   "id": "60550:351278",
+   "props": {
+    "State": "Pressed"
+   },
+   "tree": {
+    "n": "State=Pressed",
+    "t": "COMPONENT",
+    "w": 84,
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "topLeftRadius": "shape/radius/md",
+     "topRightRadius": "shape/radius/md",
+     "bottomLeftRadius": "shape/radius/md",
+     "bottomRightRadius": "shape/radius/md"
+    },
+    "radius": 8,
+    "fills": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/background/selected"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#333333",
+      "v": "palette/border/bold"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 52,
+      "h": 20,
+      "x": 16,
+      "y": 8,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "23′ × 23′",
+      "style": "Text/SM/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Focus",
+   "id": "60550:351280",
+   "props": {
+    "State": "Focus"
+   },
+   "tree": {
+    "n": "State=Focus",
+    "t": "COMPONENT",
+    "w": 84,
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "topLeftRadius": "shape/radius/md",
+     "topRightRadius": "shape/radius/md",
+     "bottomLeftRadius": "shape/radius/md",
+     "bottomRightRadius": "shape/radius/md"
+    },
+    "radius": 8,
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#8c8c8a",
+      "v": "palette/border/strong"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 52,
+      "h": 20,
+      "x": 16,
+      "y": 8,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "23′ × 23′",
+      "style": "Text/SM/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "focus-ring",
+      "t": "RECTANGLE",
+      "w": 92,
+      "h": 44,
+      "x": -4,
+      "y": -4,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/lg",
+       "topRightRadius": "shape/radius/lg",
+       "bottomLeftRadius": "shape/radius/lg",
+       "bottomRightRadius": "shape/radius/lg"
+      },
+      "radius": 12,
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Selected",
+   "id": "1017:4",
+   "props": {
+    "State": "Selected"
+   },
+   "tree": {
+    "n": "State=Selected",
+    "t": "COMPONENT",
+    "w": 84,
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "topLeftRadius": "shape/radius/md",
+     "topRightRadius": "shape/radius/md",
+     "bottomLeftRadius": "shape/radius/md",
+     "bottomRightRadius": "shape/radius/md"
+    },
+    "radius": 8,
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#333333",
+      "v": "palette/border/bold"
+     }
+    ],
+    "stroke": {
+     "w": 2,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 52,
+      "h": 20,
+      "x": 16,
+      "y": 8,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "23′ × 23′",
+      "style": "Text/SM/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Disabled",
+   "id": "60550:351282",
+   "props": {
+    "State": "Disabled"
+   },
+   "tree": {
+    "n": "State=Disabled",
+    "t": "COMPONENT",
+    "w": 84,
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "topLeftRadius": "shape/radius/md",
+     "topRightRadius": "shape/radius/md",
+     "bottomLeftRadius": "shape/radius/md",
+     "bottomRightRadius": "shape/radius/md"
+    },
+    "radius": 8,
+    "fills": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/background/disabled"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/border/disabled"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 52,
+      "h": 20,
+      "x": 16,
+      "y": 8,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "23′ × 23′",
+      "style": "Text/SM/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Unavailable",
+   "id": "60550:351284",
+   "props": {
+    "State": "Unavailable"
+   },
+   "tree": {
+    "n": "State=Unavailable",
+    "t": "COMPONENT",
+    "w": 84,
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "topLeftRadius": "shape/radius/md",
+     "topRightRadius": "shape/radius/md",
+     "bottomLeftRadius": "shape/radius/md",
+     "bottomRightRadius": "shape/radius/md"
+    },
+    "radius": 8,
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/border/default"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 52,
+      "h": 20,
+      "x": 16,
+      "y": 8,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "23′ × 23′",
+      "style": {
+       "font": {
+        "family": "General Sans",
+        "style": "Regular"
+       },
+       "size": 14,
+       "lh": {
+        "unit": "PIXELS",
+        "value": 20
+       }
+      },
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT",
+      "decoration": "STRIKETHROUGH"
+     }
+    ]
+   }
+  }
+ ],
+ "docs": [
+  "56\t80\tPrimitives › Size Pill",
+  "172\t64\tWizSizePill",
+  "176\t877\tChoose a size",
+  "220\t893\t2' × 3'",
+  "220\t970\t3' × 5'",
+  "220\t1047\t5' × 8'",
+  "220\t1125\t6' × 9'",
+  "220\t1202\t8' × 10'",
+  "258\t64\tSelectable size option (S, M, L…) on product pages.",
+  "264\t893\t9' × 12'",
+  "264\t974\t10' × 14'",
+  "264\t1060\t12' × 15'",
+  "304\t893\t8' × 10' · ships in 2–3 weeks",
+  "392\t72\tAtom",
+  "392\t128\tShared across products",
+  "402\t64\tVariants",
+  "402\t168\tUses",
+  "402\t245\tMUI",
+  "402\t382\tUpdated",
+  "424\t64\t2",
+  "424\t168\t2",
+  "424\t245\tToggleButton",
+  "424\t382\t17 Nov, 2026",
+  "565\t64\t01",
+  "587\t608\tA selectable size option on the product page. Show one pill per size in a row; the size someone picks shows as Selected and sold-out sizes show as Unavailable.",
+  "595\t64\tOverview",
+  "716\t97\tUse it when",
+  "716\t765\tDon't use it for",
+  "764\t125\tPicking one size of a product on the product page (PDP).",
+  "764\t793\tFiltering a product list by category: use WizCategoryPill.",
+  "808\t125\tShowing a short row of sizes or dimensions that people compare at a glance.",
+  "808\t793\tChoosing several options at once: use WizCheckbox.",
+  "852\t125\tEach option is a short label, like 5′ × 8′ or 2 L.",
+  "852\t793\tTriggering an action: use WizButton.",
+  "896\t125\tA size is sold out: keep it in the row as Unavailable so people see it exists.",
+  "896\t793\tA long list of sizes (more than about 8): use a dropdown.",
+  "1098\t608\tSeven states: Default, Hover, Pressed, Focus, Selected, Disabled and Unavailable (sold out). Every state is 84 × 36; only the fill, border and label colour change, and Unavailable strikes through the label.",
+  "1104\t64\t02",
+  "1134\t64\tVariants",
+  "1243\t1338\t1×",
+  "1303\t236\tDefault",
+  "1303\t396\tHover",
+  "1303\t556\tPressed",
+  "1303\t716\tFocus",
+  "1303\t876\tSelected",
+  "1303\t1036\tDisabled",
+  "1303\t1196\tUnavailable",
+  "1360\t252\t5′ × 8′",
+  "1360\t412\t5′ × 8′",
+  "1360\t572\t5′ × 8′",
+  "1360\t732\t5′ × 8′",
+  "1360\t892\t5′ × 8′",
+  "1360\t1052\t5′ × 8′",
+  "1360\t1212\t5′ × 8′",
+  "1361\t100\tState",
+  "1475\t88\tAll 7 states at 1× with the label 5′ × 8′.",
+  "1568\t1338\t1×",
+  "1657\t526\t2′ × 3′",
+  "1657\t611\t3′ × 5′",
+  "1657\t697\t5′ × 8′",
+  "1657\t783\t8′ × 10′",
+  "1657\t874\t9′ × 12′",
+  "1800\t88\tA row of sizes at 1×. Label is free text and the pill hugs it. 9′ × 12′ is sold out, so it shows as Unavailable.",
+  "1977\t64\t03",
+  "1999\t608\tTwo parts: the container and the label. States change only the fill, the border and the label colour; the size never changes. See 05 Specs.",
+  "2007\t64\tAnatomy",
+  "2116\t1335\t4×",
+  "2154\t649\t2",
+  "2154\t806\t1",
+  "2263\t617\t23′ × 23′",
+  "2444\t88\tEnlarged 4× so the parts are readable. Shown as Default with the label 23′ × 23′.",
+  "2541\t89\tWIZSIZEPILL · STATE=DEFAULT",
+  "2577\t125\tContainer",
+  "2578\t201\tRequired",
+  "2580\t99\t1",
+  "2601\t125\tHugs the label, 36 px high (84 px wide with 23′ × 23′), padding 8 / 16 px (spacing/2, spacing/4), gap 0, radius 8 (shape/radius/md). Inside stroke, so width never changes. Default: background/surface + 1 px border/strong. Hover: background/hover + 1 px border/bold. Pressed: background/selected + 1 px border/bold. Focus: background/surface + 2 px border/focus. Selected: background/surface + 2 px border/bold. Disabled: background/disabled + 1 px border/disabled. Unavailable: background/surface + 1 px border/default.",
+  "2681\t125\tLabel",
+  "2682\t170\tRequired",
+  "2684\t98\t2",
+  "2705\t125\tText/SM/Regular, 14 / 20 px in every state. palette/text/primary; palette/text/disabled when Disabled or Unavailable, with a strikethrough on Unavailable. Set with Label, e.g. \"23′ × 23′\".",
+  "2895\t64\t04",
+  "2925\t64\tProperties",
+  "2945\t608\tWhat you can change in Figma, and what each property does.",
+  "3027\t81\tProperty",
+  "3027\t281\tValues in Figma",
+  "3027\t541\tDefault",
+  "3027\t773\tNotes",
+  "3071\t281\tDefault · Hover · Pressed · Focus · Selected · Disabled · Unavailable",
+  "3081\t81\tState",
+  "3081\t773\tHover, Pressed and Focus are interaction states. Unavailable adds “sold out” text.",
+  "3082\t549\tDefault",
+  "3147\t81\tLabel",
+  "3147\t281\tAny text",
+  "3147\t773\tRegular in every state.",
+  "3148\t549\t23′ × 23′",
+  "3335\t64\t05",
+  "3365\t64\tSpecs",
+  "3385\t608\tMeasured from the main component.",
+  "3466\t81\tLayout",
+  "3466\t261\tPreview",
+  "3466\t421\tFrame",
+  "3466\t661\tBorder",
+  "3466\t821\tGap",
+  "3466\t921\tLabel text style",
+  "3466\t1171\tCorner radius",
+  "3509\t421\t84 × 36 px · 8/16 (spacing/2, spacing/4)",
+  "3509\t661\t1 px · 2 px Focus, Selected",
+  "3519\t81\tAll states",
+  "3519\t273\t23′ × 23′",
+  "3519\t821\t0",
+  "3519\t1171\t8 px · shape/radius/md",
+  "3520\t929\tText/SM/Regular · 14/20",
+  "3602\t64\tColours by state",
+  "3659\t81\tState",
+  "3659\t281\tPreview",
+  "3659\t481\tFill",
+  "3659\t781\tBorder",
+  "3659\t1081\tLabel",
+  "3706\t81\tDefault",
+  "3706\t293\t23′ × 23′",
+  "3706\t497\tbackground/surface",
+  "3706\t797\tborder/strong",
+  "3706\t1097\ttext/primary",
+  "3759\t81\tHover",
+  "3759\t293\t23′ × 23′",
+  "3759\t497\tbackground/hover",
+  "3759\t797\tborder/bold",
+  "3759\t1097\ttext/primary",
+  "3812\t81\tPressed",
+  "3812\t293\t23′ × 23′",
+  "3812\t497\tbackground/selected",
+  "3812\t797\tborder/bold",
+  "3812\t1097\ttext/primary",
+  "3865\t81\tFocus",
+  "3865\t293\t23′ × 23′",
+  "3865\t497\tbackground/surface",
+  "3865\t797\tborder/focus",
+  "3865\t1097\ttext/primary",
+  "3918\t81\tSelected",
+  "3918\t293\t23′ × 23′",
+  "3918\t497\tbackground/surface",
+  "3918\t797\tborder/bold",
+  "3918\t1097\ttext/primary",
+  "3971\t81\tDisabled",
+  "3971\t293\t23′ × 23′",
+  "3971\t497\tbackground/disabled",
+  "3971\t797\tborder/disabled",
+  "3971\t1097\ttext/disabled",
+  "4024\t81\tUnavailable",
+  "4024\t293\t23′ × 23′",
+  "4024\t497\tbackground/surface",
+  "4024\t797\tborder/default",
+  "4024\t1097\ttext/disabled",
+  "4101\t64\tColour tokens",
+  "4161\t125\tpalette/background/surface",
+  "4161\t457\tpalette/background/hover",
+  "4161\t789\tpalette/background/selected",
+  "4161\t1121\tpalette/background/disabled",
+  "4183\t125\tDefault, Focus, Selected, Unavailable · fill",
+  "4183\t457\tHover · fill",
+  "4183\t789\tPressed · fill",
+  "4183\t1121\tDisabled · fill",
+  "4249\t125\tpalette/border/strong",
+  "4249\t457\tpalette/border/bold",
+  "4249\t789\tpalette/border/focus",
+  "4249\t1121\tpalette/border/default",
+  "4271\t125\tDefault · border",
+  "4271\t457\tHover, Pressed, Selected · border",
+  "4271\t789\tFocus · 2 px border",
+  "4271\t1121\tUnavailable · border",
+  "4337\t125\tpalette/border/disabled",
+  "4337\t457\tpalette/text/primary",
+  "4337\t789\tpalette/text/disabled",
+  "4359\t125\tDisabled · border",
+  "4359\t457\tLabel",
+  "4359\t789\tDisabled, Unavailable · label",
+  "4538\t64\t06",
+  "4568\t64\tAccessibility",
+  "4588\t608\tContrast, target size, screen readers and keyboard.",
+  "4656\t64\tContrast",
+  "4713\t81\tPair",
+  "4713\t901\tRatio",
+  "4713\t1051\tNeeds (WCAG 2.2 AA)",
+  "4713\t1251\tResult",
+  "4759\t81\tLabel — text/primary on background/surface (Default, Focus, Selected)",
+  "4759\t1051\t4.5 : 1 · text",
+  "4760\t909\t19.80 : 1",
+  "4761\t1259\tPass",
+  "4810\t81\tHover label — text/primary on background/hover",
+  "4810\t1051\t4.5 : 1 · text",
+  "4811\t909\t17.36 : 1",
+  "4812\t1259\tPass",
+  "4861\t81\tPressed label — text/primary on background/selected",
+  "4861\t1051\t4.5 : 1 · text",
+  "4862\t909\t16.59 : 1",
+  "4863\t1259\tPass",
+  "4912\t81\tDefault edge — border/strong on background/surface",
+  "4912\t1051\t3 : 1 · non-text",
+  "4913\t909\t3.37 : 1",
+  "4914\t1259\tPass",
+  "4963\t81\tHover edge — border/bold on background/hover",
+  "4963\t1051\t3 : 1 · non-text",
+  "4964\t909\t11.13 : 1",
+  "4965\t1259\tPass",
+  "5014\t81\tSelected edge — border/bold on background/surface (2 px)",
+  "5014\t1051\t3 : 1 · non-text",
+  "5015\t909\t12.70 : 1",
+  "5016\t1259\tPass",
+  "5065\t81\tFocus ring — border/focus on background/surface (2 px)",
+  "5065\t1051\t3 : 1 · non-text",
+  "5066\t909\t5.50 : 1",
+  "5067\t1259\tPass",
+  "5116\t81\tDisabled label — text/disabled on background/disabled",
+  "5116\t1051\tExempt (1.4.3)",
+  "5116\t1251\tExempt",
+  "5117\t909\t1.60 : 1",
+  "5167\t81\tUnavailable label — text/disabled on background/surface",
+  "5167\t1051\tExempt (1.4.3)",
+  "5167\t1251\tExempt",
+  "5168\t909\t2.08 : 1",
+  "5219\t64\tDisabled and Unavailable are inactive, so 1.4.3 does not apply. Unavailable must also say “sold out” in text (visible or in the accessible name), not by colour and strikethrough alone.",
+  "5279\t64\tTarget size",
+  "5337\t81\tTarget",
+  "5337\t321\tSmallest target",
+  "5337\t991\tNeeds (WCAG 2.2 AA · 2.5.8)",
+  "5337\t1251\tResult",
+  "5384\t81\tPill",
+  "5384\t321\t36 px tall · 84 px wide with 23′ × 23′",
+  "5384\t991\t24 × 24 px",
+  "5386\t1259\tPass",
+  "5437\t64\tPadding alone makes the pill 32 × 36 px, so even a one-letter size like “S” stays above 24 × 24 px.",
+  "5497\t64\tScreen readers and keyboard",
+  "5566\t89\tUse a radio group.",
+  "5566\t423\tSay the size in words.",
+  "5566\t757\tKeyboard.",
+  "5566\t1091\tFocus and sold-out sizes.",
+  "5598\t89\tWrap the pills in role=\"radiogroup\" with aria-label=\"Size\". Each pill is role=\"radio\" with aria-checked=\"true\" on the selected size.",
+  "5598\t423\tLabels like 8′ × 10′ read badly aloud. Add aria-label=\"8 by 10 feet\" so screen readers say the size.",
+  "5598\t757\tTab moves into the group onto the selected size. Arrow keys move and select; they skip Disabled sizes. Space selects the focused size.",
+  "5598\t1091\tDraw the 2 px border/focus ring on :focus-visible. Unavailable sets aria-disabled=\"true\" and adds “sold out” to the name, e.g. “9 by 12 feet, sold out”.",
+  "5848\t64\t07",
+  "5878\t64\tContent",
+  "5898\t608\tHow to write a size label. One size per pill, written the same way on every pill in the row.",
+  "5979\t81\tRule",
+  "5979\t616\tShows",
+  "5979\t856\tNot this",
+  "6032\t81\tWrite feet and inches with primes (′ ″), not apostrophes or quotes",
+  "6032\t632\t8′ × 10′",
+  "6032\t856\t\"8' X 10'\"",
+  "6096\t81\tUse the multiplication sign ×, with a space either side",
+  "6096\t632\t5′ × 8′",
+  "6096\t856\t\"5′x8′\", \"5′ X 8′\"",
+  "6160\t81\tUse the same unit and order on every pill in a row",
+  "6160\t632\t9′ × 12′",
+  "6160\t856\t\"9 × 12 ft\" next to \"8′ × 10′\"",
+  "6224\t81\tLetter sizes in capitals, no full words",
+  "6224\t632\tM",
+  "6224\t856\t\"Medium\", \"m\"",
+  "6288\t81\tSize only. Put price, stock or lead time outside the pill",
+  "6288\t632\t6′ × 9′",
+  "6288\t856\t\"6′ × 9′ · ships in 2–3 weeks\"",
+  "6354\t81\tSold out: keep the size label as is and use the Unavailable state",
+  "6354\t632\t9′ × 12′",
+  "6354\t856\t\"9′ × 12′ (sold out)\", or no pill at all",
+  "6423\t81\tNo trailing punctuation",
+  "6423\t632\t2′ × 3′",
+  "6423\t856\t\"2′ × 3′.\"",
+  "6614\t64\t08",
+  "6636\t608\tUse a row of size pills on the product page so buyers pick one size. Pick the control from the table first.",
+  "6644\t64\tUsage",
+  "6732\t64\tSize pill, swatch, radio or dropdown",
+  "6797\t81\tControl",
+  "6797\t421\tShows",
+  "6797\t621\tUse when",
+  "6850\t81\tWizSizePill",
+  "6850\t437\t8′ × 10′",
+  "6850\t621\tPick one size from a short row on the product page.",
+  "6915\t81\tWizVariantSwatch",
+  "6915\t621\tPick a colour or finish, shown as the colour itself.",
+  "6980\t81\tWizRadio",
+  "6980\t449\t8′ × 10′",
+  "6980\t621\tPick one option in a form or list, where each option needs a longer label.",
+  "7045\t81\tWizDropdown",
+  "7045\t437\tSelect size",
+  "7045\t621\tPick one size when there are too many to fit in one row.",
+  "7128\t64\tDo and don't",
+  "7295\t285\t5′ × 8′",
+  "7295\t363\t8′ × 10′",
+  "7295\t446\t9′ × 12′",
+  "7295\t953\t5′ × 8′",
+  "7295\t1031\t8′ × 10′",
+  "7295\t1114\t9′ × 12′",
+  "7450\t113\tDo",
+  "7450\t781\tDon't",
+  "7478\t89\tKeep exactly one size selected.",
+  "7478\t757\tDon't select more than one size.",
+  "7510\t89\tBuyers order one size at a time; the Selected pill shows which one goes in the cart.",
+  "7510\t757\tTwo Selected pills make it unclear which size will be ordered.",
+  "7694\t285\t5′ × 8′",
+  "7694\t363\t8′ × 10′",
+  "7694\t446\t9′ × 12′",
+  "7694\t951\t5′ × 8′",
+  "7694\t1029\t8 ft x 10 ft",
+  "7694\t1131\t9x12",
+  "7849\t113\tDo",
+  "7849\t781\tDon't",
+  "7877\t89\tWrite every size the same way.",
+  "7877\t757\tDon't mix label formats in a row.",
+  "7909\t89\tSame unit, primes and × on every pill, so sizes are easy to compare.",
+  "7909\t757\tMixed units and symbols make buyers stop and convert.",
+  "8093\t365\t8′ × 10′",
+  "8093\t971\t8′ × 10′ · ships in 2–3 weeks",
+  "8248\t113\tDo",
+  "8248\t781\tDon't",
+  "8276\t89\tKeep the label to the size.",
+  "8276\t757\tDon't add stock or lead time to the label.",
+  "8308\t89\tPut stock or lead time in the text below the row.",
+  "8308\t757\tLong labels break the row and hide the size.",
+  "8492\t331\tS",
+  "8492\t380\tM",
+  "8492\t433\tL",
+  "8492\t954\tIvory",
+  "8492\t1024\tCharcoal",
+  "8492\t1122\tSage",
+  "8647\t113\tDo",
+  "8647\t781\tDon't",
+  "8675\t89\tUse size pills for sizes.",
+  "8675\t757\tDon't use size pills for colours.",
+  "8707\t89\tEach pill names one size the product is sold in.",
+  "8707\t757\tA colour name doesn't show the colour. Use WizVariantSwatch.",
+  "8891\t285\t5′ × 8′",
+  "8891\t363\t8′ × 10′",
+  "8891\t446\t9′ × 12′",
+  "8891\t994\t5′ × 8′",
+  "8891\t1072\t8′ × 10′",
+  "9046\t113\tDo",
+  "9046\t781\tDon't",
+  "9074\t89\tShow sold-out sizes as Unavailable.",
+  "9074\t757\tDon't hide sold-out sizes.",
+  "9106\t89\tBuyers see the size exists but can't be picked right now.",
+  "9106\t757\tA missing size looks like the product never came in it.",
+  "9296\t64\tChangelog",
+  "9353\t81\tDate",
+  "9353\t261\tChange",
+  "9396\t261\tFixes: label strikethrough now only on Unavailable (it was on every state). Unavailable label has no text style because the DS has no strikethrough style; its font, size, line height and colour stay bound to variables.",
+  "9406\t81\t30 Nov, 2026",
+  "9461\t261\tComponent fixes: Hover, Pressed, Focus, Disabled and Unavailable added; Regular label and inside strokes so width never changes; Selected 2 px border/bold; Default surface fill + border/strong; spacing and radius bound; default label 23′ × 23′.",
+  "9471\t81\t23 Nov, 2026",
+  "9526\t81\t23 Nov, 2026",
+  "9526\t261\tDocs v2 created."
+ ],
+ "renderOverflow": {
+  "State=Focus": {
+   "dx": -4,
+   "dy": -4,
+   "w": 92,
+   "h": 44
+  }
+ }
+}

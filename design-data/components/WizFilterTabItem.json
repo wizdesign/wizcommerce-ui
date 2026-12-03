@@ -1,0 +1,1134 @@
+{
+ "name": "WizFilterTabItem",
+ "id": "56119:404910",
+ "description": "WizFilterTabItem — one tab in the filter side panel (Quick Filters, Category, Price…).\nState: Default / Hover / Focus / Selected / Disabled. Selected adds a 2 px text/primary left bar. Boolean: Applied (dot, palette/primary/dark). Text: Label (truncates with an ellipsis), Count.\nTurn Applied on only when Count > 0; in code the dot follows the count.",
+ "defs": {
+  "Applied": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Label": {
+   "type": "TEXT",
+   "default": "Quick Filters"
+  },
+  "Count": {
+   "type": "TEXT",
+   "default": "1"
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Default",
+   "options": [
+    "Default",
+    "Selected",
+    "Hover",
+    "Focus",
+    "Disabled"
+   ]
+  }
+ },
+ "variants": [
+  {
+   "name": "State=Default",
+   "id": "56119:404908",
+   "props": {
+    "State": "Default"
+   },
+   "tree": {
+    "n": "State=Default",
+    "t": "COMPONENT",
+    "w": 130,
+    "h": 50,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      12,
+      16,
+      12,
+      16
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/3",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/3",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/2"
+    },
+    "clip": true,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "c": [
+     {
+      "n": "label-group",
+      "t": "FRAME",
+      "w": 86,
+      "h": 18,
+      "x": 16,
+      "y": 16,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "dot",
+        "t": "ELLIPSE",
+        "w": 6,
+        "h": 6,
+        "x": 16,
+        "y": 22,
+        "props": {
+         "visible": "Applied"
+        },
+        "sizing": "FIXED/FIXED",
+        "fills": [
+         {
+          "c": "#b94100",
+          "v": "palette/primary/dark"
+         }
+        ]
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 72,
+        "h": 18,
+        "x": 30,
+        "y": 16,
+        "props": {
+         "characters": "Label"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "Quick Filters",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "HEIGHT",
+        "truncate": 1
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "w": 4,
+      "h": 18,
+      "x": 110,
+      "y": 16,
+      "props": {
+       "characters": "Count"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "1",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Hover",
+   "id": "60550:344064",
+   "props": {
+    "State": "Hover"
+   },
+   "tree": {
+    "n": "State=Hover",
+    "t": "COMPONENT",
+    "w": 130,
+    "h": 50,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      12,
+      16,
+      12,
+      16
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/3",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/3",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/2"
+    },
+    "clip": true,
+    "fills": [
+     {
+      "c": "#f0f0ef",
+      "v": "palette/background/hover"
+     }
+    ],
+    "c": [
+     {
+      "n": "label-group",
+      "t": "FRAME",
+      "w": 86,
+      "h": 18,
+      "x": 16,
+      "y": 16,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "dot",
+        "t": "ELLIPSE",
+        "w": 6,
+        "h": 6,
+        "x": 16,
+        "y": 22,
+        "props": {
+         "visible": "Applied"
+        },
+        "sizing": "FIXED/FIXED",
+        "fills": [
+         {
+          "c": "#b94100",
+          "v": "palette/primary/dark"
+         }
+        ]
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 72,
+        "h": 18,
+        "x": 30,
+        "y": 16,
+        "props": {
+         "characters": "Label"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "Quick Filters",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "HEIGHT",
+        "truncate": 1
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "w": 4,
+      "h": 18,
+      "x": 110,
+      "y": 16,
+      "props": {
+       "characters": "Count"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "1",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Focus",
+   "id": "60550:344069",
+   "props": {
+    "State": "Focus"
+   },
+   "tree": {
+    "n": "State=Focus",
+    "t": "COMPONENT",
+    "w": 130,
+    "h": 50,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      12,
+      16,
+      12,
+      16
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/3",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/3",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/2"
+    },
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "c": [
+     {
+      "n": "label-group",
+      "t": "FRAME",
+      "w": 86,
+      "h": 18,
+      "x": 16,
+      "y": 16,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "dot",
+        "t": "ELLIPSE",
+        "w": 6,
+        "h": 6,
+        "x": 16,
+        "y": 22,
+        "props": {
+         "visible": "Applied"
+        },
+        "sizing": "FIXED/FIXED",
+        "fills": [
+         {
+          "c": "#b94100",
+          "v": "palette/primary/dark"
+         }
+        ]
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 72,
+        "h": 18,
+        "x": 30,
+        "y": 16,
+        "props": {
+         "characters": "Label"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "Quick Filters",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "HEIGHT",
+        "truncate": 1
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "w": 4,
+      "h": 18,
+      "x": 110,
+      "y": 16,
+      "props": {
+       "characters": "Count"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "1",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "focus-ring",
+      "t": "RECTANGLE",
+      "w": 138,
+      "h": 58,
+      "x": -4,
+      "y": -4,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Selected",
+   "id": "56119:404909",
+   "props": {
+    "State": "Selected"
+   },
+   "tree": {
+    "n": "State=Selected",
+    "t": "COMPONENT",
+    "w": 130,
+    "h": 50,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      12,
+      16,
+      12,
+      16
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/3",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/3",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/2"
+    },
+    "clip": true,
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "c": [
+     {
+      "n": "label-group",
+      "t": "FRAME",
+      "w": 86,
+      "h": 18,
+      "x": 16,
+      "y": 16,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "dot",
+        "t": "ELLIPSE",
+        "w": 6,
+        "h": 6,
+        "x": 16,
+        "y": 22,
+        "props": {
+         "visible": "Applied"
+        },
+        "sizing": "FIXED/FIXED",
+        "fills": [
+         {
+          "c": "#b94100",
+          "v": "palette/primary/dark"
+         }
+        ]
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 72,
+        "h": 18,
+        "x": 30,
+        "y": 16,
+        "props": {
+         "characters": "Label"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "Quick Filters",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "HEIGHT",
+        "truncate": 1
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "w": 4,
+      "h": 18,
+      "x": 110,
+      "y": 16,
+      "props": {
+       "characters": "Count"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "1",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "selected-bar",
+      "t": "RECTANGLE",
+      "w": 2,
+      "h": 50,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/background/bold"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Disabled",
+   "id": "60550:344074",
+   "props": {
+    "State": "Disabled"
+   },
+   "tree": {
+    "n": "State=Disabled",
+    "t": "COMPONENT",
+    "w": 130,
+    "h": 50,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      12,
+      16,
+      12,
+      16
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/3",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/3",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/2"
+    },
+    "clip": true,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "c": [
+     {
+      "n": "label-group",
+      "t": "FRAME",
+      "w": 86,
+      "h": 18,
+      "x": 16,
+      "y": 16,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "dot",
+        "t": "ELLIPSE",
+        "w": 6,
+        "h": 6,
+        "x": 16,
+        "y": 22,
+        "props": {
+         "visible": "Applied"
+        },
+        "sizing": "FIXED/FIXED",
+        "fills": [
+         {
+          "c": "#b4b4b2",
+          "v": "palette/text/disabled"
+         }
+        ]
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 72,
+        "h": 18,
+        "x": 30,
+        "y": 16,
+        "props": {
+         "characters": "Label"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#b4b4b2",
+          "v": "palette/text/disabled"
+         }
+        ],
+        "text": "Quick Filters",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "HEIGHT",
+        "truncate": 1
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "w": 4,
+      "h": 18,
+      "x": 110,
+      "y": 16,
+      "props": {
+       "characters": "Count"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "1",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  }
+ ],
+ "docs": [
+  "56\t80\tPrimitives › Selector (Filters)",
+  "88\t942\tFilters",
+  "91\t1269\tClear all",
+  "141\t956\tQuick Filters",
+  "141\t1036\t1",
+  "141\t1072\tCategory",
+  "142\t838\tApplied",
+  "172\t64\tWizFilterTabItem",
+  "177\t1132\tLighting",
+  "177\t1284\t(812)",
+  "191\t956\tCategory",
+  "191\t1033\t2",
+  "192\t832\tSelected",
+  "213\t1148\tChandeliers",
+  "213\t1279\t(304)",
+  "241\t942\tPrice",
+  "241\t1033\t0",
+  "242\t847\tHover",
+  "249\t1148\tPendants",
+  "249\t1284\t(126)",
+  "258\t64\tOne item in a filter side-tab list, with an applied indicator.",
+  "285\t1148\tSconces",
+  "285\t1287\t(88)",
+  "291\t956\tFinish",
+  "291\t1036\t1",
+  "321\t1132\tFurniture",
+  "321\t1287\t(511)",
+  "341\t942\tMaterial",
+  "341\t1033\t0",
+  "357\t1132\tRugs",
+  "357\t1295\t(0)",
+  "391\t942\tStatus",
+  "391\t1033\t0",
+  "392\t72\tAtom",
+  "392\t128\tShared across products",
+  "392\t833\tDisabled",
+  "402\t64\tVariants",
+  "402\t168\tUses",
+  "402\t245\tMUI",
+  "402\t317\tUpdated",
+  "424\t64\t2",
+  "424\t168\t29",
+  "424\t245\tTab",
+  "424\t317\t30 Nov, 2026",
+  "565\t64\t01",
+  "587\t608\tOne tab in the filter side panel. Shows a filter group name, how many values are applied, and an orange dot when the group has a filter applied.",
+  "595\t64\tOverview",
+  "716\t97\tUse it when",
+  "716\t765\tDon't use it for",
+  "764\t125\tSwitching between filter groups in a side filter panel (Quick Filters, Category, Price).",
+  "764\t793\tMain navigation between pages: use tabs.",
+  "808\t793\tPicking a filter value: use WizCheckbox or WizCategoryPill inside the panel.",
+  "832\t125\tShowing how many values are applied in each group, with Count.",
+  "852\t793\tTriggering an action: use WizButton.",
+  "876\t125\tMarking groups that have a filter applied with the Applied dot.",
+  "896\t793\tHorizontal filter bars: use WizFilterDropdown.",
+  "1098\t64\t02",
+  "1120\t608\t5 variants: State Default, Hover, Focus, Selected and Disabled. Applied, Label and Count are properties on all of them.",
+  "1128\t64\tVariants",
+  "1237\t1338\t1×",
+  "1296\t396\tDefault",
+  "1296\t556\tHover",
+  "1296\t716\tFocus",
+  "1296\t876\tSelected",
+  "1296\t1036\tDisabled",
+  "1361\t260\tApplied on",
+  "1361\t426\tQuick Filters",
+  "1361\t506\t1",
+  "1361\t586\tQuick Filters",
+  "1361\t666\t1",
+  "1361\t746\tQuick Filters",
+  "1361\t826\t1",
+  "1361\t906\tQuick Filters",
+  "1361\t986\t1",
+  "1361\t1066\tQuick Filters",
+  "1361\t1146\t1",
+  "1435\t260\tApplied off",
+  "1435\t412\tQuick Filters",
+  "1435\t503\t0",
+  "1435\t572\tQuick Filters",
+  "1435\t663\t0",
+  "1435\t732\tQuick Filters",
+  "1435\t823\t0",
+  "1435\t892\tQuick Filters",
+  "1435\t983\t0",
+  "1435\t1052\tQuick Filters",
+  "1435\t1143\t0",
+  "1555\t88\tAll 5 states at 1×, with Applied on and off. Selected adds a 2 px text/primary bar on the left; Focus adds a 2 px border/focus ring.",
+  "1648\t1338\t1×",
+  "1716\t685\tQuick Filters",
+  "1716\t765\t1",
+  "1766\t685\tCategory",
+  "1766\t762\t3",
+  "1816\t671\tPrice",
+  "1816\t762\t0",
+  "1866\t671\tBrand",
+  "1866\t762\t0",
+  "1986\t88\tTabs stack with no gap to form the filter panel list. Quick Filters is Selected; Category has 3 values applied.",
+  "2163\t64\t03",
+  "2193\t64\tAnatomy",
+  "2213\t608\tFour parts inside a fixed 130 × 50 px frame. Selected adds a left bar to the container.",
+  "2302\t1335\t4×",
+  "2340\t482\t1",
+  "2340\t533\t2",
+  "2340\t617\t3",
+  "2340\t904\t4",
+  "2481\t580\tQuick Filters",
+  "2481\t901\t1",
+  "2694\t88\tEnlarged 4× so the parts are readable. Shown as State=Selected, Applied on.",
+  "2791\t89\tWIZFILTERTABITEM · SELECTED · APPLIED=TRUE",
+  "2827\t125\tContainer",
+  "2828\t201\tRequired",
+  "2830\t99\t1",
+  "2851\t125\t130 × 50 px fixed, padding 14 / 16 px, 8 px gap, radius 0. Selected adds a 2 px palette/text/primary bar on the left; Focus adds a 2 px palette/border/focus ring inside.",
+  "2891\t125\tApplied dot",
+  "2892\t211\tOptional",
+  "2894\t98\t2",
+  "2915\t125\t6 × 6 px ellipse, palette/primary/dark, 8 px gap to the label. Turn on only when Count > 0.",
+  "2955\t125\tLabel",
+  "2956\t170\tRequired",
+  "2958\t98\t3",
+  "2979\t125\tText/XS/Regular, 12 px, palette/text/primary. Fills the space before the count and truncates with an ellipsis.",
+  "3019\t125\tCount",
+  "3020\t175\tRequired",
+  "3022\t97\t4",
+  "3043\t125\tText/XS/Regular, 12 px, palette/text/secondary. Hugs its digits, 8 px after the label.",
+  "3233\t64\t04",
+  "3263\t64\tProperties",
+  "3283\t608\tWhat you can change in Figma, and what each property does.",
+  "3365\t81\tProperty",
+  "3365\t281\tValues in Figma",
+  "3365\t541\tDefault",
+  "3365\t773\tNotes",
+  "3409\t281\tDefault · Hover · Focus · Selected · Disabled",
+  "3419\t81\tState",
+  "3419\t773\tHover and Focus are interaction states.",
+  "3420\t549\tDefault",
+  "3485\t81\tApplied",
+  "3485\t281\ttrue · false",
+  "3485\t773\tTurn on only when Count > 0.",
+  "3486\t549\ttrue",
+  "3551\t81\tCount",
+  "3551\t281\tAny text",
+  "3551\t773\tNumber of applied values. Text/XS/Regular, text/secondary.",
+  "3552\t549\t1",
+  "3617\t81\tLabel",
+  "3617\t281\tAny text",
+  "3617\t773\tFilter group name. Truncates with an ellipsis at 130 px.",
+  "3618\t549\tQuick Filters",
+  "3805\t64\t05",
+  "3835\t64\tSpecs",
+  "3855\t608\tMeasured from the main component set.",
+  "3936\t81\tState",
+  "3936\t241\tPreview",
+  "3936\t391\tFrame · padding",
+  "3936\t581\tBorder",
+  "3936\t681\tGap",
+  "3936\t777\tText style",
+  "3936\t989\tApplied dot",
+  "3936\t1165\tCorner radius",
+  "3991\t267\tQuick Filters",
+  "3991\t347\t1",
+  "4009\t585\tFocus: 2 px inside",
+  "4019\t81\tAll states",
+  "4019\t395\t130 × 50 px · 14/16/14/16",
+  "4019\t685\t8 px",
+  "4019\t993\t6 × 6 px",
+  "4019\t1169\t0 px",
+  "4020\t789\tText/XS/Regular · 12/18",
+  "4049\t267\tQuick Filters",
+  "4049\t347\t1",
+  "4132\t64\tColours by variant",
+  "4189\t81\tState",
+  "4189\t231\tPreview",
+  "4189\t391\tFill",
+  "4189\t571\tBorder / bar",
+  "4189\t741\tApplied dot",
+  "4189\t891\tLabel",
+  "4189\t1041\tCount",
+  "4243\t81\tDefault",
+  "4243\t407\tbackground/muted",
+  "4243\t571\tNone",
+  "4243\t757\tprimary/dark",
+  "4243\t907\ttext/primary",
+  "4243\t1057\ttext/secondary",
+  "4244\t257\tQuick Filters",
+  "4244\t337\t1",
+  "4310\t81\tHover",
+  "4310\t407\tbackground/hover",
+  "4310\t571\tNone",
+  "4310\t757\tprimary/dark",
+  "4310\t907\ttext/primary",
+  "4310\t1057\ttext/secondary",
+  "4311\t257\tQuick Filters",
+  "4311\t337\t1",
+  "4377\t81\tFocus",
+  "4377\t407\tbackground/muted",
+  "4377\t587\tborder/focus",
+  "4377\t757\tprimary/dark",
+  "4377\t907\ttext/primary",
+  "4377\t1057\ttext/secondary",
+  "4378\t257\tQuick Filters",
+  "4378\t337\t1",
+  "4444\t81\tSelected",
+  "4444\t407\tbackground/surface",
+  "4444\t587\ttext/primary",
+  "4444\t757\tprimary/dark",
+  "4444\t907\ttext/primary",
+  "4444\t1057\ttext/secondary",
+  "4445\t257\tQuick Filters",
+  "4445\t337\t1",
+  "4511\t81\tDisabled",
+  "4511\t407\tbackground/muted",
+  "4511\t571\tNone",
+  "4511\t757\ttext/disabled",
+  "4511\t907\ttext/disabled",
+  "4511\t1057\ttext/disabled",
+  "4512\t257\tQuick Filters",
+  "4512\t337\t1",
+  "4595\t64\tColour tokens",
+  "4655\t125\tpalette/background/muted",
+  "4655\t457\tpalette/background/surface",
+  "4655\t789\tpalette/primary/dark",
+  "4655\t1121\tpalette/text/primary",
+  "4677\t125\tDefault · fill",
+  "4677\t457\tSelected · fill",
+  "4677\t789\tApplied dot",
+  "4677\t1121\tLabel · Selected bar",
+  "4743\t125\tpalette/text/secondary",
+  "4743\t457\tpalette/background/hover",
+  "4743\t789\tpalette/border/focus",
+  "4743\t1121\tpalette/text/disabled",
+  "4765\t125\tCount",
+  "4765\t457\tHover · fill",
+  "4765\t789\tFocus · 2 px ring",
+  "4765\t1121\tDisabled · label, count, dot",
+  "4944\t64\t06",
+  "4974\t64\tAccessibility",
+  "4994\t608\tContrast, target size and how screen readers and keyboards should treat the tab list.",
+  "5062\t64\tContrast",
+  "5119\t81\tPair",
+  "5119\t901\tRatio",
+  "5119\t1051\tNeeds (WCAG 2.2 AA)",
+  "5119\t1251\tResult",
+  "5165\t81\tLabel — text/primary on background/muted (Default, Focus)",
+  "5165\t1051\t4.5 : 1 · text",
+  "5166\t909\t18.15 : 1",
+  "5167\t1259\tPass",
+  "5216\t81\tLabel — text/primary on background/surface (Selected)",
+  "5216\t1051\t4.5 : 1 · text",
+  "5217\t909\t19.80 : 1",
+  "5218\t1259\tPass",
+  "5267\t81\tLabel — text/primary on background/hover (Hover)",
+  "5267\t1051\t4.5 : 1 · text",
+  "5268\t909\t17.36 : 1",
+  "5269\t1259\tPass",
+  "5318\t81\tCount — text/secondary on background/hover (lowest)",
+  "5318\t1051\t4.5 : 1 · text",
+  "5319\t909\t6.84 : 1",
+  "5320\t1259\tPass",
+  "5369\t81\tApplied dot — primary/dark on background/hover (lowest)",
+  "5369\t1051\t3 : 1 · non-text",
+  "5370\t909\t4.82 : 1",
+  "5371\t1259\tPass",
+  "5420\t81\tSelected bar — text/primary on background/surface",
+  "5420\t1051\t3 : 1 · non-text",
+  "5421\t909\t19.80 : 1",
+  "5422\t1259\tPass",
+  "5471\t81\tFocus ring — border/focus on background/muted",
+  "5471\t1051\t3 : 1 · non-text",
+  "5472\t909\t5.04 : 1",
+  "5473\t1259\tPass",
+  "5523\t64\tApplied dot is 5.50 : 1 on background/surface and 5.04 : 1 on background/muted. Disabled text/disabled is 1.90 : 1, exempt under 1.4.3.",
+  "5583\t64\tTarget size",
+  "5641\t81\tTarget",
+  "5641\t321\tSmallest target",
+  "5641\t991\tNeeds (WCAG 2.2 AA · 2.5.8)",
+  "5641\t1251\tResult",
+  "5688\t81\tTab",
+  "5688\t321\t130 × 50 px, whole tab is the hit area",
+  "5688\t991\t24 × 24 px",
+  "5690\t1259\tPass",
+  "5741\t64\tThere are no separate controls inside the tab; the whole 130 × 50 px frame is one target.",
+  "5801\t64\tScreen readers and keyboard",
+  "5870\t89\tUse the tabs pattern.",
+  "5870\t423\tSay what is applied, not only the dot.",
+  "5870\t757\tKeyboard.",
+  "5870\t1091\tShow focus.",
+  "5902\t89\tWrap the tabs in role=\"tablist\" aria-orientation=\"vertical\". Each tab is role=\"tab\" with aria-selected and aria-controls pointing to its panel.",
+  "5902\t757\tTab moves into the list. Up and Down move focus and select the tab (selection follows focus); Enter and Space also select. Home and End jump to the first and last tab.",
+  "5902\t1091\tState=Focus draws a 2 px palette/border/focus ring inside the tab — for keyboard focus only.",
+  "5926\t423\tThe orange dot is colour only. Name the tab \"Category, 3 applied\" with aria-label or visually hidden text.",
+  "6172\t64\t07",
+  "6202\t64\tContent",
+  "6222\t608\tHow to write the label and the count.",
+  "6303\t81\tRule",
+  "6303\t616\tShows",
+  "6303\t856\tNot this",
+  "6361\t81\tName the filter group, not a value",
+  "6361\t856\t\"Chandelier\"",
+  "6362\t646\tCategory",
+  "6362\t723\t3",
+  "6436\t81\tOne or two words; longer labels truncate with an ellipsis",
+  "6436\t856\t\"Price range in USD\"",
+  "6437\t632\tPrice",
+  "6437\t723\t0",
+  "6511\t81\tCount is the number of applied values, digits only",
+  "6511\t856\t\"(2)\", \"2 applied\"",
+  "6512\t646\tBrand",
+  "6512\t723\t2",
+  "6586\t81\tCount 0 and Applied off when nothing is applied",
+  "6586\t856\tDot on with Count 0",
+  "6587\t632\tMaterial",
+  "6587\t723\t0",
+  "6661\t81\tNo trailing punctuation",
+  "6661\t856\t\"Quick Filters:\"",
+  "6662\t646\tQuick Filters",
+  "6662\t726\t1",
+  "6854\t64\t08",
+  "6884\t64\tUsage",
+  "6904\t608\tWhen to use the filter tab and how it differs from nearby controls.",
+  "6972\t64\tFilter tab, checkbox or dropdown",
+  "7037\t81\tControl",
+  "7037\t421\tShows",
+  "7037\t621\tUse when",
+  "7090\t81\tWizFilterTabItem",
+  "7090\t621\tSwitch between filter groups in a vertical side panel.",
+  "7091\t451\tQuick Filters",
+  "7091\t531\t1",
+  "7155\t81\tWizCheckbox",
+  "7155\t453\tPendant",
+  "7155\t621\tPick several values inside the open group.",
+  "7220\t81\tWizFilterDropdown",
+  "7220\t437\tPrice",
+  "7220\t621\tFilters in a horizontal bar above results, each opening a dropdown.",
+  "7303\t64\tDo and don't",
+  "7446\t351\tCategory",
+  "7446\t428\t3",
+  "7446\t1019\tCategory",
+  "7446\t1096\t3",
+  "7496\t337\tPrice",
+  "7496\t428\t0",
+  "7496\t1019\tPrice",
+  "7496\t1096\t0",
+  "7625\t113\tDo",
+  "7625\t781\tDon't",
+  "7653\t89\tTurn Applied on only when Count is above 0.",
+  "7653\t757\tDon't show the dot on a group with nothing applied.",
+  "7685\t89\tThe dot then always means at least one value is applied in that group.",
+  "7685\t757\tThe component rule: turn Applied on only when Count > 0.",
+  "7870\t337\tBrand",
+  "7870\t428\t0",
+  "7870\t1005\tPrice range in USD",
+  "7870\t1096\t0",
+  "8024\t113\tDo",
+  "8024\t781\tDon't",
+  "8052\t89\tKeep labels to one or two words.",
+  "8052\t757\tDon't write labels longer than the tab.",
+  "8084\t89\tThe tab is a fixed 130 px; short labels leave room for the count.",
+  "8084\t757\tLabels truncate with an ellipsis at 130 px, so the group name gets cut.",
+  "8219\t351\tQuick Filters",
+  "8219\t431\t1",
+  "8219\t1019\tQuick Filters",
+  "8219\t1099\t1",
+  "8269\t351\tCategory",
+  "8269\t428\t3",
+  "8269\t1019\tCategory",
+  "8269\t1096\t3",
+  "8319\t337\tPrice",
+  "8319\t428\t0",
+  "8319\t1005\tPrice",
+  "8319\t1096\t0",
+  "8423\t113\tDo",
+  "8423\t781\tDon't",
+  "8451\t89\tSelect exactly one tab at a time.",
+  "8451\t757\tDon't select more than one tab.",
+  "8483\t89\tThe selected tab is the group whose values show in the panel.",
+  "8483\t757\tTwo Selected tabs make it unclear which group the panel shows.",
+  "8673\t64\tChangelog",
+  "8730\t81\tDate",
+  "8730\t261\tChange",
+  "8773\t261\tComponent fixes: 2 px text/primary Selected bar; dot to palette/primary/dark; Hover, Focus and Disabled added; Applied rule in the description; hidden duplicate Count removed; label fills and truncates with an ellipsis.",
+  "8783\t81\t23 Nov, 2026",
+  "8837\t81\t23 Nov, 2026",
+  "8837\t261\tDocs v2 created."
+ ],
+ "renderOverflow": {
+  "State=Focus": {
+   "dx": -4,
+   "dy": -4,
+   "w": 138,
+   "h": 58
+  }
+ }
+}

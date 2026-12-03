@@ -1,0 +1,326 @@
+[
+  {
+    "variant": "Depth=0, HasChildren=true, Expanded=false, State=Default",
+    "nodeId": "55929:377988",
+    "file": "depth-0-has-children-true-expanded-false-state-default.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=0, HasChildren=true, Expanded=false, State=Default"
+    }
+  },
+  {
+    "variant": "Depth=1, HasChildren=true, Expanded=true, State=Default",
+    "nodeId": "55929:377989",
+    "file": "depth-1-has-children-true-expanded-true-state-default.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=1, HasChildren=true, Expanded=true, State=Default"
+    }
+  },
+  {
+    "variant": "Depth=2, HasChildren=false, Expanded=false, State=Default",
+    "nodeId": "55929:377990",
+    "file": "depth-2-has-children-false-expanded-false-state-default.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=2, HasChildren=false, Expanded=false, State=Default"
+    }
+  },
+  {
+    "variant": "Depth=0, HasChildren=false, Expanded=false, State=Default",
+    "nodeId": "56119:404478",
+    "file": "depth-0-has-children-false-expanded-false-state-default.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=0, HasChildren=false, Expanded=false, State=Default"
+    }
+  },
+  {
+    "variant": "Depth=0, HasChildren=true, Expanded=false, State=Hover",
+    "nodeId": "60550:345311",
+    "file": "depth-0-has-children-true-expanded-false-state-hover.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=0, HasChildren=true, Expanded=false, State=Hover"
+    }
+  },
+  {
+    "variant": "Depth=0, HasChildren=true, Expanded=false, State=Focus",
+    "nodeId": "60550:345326",
+    "file": "depth-0-has-children-true-expanded-false-state-focus.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=0, HasChildren=true, Expanded=false, State=Focus"
+    }
+  },
+  {
+    "variant": "Depth=0, HasChildren=true, Expanded=false, State=Disabled",
+    "nodeId": "60550:345341",
+    "file": "depth-0-has-children-true-expanded-false-state-disabled.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=0, HasChildren=true, Expanded=false, State=Disabled"
+    }
+  },
+  {
+    "variant": "Depth=0, HasChildren=true, Expanded=true, State=Default",
+    "nodeId": "60550:345358",
+    "file": "depth-0-has-children-true-expanded-true-state-default.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=0, HasChildren=true, Expanded=true, State=Default"
+    }
+  },
+  {
+    "variant": "Depth=0, HasChildren=true, Expanded=true, State=Hover",
+    "nodeId": "60550:345371",
+    "file": "depth-0-has-children-true-expanded-true-state-hover.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=0, HasChildren=true, Expanded=true, State=Hover"
+    }
+  },
+  {
+    "variant": "Depth=0, HasChildren=true, Expanded=true, State=Focus",
+    "nodeId": "60550:345384",
+    "file": "depth-0-has-children-true-expanded-true-state-focus.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=0, HasChildren=true, Expanded=true, State=Focus"
+    }
+  },
+  {
+    "variant": "Depth=0, HasChildren=true, Expanded=true, State=Disabled",
+    "nodeId": "60550:345397",
+    "file": "depth-0-has-children-true-expanded-true-state-disabled.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=0, HasChildren=true, Expanded=true, State=Disabled"
+    }
+  },
+  {
+    "variant": "Depth=0, HasChildren=false, Expanded=false, State=Hover",
+    "nodeId": "60550:345412",
+    "file": "depth-0-has-children-false-expanded-false-state-hover.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=0, HasChildren=false, Expanded=false, State=Hover"
+    }
+  },
+  {
+    "variant": "Depth=0, HasChildren=false, Expanded=false, State=Focus",
+    "nodeId": "60550:345420",
+    "file": "depth-0-has-children-false-expanded-false-state-focus.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=0, HasChildren=false, Expanded=false, State=Focus"
+    }
+  },
+  {
+    "variant": "Depth=0, HasChildren=false, Expanded=false, State=Disabled",
+    "nodeId": "60550:345428",
+    "file": "depth-0-has-children-false-expanded-false-state-disabled.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=0, HasChildren=false, Expanded=false, State=Disabled"
+    }
+  },
+  {
+    "variant": "Depth=1, HasChildren=true, Expanded=false, State=Default",
+    "nodeId": "60550:345438",
+    "file": "depth-1-has-children-true-expanded-false-state-default.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=1, HasChildren=true, Expanded=false, State=Default"
+    }
+  },
+  {
+    "variant": "Depth=1, HasChildren=true, Expanded=false, State=Hover",
+    "nodeId": "60550:345453",
+    "file": "depth-1-has-children-true-expanded-false-state-hover.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=1, HasChildren=true, Expanded=false, State=Hover"
+    }
+  },
+  {
+    "variant": "Depth=1, HasChildren=true, Expanded=false, State=Focus",
+    "nodeId": "60550:345468",
+    "file": "depth-1-has-children-true-expanded-false-state-focus.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=1, HasChildren=true, Expanded=false, State=Focus"
+    }
+  },
+  {
+    "variant": "Depth=1, HasChildren=true, Expanded=false, State=Disabled",
+    "nodeId": "60550:345483",
+    "file": "depth-1-has-children-true-expanded-false-state-disabled.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=1, HasChildren=true, Expanded=false, State=Disabled"
+    }
+  },
+  {
+    "variant": "Depth=1, HasChildren=true, Expanded=true, State=Hover",
+    "nodeId": "60550:345500",
+    "file": "depth-1-has-children-true-expanded-true-state-hover.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=1, HasChildren=true, Expanded=true, State=Hover"
+    }
+  },
+  {
+    "variant": "Depth=1, HasChildren=true, Expanded=true, State=Focus",
+    "nodeId": "60550:345513",
+    "file": "depth-1-has-children-true-expanded-true-state-focus.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=1, HasChildren=true, Expanded=true, State=Focus"
+    }
+  },
+  {
+    "variant": "Depth=1, HasChildren=true, Expanded=true, State=Disabled",
+    "nodeId": "60550:345526",
+    "file": "depth-1-has-children-true-expanded-true-state-disabled.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=1, HasChildren=true, Expanded=true, State=Disabled"
+    }
+  },
+  {
+    "variant": "Depth=1, HasChildren=false, Expanded=false, State=Default",
+    "nodeId": "60550:345541",
+    "file": "depth-1-has-children-false-expanded-false-state-default.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=1, HasChildren=false, Expanded=false, State=Default"
+    }
+  },
+  {
+    "variant": "Depth=1, HasChildren=false, Expanded=false, State=Hover",
+    "nodeId": "60550:345549",
+    "file": "depth-1-has-children-false-expanded-false-state-hover.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=1, HasChildren=false, Expanded=false, State=Hover"
+    }
+  },
+  {
+    "variant": "Depth=1, HasChildren=false, Expanded=false, State=Focus",
+    "nodeId": "60550:345557",
+    "file": "depth-1-has-children-false-expanded-false-state-focus.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=1, HasChildren=false, Expanded=false, State=Focus"
+    }
+  },
+  {
+    "variant": "Depth=1, HasChildren=false, Expanded=false, State=Disabled",
+    "nodeId": "60550:345565",
+    "file": "depth-1-has-children-false-expanded-false-state-disabled.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=1, HasChildren=false, Expanded=false, State=Disabled"
+    }
+  },
+  {
+    "variant": "Depth=2, HasChildren=true, Expanded=false, State=Default",
+    "nodeId": "60550:345575",
+    "file": "depth-2-has-children-true-expanded-false-state-default.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=2, HasChildren=true, Expanded=false, State=Default"
+    }
+  },
+  {
+    "variant": "Depth=2, HasChildren=true, Expanded=false, State=Hover",
+    "nodeId": "60550:345590",
+    "file": "depth-2-has-children-true-expanded-false-state-hover.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=2, HasChildren=true, Expanded=false, State=Hover"
+    }
+  },
+  {
+    "variant": "Depth=2, HasChildren=true, Expanded=false, State=Focus",
+    "nodeId": "60550:345605",
+    "file": "depth-2-has-children-true-expanded-false-state-focus.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=2, HasChildren=true, Expanded=false, State=Focus"
+    }
+  },
+  {
+    "variant": "Depth=2, HasChildren=true, Expanded=false, State=Disabled",
+    "nodeId": "60550:345620",
+    "file": "depth-2-has-children-true-expanded-false-state-disabled.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=2, HasChildren=true, Expanded=false, State=Disabled"
+    }
+  },
+  {
+    "variant": "Depth=2, HasChildren=true, Expanded=true, State=Default",
+    "nodeId": "60550:345637",
+    "file": "depth-2-has-children-true-expanded-true-state-default.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=2, HasChildren=true, Expanded=true, State=Default"
+    }
+  },
+  {
+    "variant": "Depth=2, HasChildren=true, Expanded=true, State=Hover",
+    "nodeId": "60550:345650",
+    "file": "depth-2-has-children-true-expanded-true-state-hover.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=2, HasChildren=true, Expanded=true, State=Hover"
+    }
+  },
+  {
+    "variant": "Depth=2, HasChildren=true, Expanded=true, State=Focus",
+    "nodeId": "60550:345663",
+    "file": "depth-2-has-children-true-expanded-true-state-focus.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=2, HasChildren=true, Expanded=true, State=Focus"
+    }
+  },
+  {
+    "variant": "Depth=2, HasChildren=true, Expanded=true, State=Disabled",
+    "nodeId": "60550:345676",
+    "file": "depth-2-has-children-true-expanded-true-state-disabled.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=2, HasChildren=true, Expanded=true, State=Disabled"
+    }
+  },
+  {
+    "variant": "Depth=2, HasChildren=false, Expanded=false, State=Hover",
+    "nodeId": "60550:345691",
+    "file": "depth-2-has-children-false-expanded-false-state-hover.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=2, HasChildren=false, Expanded=false, State=Hover"
+    }
+  },
+  {
+    "variant": "Depth=2, HasChildren=false, Expanded=false, State=Focus",
+    "nodeId": "60550:345699",
+    "file": "depth-2-has-children-false-expanded-false-state-focus.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=2, HasChildren=false, Expanded=false, State=Focus"
+    }
+  },
+  {
+    "variant": "Depth=2, HasChildren=false, Expanded=false, State=Disabled",
+    "nodeId": "60550:345707",
+    "file": "depth-2-has-children-false-expanded-false-state-disabled.png",
+    "story": {
+      "title": "Atoms/WizTreeNode/Figma variants",
+      "name": "Depth=2, HasChildren=false, Expanded=false, State=Disabled"
+    }
+  }
+]

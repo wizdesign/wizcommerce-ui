@@ -146,3 +146,40 @@ export function insideStroke(theme: Theme, token: PaletteToken, width = 1): CSSO
     },
   };
 }
+
+/**
+ * A Figma "inside" stroke whose colour and width can change per state: add `strokeLayer()` to
+ * the root, then `stroke(theme, token, width)` in each state's styles.
+ */
+export function strokeLayer(): CSSObject {
+  return {
+    position: "relative",
+    "&::after": {
+      content: '""',
+      position: "absolute",
+      inset: 0,
+      borderRadius: "inherit",
+      boxShadow: "inset 0 0 0 var(--wiz-stroke-w, 1px) var(--wiz-stroke, transparent)",
+      pointerEvents: "none",
+    },
+  };
+}
+export function stroke(theme: Theme, token: PaletteToken | null, width = 1): CSSObject {
+  return {
+    "--wiz-stroke": token ? wizTokens(theme).palette[token] : "transparent",
+    "--wiz-stroke-w": `${width}px`,
+  } as CSSObject;
+}
+
+/** Text that only screen readers read (e.g. ", 3 applied", ", sold out"). */
+export const visuallyHidden: CSSObject = {
+  position: "absolute",
+  width: 1,
+  height: 1,
+  padding: 0,
+  margin: -1,
+  overflow: "hidden",
+  clip: "rect(0 0 0 0)",
+  whiteSpace: "nowrap",
+  border: 0,
+};

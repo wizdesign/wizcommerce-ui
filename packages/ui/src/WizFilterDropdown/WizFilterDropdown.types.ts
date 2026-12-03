@@ -1,0 +1,29 @@
+import type { ButtonHTMLAttributes, ReactNode } from "react";
+import type { IconName } from "../icons";
+
+export interface WizFilterDropdownProps extends Omit<
+  ButtonHTMLAttributes<HTMLButtonElement>,
+  "children"
+> {
+  /** Figma `Label`. Square names the filter ("Price"); Round shows the value ("Under $50"). */
+  label: string;
+  /** Figma `Subtext` + `Subtext text`: a second line under the label. */
+  subtext?: string;
+  /** Figma `Leading icon` + `Leading icon swap`. */
+  leadingIcon?: IconName;
+  /** Figma `Trailing icon` + `Trailing icon swap` (chevron-down; it turns to chevron-up when open). */
+  trailingIcon?: IconName;
+  /** Figma `Size`: min height sm 32 / md 40 / lg 44. Default sm. */
+  size?: "sm" | "md" | "lg";
+  /** Figma `Type`. Default square. */
+  shape?: "square" | "round";
+  /** Figma State=Selected: a filter is applied (decorative dot). */
+  selected?: boolean;
+  /** Figma State=Open: the menu shows. Sets aria-expanded. */
+  open?: boolean;
+  /**
+   * Figma `Menu`: what opens below the trigger, normally a WizDropdownMenu (role="menu").
+   * WizDropdownMenu is a Phase 3 molecule; until then pass any element.
+   */
+  menu?: ReactNode;
+}

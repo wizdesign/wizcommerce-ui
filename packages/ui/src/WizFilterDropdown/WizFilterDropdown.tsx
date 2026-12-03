@@ -1,0 +1,160 @@
+import { forwardRef } from "react";
+import { styled } from "@mui/material/styles";
+import {
+  color as c,
+  corner,
+  ease,
+  focusRing,
+  omitProps,
+  space,
+  stroke,
+  strokeLayer,
+  textStyle,
+} from "../theme";
+import type { SpaceToken, TextStyleName } from "../theme";
+import { WizIcon } from "../icons";
+import type { WizFilterDropdownProps } from "./WizFilterDropdown.types";
+
+type Size = "sm" | "md" | "lg";
+const SIZE: Record<
+  Size,
+  { h: number; padY: SpaceToken; label: TextStyleName; sub: TextStyleName; icon: number }
+> = {
+  sm: {
+    h: 32,
+    padY: "component/xs",
+    label: "Text/XS/Regular",
+    sub: "Text/2XS/Regular",
+    icon: 18,
+  },
+  md: {
+    h: 40,
+    padY: "component/sm",
+    label: "Text/SM/Regular",
+    sub: "Text/XS/Regular",
+    icon: 20,
+  },
+  lg: {
+    h: 44,
+    padY: "component/md",
+    label: "Text/SM/Regular",
+    sub: "Text/XS/Regular",
+    icon: 20,
+  },
+};
+
+const Wrap = styled("span")({ position: "relative", display: "inline-flex", flexShrink: 0 });
+const Trigger = styled("button", { shouldForwardProp: omitProps("size", "shape", "isOpen") })<{
+  size: Size;
+  shape: "square" | "round";
+  isOpen: boolean;
+}>(({ theme, size, shape, isOpen }) => {
+  const s = SIZE[size] ?? SIZE.sm;
+  return {
+    ...strokeLayer(),
+    ...stroke(theme, isOpen ? "border/bold" : "border/default"),
+    ...focusRing(theme, { radius: shape === "round" ? "full" : "sm" }),
+    ...textStyle(theme, s.label),
+    appearance: "none",
+    border: 0,
+    margin: 0,
+    cursor: "pointer",
+    display: "inline-flex",
+    alignItems: "center",
+    gap: space(theme, "desktop", "component/sm"),
+    minHeight: s.h,
+    boxSizing: "border-box",
+    whiteSpace: "nowrap",
+    padding: `${space(theme, "desktop", s.padY)} ${space(theme, "desktop", "component/md")} ${space(theme, "desktop", s.padY)} ${space(theme, "desktop", shape === "round" ? "component/md" : "component/lg")}`,
+    borderRadius: shape === "round" ? corner(theme, "full") : corner(theme, "xs"),
+    background: c(theme, "background/surface"),
+    color: c(theme, "text/primary"),
+    textAlign: "left",
+    transition: ease(theme, "background-color"),
+    "& .content": { display: "flex", flexDirection: "column" },
+    "& .sub": { ...textStyle(theme, s.sub), color: c(theme, "text/secondary") },
+    "& .dot": {
+      flexShrink: 0,
+      width: 6,
+      height: 6,
+      borderRadius: corner(theme, "full"),
+      background: c(theme, "primary/dark"),
+    },
+    ...(isOpen
+      ? {}
+      : {
+          "@media (hover: hover)": {
+            "&:hover:not(:disabled)": { background: c(theme, "background/muted") },
+          },
+          "&:active:not(:disabled)": {
+            background: c(theme, "background/muted"),
+            ...stroke(theme, "border/bold"),
+          },
+        }),
+    "&:disabled": {
+      cursor: "default",
+      background: c(theme, "background/disabled"),
+      color: c(theme, "text/disabled"),
+      ...stroke(theme, "border/disabled"),
+      "& .sub": { color: c(theme, "text/disabled") },
+    },
+  };
+});
+const Menu = styled("div")(({ theme }) => ({
+  position: "absolute",
+  top: `calc(100% + ${space(theme, "desktop", "component/sm")})`,
+  left: 0,
+  zIndex: theme.zIndex.modal,
+}));
+
+/**
+ * A filter trigger for toolbars and filter rows: a button that opens a menu
+ * (aria-haspopup="menu", aria-expanded). The applied dot is decorative; name the value in
+ * aria-label, e.g. "Price: Under $50".
+ */
+export const WizFilterDropdown = forwardRef<HTMLButtonElement, WizFilterDropdownProps>(
+  function WizFilterDropdown(
+    {
+      label,
+      subtext,
+      leadingIcon,
+      trailingIcon,
+      size = "sm",
+      shape = "square",
+      selected = false,
+      open = false,
+      menu,
+      className,
+      style,
+      type = "button",
+      ...rest
+    },
+    ref,
+  ) {
+    const s = SIZE[size] ?? SIZE.sm;
+    const trailing = open && trailingIcon === "chevron-down" ? "chevron-up" : trailingIcon;
+    return (
+      <Wrap className={className} style={style}>
+        <Trigger
+          ref={ref}
+          type={type}
+          size={size}
+          shape={shape}
+          isOpen={open}
+          aria-haspopup="menu"
+          aria-expanded={open}
+          {...rest}
+        >
+          {selected ? <i className="dot" aria-hidden /> : null}
+          {leadingIcon ? <WizIcon name={leadingIcon} size={s.icon} /> : null}
+          <span className="content">
+            <span>{label}</span>
+            {subtext ? <span className="sub">{subtext}</span> : null}
+          </span>
+          {trailing ? <WizIcon name={trailing} size={s.icon} /> : null}
+        </Trigger>
+        {open && menu ? <Menu>{menu}</Menu> : null}
+      </Wrap>
+    );
+  },
+);

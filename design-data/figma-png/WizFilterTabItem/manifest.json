@@ -1,0 +1,47 @@
+[
+  {
+    "variant": "State=Default",
+    "nodeId": "56119:404908",
+    "file": "state-default.png",
+    "story": {
+      "title": "Atoms/WizFilterTabItem/Figma variants",
+      "name": "State=Default"
+    }
+  },
+  {
+    "variant": "State=Hover",
+    "nodeId": "60550:344064",
+    "file": "state-hover.png",
+    "story": {
+      "title": "Atoms/WizFilterTabItem/Figma variants",
+      "name": "State=Hover"
+    }
+  },
+  {
+    "variant": "State=Focus",
+    "nodeId": "60550:344069",
+    "file": "state-focus.png",
+    "story": {
+      "title": "Atoms/WizFilterTabItem/Figma variants",
+      "name": "State=Focus"
+    }
+  },
+  {
+    "variant": "State=Selected",
+    "nodeId": "56119:404909",
+    "file": "state-selected.png",
+    "story": {
+      "title": "Atoms/WizFilterTabItem/Figma variants",
+      "name": "State=Selected"
+    }
+  },
+  {
+    "variant": "State=Disabled",
+    "nodeId": "60550:344074",
+    "file": "state-disabled.png",
+    "story": {
+      "title": "Atoms/WizFilterTabItem/Figma variants",
+      "name": "State=Disabled"
+    }
+  }
+]

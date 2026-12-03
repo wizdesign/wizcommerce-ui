@@ -1,0 +1,218 @@
+[
+  {
+    "variant": "State=Default, Shape=Round, Color=White",
+    "nodeId": "697:23",
+    "file": "state-default-shape-round-color-white.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Default, Shape=Round, Color=White"
+    }
+  },
+  {
+    "variant": "State=Hover, Shape=Round, Color=White",
+    "nodeId": "697:25",
+    "file": "state-hover-shape-round-color-white.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Hover, Shape=Round, Color=White"
+    }
+  },
+  {
+    "variant": "State=Pressed, Shape=Round, Color=White",
+    "nodeId": "60550:314055",
+    "file": "state-pressed-shape-round-color-white.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Pressed, Shape=Round, Color=White"
+    }
+  },
+  {
+    "variant": "State=Focus, Shape=Round, Color=White",
+    "nodeId": "60550:314060",
+    "file": "state-focus-shape-round-color-white.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Focus, Shape=Round, Color=White"
+    }
+  },
+  {
+    "variant": "State=Selected, Shape=Round, Color=White",
+    "nodeId": "697:27",
+    "file": "state-selected-shape-round-color-white.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Selected, Shape=Round, Color=White"
+    }
+  },
+  {
+    "variant": "State=Disabled, Shape=Round, Color=White",
+    "nodeId": "60550:314065",
+    "file": "state-disabled-shape-round-color-white.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Disabled, Shape=Round, Color=White"
+    }
+  },
+  {
+    "variant": "State=Default, Shape=Square, Color=White",
+    "nodeId": "56269:58004",
+    "file": "state-default-shape-square-color-white.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Default, Shape=Square, Color=White"
+    }
+  },
+  {
+    "variant": "State=Hover, Shape=Square, Color=White",
+    "nodeId": "56269:58006",
+    "file": "state-hover-shape-square-color-white.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Hover, Shape=Square, Color=White"
+    }
+  },
+  {
+    "variant": "State=Pressed, Shape=Square, Color=White",
+    "nodeId": "60550:314073",
+    "file": "state-pressed-shape-square-color-white.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Pressed, Shape=Square, Color=White"
+    }
+  },
+  {
+    "variant": "State=Focus, Shape=Square, Color=White",
+    "nodeId": "60550:314078",
+    "file": "state-focus-shape-square-color-white.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Focus, Shape=Square, Color=White"
+    }
+  },
+  {
+    "variant": "State=Selected, Shape=Square, Color=White",
+    "nodeId": "56269:58008",
+    "file": "state-selected-shape-square-color-white.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Selected, Shape=Square, Color=White"
+    }
+  },
+  {
+    "variant": "State=Disabled, Shape=Square, Color=White",
+    "nodeId": "60550:314083",
+    "file": "state-disabled-shape-square-color-white.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Disabled, Shape=Square, Color=White"
+    }
+  },
+  {
+    "variant": "State=Default, Shape=Round, Color=Black",
+    "nodeId": "60550:314091",
+    "file": "state-default-shape-round-color-black.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Default, Shape=Round, Color=Black"
+    }
+  },
+  {
+    "variant": "State=Hover, Shape=Round, Color=Black",
+    "nodeId": "60550:314101",
+    "file": "state-hover-shape-round-color-black.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Hover, Shape=Round, Color=Black"
+    }
+  },
+  {
+    "variant": "State=Pressed, Shape=Round, Color=Black",
+    "nodeId": "60550:314111",
+    "file": "state-pressed-shape-round-color-black.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Pressed, Shape=Round, Color=Black"
+    }
+  },
+  {
+    "variant": "State=Focus, Shape=Round, Color=Black",
+    "nodeId": "60550:314121",
+    "file": "state-focus-shape-round-color-black.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Focus, Shape=Round, Color=Black"
+    }
+  },
+  {
+    "variant": "State=Selected, Shape=Round, Color=Black",
+    "nodeId": "59686:216984",
+    "file": "state-selected-shape-round-color-black.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Selected, Shape=Round, Color=Black"
+    }
+  },
+  {
+    "variant": "State=Disabled, Shape=Round, Color=Black",
+    "nodeId": "60550:314131",
+    "file": "state-disabled-shape-round-color-black.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Disabled, Shape=Round, Color=Black"
+    }
+  },
+  {
+    "variant": "State=Default, Shape=Square, Color=Black",
+    "nodeId": "60550:314096",
+    "file": "state-default-shape-square-color-black.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Default, Shape=Square, Color=Black"
+    }
+  },
+  {
+    "variant": "State=Hover, Shape=Square, Color=Black",
+    "nodeId": "60550:314106",
+    "file": "state-hover-shape-square-color-black.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Hover, Shape=Square, Color=Black"
+    }
+  },
+  {
+    "variant": "State=Pressed, Shape=Square, Color=Black",
+    "nodeId": "60550:314116",
+    "file": "state-pressed-shape-square-color-black.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Pressed, Shape=Square, Color=Black"
+    }
+  },
+  {
+    "variant": "State=Focus, Shape=Square, Color=Black",
+    "nodeId": "60550:314126",
+    "file": "state-focus-shape-square-color-black.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Focus, Shape=Square, Color=Black"
+    }
+  },
+  {
+    "variant": "State=Selected, Shape=Square, Color=Black",
+    "nodeId": "59686:216987",
+    "file": "state-selected-shape-square-color-black.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Selected, Shape=Square, Color=Black"
+    }
+  },
+  {
+    "variant": "State=Disabled, Shape=Square, Color=Black",
+    "nodeId": "60550:314136",
+    "file": "state-disabled-shape-square-color-black.png",
+    "story": {
+      "title": "Atoms/WizCategoryPill/Figma variants",
+      "name": "State=Disabled, Shape=Square, Color=Black"
+    }
+  }
+]

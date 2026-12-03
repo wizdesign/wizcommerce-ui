@@ -1,0 +1,4972 @@
+{
+ "name": "WizCategoryPill",
+ "id": "697:33",
+ "description": "WizCategoryPill — selectable category / filter chip.\nState: Default / Hover / Pressed / Focus / Selected / Disabled. Shape: Round / Square. Color: White / Black (Black only changes the Selected look). Booleans: Cross Button (remove × button, 24 × 24 hit area, default off), Show count. Text: Label, Count (Text/XS/Regular, text/secondary).\n32 px tall, padding 4/12, no gap. Count has 4 px left padding. The remove frame is 24 × 24 with padding 4/0/4/8, so the × sits 12 px from the edge, matching the left side. Selected White: background/selected + 1 px border/strong. Focus: 2 px border/focus.",
+ "defs": {
+  "Cross Button": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Label": {
+   "type": "TEXT",
+   "default": "Bath Vanity Light"
+  },
+  "Count": {
+   "type": "TEXT",
+   "default": "(30,269)"
+  },
+  "Show count": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Default",
+   "options": [
+    "Default",
+    "Hover",
+    "Selected",
+    "Pressed",
+    "Focus",
+    "Disabled"
+   ]
+  },
+  "Shape": {
+   "type": "VARIANT",
+   "default": "Round",
+   "options": [
+    "Round",
+    "Square"
+   ]
+  },
+  "Color": {
+   "type": "VARIANT",
+   "default": "White",
+   "options": [
+    "White",
+    "Black"
+   ]
+  }
+ },
+ "variants": [
+  {
+   "name": "State=Default, Shape=Round, Color=White",
+   "id": "697:23",
+   "props": {
+    "State": "Default",
+    "Shape": "Round",
+    "Color": "White"
+   },
+   "tree": {
+    "n": "State=Default, Shape=Round, Color=White",
+    "t": "COMPONENT",
+    "w": 119,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/border/default"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 95,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 107,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 111,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 115,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 119,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Hover, Shape=Round, Color=White",
+   "id": "697:25",
+   "props": {
+    "State": "Hover",
+    "Shape": "Round",
+    "Color": "White"
+   },
+   "tree": {
+    "n": "State=Hover, Shape=Round, Color=White",
+    "t": "COMPONENT",
+    "w": 119,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#fafaf9",
+      "v": "palette/background/canvas"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/border/default"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 95,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 107,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 111,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 113,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 117,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Pressed, Shape=Round, Color=White",
+   "id": "60550:314055",
+   "props": {
+    "State": "Pressed",
+    "Shape": "Round",
+    "Color": "White"
+   },
+   "tree": {
+    "n": "State=Pressed, Shape=Round, Color=White",
+    "t": "COMPONENT",
+    "w": 119,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#333333",
+      "v": "palette/border/bold"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 95,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 107,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 111,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 115,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 119,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Focus, Shape=Round, Color=White",
+   "id": "60550:314060",
+   "props": {
+    "State": "Focus",
+    "Shape": "Round",
+    "Color": "White"
+   },
+   "tree": {
+    "n": "State=Focus, Shape=Round, Color=White",
+    "t": "COMPONENT",
+    "w": 119,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/border/default"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 95,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 107,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 111,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 115,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 119,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     },
+     {
+      "n": "focus-ring",
+      "t": "RECTANGLE",
+      "w": 127,
+      "h": 40,
+      "x": -4,
+      "y": -4,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/full",
+       "topRightRadius": "shape/radius/full",
+       "bottomLeftRadius": "shape/radius/full",
+       "bottomRightRadius": "shape/radius/full"
+      },
+      "radius": 999,
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Selected, Shape=Round, Color=White",
+   "id": "697:27",
+   "props": {
+    "State": "Selected",
+    "Shape": "Round",
+    "Color": "White"
+   },
+   "tree": {
+    "n": "State=Selected, Shape=Round, Color=White",
+    "t": "COMPONENT",
+    "w": 122,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/background/selected"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#8c8c8a",
+      "v": "palette/border/strong"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 98,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 110,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 114,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 118,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 236,
+        "y": 12,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Disabled, Shape=Round, Color=White",
+   "id": "60550:314065",
+   "props": {
+    "State": "Disabled",
+    "Shape": "Round",
+    "Color": "White"
+   },
+   "tree": {
+    "n": "State=Disabled, Shape=Round, Color=White",
+    "t": "COMPONENT",
+    "w": 119,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/background/disabled"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/border/disabled"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 95,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 107,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 111,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#b4b4b2",
+          "v": "palette/text/disabled"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 115,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 119,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Default, Shape=Square, Color=White",
+   "id": "56269:58004",
+   "props": {
+    "State": "Default",
+    "Shape": "Square",
+    "Color": "White"
+   },
+   "tree": {
+    "n": "State=Default, Shape=Square, Color=White",
+    "t": "COMPONENT",
+    "w": 119,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/border/default"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 95,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 107,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 111,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 115,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 119,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Hover, Shape=Square, Color=White",
+   "id": "56269:58006",
+   "props": {
+    "State": "Hover",
+    "Shape": "Square",
+    "Color": "White"
+   },
+   "tree": {
+    "n": "State=Hover, Shape=Square, Color=White",
+    "t": "COMPONENT",
+    "w": 119,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "fills": [
+     {
+      "c": "#fafaf9",
+      "v": "palette/background/canvas"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/border/default"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 95,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 107,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 111,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 113,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 117,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Pressed, Shape=Square, Color=White",
+   "id": "60550:314073",
+   "props": {
+    "State": "Pressed",
+    "Shape": "Square",
+    "Color": "White"
+   },
+   "tree": {
+    "n": "State=Pressed, Shape=Square, Color=White",
+    "t": "COMPONENT",
+    "w": 119,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#333333",
+      "v": "palette/border/bold"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 95,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 107,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 111,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 115,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 119,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Focus, Shape=Square, Color=White",
+   "id": "60550:314078",
+   "props": {
+    "State": "Focus",
+    "Shape": "Square",
+    "Color": "White"
+   },
+   "tree": {
+    "n": "State=Focus, Shape=Square, Color=White",
+    "t": "COMPONENT",
+    "w": 119,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/border/default"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 95,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 107,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 111,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 115,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 119,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     },
+     {
+      "n": "focus-ring",
+      "t": "RECTANGLE",
+      "w": 127,
+      "h": 40,
+      "x": -4,
+      "y": -4,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Selected, Shape=Square, Color=White",
+   "id": "56269:58008",
+   "props": {
+    "State": "Selected",
+    "Shape": "Square",
+    "Color": "White"
+   },
+   "tree": {
+    "n": "State=Selected, Shape=Square, Color=White",
+    "t": "COMPONENT",
+    "w": 122,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "fills": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/background/selected"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#8c8c8a",
+      "v": "palette/border/strong"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 98,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 110,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 114,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 118,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 236,
+        "y": 12,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Disabled, Shape=Square, Color=White",
+   "id": "60550:314083",
+   "props": {
+    "State": "Disabled",
+    "Shape": "Square",
+    "Color": "White"
+   },
+   "tree": {
+    "n": "State=Disabled, Shape=Square, Color=White",
+    "t": "COMPONENT",
+    "w": 119,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "fills": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/background/disabled"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/border/disabled"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 95,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 107,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 111,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#b4b4b2",
+          "v": "palette/text/disabled"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 115,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 119,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Default, Shape=Round, Color=Black",
+   "id": "60550:314091",
+   "props": {
+    "State": "Default",
+    "Shape": "Round",
+    "Color": "Black"
+   },
+   "tree": {
+    "n": "State=Default, Shape=Round, Color=Black",
+    "t": "COMPONENT",
+    "w": 119,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/border/default"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 95,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 107,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 111,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 115,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 119,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Hover, Shape=Round, Color=Black",
+   "id": "60550:314101",
+   "props": {
+    "State": "Hover",
+    "Shape": "Round",
+    "Color": "Black"
+   },
+   "tree": {
+    "n": "State=Hover, Shape=Round, Color=Black",
+    "t": "COMPONENT",
+    "w": 119,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#fafaf9",
+      "v": "palette/background/canvas"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/border/default"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 95,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 107,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 111,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 113,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 117,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Pressed, Shape=Round, Color=Black",
+   "id": "60550:314111",
+   "props": {
+    "State": "Pressed",
+    "Shape": "Round",
+    "Color": "Black"
+   },
+   "tree": {
+    "n": "State=Pressed, Shape=Round, Color=Black",
+    "t": "COMPONENT",
+    "w": 119,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#333333",
+      "v": "palette/border/bold"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 95,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 107,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 111,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 115,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 119,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Focus, Shape=Round, Color=Black",
+   "id": "60550:314121",
+   "props": {
+    "State": "Focus",
+    "Shape": "Round",
+    "Color": "Black"
+   },
+   "tree": {
+    "n": "State=Focus, Shape=Round, Color=Black",
+    "t": "COMPONENT",
+    "w": 119,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/border/default"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 95,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 107,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 111,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 115,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 119,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     },
+     {
+      "n": "focus-ring",
+      "t": "RECTANGLE",
+      "w": 127,
+      "h": 40,
+      "x": -4,
+      "y": -4,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/full",
+       "topRightRadius": "shape/radius/full",
+       "bottomLeftRadius": "shape/radius/full",
+       "bottomRightRadius": "shape/radius/full"
+      },
+      "radius": 999,
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Selected, Shape=Round, Color=Black",
+   "id": "59686:216984",
+   "props": {
+    "State": "Selected",
+    "Shape": "Round",
+    "Color": "Black"
+   },
+   "tree": {
+    "n": "State=Selected, Shape=Round, Color=Black",
+    "t": "COMPONENT",
+    "w": 122,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#0a0a0a",
+      "v": "palette/background/bold"
+     }
+    ],
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 98,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/text/inverse"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 110,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 114,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/text/inverse"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 118,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 236,
+        "y": 12,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Disabled, Shape=Round, Color=Black",
+   "id": "60550:314131",
+   "props": {
+    "State": "Disabled",
+    "Shape": "Round",
+    "Color": "Black"
+   },
+   "tree": {
+    "n": "State=Disabled, Shape=Round, Color=Black",
+    "t": "COMPONENT",
+    "w": 119,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/background/disabled"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/border/disabled"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 95,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 107,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 111,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#b4b4b2",
+          "v": "palette/text/disabled"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 115,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 119,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Default, Shape=Square, Color=Black",
+   "id": "60550:314096",
+   "props": {
+    "State": "Default",
+    "Shape": "Square",
+    "Color": "Black"
+   },
+   "tree": {
+    "n": "State=Default, Shape=Square, Color=Black",
+    "t": "COMPONENT",
+    "w": 119,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/border/default"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 95,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 107,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 111,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 115,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 119,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Hover, Shape=Square, Color=Black",
+   "id": "60550:314106",
+   "props": {
+    "State": "Hover",
+    "Shape": "Square",
+    "Color": "Black"
+   },
+   "tree": {
+    "n": "State=Hover, Shape=Square, Color=Black",
+    "t": "COMPONENT",
+    "w": 119,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "fills": [
+     {
+      "c": "#fafaf9",
+      "v": "palette/background/canvas"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/border/default"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 95,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 107,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 111,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 113,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 117,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Pressed, Shape=Square, Color=Black",
+   "id": "60550:314116",
+   "props": {
+    "State": "Pressed",
+    "Shape": "Square",
+    "Color": "Black"
+   },
+   "tree": {
+    "n": "State=Pressed, Shape=Square, Color=Black",
+    "t": "COMPONENT",
+    "w": 119,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#333333",
+      "v": "palette/border/bold"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 95,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 107,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 111,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 115,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 119,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Focus, Shape=Square, Color=Black",
+   "id": "60550:314126",
+   "props": {
+    "State": "Focus",
+    "Shape": "Square",
+    "Color": "Black"
+   },
+   "tree": {
+    "n": "State=Focus, Shape=Square, Color=Black",
+    "t": "COMPONENT",
+    "w": 119,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/border/default"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 95,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 107,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 111,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 115,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 119,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     },
+     {
+      "n": "focus-ring",
+      "t": "RECTANGLE",
+      "w": 127,
+      "h": 40,
+      "x": -4,
+      "y": -4,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Selected, Shape=Square, Color=Black",
+   "id": "59686:216987",
+   "props": {
+    "State": "Selected",
+    "Shape": "Square",
+    "Color": "Black"
+   },
+   "tree": {
+    "n": "State=Selected, Shape=Square, Color=Black",
+    "t": "COMPONENT",
+    "w": 122,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "fills": [
+     {
+      "c": "#0a0a0a",
+      "v": "palette/background/bold"
+     }
+    ],
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 98,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/text/inverse"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 110,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 114,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/text/inverse"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 118,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 236,
+        "y": 12,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Disabled, Shape=Square, Color=Black",
+   "id": "60550:314136",
+   "props": {
+    "State": "Disabled",
+    "Shape": "Square",
+    "Color": "Black"
+   },
+   "tree": {
+    "n": "State=Disabled, Shape=Square, Color=Black",
+    "t": "COMPONENT",
+    "w": 119,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      12,
+      4,
+      12
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/1",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/1",
+     "paddingLeft": "spacing/3",
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "fills": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/background/disabled"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/border/disabled"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 95,
+      "h": 18,
+      "x": 12,
+      "y": 7,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "Bath Vanity Light",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "count",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 49,
+      "h": 18,
+      "x": 107,
+      "y": 7,
+      "props": {
+       "visible": "Show count"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingLeft": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 45,
+        "h": 18,
+        "x": 111,
+        "y": 7,
+        "props": {
+         "characters": "Count"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#b4b4b2",
+          "v": "palette/text/disabled"
+         }
+        ],
+        "text": "(30,269)",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "remove",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 115,
+      "y": 4,
+      "props": {
+       "visible": "Cross Button"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        4,
+        0,
+        4,
+        8
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/1",
+       "paddingBottom": "spacing/1",
+       "paddingLeft": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "x",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 119,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "x"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "docs": [
+  "56\t80\tPrimitives › Selector (Filters)",
+  "109\t1133\t(30,269)",
+  "115\t1005\tPendant",
+  "119\t1185\tSconce",
+  "120\t824\tChandelier",
+  "124\t1308\t(30,269)",
+  "128\t948\t(30,269)",
+  "158\t64\tWizCategoryPill",
+  "199\t1009\t(30,269)",
+  "204\t1373\t(30,269)",
+  "209\t886\tFlush mount",
+  "209\t1245\tFloor lamp",
+  "211\t1065\tTable lamp",
+  "218\t1188\t(30,269)",
+  "244\t64\tSelectable filter chip with an optional clear (×) button — round or square, white or black.",
+  "289\t1133\t(30,269)",
+  "298\t1006\tOutdoor",
+  "303\t1185\tCeiling fan",
+  "304\t824\tVanity",
+  "308\t1308\t(30,269)",
+  "315\t947\t(30,269)",
+  "392\t72\tAtom",
+  "392\t128\tShared across products",
+  "402\t64\tVariants",
+  "402\t168\tUses",
+  "402\t245\tMUI",
+  "402\t324\tUpdated",
+  "424\t64\t8",
+  "424\t168\t448",
+  "424\t245\tChip",
+  "424\t324\t17 Nov, 2026",
+  "565\t64\t01",
+  "595\t64\tOverview",
+  "615\t608\tA selectable chip for filters and categories. Any pill can show a count and a × to remove it.",
+  "716\t97\tUse it when",
+  "716\t765\tDon't use it for",
+  "764\t125\tShowing filters someone has applied, each with a × to remove it.",
+  "764\t793\tMain navigation between pages: use tabs.",
+  "808\t125\tPicking one or more categories from a short row of options.",
+  "808\t793\tTriggering an action: use WizButton.",
+  "852\t125\tA category needs a result count next to its name: turn on Show count.",
+  "852\t793\tChoosing several options in a long list (more than about 10): use WizCheckbox in a filter panel.",
+  "920\t793\tStatus that people cannot change: use a badge.",
+  "1122\t64\t02",
+  "1144\t608\tSix states, two shapes and two colours: 24 variants. Color=Black changes only Selected; every other Black state matches White.",
+  "1152\t64\tVariants",
+  "1261\t1338\t1×",
+  "1303\t316\tDefault",
+  "1303\t476\tHover",
+  "1303\t636\tPressed",
+  "1303\t796\tFocus",
+  "1303\t956\tSelected",
+  "1303\t1116\tDisabled",
+  "1359\t180\tWhite · Round",
+  "1359\t328\tPendant",
+  "1359\t379\t(96)",
+  "1359\t488\tPendant",
+  "1359\t539\t(96)",
+  "1359\t648\tPendant",
+  "1359\t699\t(96)",
+  "1359\t808\tPendant",
+  "1359\t859\t(96)",
+  "1359\t968\tPendant",
+  "1359\t1021\t(96)",
+  "1359\t1128\tPendant",
+  "1359\t1179\t(96)",
+  "1415\t180\tWhite · Square",
+  "1415\t328\tPendant",
+  "1415\t379\t(96)",
+  "1415\t488\tPendant",
+  "1415\t539\t(96)",
+  "1415\t648\tPendant",
+  "1415\t699\t(96)",
+  "1415\t808\tPendant",
+  "1415\t859\t(96)",
+  "1415\t968\tPendant",
+  "1415\t1021\t(96)",
+  "1415\t1128\tPendant",
+  "1415\t1179\t(96)",
+  "1471\t180\tBlack · Round",
+  "1471\t328\tPendant",
+  "1471\t379\t(96)",
+  "1471\t488\tPendant",
+  "1471\t539\t(96)",
+  "1471\t648\tPendant",
+  "1471\t699\t(96)",
+  "1471\t808\tPendant",
+  "1471\t859\t(96)",
+  "1471\t968\tPendant",
+  "1471\t1021\t(96)",
+  "1471\t1128\tPendant",
+  "1471\t1179\t(96)",
+  "1527\t180\tBlack · Square",
+  "1527\t328\tPendant",
+  "1527\t379\t(96)",
+  "1527\t488\tPendant",
+  "1527\t539\t(96)",
+  "1527\t648\tPendant",
+  "1527\t699\t(96)",
+  "1527\t808\tPendant",
+  "1527\t859\t(96)",
+  "1527\t968\tPendant",
+  "1527\t1021\t(96)",
+  "1527\t1128\tPendant",
+  "1527\t1179\t(96)",
+  "1621\t88\tAll 24 variants at 1×, Show count and Cross Button on. Black rows differ from White only in Selected.",
+  "1714\t1338\t1×",
+  "1756\t349\tPendant",
+  "1756\t448\t(96)",
+  "1756\t512\tPendant",
+  "1756\t614\t(96)",
+  "1756\t680\tPendant",
+  "1756\t782\t(96)",
+  "1756\t847\tPendant",
+  "1756\t949\t(96)",
+  "1756\t1017\tPendant",
+  "1756\t1116\t(96)",
+  "1797\t324\tDefault · White · × on",
+  "1797\t484\tSelected · White · × on",
+  "1797\t653\tSelected · Black · × on",
+  "1797\t819\tSelected · White · × on",
+  "1797\t988\tDisabled · White · × on",
+  "1862\t356\tPendant",
+  "1862\t455\t(96)",
+  "1862\t522\tPendant",
+  "1862\t624\t(96)",
+  "1862\t692\tPendant",
+  "1862\t794\t(96)",
+  "1862\t862\tPendant",
+  "1862\t964\t(96)",
+  "1862\t1033\tPendant",
+  "1862\t1132\t(96)",
+  "1903\t319\tDefault · White · × off",
+  "1903\t481\tSelected · White · × off",
+  "1903\t652\tSelected · Black · × off",
+  "1903\t821\tSelected · White · × off",
+  "1903\t992\tDisabled · White · × off",
+  "1990\t88\tCross Button at 1×. Top row on: a 24 × 24 remove button after the label. Bottom row off: no ×. Works on every state.",
+  "2083\t1338\t1×",
+  "2125\t395\tPendant",
+  "2125\t446\t(96)",
+  "2125\t583\tPendant",
+  "2125\t636\t(96)",
+  "2125\t776\tPendant",
+  "2125\t829\t(96)",
+  "2125\t970\tPendant",
+  "2125\t1021\t(96)",
+  "2166\t358\tDefault · White · count on",
+  "2166\t543\tSelected · White · count on",
+  "2166\t737\tSelected · Black · count on",
+  "2166\t929\tDisabled · White · count on",
+  "2231\t404\tPendant",
+  "2231\t503\t(96)",
+  "2231\t595\tPendant",
+  "2231\t697\t(96)",
+  "2231\t790\tPendant",
+  "2231\t892\t(96)",
+  "2231\t986\tPendant",
+  "2231\t1085\t(96)",
+  "2272\t354\tDefault · White · count off",
+  "2272\t541\tSelected · White · count off",
+  "2272\t738\tSelected · Black · count off",
+  "2272\t932\tDisabled · White · count off",
+  "2359\t88\tShow count at 1×. Top row on: Count follows the label in text/secondary (text/inverse on Black Selected, text/disabled on Disabled). Bottom row off.",
+  "2452\t1338\t1×",
+  "2542\t443\tPendant",
+  "2542\t494\t(96)",
+  "2542\t555\tChandelier",
+  "2542\t621\t(128)",
+  "2542\t687\tBath Vanity Light",
+  "2542\t789\t(30,269)",
+  "2542\t898\tOutdoor",
+  "2542\t951\t(86)",
+  "2684\t88\tLabel and Count are separate properties; the pill hugs both. Don't type counts into Label.",
+  "2861\t64\t03",
+  "2883\t608\tFour parts: the container, the label, the optional count and the optional Remove (×) button. States change only colours and label weight; see 05 Specs.",
+  "2891\t64\tAnatomy",
+  "3000\t1335\t4×",
+  "3038\t425\t1",
+  "3038\t572\t2",
+  "3038\t872\t3",
+  "3038\t1025\t4",
+  "3143\t380\tBath Vanity Light",
+  "3143\t787\t(30,269)",
+  "3320\t88\tEnlarged 4× so the parts are readable. Shown as Selected · Round · White with Show count and Cross Button on.",
+  "3417\t89\tWIZCATEGORYPILL · SELECTED · SHOW COUNT=TRUE · CROSS BUTTON=TRUE",
+  "3453\t125\tContainer",
+  "3454\t201\tRequired",
+  "3456\t99\t1",
+  "3477\t125\tHugs content, 32 px high, padding 4 / 12 px, no gap between parts. Radius 20 (Round) or 0 (Square). Fill and 1 px inside stroke change per state: surface + border/default (Default), canvas (Hover), muted + border/bold (Pressed), 2 px border/focus (Focus), selected + border/strong (Selected White), bold (Selected Black), disabled + border/disabled (Disabled).",
+  "3537\t125\tLabel",
+  "3538\t170\tRequired",
+  "3540\t98\t2",
+  "3561\t125\tText/XS/Regular, 12 px (Text/XS/Medium when Selected). palette/text/primary; palette/text/inverse on Black Selected; palette/text/disabled when Disabled. Set with Label.",
+  "3601\t125\tCount",
+  "3602\t175\tOptional",
+  "3604\t98\t3",
+  "3625\t125\tText/XS/Regular, palette/text/secondary (text/inverse on Black Selected, text/disabled when Disabled), 4 px after the label. Turn on with Show count; set with Count, e.g. \"(96)\".",
+  "3665\t125\tRemove (×) button",
+  "3666\t257\tOptional",
+  "3668\t97\t4",
+  "3689\t125\t24 × 24 px hit area: 8 px left padding, 0 right, 4 px top and bottom around a 16 px x icon, palette/icon/primary (icon/inverse on Black Selected). The visible gap to the × is 8 px and the × sits 12 px from the edge, the same as the label on the left. Turn on with Cross Button; works on every state.",
+  "3899\t64\t04",
+  "3929\t64\tProperties",
+  "3949\t608\tWhat you can change in Figma, and what each property does.",
+  "4031\t81\tProperty",
+  "4031\t281\tValues in Figma",
+  "4031\t541\tDefault",
+  "4031\t773\tNotes",
+  "4075\t281\tDefault · Hover · Pressed · Focus · Selected · Disabled",
+  "4085\t81\tState",
+  "4085\t773\tHover, Pressed and Focus are interaction states.",
+  "4086\t549\tDefault",
+  "4151\t81\tShape",
+  "4151\t281\tRound · Square",
+  "4151\t773\tRound is 20 px radius, Square is 0. Use one shape per row.",
+  "4152\t549\tRound",
+  "4209\t81\tColor",
+  "4209\t281\tWhite · Black",
+  "4209\t773\tBlack changes only Selected (background/bold, text/inverse).",
+  "4210\t549\tWhite",
+  "4267\t81\tCross Button",
+  "4267\t281\ttrue · false",
+  "4267\t773\tShows the remove (×) button, a 24 × 24 px frame.",
+  "4268\t549\tfalse",
+  "4325\t81\tShow count",
+  "4325\t281\ttrue · false",
+  "4325\t773\tShows the count after the label.",
+  "4326\t549\tfalse",
+  "4373\t773\tText/XS/Regular, text/secondary; text/inverse on Black. Format with brackets and thousands separators.",
+  "4383\t81\tCount",
+  "4383\t281\tAny text",
+  "4384\t549\t(30,269)",
+  "4449\t81\tLabel",
+  "4449\t281\tAny text",
+  "4449\t773\tMedium weight when Selected.",
+  "4450\t549\tBath Vanity Light",
+  "4637\t64\t05",
+  "4667\t64\tSpecs",
+  "4687\t608\tMeasured from the main component (697:33). Shape changes only the corner radius.",
+  "4768\t81\tLayout",
+  "4768\t241\tPreview",
+  "4768\t391\tFrame",
+  "4768\t581\tBorder",
+  "4768\t681\tGap",
+  "4768\t753\tLabel text style",
+  "4768\t965\tRemove (×) button",
+  "4768\t1165\tCorner radius",
+  "4811\t681\t0 · count 4 px left",
+  "4831\t81\tDefault · Hover · Pressed",
+  "4831\t965\t24 × 24 px · padding 4/0/4/8",
+  "4841\t391\tHug × 32 px · 4/12/4/12",
+  "4841\t581\t1 px inside",
+  "4841\t1165\t20 px (Round) · 0 px (Square)",
+  "4842\t249\tPendant",
+  "4842\t300\t(96)",
+  "4842\t761\tText/XS/Regular · 12/18",
+  "4916\t681\t0 · count 4 px left",
+  "4936\t965\t24 × 24 px · padding 4/0/4/8",
+  "4946\t81\tFocus",
+  "4946\t391\tHug × 32 px · 4/12/4/12",
+  "4946\t581\t2 px inside",
+  "4946\t1165\t20 px (Round) · 0 px (Square)",
+  "4947\t249\tPendant",
+  "4947\t300\t(96)",
+  "4947\t761\tText/XS/Regular · 12/18",
+  "5021\t681\t0 · count 4 px left",
+  "5041\t965\t24 × 24 px · padding 4/0/4/8",
+  "5051\t81\tSelected · White",
+  "5051\t391\tHug × 32 px · 4/12/4/12",
+  "5051\t581\t1 px inside",
+  "5051\t1165\t20 px (Round) · 0 px (Square)",
+  "5052\t249\tPendant",
+  "5052\t302\t(96)",
+  "5052\t761\tText/XS/Medium · 12/18",
+  "5126\t681\t0 · count 4 px left",
+  "5146\t965\t24 × 24 px · padding 4/0/4/8",
+  "5156\t81\tSelected · Black",
+  "5156\t391\tHug × 32 px · 4/12/4/12",
+  "5156\t581\tNone",
+  "5156\t1165\t20 px (Round) · 0 px (Square)",
+  "5157\t249\tPendant",
+  "5157\t302\t(96)",
+  "5157\t761\tText/XS/Medium · 12/18",
+  "5260\t64\tColours by variant",
+  "5317\t81\tState",
+  "5317\t261\tPreview",
+  "5317\t421\tFill",
+  "5317\t631\tBorder",
+  "5317\t821\tLabel",
+  "5317\t1011\tCount",
+  "5317\t1201\tRemove (×) icon",
+  "5362\t81\tDefault",
+  "5362\t437\tbackground/surface",
+  "5362\t647\tborder/default",
+  "5362\t837\ttext/primary",
+  "5362\t1027\ttext/secondary",
+  "5362\t1217\ticon/primary",
+  "5363\t269\tPendant",
+  "5363\t320\t(96)",
+  "5411\t81\tHover",
+  "5411\t437\tbackground/canvas",
+  "5411\t647\tborder/default",
+  "5411\t837\ttext/primary",
+  "5411\t1027\ttext/secondary",
+  "5411\t1217\ticon/primary",
+  "5412\t269\tPendant",
+  "5412\t320\t(96)",
+  "5460\t81\tPressed",
+  "5460\t437\tbackground/muted",
+  "5460\t647\tborder/bold",
+  "5460\t837\ttext/primary",
+  "5460\t1027\ttext/secondary",
+  "5460\t1217\ticon/primary",
+  "5461\t269\tPendant",
+  "5461\t320\t(96)",
+  "5509\t81\tFocus",
+  "5509\t437\tbackground/surface",
+  "5509\t647\tborder/focus",
+  "5509\t837\ttext/primary",
+  "5509\t1027\ttext/secondary",
+  "5509\t1217\ticon/primary",
+  "5510\t269\tPendant",
+  "5510\t320\t(96)",
+  "5558\t81\tSelected · White",
+  "5558\t437\tbackground/selected",
+  "5558\t647\tborder/strong",
+  "5558\t837\ttext/primary",
+  "5558\t1027\ttext/secondary",
+  "5558\t1217\ticon/primary",
+  "5559\t269\tPendant",
+  "5559\t322\t(96)",
+  "5607\t81\tSelected · Black",
+  "5607\t437\tbackground/bold",
+  "5607\t631\tNone",
+  "5607\t837\ttext/inverse",
+  "5607\t1027\ttext/inverse",
+  "5607\t1217\ticon/inverse",
+  "5608\t269\tPendant",
+  "5608\t322\t(96)",
+  "5656\t81\tDisabled",
+  "5656\t437\tbackground/disabled",
+  "5656\t647\tborder/disabled",
+  "5656\t837\ttext/disabled",
+  "5656\t1027\ttext/disabled",
+  "5656\t1217\ttext/disabled",
+  "5657\t269\tPendant",
+  "5657\t320\t(96)",
+  "5732\t64\tColour tokens",
+  "5792\t125\tpalette/background/surface",
+  "5792\t457\tpalette/background/canvas",
+  "5792\t789\tpalette/background/muted",
+  "5792\t1121\tpalette/background/selected",
+  "5814\t125\tDefault, focus · fill",
+  "5814\t457\tHover · fill",
+  "5814\t789\tPressed · fill",
+  "5814\t1121\tSelected white · fill",
+  "5880\t125\tpalette/background/bold",
+  "5880\t457\tpalette/background/disabled",
+  "5880\t789\tpalette/border/default",
+  "5880\t1121\tpalette/border/bold",
+  "5902\t125\tSelected black · fill",
+  "5902\t457\tDisabled · fill",
+  "5902\t789\tDefault, hover · border",
+  "5902\t1121\tPressed · border",
+  "5968\t125\tpalette/border/strong",
+  "5968\t457\tpalette/border/focus",
+  "5968\t789\tpalette/border/disabled",
+  "5968\t1121\tpalette/text/primary",
+  "5990\t125\tSelected white · border",
+  "5990\t457\tFocus · 2 px border",
+  "5990\t789\tDisabled · border",
+  "5990\t1121\tLabel",
+  "6056\t125\tpalette/text/secondary",
+  "6056\t457\tpalette/text/inverse",
+  "6056\t789\tpalette/text/disabled",
+  "6056\t1121\tpalette/icon/primary",
+  "6078\t125\tCount",
+  "6078\t457\tLabel, count · black",
+  "6078\t789\tDisabled · label, count, ×",
+  "6078\t1121\tRemove (×) icon",
+  "6144\t125\tpalette/icon/inverse",
+  "6166\t125\tRemove (×) icon · black",
+  "6345\t64\t06",
+  "6375\t64\tAccessibility",
+  "6395\t608\tContrast, target size, screen readers and keyboard.",
+  "6463\t64\tContrast",
+  "6520\t81\tPair",
+  "6520\t901\tRatio",
+  "6520\t1051\tNeeds (WCAG 2.2 AA)",
+  "6520\t1251\tResult",
+  "6566\t81\tLabel — text/primary on background/surface",
+  "6566\t1051\t4.5 : 1 · text",
+  "6567\t909\t19.80 : 1",
+  "6568\t1259\tPass",
+  "6617\t81\tHover label — text/primary on background/canvas",
+  "6617\t1051\t4.5 : 1 · text",
+  "6618\t909\t18.96 : 1",
+  "6619\t1259\tPass",
+  "6668\t81\tPressed label — text/primary on background/muted",
+  "6668\t1051\t4.5 : 1 · text",
+  "6669\t909\t18.15 : 1",
+  "6670\t1259\tPass",
+  "6719\t81\tSelected label — text/primary on background/selected",
+  "6719\t1051\t4.5 : 1 · text",
+  "6720\t909\t16.59 : 1",
+  "6721\t1259\tPass",
+  "6770\t81\tBlack label, count — text/inverse on background/bold",
+  "6770\t1051\t4.5 : 1 · text",
+  "6771\t909\t19.80 : 1",
+  "6772\t1259\tPass",
+  "6821\t81\tCount — text/secondary on background/surface",
+  "6821\t1051\t4.5 : 1 · text",
+  "6822\t909\t7.80 : 1",
+  "6823\t1259\tPass",
+  "6872\t81\tSelected count — text/secondary on background/selected",
+  "6872\t1051\t4.5 : 1 · text",
+  "6873\t909\t6.53 : 1",
+  "6874\t1259\tPass",
+  "6923\t81\tRemove (×) icon — icon/primary on background/selected",
+  "6923\t1051\t3 : 1 · non-text",
+  "6924\t909\t16.59 : 1",
+  "6925\t1259\tPass",
+  "6974\t81\tPill edge — border/default on background/surface",
+  "6974\t1051\t3 : 1 · non-text",
+  "6974\t1251\tAdvisory",
+  "6975\t909\t1.30 : 1",
+  "7025\t81\tSelected white edge — border/strong on background/surface",
+  "7025\t1051\t3 : 1 · non-text",
+  "7026\t909\t3.37 : 1",
+  "7027\t1259\tPass",
+  "7076\t81\tPressed edge — border/bold on background/surface",
+  "7076\t1051\t3 : 1 · non-text",
+  "7077\t909\t12.70 : 1",
+  "7078\t1259\tPass",
+  "7127\t81\tFocus ring — border/focus on background/surface",
+  "7127\t1051\t3 : 1 · non-text",
+  "7128\t909\t5.50 : 1",
+  "7129\t1259\tPass",
+  "7178\t81\tDisabled label — text/disabled on background/disabled",
+  "7178\t1051\tExempt (1.4.3)",
+  "7178\t1251\tExempt",
+  "7179\t909\t1.60 : 1",
+  "7231\t64\tPill edge is advisory: 1.4.11 doesn’t require a labelled button’s boundary. Selected white is now told apart by its border/strong edge (3.37 : 1), plus Medium weight. Disabled is exempt.",
+  "7291\t64\tTarget size",
+  "7349\t81\tTarget",
+  "7349\t321\tSmallest target",
+  "7349\t991\tNeeds (WCAG 2.2 AA · 2.5.8)",
+  "7349\t1251\tResult",
+  "7396\t81\tPill",
+  "7396\t321\t32 px tall · width hugs the label",
+  "7396\t991\t24 × 24 px",
+  "7398\t1259\tPass",
+  "7449\t81\tRemove (×) button",
+  "7449\t321\t24 × 24 px frame · padding 4/0/4/8 · 16 px icon",
+  "7449\t991\t24 × 24 px",
+  "7451\t1259\tPass",
+  "7502\t64\tThe remove (×) button has its own 24 × 24 px frame inside the pill, so it passes 2.5.8 apart from the pill.",
+  "7562\t64\tScreen readers and keyboard",
+  "7631\t89\tPick the role by use.",
+  "7631\t423\tThe remove (×) button is its own button.",
+  "7631\t757\tKeyboard by use.",
+  "7631\t1091\tShow focus, announce results.",
+  "7663\t89\tCategory bar, one choice: role=\"radiogroup\", each pill role=\"radio\" with aria-checked. Several choices: <button aria-pressed>. Applied filters: role=\"list\", label as text; only the remove (×) button is a <button>.",
+  "7663\t757\tOne choice: Tab into the group, arrow keys move and select. Several choices: Tab to each pill, Space or Enter toggles. Applied filters: Tab to each remove (×) button; after a remove, focus the next one. Disabled pills are skipped.",
+  "7663\t1091\tFocus draws a 2 px palette/border/focus ring inside the pill, for keyboard focus only. When filters change the results, announce the new count.",
+  "7687\t423\tGive it aria-label=\"Remove {label}\", e.g. \"Remove Pendant\". Its 24 × 24 px frame is the hit area. Place it next to the label, never nested inside another button.",
+  "7953\t64\t07",
+  "7975\t608\tHow to word a pill. Label names one category or filter value; the number goes in Count, in brackets.",
+  "7983\t64\tContent",
+  "8084\t81\tRule",
+  "8084\t616\tShows",
+  "8084\t856\tNot this",
+  "8137\t81\tName the value, not the filter",
+  "8137\t856\t\"Category: Chandelier\"",
+  "8138\t628\tChandelier",
+  "8138\t696\t(128)",
+  "8191\t81\tKeep a short prefix only when the value is unclear alone (price or date ranges). No space before the colon.",
+  "8201\t856\t\"Matted & Framed : $0.00\"",
+  "8202\t628\tPrice: $0–$1,505",
+  "8202\t730\t(30,269)",
+  "8256\t81\tShow catalog category and brand names exactly as they come from the data. Use sentence case only for labels we write (e.g. \"In stock\", \"Next 7 days\", \"Under $500\").",
+  "8276\t856\t\"Next 7 Days\"",
+  "8277\t628\tNext 7 days",
+  "8277\t730\t(30,269)",
+  "8351\t81\tA few words, one line",
+  "8351\t856\t\"Pendants and hanging lights for kitchens\"",
+  "8352\t628\tPendant",
+  "8352\t681\t(96)",
+  "8415\t81\tPut the number in the Count property, in brackets. Don't type it into Label.",
+  "8415\t856\tLabel \"Chandelier (128)\", \"128 · Chandelier\"",
+  "8416\t628\tChandelier",
+  "8416\t696\t(128)",
+  "8479\t81\tThousands separator in Count",
+  "8479\t856\tCount \"(1204)\"",
+  "8480\t628\tSconce",
+  "8480\t676\t(1,204)",
+  "8544\t81\tNo trailing punctuation",
+  "8544\t856\t\"Pendant.\"",
+  "8545\t628\tPendant",
+  "8545\t681\t(96)",
+  "8732\t64\t08",
+  "8754\t608\tUse pills to show applied filters or to pick a category in a bar above results. The remove (×) button clears one filter. Pick the control from the table first.",
+  "8762\t64\tUsage",
+  "8850\t64\tPill, checkbox, badge or button",
+  "8915\t81\tControl",
+  "8915\t421\tShows",
+  "8915\t621\tUse when",
+  "8968\t81\tWizCategoryPill",
+  "8968\t621\tShow a filter that is applied, or pick one category in a bar. People clear it with the remove (×) button.",
+  "8969\t433\tPendant",
+  "8969\t535\t(30,269)",
+  "9033\t81\tWizCheckbox",
+  "9033\t453\tPendant",
+  "9033\t621\tPick several values from a list inside the Filter Panel.",
+  "9098\t81\tWizBadge",
+  "9098\t621\tShow a status or count that cannot be clicked or cleared.",
+  "9100\t429\tIn stock",
+  "9163\t81\tWizButton",
+  "9163\t621\tRun an action on all filters at once, such as Clear all or Apply.",
+  "9164\t443\tClear all",
+  "9246\t64\tDo and don't",
+  "9414\t275\tChandelier",
+  "9414\t377\t(30,269)",
+  "9414\t395\tPendant",
+  "9414\t448\t(412)",
+  "9414\t967\tChandelier",
+  "9414\t1063\tPendant",
+  "9414\t1069\t(30,269)",
+  "9414\t1116\t(412)",
+  "9568\t113\tDo",
+  "9568\t781\tDon't",
+  "9596\t89\tShow the remove (×) button on applied filters.",
+  "9596\t757\tDon't hide the remove (×) button on a removable filter.",
+  "9628\t89\tEach applied filter can be cleared on its own, without opening the Filter Panel.",
+  "9628\t757\tWith Cross Button off, the only way to drop one filter is to reopen the panel.",
+  "9813\t279\tSconce",
+  "9813\t354\tPendant",
+  "9813\t378\t(30,269)",
+  "9813\t456\t(30,269)",
+  "9813\t459\tVanity",
+  "9813\t558\t(30,269)",
+  "9813\t947\tSconce",
+  "9813\t1022\tPendant",
+  "9813\t1046\t(30,269)",
+  "9813\t1124\t(30,269)",
+  "9813\t1127\tVanity",
+  "9813\t1226\t(30,269)",
+  "9967\t113\tDo",
+  "9967\t781\tDon't",
+  "9995\t89\tUse one shape in a row.",
+  "9995\t757\tDon't mix round and square pills in one row.",
+  "10027\t89\tRound pills throughout, so the bar reads as one set.",
+  "10027\t757\tTwo shapes in one bar look like two different controls.",
+  "10212\t335\tPendant",
+  "10212\t388\t(412)",
+  "10212\t910\tPendants and hanging lights for kitchens",
+  "10212\t1149\t(412)",
+  "10366\t113\tDo",
+  "10366\t781\tDon't",
+  "10394\t89\tKeep labels to a few words.",
+  "10394\t757\tDon't write long labels.",
+  "10426\t89\tShort labels keep the bar on one line and easy to scan.",
+  "10426\t757\tLong labels push other filters out of view and may be cut off on small screens.",
+  "10611\t237\tChandelier",
+  "10611\t339\t(30,269)",
+  "10611\t357\tPendant",
+  "10611\t459\t(30,269)",
+  "10611\t462\tOutdoor",
+  "10611\t564\t(30,269)",
+  "10611\t905\tChandelier",
+  "10611\t1007\t(30,269)",
+  "10611\t1025\tPendant",
+  "10611\t1127\t(30,269)",
+  "10611\t1130\tOutdoor",
+  "10611\t1232\t(30,269)",
+  "10765\t113\tDo",
+  "10765\t781\tDon't",
+  "10793\t89\tUse one colour for selected pills in a bar.",
+  "10793\t757\tDon't mix Black and White selected pills.",
+  "10825\t89\tEvery applied filter looks the same, so none seems more important.",
+  "10825\t757\tA Black pill next to White ones reads as a different kind of selection.",
+  "11015\t64\tChangelog",
+  "11072\t81\tDate",
+  "11072\t261\tChange",
+  "11115\t81\t23 Nov, 2026",
+  "11115\t261\tRight side balanced: with the × on, it sits 12 px from the edge like the label on the left. Gap removed; Count has 4 px left padding; remove frame padding 4/0/4/8 (still 24 × 24).",
+  "11160\t261\tComponent fixes: 24 × 24 remove (×) button on every state; Pressed, Focus and Disabled added; Selected White gets a border/strong edge; Black for every state; Count + Show count properties; gap 4 (spacing/1); Cross Button default off.",
+  "11170\t81\t23 Nov, 2026",
+  "11225\t81\t23 Nov, 2026",
+  "11225\t261\tDocs v2 created."
+ ],
+ "renderOverflow": {
+  "State=Focus, Shape=Round, Color=White": {
+   "dx": -4,
+   "dy": -4,
+   "w": 127,
+   "h": 40
+  },
+  "State=Focus, Shape=Square, Color=White": {
+   "dx": -4,
+   "dy": -4,
+   "w": 127,
+   "h": 40
+  },
+  "State=Focus, Shape=Round, Color=Black": {
+   "dx": -4,
+   "dy": -4,
+   "w": 127,
+   "h": 40
+  },
+  "State=Focus, Shape=Square, Color=Black": {
+   "dx": -4,
+   "dy": -4,
+   "w": 127,
+   "h": 40
+  }
+ }
+}

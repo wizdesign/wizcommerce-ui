@@ -1,6 +1,6 @@
 # Icons: Figma vs Storybook
 
-235/236 variants match (pixelmatch threshold 0.1, anti-aliasing ignored, max 0.1% differing pixels).
+234/236 variants match (pixelmatch threshold 0.1, anti-aliasing ignored, max 0.1% differing pixels).
 
 | Variant | Result | Differing pixels | Figma size | Story size |
 |---|---|---|---|---|
@@ -217,7 +217,7 @@
 | Bolt | ✅ match | 0 (0%) | 48×48 | 48×48 |
 | bold | ✅ match | 0 (0%) | 48×48 | 48×48 |
 | body-text | ✅ match | 0 (0%) | 48×48 | 48×48 |
-| binary-tree-2 | ✅ match | 0 (0%) | 48×48 | 48×48 |
+| binary-tree-2 | ❌ differs | 264 (11.458%) | 48×48 | 48×48 |
 | bell | ✅ match | 0 (0%) | 48×48 | 48×48 |
 | Attachment | ✅ match | 0 (0%) | 48×48 | 48×48 |
 | arrows-join | ✅ match | 0 (0%) | 48×48 | 48×48 |

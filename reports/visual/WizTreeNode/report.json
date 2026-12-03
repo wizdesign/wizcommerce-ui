@@ -1,0 +1,326 @@
+[
+  {
+    "variant": "Depth=0, HasChildren=true, Expanded=false, State=Default",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-0-has-children-true-expanded-false-state-default",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "diff",
+    "diffPixels": 38,
+    "diffPercent": 0.151
+  },
+  {
+    "variant": "Depth=1, HasChildren=true, Expanded=true, State=Default",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-1-has-children-true-expanded-true-state-default",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "diff",
+    "diffPixels": 39,
+    "diffPercent": 0.155
+  },
+  {
+    "variant": "Depth=2, HasChildren=false, Expanded=false, State=Default",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-2-has-children-false-expanded-false-state-default",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "diff",
+    "diffPixels": 38,
+    "diffPercent": 0.151
+  },
+  {
+    "variant": "Depth=0, HasChildren=false, Expanded=false, State=Default",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-0-has-children-false-expanded-false-state-default",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "diff",
+    "diffPixels": 38,
+    "diffPercent": 0.151
+  },
+  {
+    "variant": "Depth=0, HasChildren=true, Expanded=false, State=Hover",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-0-has-children-true-expanded-false-state-hover",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "diff",
+    "diffPixels": 402,
+    "diffPercent": 1.602
+  },
+  {
+    "variant": "Depth=0, HasChildren=true, Expanded=false, State=Focus",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-0-has-children-true-expanded-false-state-focus",
+    "figmaSize": "464×72",
+    "storySize": "464×72",
+    "status": "diff",
+    "diffPixels": 38,
+    "diffPercent": 0.114
+  },
+  {
+    "variant": "Depth=0, HasChildren=true, Expanded=false, State=Disabled",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-0-has-children-true-expanded-false-state-disabled",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Depth=0, HasChildren=true, Expanded=true, State=Default",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-0-has-children-true-expanded-true-state-default",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "diff",
+    "diffPixels": 39,
+    "diffPercent": 0.155
+  },
+  {
+    "variant": "Depth=0, HasChildren=true, Expanded=true, State=Hover",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-0-has-children-true-expanded-true-state-hover",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "diff",
+    "diffPixels": 403,
+    "diffPercent": 1.606
+  },
+  {
+    "variant": "Depth=0, HasChildren=true, Expanded=true, State=Focus",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-0-has-children-true-expanded-true-state-focus",
+    "figmaSize": "464×72",
+    "storySize": "464×72",
+    "status": "diff",
+    "diffPixels": 39,
+    "diffPercent": 0.117
+  },
+  {
+    "variant": "Depth=0, HasChildren=true, Expanded=true, State=Disabled",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-0-has-children-true-expanded-true-state-disabled",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Depth=0, HasChildren=false, Expanded=false, State=Hover",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-0-has-children-false-expanded-false-state-hover",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "diff",
+    "diffPixels": 402,
+    "diffPercent": 1.602
+  },
+  {
+    "variant": "Depth=0, HasChildren=false, Expanded=false, State=Focus",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-0-has-children-false-expanded-false-state-focus",
+    "figmaSize": "464×72",
+    "storySize": "464×72",
+    "status": "diff",
+    "diffPixels": 38,
+    "diffPercent": 0.114
+  },
+  {
+    "variant": "Depth=0, HasChildren=false, Expanded=false, State=Disabled",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-0-has-children-false-expanded-false-state-disabled",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Depth=1, HasChildren=true, Expanded=false, State=Default",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-1-has-children-true-expanded-false-state-default",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "diff",
+    "diffPixels": 38,
+    "diffPercent": 0.151
+  },
+  {
+    "variant": "Depth=1, HasChildren=true, Expanded=false, State=Hover",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-1-has-children-true-expanded-false-state-hover",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "diff",
+    "diffPixels": 402,
+    "diffPercent": 1.602
+  },
+  {
+    "variant": "Depth=1, HasChildren=true, Expanded=false, State=Focus",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-1-has-children-true-expanded-false-state-focus",
+    "figmaSize": "464×72",
+    "storySize": "464×72",
+    "status": "diff",
+    "diffPixels": 38,
+    "diffPercent": 0.114
+  },
+  {
+    "variant": "Depth=1, HasChildren=true, Expanded=false, State=Disabled",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-1-has-children-true-expanded-false-state-disabled",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Depth=1, HasChildren=true, Expanded=true, State=Hover",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-1-has-children-true-expanded-true-state-hover",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "diff",
+    "diffPixels": 403,
+    "diffPercent": 1.606
+  },
+  {
+    "variant": "Depth=1, HasChildren=true, Expanded=true, State=Focus",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-1-has-children-true-expanded-true-state-focus",
+    "figmaSize": "464×72",
+    "storySize": "464×72",
+    "status": "diff",
+    "diffPixels": 39,
+    "diffPercent": 0.117
+  },
+  {
+    "variant": "Depth=1, HasChildren=true, Expanded=true, State=Disabled",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-1-has-children-true-expanded-true-state-disabled",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Depth=1, HasChildren=false, Expanded=false, State=Default",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-1-has-children-false-expanded-false-state-default",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "diff",
+    "diffPixels": 38,
+    "diffPercent": 0.151
+  },
+  {
+    "variant": "Depth=1, HasChildren=false, Expanded=false, State=Hover",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-1-has-children-false-expanded-false-state-hover",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "diff",
+    "diffPixels": 402,
+    "diffPercent": 1.602
+  },
+  {
+    "variant": "Depth=1, HasChildren=false, Expanded=false, State=Focus",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-1-has-children-false-expanded-false-state-focus",
+    "figmaSize": "464×72",
+    "storySize": "464×72",
+    "status": "diff",
+    "diffPixels": 38,
+    "diffPercent": 0.114
+  },
+  {
+    "variant": "Depth=1, HasChildren=false, Expanded=false, State=Disabled",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-1-has-children-false-expanded-false-state-disabled",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Depth=2, HasChildren=true, Expanded=false, State=Default",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-2-has-children-true-expanded-false-state-default",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "diff",
+    "diffPixels": 38,
+    "diffPercent": 0.151
+  },
+  {
+    "variant": "Depth=2, HasChildren=true, Expanded=false, State=Hover",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-2-has-children-true-expanded-false-state-hover",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "diff",
+    "diffPixels": 402,
+    "diffPercent": 1.602
+  },
+  {
+    "variant": "Depth=2, HasChildren=true, Expanded=false, State=Focus",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-2-has-children-true-expanded-false-state-focus",
+    "figmaSize": "464×72",
+    "storySize": "464×72",
+    "status": "diff",
+    "diffPixels": 38,
+    "diffPercent": 0.114
+  },
+  {
+    "variant": "Depth=2, HasChildren=true, Expanded=false, State=Disabled",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-2-has-children-true-expanded-false-state-disabled",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Depth=2, HasChildren=true, Expanded=true, State=Default",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-2-has-children-true-expanded-true-state-default",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "diff",
+    "diffPixels": 39,
+    "diffPercent": 0.155
+  },
+  {
+    "variant": "Depth=2, HasChildren=true, Expanded=true, State=Hover",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-2-has-children-true-expanded-true-state-hover",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "diff",
+    "diffPixels": 403,
+    "diffPercent": 1.606
+  },
+  {
+    "variant": "Depth=2, HasChildren=true, Expanded=true, State=Focus",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-2-has-children-true-expanded-true-state-focus",
+    "figmaSize": "464×72",
+    "storySize": "464×72",
+    "status": "diff",
+    "diffPixels": 39,
+    "diffPercent": 0.117
+  },
+  {
+    "variant": "Depth=2, HasChildren=true, Expanded=true, State=Disabled",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-2-has-children-true-expanded-true-state-disabled",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Depth=2, HasChildren=false, Expanded=false, State=Hover",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-2-has-children-false-expanded-false-state-hover",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "diff",
+    "diffPixels": 402,
+    "diffPercent": 1.602
+  },
+  {
+    "variant": "Depth=2, HasChildren=false, Expanded=false, State=Focus",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-2-has-children-false-expanded-false-state-focus",
+    "figmaSize": "464×72",
+    "storySize": "464×72",
+    "status": "diff",
+    "diffPixels": 38,
+    "diffPercent": 0.114
+  },
+  {
+    "variant": "Depth=2, HasChildren=false, Expanded=false, State=Disabled",
+    "storyId": "atoms-wiztreenode-figma-variants--depth-2-has-children-false-expanded-false-state-disabled",
+    "figmaSize": "448×56",
+    "storySize": "448×56",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  }
+]

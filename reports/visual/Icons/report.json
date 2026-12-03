@@ -1921,9 +1921,9 @@
     "storyId": "foundations-icons--one",
     "figmaSize": "48×48",
     "storySize": "48×48",
-    "status": "match",
-    "diffPixels": 0,
-    "diffPercent": 0
+    "status": "diff",
+    "diffPixels": 264,
+    "diffPercent": 11.458
   },
   {
     "variant": "bell",

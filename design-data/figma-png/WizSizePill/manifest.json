@@ -1,0 +1,65 @@
+[
+  {
+    "variant": "State=Default",
+    "nodeId": "1017:2",
+    "file": "state-default.png",
+    "story": {
+      "title": "Atoms/WizSizePill/Figma variants",
+      "name": "State=Default"
+    }
+  },
+  {
+    "variant": "State=Hover",
+    "nodeId": "60550:351276",
+    "file": "state-hover.png",
+    "story": {
+      "title": "Atoms/WizSizePill/Figma variants",
+      "name": "State=Hover"
+    }
+  },
+  {
+    "variant": "State=Pressed",
+    "nodeId": "60550:351278",
+    "file": "state-pressed.png",
+    "story": {
+      "title": "Atoms/WizSizePill/Figma variants",
+      "name": "State=Pressed"
+    }
+  },
+  {
+    "variant": "State=Focus",
+    "nodeId": "60550:351280",
+    "file": "state-focus.png",
+    "story": {
+      "title": "Atoms/WizSizePill/Figma variants",
+      "name": "State=Focus"
+    }
+  },
+  {
+    "variant": "State=Selected",
+    "nodeId": "1017:4",
+    "file": "state-selected.png",
+    "story": {
+      "title": "Atoms/WizSizePill/Figma variants",
+      "name": "State=Selected"
+    }
+  },
+  {
+    "variant": "State=Disabled",
+    "nodeId": "60550:351282",
+    "file": "state-disabled.png",
+    "story": {
+      "title": "Atoms/WizSizePill/Figma variants",
+      "name": "State=Disabled"
+    }
+  },
+  {
+    "variant": "State=Unavailable",
+    "nodeId": "60550:351284",
+    "file": "state-unavailable.png",
+    "story": {
+      "title": "Atoms/WizSizePill/Figma variants",
+      "name": "State=Unavailable"
+    }
+  }
+]
