@@ -3,7 +3,7 @@ import { createIcon } from "../createIcon";
 
 export const PaddingBottomIcon = createIcon("padding-bottom", "0 0 24 24", (
   <>
-      <path d="M 0 0 L 10.5 0" transform="matrix(1 0 0 1 6.75 18.25)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <rect width="18" height="18" rx="2" transform="matrix(0 -1 1 0 3 21)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 10.5 0" transform="matrix(1 0 0 1 6.75 18.25)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <rect width="18" height="18" rx="2" transform="matrix(0 -1 1 0 3 21)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

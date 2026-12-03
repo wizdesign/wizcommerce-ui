@@ -3,7 +3,7 @@ import { createIcon } from "../createIcon";
 
 export const HeaderIcon = createIcon("header", "0 0 24 24", (
   <>
-      <path d="M 0 2 C 0 1.47 0.211 0.961 0.586 0.586 C 0.961 0.211 1.47 0 2 0 L 14 0 C 14.53 0 15.039 0.211 15.414 0.586 C 15.789 0.961 16 1.47 16 2 L 16 14 C 16 14.53 15.789 15.039 15.414 15.414 C 15.039 15.789 14.53 16 14 16 L 2 16 C 1.47 16 0.961 15.789 0.586 15.414 C 0.211 15.039 0 14.53 0 14 L 0 2 Z" transform="matrix(1 0 0 1 4 4)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 16 0" transform="matrix(1 0 0 1 4 9)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 2 C 0 1.47 0.211 0.961 0.586 0.586 C 0.961 0.211 1.47 0 2 0 L 14 0 C 14.53 0 15.039 0.211 15.414 0.586 C 15.789 0.961 16 1.47 16 2 L 16 14 C 16 14.53 15.789 15.039 15.414 15.414 C 15.039 15.789 14.53 16 14 16 L 2 16 C 1.47 16 0.961 15.789 0.586 15.414 C 0.211 15.039 0 14.53 0 14 L 0 2 Z" transform="matrix(1 0 0 1 4 4)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 16 0" transform="matrix(1 0 0 1 4 9)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

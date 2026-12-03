@@ -3,7 +3,7 @@ import { createIcon } from "../createIcon";
 
 export const AddUserIcon = createIcon("add-user", "0 0 24 24", (
   <>
-      <path d="M 3.172 6.828 C 2.421 6.078 2 5.061 2 4 C 2 2.939 2.421 1.922 3.172 1.172 C 3.922 0.421 4.939 0 6 0 C 7.061 0 8.078 0.421 8.828 1.172 C 9.579 1.922 10 2.939 10 4 C 10 5.061 9.579 6.078 8.828 6.828 C 8.078 7.579 7.061 8 6 8 C 4.939 8 3.922 7.579 3.172 6.828 Z" transform="matrix(1 0 0 1 6 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 10 16 L 16 16 M 13 13 L 13 19 M 0 18 L 0 16 C 0 14.939 0.421 13.922 1.172 13.172 C 1.922 12.421 2.939 12 4 12 L 8 12" transform="matrix(1 0 0 1 6 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 3.172 6.828 C 2.421 6.078 2 5.061 2 4 C 2 2.939 2.421 1.922 3.172 1.172 C 3.922 0.421 4.939 0 6 0 C 7.061 0 8.078 0.421 8.828 1.172 C 9.579 1.922 10 2.939 10 4 C 10 5.061 9.579 6.078 8.828 6.828 C 8.078 7.579 7.061 8 6 8 C 4.939 8 3.922 7.579 3.172 6.828 Z" transform="matrix(1 0 0 1 6 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 10 16 L 16 16 M 13 13 L 13 19 M 0 18 L 0 16 C 0 14.939 0.421 13.922 1.172 13.172 C 1.922 12.421 2.939 12 4 12 L 8 12" transform="matrix(1 0 0 1 6 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

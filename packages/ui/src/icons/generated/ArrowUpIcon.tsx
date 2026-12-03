@@ -3,8 +3,8 @@ import { createIcon } from "../createIcon";
 
 export const ArrowUpIcon = createIcon("arrow-up", "0 0 24 24", (
   <>
-      <path d="M 0 0 L 0 14" transform="matrix(1 0 0 1 12 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 6 6 L 0 0" transform="matrix(1 0 0 1 12 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 6 L 6 0" transform="matrix(1 0 0 1 6 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 0 14" transform="matrix(1 0 0 1 12 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 6 6 L 0 0" transform="matrix(1 0 0 1 12 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 6 L 6 0" transform="matrix(1 0 0 1 6 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

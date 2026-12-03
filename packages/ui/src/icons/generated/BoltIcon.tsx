@@ -3,6 +3,6 @@ import { createIcon } from "../createIcon";
 
 export const BoltIcon = createIcon("bolt", "0 0 24 24", (
   <>
-      <path d="M 8 0 L 8 7 L 14 7 L 6 18 L 6 11 L 0 11 L 8 0 Z" transform="matrix(1 0 0 1 5 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 8 0 L 8 7 L 14 7 L 6 18 L 6 11 L 0 11 L 8 0 Z" transform="matrix(1 0 0 1 5 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

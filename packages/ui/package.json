@@ -3,7 +3,9 @@
   "version": "0.1.0",
   "description": "WizCommerce React component library, built from the WizCommerce Design System Figma file.",
   "type": "module",
-  "sideEffects": false,
+  "sideEffects": [
+    "*.css"
+  ],
   "main": "./dist/index.cjs",
   "module": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -12,10 +14,12 @@
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js",
       "require": "./dist/index.cjs"
-    }
+    },
+    "./fonts.css": "./fonts.css"
   },
   "files": [
-    "dist"
+    "dist",
+    "fonts.css"
   ],
   "scripts": {
     "build": "tsup"

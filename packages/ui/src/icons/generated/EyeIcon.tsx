@@ -3,7 +3,7 @@ import { createIcon } from "../createIcon";
 
 export const EyeIcon = createIcon("eye", "0 0 24 24", (
   <>
-      <path d="M 0 2 C 0 2.53 0.211 3.039 0.586 3.414 C 0.961 3.789 1.47 4 2 4 C 2.53 4 3.039 3.789 3.414 3.414 C 3.789 3.039 4 2.53 4 2 C 4 1.47 3.789 0.961 3.414 0.586 C 3.039 0.211 2.53 0 2 0 C 1.47 0 0.961 0.211 0.586 0.586 C 0.211 0.961 0 1.47 0 2 Z" transform="matrix(1 0 0 1 10 10)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 18 6 C 15.6 10 12.6 12 9 12 C 5.4 12 2.4 10 0 6 C 2.4 2 5.4 0 9 0 C 12.6 0 15.6 2 18 6 Z" transform="matrix(1 0 0 1 3 6)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 2 C 0 2.53 0.211 3.039 0.586 3.414 C 0.961 3.789 1.47 4 2 4 C 2.53 4 3.039 3.789 3.414 3.414 C 3.789 3.039 4 2.53 4 2 C 4 1.47 3.789 0.961 3.414 0.586 C 3.039 0.211 2.53 0 2 0 C 1.47 0 0.961 0.211 0.586 0.586 C 0.211 0.961 0 1.47 0 2 Z" transform="matrix(1 0 0 1 10 10)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 18 6 C 15.6 10 12.6 12 9 12 C 5.4 12 2.4 10 0 6 C 2.4 2 5.4 0 9 0 C 12.6 0 15.6 2 18 6 Z" transform="matrix(1 0 0 1 3 6)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

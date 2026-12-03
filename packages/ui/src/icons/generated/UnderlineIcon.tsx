@@ -3,6 +3,6 @@ import { createIcon } from "../createIcon";
 
 export const UnderlineIcon = createIcon("underline", "0 0 24 24", (
   <>
-      <path d="M 2 0 L 2 5 C 2 6.326 2.527 7.598 3.464 8.536 C 4.402 9.473 5.674 10 7 10 C 8.326 10 9.598 9.473 10.536 8.536 C 11.473 7.598 12 6.326 12 5 L 12 0 M 0 14 L 14 14" transform="matrix(1 0 0 1 5 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 2 0 L 2 5 C 2 6.326 2.527 7.598 3.464 8.536 C 4.402 9.473 5.674 10 7 10 C 8.326 10 9.598 9.473 10.536 8.536 C 11.473 7.598 12 6.326 12 5 L 12 0 M 0 14 L 14 14" transform="matrix(1 0 0 1 5 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

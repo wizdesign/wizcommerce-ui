@@ -3,8 +3,8 @@ import { createIcon } from "../createIcon";
 
 export const ArrowsJoinIcon = createIcon("arrows-join", "0 0 24 24", (
   <>
-      <path d="M 0 0 L 5 0 L 8.5 5 L 18 5" transform="matrix(1 0 0 1 3 7)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 5 L 5 5 L 8.495 0" transform="matrix(1 0 0 1 3 12)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 6 L 3 3 L 0 0" transform="matrix(1 0 0 1 18 9)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 5 0 L 8.5 5 L 18 5" transform="matrix(1 0 0 1 3 7)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 5 L 5 5 L 8.495 0" transform="matrix(1 0 0 1 3 12)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 6 L 3 3 L 0 0" transform="matrix(1 0 0 1 18 9)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

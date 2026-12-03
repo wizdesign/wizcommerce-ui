@@ -31,7 +31,9 @@ interface Entry {
   variant: string;
   nodeId: string;
   file: string;
-  storyId: string;
+  /** Either a story id, or the story's title + name (looked up in Storybook's index). */
+  storyId?: string;
+  story?: { title: string; name: string };
   /** Mode to render in; defaults to light. */
   mode?: "light" | "dark";
   /** Density the story should render at; defaults to the story's own parameter. */
@@ -90,9 +92,13 @@ async function shoot(page: Page, e: Entry): Promise<Buffer | null> {
   const storyArgs = Object.entries(e.args ?? {})
     .map(([k, v]) => `${k}:${encodeURIComponent(v)}`)
     .join(";");
-  const url = `${BASE}/iframe.html?id=${e.storyId}&viewMode=story&globals=${globals}${storyArgs ? `&args=${storyArgs}` : ""}`;
+  const id = resolveId(e);
+  if (!id) return null;
+  const url = `${BASE}/iframe.html?id=${id}&viewMode=story&globals=${globals}${storyArgs ? `&args=${storyArgs}` : ""}`;
   await page.goto(url, { waitUntil: "networkidle" });
   await page.evaluate(() => document.fonts.ready);
+  // Figma exports have no page behind them; drop the canvas colour CssBaseline paints.
+  await page.addStyleTag({ content: "html, body { background: transparent !important; }" });
   // Stories render the component as the only child of a padding-free wrapper.
   const target = page
     .locator("#storybook-root [data-visual-target], #storybook-root > *")
@@ -100,6 +106,18 @@ async function shoot(page: Page, e: Entry): Promise<Buffer | null> {
   if (!(await target.count())) return null;
   return target.screenshot({ animations: "disabled", omitBackground: true });
 }
+
+// Story title + name → id, from Storybook's own index.
+const index = (await (await fetch(`${BASE}/index.json`)).json()) as {
+  entries: Record<string, { id: string; title: string; name: string; type: string }>;
+};
+const storyIds = new Map(
+  Object.values(index.entries)
+    .filter((e) => e.type === "story")
+    .map((e) => [`${e.title}::${e.name}`, e.id]),
+);
+const resolveId = (e: Entry) =>
+  e.storyId ?? (e.story ? storyIds.get(`${e.story.title}::${e.story.name}`) : undefined);
 
 const browser = await chromium.launch();
 const context = await browser.newContext({
@@ -125,7 +143,7 @@ for (const component of todo) {
     if (!shot) {
       results.push({
         variant: e.variant,
-        storyId: e.storyId,
+        storyId: resolveId(e) ?? `${e.story?.title} / ${e.story?.name}`,
         status: "missing",
         diffPixels: 0,
         diffPercent: 100,
@@ -138,7 +156,7 @@ for (const component of todo) {
     const story = flatten(PNG.sync.read(shot));
     const base = {
       variant: e.variant,
-      storyId: e.storyId,
+      storyId: resolveId(e) ?? `${e.story?.title} / ${e.story?.name}`,
       figmaSize: `${figmaPng.width}×${figmaPng.height}`,
       storySize: `${story.width}×${story.height}`,
     };

@@ -1,0 +1,666 @@
+{
+ "name": "WizStepperDot",
+ "id": "53579:577402",
+ "description": "WizStepperDot — step marker in a stepper / progress tracker.\nState: Upcoming (default) / Active / Completed. Color: Success (success/main) / Brand (primary/main). Every state is a 20 × 20 frame so centres line up. Upcoming: background/surface + 2 px border/strong ring. Active: surface + 3 px colour ring + 10 px dot. Completed: colour fill + 12 px icon/inverse check.",
+ "defs": {
+  "State": {
+   "type": "VARIANT",
+   "default": "Upcoming",
+   "options": [
+    "Active",
+    "Upcoming",
+    "Completed"
+   ]
+  },
+  "Color": {
+   "type": "VARIANT",
+   "default": "Success",
+   "options": [
+    "Success",
+    "Brand"
+   ]
+  }
+ },
+ "variants": [
+  {
+   "name": "State=Upcoming, Color=Success",
+   "id": "53579:577401",
+   "props": {
+    "State": "Upcoming",
+    "Color": "Success"
+   },
+   "tree": {
+    "n": "State=Upcoming, Color=Success",
+    "t": "COMPONENT",
+    "w": 20,
+    "h": 20,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#8c8c8a",
+      "v": "palette/border/strong"
+     }
+    ],
+    "stroke": {
+     "w": 2,
+     "align": "INSIDE"
+    }
+   }
+  },
+  {
+   "name": "State=Active, Color=Success",
+   "id": "53579:577400",
+   "props": {
+    "State": "Active",
+    "Color": "Success"
+   },
+   "tree": {
+    "n": "State=Active, Color=Success",
+    "t": "COMPONENT",
+    "w": 20,
+    "h": 20,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#49a479",
+      "v": "palette/success/main"
+     }
+    ],
+    "stroke": {
+     "w": 3,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Inner Dot",
+      "t": "ELLIPSE",
+      "w": 10,
+      "h": 10,
+      "x": 5,
+      "y": 5,
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#49a479",
+        "v": "palette/success/main"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Completed, Color=Success",
+   "id": "53579:577399",
+   "props": {
+    "State": "Completed",
+    "Color": "Success"
+   },
+   "tree": {
+    "n": "State=Completed, Color=Success",
+    "t": "COMPONENT",
+    "w": 20,
+    "h": 20,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#49a479",
+      "v": "palette/success/main"
+     }
+    ],
+    "c": [
+     {
+      "n": "Check",
+      "t": "INSTANCE",
+      "w": 12,
+      "h": 12,
+      "x": 4,
+      "y": 4,
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "check"
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Upcoming, Color=Brand",
+   "id": "60550:351853",
+   "props": {
+    "State": "Upcoming",
+    "Color": "Brand"
+   },
+   "tree": {
+    "n": "State=Upcoming, Color=Brand",
+    "t": "COMPONENT",
+    "w": 20,
+    "h": 20,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#8c8c8a",
+      "v": "palette/border/strong"
+     }
+    ],
+    "stroke": {
+     "w": 2,
+     "align": "INSIDE"
+    }
+   }
+  },
+  {
+   "name": "State=Active, Color=Brand",
+   "id": "60550:351851",
+   "props": {
+    "State": "Active",
+    "Color": "Brand"
+   },
+   "tree": {
+    "n": "State=Active, Color=Brand",
+    "t": "COMPONENT",
+    "w": 20,
+    "h": 20,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#fd691f",
+      "v": "palette/primary/main"
+     }
+    ],
+    "stroke": {
+     "w": 3,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Inner Dot",
+      "t": "ELLIPSE",
+      "w": 10,
+      "h": 10,
+      "x": 5,
+      "y": 5,
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#fd691f",
+        "v": "palette/primary/main"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Completed, Color=Brand",
+   "id": "60550:351849",
+   "props": {
+    "State": "Completed",
+    "Color": "Brand"
+   },
+   "tree": {
+    "n": "State=Completed, Color=Brand",
+    "t": "COMPONENT",
+    "w": 20,
+    "h": 20,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#fd691f",
+      "v": "palette/primary/main"
+     }
+    ],
+    "c": [
+     {
+      "n": "Check",
+      "t": "INSTANCE",
+      "w": 12,
+      "h": 12,
+      "x": 4,
+      "y": 4,
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "check"
+     }
+    ]
+   }
+  }
+ ],
+ "docs": [
+  "56\t80\tPrimitives › Stepper Dot",
+  "172\t64\tWizStepperDot",
+  "258\t64\tStep marker for steppers — active, upcoming or completed.",
+  "292\t907\tCompleted",
+  "292\t1071\tActive",
+  "292\t1200\tUpcoming",
+  "392\t72\tAtom",
+  "392\t128\tShared across products",
+  "402\t64\tVariants",
+  "402\t168\tUses",
+  "402\t245\tMUI",
+  "402\t352\tUpdated",
+  "424\t64\t3",
+  "424\t168\t164",
+  "424\t245\tStepIcon",
+  "424\t352\t17 Nov, 2026",
+  "565\t64\t01",
+  "587\t608\tMarks one step in a stepper or progress tracker as upcoming, active or completed. Always pair each dot with a text label.",
+  "595\t64\tOverview",
+  "716\t97\tUse it when",
+  "716\t765\tDon't use it for",
+  "764\t125\tShowing where someone is in a multi-step flow, like checkout or onboarding.",
+  "764\t793\tShowing a status on its own (Paid, Overdue): use WizBadge.",
+  "808\t125\tTracking a deal or order through fixed stages, like a CRM pipeline.",
+  "808\t793\tChoosing one option from a list: use WizRadio.",
+  "852\t125\tSteps run in a fixed order and each step has a short text label.",
+  "852\t793\tShowing progress as a percentage: use a progress bar.",
+  "896\t125\tExactly one step is active at a time.",
+  "896\t793\tA step with no text label: the dot alone does not say what the step is.",
+  "1098\t64\t02",
+  "1120\t608\tThree states in two colours. Success is the default; Brand uses primary/main for flows in the brand colour.",
+  "1128\t64\tVariants",
+  "1237\t1338\t1×",
+  "1283\t556\tUpcoming",
+  "1283\t716\tActive",
+  "1283\t876\tCompleted",
+  "1333\t420\tSuccess",
+  "1377\t420\tBrand",
+  "1469\t88\tAll 6 variants at 1×: State (Upcoming, Active, Completed) × Color (Success, Brand).",
+  "1562\t1338\t1×",
+  "1625\t497\tDetails",
+  "1625\t626\tProducts",
+  "1625\t768\tReview",
+  "1625\t901\tConfirm",
+  "1711\t497\tDetails",
+  "1711\t626\tProducts",
+  "1711\t768\tReview",
+  "1711\t901\tConfirm",
+  "1798\t88\tIn context at 1×: four-step trackers in Success and Brand. Connecting lines and labels are not part of the component: 2 px lines in the state colour up to the active step, border/default after it.",
+  "1975\t64\t03",
+  "1997\t608\tOne 20 × 20 container. Active adds a 10 px inner dot, Completed adds a 12 px check. Upcoming is the container with a 2 px ring.",
+  "2005\t64\tAnatomy",
+  "2114\t1335\t4×",
+  "2152\t588\t1",
+  "2152\t621\t2",
+  "2152\t784\t1",
+  "2152\t809\t3",
+  "2402\t88\tEnlarged 4× so the parts are readable. Shown as Active · Success and Completed · Success. Upcoming is part 1 only, with a 2 px border/strong ring.",
+  "2499\t89\tWIZSTEPPERDOT · STATE=ACTIVE AND COMPLETED · COLOR=SUCCESS",
+  "2535\t125\tContainer",
+  "2536\t201\tRequired",
+  "2538\t99\t1",
+  "2559\t125\t20 × 20, radius 999 in every state. Upcoming and Active: background/surface fill with an inside ring: 2 px border/strong (Upcoming), 3 px success/main or primary/main (Active). Completed: solid success/main or primary/main fill, no ring. No shadow.",
+  "2619\t125\tInner dot",
+  "2620\t194\tActive only",
+  "2622\t98\t2",
+  "2643\t125\t10 × 10 ellipse, centred (5 px inset). Same token as the ring: success/main or primary/main.",
+  "2683\t125\tCheck icon",
+  "2684\t208\tCompleted only",
+  "2686\t98\t3",
+  "2707\t125\t12 × 12 check icon, centred (4 px inset). 1.5 px stroke in icon/inverse.",
+  "2897\t64\t04",
+  "2927\t64\tProperties",
+  "2947\t608\tWhat you can change in Figma, and what each property does.",
+  "3029\t81\tProperty",
+  "3029\t241\tValues in Figma",
+  "3029\t481\tDefault",
+  "3029\t641\tNotes",
+  "3083\t81\tState",
+  "3083\t241\tUpcoming · Active · Completed",
+  "3083\t641\tSet from the step’s position: before the current step, the current step, after it.",
+  "3084\t489\tUpcoming",
+  "3149\t81\tColor",
+  "3149\t241\tSuccess · Brand",
+  "3149\t641\tSuccess = success/main. Brand = primary/main. Use one colour per stepper.",
+  "3150\t489\tSuccess",
+  "3337\t64\t05",
+  "3367\t64\tSpecs",
+  "3387\t608\tMeasured from the main component.",
+  "3468\t81\tState",
+  "3468\t261\tPreview",
+  "3468\t401\tSize",
+  "3468\t581\tRing",
+  "3468\t801\tInner mark",
+  "3468\t1131\tCorner radius",
+  "3511\t81\tUpcoming",
+  "3511\t401\t20 × 20 px",
+  "3511\t581\t2 px inside",
+  "3511\t801\tNone",
+  "3511\t1131\t999 · shape/radius/full",
+  "3556\t81\tActive",
+  "3556\t401\t20 × 20 px",
+  "3556\t581\t3 px inside",
+  "3556\t801\t10 × 10 px dot",
+  "3556\t1131\t999 · shape/radius/full",
+  "3601\t81\tCompleted",
+  "3601\t401\t20 × 20 px",
+  "3601\t581\tNone",
+  "3601\t801\t12 × 12 px check icon",
+  "3601\t1131\t999 · shape/radius/full",
+  "3674\t64\tColours by variant",
+  "3731\t81\tVariant",
+  "3731\t281\tPreview",
+  "3731\t481\tFill",
+  "3731\t781\tRing",
+  "3731\t1081\tMark",
+  "3774\t81\tUpcoming · Success",
+  "3774\t497\tbackground/surface",
+  "3774\t797\tborder/strong",
+  "3774\t1081\t—",
+  "3819\t81\tActive · Success",
+  "3819\t497\tbackground/surface",
+  "3819\t797\tsuccess/main",
+  "3819\t1097\tsuccess/main",
+  "3864\t81\tCompleted · Success",
+  "3864\t497\tsuccess/main",
+  "3864\t781\t—",
+  "3864\t1097\ticon/inverse",
+  "3909\t81\tUpcoming · Brand",
+  "3909\t497\tbackground/surface",
+  "3909\t797\tborder/strong",
+  "3909\t1081\t—",
+  "3954\t81\tActive · Brand",
+  "3954\t497\tbackground/surface",
+  "3954\t797\tprimary/main",
+  "3954\t1097\tprimary/main",
+  "3999\t81\tCompleted · Brand",
+  "3999\t497\tprimary/main",
+  "3999\t781\t—",
+  "3999\t1097\ticon/inverse",
+  "4072\t64\tColour tokens",
+  "4132\t125\tpalette/background/surface",
+  "4132\t457\tpalette/border/strong",
+  "4132\t789\tpalette/success/main",
+  "4132\t1121\tpalette/primary/main",
+  "4154\t125\tUpcoming and Active · fill",
+  "4154\t457\tUpcoming · ring",
+  "4154\t789\tSuccess · ring, dot, fill",
+  "4154\t1121\tBrand · ring, dot, fill",
+  "4220\t125\tpalette/icon/inverse",
+  "4242\t125\tCompleted · check",
+  "4421\t64\t06",
+  "4451\t64\tAccessibility",
+  "4471\t608\tContrast, target size, screen readers and keyboard.",
+  "4539\t64\tContrast",
+  "4596\t81\tPair",
+  "4596\t901\tRatio",
+  "4596\t1051\tNeeds (WCAG 2.2 AA)",
+  "4596\t1251\tResult",
+  "4642\t81\tUpcoming ring — border/strong on background/surface",
+  "4642\t1051\t3 : 1 · non-text",
+  "4643\t909\t3.37 : 1",
+  "4644\t1259\tPass",
+  "4693\t81\tActive ring and dot, Success — success/main on background/surface",
+  "4693\t1051\t3 : 1 · non-text",
+  "4694\t909\t3.06 : 1",
+  "4695\t1259\tPass",
+  "4744\t81\tActive ring and dot, Brand — primary/main on background/surface",
+  "4744\t1051\t3 : 1 · non-text",
+  "4745\t909\t2.91 : 1",
+  "4746\t1259\tFail",
+  "4795\t81\tCompleted fill, Success — success/main on background/surface",
+  "4795\t1051\t3 : 1 · non-text",
+  "4796\t909\t3.06 : 1",
+  "4797\t1259\tPass",
+  "4846\t81\tCompleted fill, Brand — primary/main on background/surface",
+  "4846\t1051\t3 : 1 · non-text",
+  "4847\t909\t2.91 : 1",
+  "4848\t1259\tFail",
+  "4897\t81\tCheck, Success — icon/inverse on success/main",
+  "4897\t1051\t3 : 1 · non-text",
+  "4898\t909\t3.06 : 1",
+  "4899\t1259\tPass",
+  "4948\t81\tCheck, Brand — icon/inverse on primary/main",
+  "4948\t1051\t3 : 1 · non-text",
+  "4949\t909\t2.91 : 1",
+  "4950\t1259\tFail",
+  "5000\t64\tMeasured on background/surface (#FFFFFF). On background/canvas: border/strong 3.23 : 1 (Pass), success/main 2.93 : 1 (Fail), primary/main 2.79 : 1 (Fail). The owner chose the main colour tokens for the fills, so Brand fails 3 : 1 and Success only just passes on white. Always show the step label as text so no state depends on the dot colour.",
+  "5080\t64\tTarget size",
+  "5138\t81\tTarget",
+  "5138\t321\tSize",
+  "5138\t991\tNeeds (WCAG 2.2 AA · 2.5.8)",
+  "5138\t1251\tResult",
+  "5185\t81\tDot",
+  "5185\t321\t20 × 20 px · status marker, not a control",
+  "5185\t991\tOnly if clickable",
+  "5185\t1251\tNot required",
+  "5238\t81\tClickable step",
+  "5238\t321\tDot and label in one link or button",
+  "5238\t991\t24 × 24 px",
+  "5238\t1251\tRequired",
+  "5291\t64\t2.5.8 applies only to things people click. If steps navigate, make the whole step the target, never the 20 px dot alone.",
+  "5351\t64\tScreen readers and keyboard",
+  "5420\t89\tUse an ordered list.",
+  "5420\t423\tMark the current step.",
+  "5420\t757\tHide the dot, say the state.",
+  "5420\t1091\tDon’t rely on colour.",
+  "5452\t89\tWrap the steps in <ol> with aria-label, e.g. \"Deal stage\". Each step is an <li> with a visible text label.",
+  "5452\t423\tPut aria-current=\"step\" on the active <li>. Screen readers announce it as the current step.",
+  "5452\t757\tThe dot is decorative: aria-hidden=\"true\". Add visually hidden \", completed\" to done steps so the state is in text.",
+  "5452\t1091\tShape carries the state too: ring, ring with dot, filled with check. The dot is not focusable; only clickable steps are in the Tab order.",
+  "5702\t64\t07",
+  "5732\t64\tContent",
+  "5752\t608\tHow to write the step labels that sit with each dot. The dot itself has no text.",
+  "5833\t81\tRule",
+  "5833\t616\tShows",
+  "5833\t856\tNot this",
+  "5889\t81\tGive every dot a visible text label",
+  "5889\t856\tDots with no labels",
+  "5904\t616\tUpload",
+  "5960\t81\t1–3 words that name the step",
+  "5960\t856\t\"Now map your columns to fields\"",
+  "5975\t616\tMap columns",
+  "6031\t81\tSentence case",
+  "6031\t856\t\"Review And Import\"",
+  "6046\t616\tReview and import",
+  "6102\t81\tSame word form for every label in one stepper",
+  "6102\t856\t\"Upload\", \"Mapping\", \"Review it\"",
+  "6117\t616\tUpload",
+  "6173\t81\tNo numbers on the dot. Put \"Step 2 of 4\" in text beside the stepper",
+  "6173\t856\t\"2\" drawn over the dot",
+  "6188\t616\tMap columns",
+  "6248\t81\tShow done steps with the Completed state, not label text",
+  "6248\t856\t\"Upload ✓\", \"Upload (done)\"",
+  "6263\t616\tUpload",
+  "6327\t81\tNo trailing punctuation",
+  "6327\t856\t\"Review.\"",
+  "6342\t616\tReview",
+  "6522\t64\t08",
+  "6552\t64\tUsage",
+  "6572\t608\tWhich stepper to use, and the rules for State and Color.",
+  "6640\t64\tDot, stepper or progress bar",
+  "6705\t81\tComponent",
+  "6705\t421\tShows",
+  "6705\t901\tUse when",
+  "6758\t81\tWizStepperDot",
+  "6758\t901\tOne step marker inside a custom step list or tracker.",
+  "6813\t901\tA multi-step flow with labels, such as import. Use this before building your own row of dots.",
+  "6823\t81\tWizStepper",
+  "6823\t449\tCard Details",
+  "6823\t644\tAddress",
+  "6895\t81\tWizPipelineStepper",
+  "6895\t901\tCRM deal stages on a deal record.",
+  "6912\t576\tCurrent stage: Won",
+  "6967\t81\tWizProgressBar",
+  "6967\t901\tProgress as a percentage, with no named steps.",
+  "7050\t64\tDo and don't",
+  "7372\t113\tDo",
+  "7372\t781\tDon't",
+  "7400\t89\tKeep one Active step.",
+  "7400\t757\tDon't mark two steps Active.",
+  "7432\t89\tThe Active dot is where the user is now. Steps before it are Completed, steps after it are Upcoming.",
+  "7432\t757\tTwo Active dots make it unclear which step the user is on.",
+  "7791\t113\tDo",
+  "7791\t781\tDon't",
+  "7819\t89\tUse one Color per stepper.",
+  "7819\t757\tDon't mix Success and Brand.",
+  "7851\t89\tPick Success or Brand for the whole row so every state reads the same.",
+  "7851\t757\tTwo colours in one row look like two different meanings.",
+  "8050\t290\tUpload",
+  "8050\t347\tMap columns",
+  "8050\t441\tReview",
+  "8190\t113\tDo",
+  "8190\t781\tDon't",
+  "8218\t89\tGive every dot a text label.",
+  "8218\t757\tDon't use dots without labels.",
+  "8250\t89\tLabels tell users what each step is. State and colour alone do not.",
+  "8250\t757\tUsers can see their position but not what the steps are.",
+  "8589\t113\tDo",
+  "8589\t781\tDon't",
+  "8617\t89\tUse WizProgressBar for percentages.",
+  "8617\t757\tDon't use a long row of dots as a progress bar.",
+  "8649\t89\tUploads, syncs and other work without named steps.",
+  "8649\t757\tDots stand for named steps. Eight unnamed dots tell users nothing.",
+  "8839\t64\t09",
+  "8869\t64\tKnown issues",
+  "8889\t608\tOpen problems on the component, and what changed.",
+  "8973\t116\tBrand fill and check fail 3 : 1",
+  "8997\t116\tprimary/main is 2.91 : 1 on background/surface, and the white check on it is 2.91 : 1. Fix: the owner decided to keep the main colours; pair every step with a text label so state never relies on colour.",
+  "9089\t116\tSuccess is 2.93 : 1 on background/canvas",
+  "9113\t116\tsuccess/main passes on background/surface (3.06 : 1). Fix: place steppers on background/surface, not canvas.",
+  "9189\t64\tChangelog",
+  "9246\t81\tDate",
+  "9246\t261\tChange",
+  "9289\t261\tComponent fixes: Color property (Success / Brand) replaces 105 hand-made orange overrides; Upcoming is a 2 px border/strong ring (3.37 : 1) instead of a 1.30 : 1 disabled fill; every state is 20 × 20 so centres line up; fills use success/main and primary/main; Active shadow removed; check 12 px; default state is Upcoming.",
+  "9299\t81\t23 Nov, 2026",
+  "9354\t81\t23 Nov, 2026",
+  "9354\t261\tDocs v2 created."
+ ]
+}

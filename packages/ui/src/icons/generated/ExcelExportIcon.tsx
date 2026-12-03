@@ -3,7 +3,7 @@ import { createIcon } from "../createIcon";
 
 export const ExcelExportIcon = createIcon("excel-export", "0 0 24 24", (
   <>
-      <path d="M 9 0 L 9 4 C 9 4.265 9.105 4.52 9.293 4.707 C 9.48 4.895 9.735 5 10 5 L 14 5" transform="matrix(1 0 0 1 5 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 6.5 18 L 2 18 C 1.47 18 0.961 17.789 0.586 17.414 C 0.211 17.039 0 16.53 0 16 L 0 2 C 0 1.47 0.211 0.961 0.586 0.586 C 0.961 0.211 1.47 0 2 0 L 9 0 L 14 5 L 14 10 M 9 16 L 16 16 M 13 13 L 16 16 L 13 19" transform="matrix(1 0 0 1 5 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 9 0 L 9 4 C 9 4.265 9.105 4.52 9.293 4.707 C 9.48 4.895 9.735 5 10 5 L 14 5" transform="matrix(1 0 0 1 5 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 6.5 18 L 2 18 C 1.47 18 0.961 17.789 0.586 17.414 C 0.211 17.039 0 16.53 0 16 L 0 2 C 0 1.47 0.211 0.961 0.586 0.586 C 0.961 0.211 1.47 0 2 0 L 9 0 L 14 5 L 14 10 M 9 16 L 16 16 M 13 13 L 16 16 L 13 19" transform="matrix(1 0 0 1 5 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

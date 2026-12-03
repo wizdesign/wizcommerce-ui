@@ -3,9 +3,9 @@ import { createIcon } from "../createIcon";
 
 export const CollapseIcon = createIcon("collapse", "0 0 24 24", (
   <>
-      <path d="M 4 4 L 0 4 L 0 0" transform="matrix(1 0 0 1 14 6)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 6 0 L 0 6" transform="matrix(1 0 0 1 14 4)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 4 0 L 4 4" transform="matrix(1 0 0 1 6 14)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 6 0 L 0 6" transform="matrix(1 0 0 1 4 14)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 4 4 L 0 4 L 0 0" transform="matrix(1 0 0 1 14 6)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 6 0 L 0 6" transform="matrix(1 0 0 1 14 4)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 4 0 L 4 4" transform="matrix(1 0 0 1 6 14)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 6 0 L 0 6" transform="matrix(1 0 0 1 4 14)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

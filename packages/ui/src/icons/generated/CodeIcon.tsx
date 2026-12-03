@@ -3,6 +3,6 @@ import { createIcon } from "../createIcon";
 
 export const CodeIcon = createIcon("code", "0 0 24 24", (
   <>
-      <path d="M 4 4 L 0 8 L 4 12 M 14 4 L 18 8 L 14 12 M 11 0 L 7 16" transform="matrix(1 0 0 1 3 4)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 4 4 L 0 8 L 4 12 M 14 4 L 18 8 L 14 12 M 11 0 L 7 16" transform="matrix(1 0 0 1 3 4)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

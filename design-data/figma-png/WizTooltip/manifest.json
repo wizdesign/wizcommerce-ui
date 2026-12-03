@@ -1,0 +1,29 @@
+[
+  {
+    "variant": "Size=sm",
+    "nodeId": "58133:2932",
+    "file": "size-sm.png",
+    "story": {
+      "title": "Atoms/WizTooltip/Figma variants",
+      "name": "Size=sm"
+    }
+  },
+  {
+    "variant": "Size=md",
+    "nodeId": "58133:2923",
+    "file": "size-md.png",
+    "story": {
+      "title": "Atoms/WizTooltip/Figma variants",
+      "name": "Size=md"
+    }
+  },
+  {
+    "variant": "Size=lg",
+    "nodeId": "57637:157019",
+    "file": "size-lg.png",
+    "story": {
+      "title": "Atoms/WizTooltip/Figma variants",
+      "name": "Size=lg"
+    }
+  }
+]

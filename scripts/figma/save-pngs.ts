@@ -10,8 +10,8 @@ import { fileURLToPath } from "node:url";
 import { kebab } from "./naming";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "../..");
-const [src, component] = process.argv.slice(2);
-if (!src || !component) throw new Error("Usage: save-pngs <mcp-result.txt> <Component>");
+const [src, only] = process.argv.slice(2);
+if (!src) throw new Error("Usage: save-pngs <mcp-result.txt> [Component]");
 
 interface Png {
   name: string;
@@ -26,7 +26,11 @@ interface Png {
 const raw = readFileSync(src, "utf8");
 let data = JSON.parse(raw.slice(raw.indexOf("{"), raw.lastIndexOf("}") + 1));
 if (data.result) data = data.result;
-const pngs = data.pngs as Png[];
+// Either { pngs } for one component (name given on the command line) or { out: { Name: pngs } }.
+const batches: [string, Png[]][] = data.out
+  ? Object.entries(data.out as Record<string, Png[]>)
+  : [[only ?? "", data.pngs as Png[]]];
+if (batches.some(([c]) => !c)) throw new Error("Give the component name for a { pngs } result");
 
 // The colour token each Figma icon master is drawn with (most use icon/primary).
 const iconColour = (() => {
@@ -44,7 +48,7 @@ const iconColour = (() => {
   return map;
 })();
 
-const rules: Record<string, (p: Png) => Pick<Png, "storyId" | "args">> = {
+const rules: Record<string, (p: Png) => { storyId: string; args?: Record<string, string> }> = {
   Icons: (p) => ({
     storyId: "foundations-icons--one",
     args: {
@@ -54,23 +58,29 @@ const rules: Record<string, (p: Png) => Pick<Png, "storyId" | "args">> = {
   }),
 };
 
-const dir = resolve(root, "design-data/figma-png", component);
-mkdirSync(dir, { recursive: true });
-const manifest = pngs.map((p) => {
-  const file = `${kebab(p.variant ?? p.name)}.png`;
-  writeFileSync(resolve(dir, file), Buffer.from(p.png, "base64"));
-  const story = p.storyId ? { storyId: p.storyId, args: p.args } : rules[component]?.(p);
-  if (!story?.storyId) throw new Error(`No story for ${p.name}; add a rule for ${component}`);
-  return {
-    variant: p.variant ?? p.name,
-    nodeId: p.id,
-    file,
-    ...story,
-    ...(p.mode ? { mode: p.mode } : {}),
-    ...(p.density ? { density: p.density } : {}),
-  };
-});
-writeFileSync(resolve(dir, "manifest.json"), JSON.stringify(manifest, null, 2) + "\n");
-console.log(
-  `${component}: ${manifest.length} Figma PNGs saved to design-data/figma-png/${component}`,
-);
+for (const [component, pngs] of batches) {
+  const dir = resolve(root, "design-data/figma-png", component);
+  mkdirSync(dir, { recursive: true });
+  const manifest = pngs.map((p) => {
+    const file = `${kebab(p.variant ?? p.name)}.png`;
+    writeFileSync(resolve(dir, file), Buffer.from(p.png, "base64"));
+    // Default: the generated "Figma variants" story with the same name as the variant.
+    const story = p.storyId
+      ? { storyId: p.storyId, args: p.args }
+      : (rules[component]?.(p) ?? {
+          story: { title: `Atoms/${component}/Figma variants`, name: p.variant ?? p.name },
+        });
+    return {
+      variant: p.variant ?? p.name,
+      nodeId: p.id,
+      file,
+      ...story,
+      ...(p.mode ? { mode: p.mode } : {}),
+      ...(p.density ? { density: p.density } : {}),
+    };
+  });
+  writeFileSync(resolve(dir, "manifest.json"), JSON.stringify(manifest, null, 2) + "\n");
+  console.log(
+    `${component}: ${manifest.length} Figma PNGs saved to design-data/figma-png/${component}`,
+  );
+}

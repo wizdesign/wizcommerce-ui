@@ -3,7 +3,7 @@ import { createIcon } from "../createIcon";
 
 export const RedoIcon = createIcon("redo", "0 0 24 24", (
   <>
-      <path d="M 0 8 L 4 4 L 0 0" transform="matrix(1 0 0 1 15 6)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 15 0 L 4 0 C 2.939 0 1.922 0.421 1.172 1.172 C 0.421 1.922 0 2.939 0 4 C 0 5.061 0.421 6.078 1.172 6.828 C 1.922 7.579 2.939 8 4 8 L 5 8" transform="matrix(1 0 0 1 4 10)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 8 L 4 4 L 0 0" transform="matrix(1 0 0 1 15 6)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 15 0 L 4 0 C 2.939 0 1.922 0.421 1.172 1.172 C 0.421 1.922 0 2.939 0 4 C 0 5.061 0.421 6.078 1.172 6.828 C 1.922 7.579 2.939 8 4 8 L 5 8" transform="matrix(1 0 0 1 4 10)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

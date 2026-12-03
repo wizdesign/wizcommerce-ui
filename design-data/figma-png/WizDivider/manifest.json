@@ -1,0 +1,20 @@
+[
+  {
+    "variant": "Orientation=Horizontal",
+    "nodeId": "819:5",
+    "file": "orientation-horizontal.png",
+    "story": {
+      "title": "Atoms/WizDivider/Figma variants",
+      "name": "Orientation=Horizontal"
+    }
+  },
+  {
+    "variant": "Orientation=Vertical",
+    "nodeId": "819:6",
+    "file": "orientation-vertical.png",
+    "story": {
+      "title": "Atoms/WizDivider/Figma variants",
+      "name": "Orientation=Vertical"
+    }
+  }
+]

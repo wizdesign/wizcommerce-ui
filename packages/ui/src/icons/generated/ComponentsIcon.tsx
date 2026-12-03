@@ -3,9 +3,9 @@ import { createIcon } from "../createIcon";
 
 export const ComponentsIcon = createIcon("components", "0 0 24 24", (
   <>
-      <path d="M 0 3 L 3 6 L 6 3 L 3 0 L 0 3 Z" transform="matrix(1 0 0 1 3 9)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 3 L 3 6 L 6 3 L 3 0 L 0 3 Z" transform="matrix(1 0 0 1 15 9)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 3 L 3 6 L 6 3 L 3 0 L 0 3 Z" transform="matrix(1 0 0 1 9 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 3 L 3 6 L 6 3 L 3 0 L 0 3 Z" transform="matrix(1 0 0 1 9 15)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 3 L 3 6 L 6 3 L 3 0 L 0 3 Z" transform="matrix(1 0 0 1 3 9)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 3 L 3 6 L 6 3 L 3 0 L 0 3 Z" transform="matrix(1 0 0 1 15 9)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 3 L 3 6 L 6 3 L 3 0 L 0 3 Z" transform="matrix(1 0 0 1 9 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 3 L 3 6 L 6 3 L 3 0 L 0 3 Z" transform="matrix(1 0 0 1 9 15)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

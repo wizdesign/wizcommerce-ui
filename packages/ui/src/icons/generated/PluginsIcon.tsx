@@ -3,7 +3,7 @@ import { createIcon } from "../createIcon";
 
 export const PluginsIcon = createIcon("plugins", "0 0 20 20", (
   <>
-      <path d="M 6.5 13 L 6.5 0.813 C 6.5 0.597 6.414 0.39 6.262 0.238 C 6.11 0.086 5.903 0 5.688 0 L 1.625 0 C 1.194 0 0.781 0.171 0.476 0.476 C 0.171 0.781 0 1.194 0 1.625 L 0 11.375 C 0 11.806 0.171 12.219 0.476 12.524 C 0.781 12.829 1.194 13 1.625 13 L 11.375 13 C 11.806 13 12.219 12.829 12.524 12.524 C 12.829 12.219 13 11.806 13 11.375 L 13 7.313 C 13 7.097 12.914 6.89 12.762 6.738 C 12.61 6.586 12.403 6.5 12.188 6.5 L 0 6.5" transform="matrix(1 0 0 1 2 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0.75 0 L 5.25 0 C 5.664 0 6 0.336 6 0.75 L 6 5.25 C 6 5.664 5.664 6 5.25 6 L 0.75 6 C 0.336 6 0 5.664 0 5.25 L 0 0.75 C 0 0.336 0.336 0 0.75 0 Z" transform="matrix(1 0 0 1 12 2)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 6.5 13 L 6.5 0.813 C 6.5 0.597 6.414 0.39 6.262 0.238 C 6.11 0.086 5.903 0 5.688 0 L 1.625 0 C 1.194 0 0.781 0.171 0.476 0.476 C 0.171 0.781 0 1.194 0 1.625 L 0 11.375 C 0 11.806 0.171 12.219 0.476 12.524 C 0.781 12.829 1.194 13 1.625 13 L 11.375 13 C 11.806 13 12.219 12.829 12.524 12.524 C 12.829 12.219 13 11.806 13 11.375 L 13 7.313 C 13 7.097 12.914 6.89 12.762 6.738 C 12.61 6.586 12.403 6.5 12.188 6.5 L 0 6.5" transform="matrix(1 0 0 1 2 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0.75 0 L 5.25 0 C 5.664 0 6 0.336 6 0.75 L 6 5.25 C 6 5.664 5.664 6 5.25 6 L 0.75 6 C 0.336 6 0 5.664 0 5.25 L 0 0.75 C 0 0.336 0.336 0 0.75 0 Z" transform="matrix(1 0 0 1 12 2)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

@@ -3,7 +3,7 @@ import { createIcon } from "../createIcon";
 
 export const ArrowUpRightIcon = createIcon("arrow-up-right", "0 0 24 24", (
   <>
-      <path d="M 10 0 L 0 10" transform="matrix(1 0 0 1 7 7)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 9 0 L 9 9" transform="matrix(1 0 0 1 8 7)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 10 0 L 0 10" transform="matrix(1 0 0 1 7 7)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 9 0 L 9 9" transform="matrix(1 0 0 1 8 7)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

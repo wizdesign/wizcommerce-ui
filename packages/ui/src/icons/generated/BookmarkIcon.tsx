@@ -3,6 +3,6 @@ import { createIcon } from "../createIcon";
 
 export const BookmarkIcon = createIcon("bookmark", "0 0 24 24", (
   <>
-      <path d="M 12 4 L 12 18 L 6 14 L 0 18 L 0 4 C 0 2.939 0.421 1.922 1.172 1.172 C 1.922 0.421 2.939 0 4 0 L 8 0 C 9.061 0 10.078 0.421 10.828 1.172 C 11.579 1.922 12 2.939 12 4 Z" transform="matrix(1 0 0 1 6 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 12 4 L 12 18 L 6 14 L 0 18 L 0 4 C 0 2.939 0.421 1.922 1.172 1.172 C 1.922 0.421 2.939 0 4 0 L 8 0 C 9.061 0 10.078 0.421 10.828 1.172 C 11.579 1.922 12 2.939 12 4 Z" transform="matrix(1 0 0 1 6 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

@@ -123,6 +123,9 @@ function render(icon: Icon, brand: boolean): { body: string; defs: string } {
         strokeLinecap: CAP[el.cap ?? "NONE"] ?? "round",
         strokeLinejoin: JOIN[el.join ?? "MITER"] ?? "round",
         strokeDasharray: el.dash?.length ? el.dash.join(" ") : undefined,
+        // Figma keeps the stroke weight when an icon instance is resized (a 12 px check is still
+        // 1.5 px), so the stroke must not scale with the SVG.
+        vectorEffect: "non-scaling-stroke",
       });
     }
     if (el.type === "VECTOR") {

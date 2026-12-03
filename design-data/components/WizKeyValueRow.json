@@ -1,0 +1,104 @@
+{
+ "name": "WizKeyValueRow",
+ "id": "60540:178228",
+ "description": "",
+ "defs": {
+  "Label": {
+   "type": "TEXT",
+   "default": "Property name"
+  },
+  "Value": {
+   "type": "TEXT",
+   "default": "Value"
+  },
+  "Property 1": {
+   "type": "VARIANT",
+   "default": "Default",
+   "options": [
+    "Default"
+   ]
+  }
+ },
+ "variants": [
+  {
+   "name": "Property 1=Default",
+   "id": "1018:2",
+   "props": {
+    "Property 1": "Default"
+   },
+   "tree": {
+    "n": "Property 1=Default",
+    "t": "COMPONENT",
+    "w": 480,
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      0,
+      8,
+      0
+     ],
+     "gap": 16,
+     "main": "MIN",
+     "cross": "MIN"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingBottom": "spacing/2",
+     "itemSpacing": "spacing/4"
+    },
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 94,
+      "h": 20,
+      "x": 0,
+      "y": 8,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "HUG/HUG",
+      "minW": 64,
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "Property name",
+      "style": "Text/SM/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Value",
+      "t": "TEXT",
+      "w": 370,
+      "h": 20,
+      "x": 110,
+      "y": 8,
+      "props": {
+       "characters": "Value"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Value",
+      "style": "Text/SM/Regular",
+      "align": "RIGHT",
+      "resize": "HEIGHT"
+     }
+    ]
+   }
+  }
+ ],
+ "docs": null
+}

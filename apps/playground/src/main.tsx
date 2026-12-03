@@ -1,3 +1,4 @@
+import "@wizcommerce/ui/fonts.css";
 import { StrictMode, useState } from "react";
 import { createRoot } from "react-dom/client";
 import { styled } from "@mui/material/styles";

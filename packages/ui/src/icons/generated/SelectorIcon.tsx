@@ -3,7 +3,7 @@ import { createIcon } from "../createIcon";
 
 export const SelectorIcon = createIcon("selector", "0 0 24 24", (
   <>
-      <path d="M 0 4 L 4 0 L 8 4" transform="matrix(1 0 0 1 8 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 8 0 L 4 4 L 0 0" transform="matrix(1 0 0 1 8 15)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 4 L 4 0 L 8 4" transform="matrix(1 0 0 1 8 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 8 0 L 4 4 L 0 0" transform="matrix(1 0 0 1 8 15)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

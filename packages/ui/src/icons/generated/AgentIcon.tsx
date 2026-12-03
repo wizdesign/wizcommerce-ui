@@ -3,7 +3,7 @@ import { createIcon } from "../createIcon";
 
 export const AgentIcon = createIcon("agent", "0 0 24 24", (
   <>
-      <path d="M 2 2 L 14 2 C 14.53 2 15.039 2.211 15.414 2.586 C 15.789 2.961 16 3.47 16 4 L 16 16 C 16 16.53 15.789 17.039 15.414 17.414 C 15.039 17.789 14.53 18 14 18 L 2 18 C 1.47 18 0.961 17.789 0.586 17.414 C 0.211 17.039 0 16.53 0 16 L 0 4 C 0 3.47 0.211 2.961 0.586 2.586 C 0.961 2.211 1.47 2 2 2 Z" transform="matrix(1 0 0 1 4 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 5 13 C 6 13.667 7 14 8 14 C 9 14 10 13.667 11 13 M 5 4 L 4 0 M 11 4 L 12 0 M 5 9 L 5 8 M 11 9 L 11 8" transform="matrix(1 0 0 1 4 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 2 2 L 14 2 C 14.53 2 15.039 2.211 15.414 2.586 C 15.789 2.961 16 3.47 16 4 L 16 16 C 16 16.53 15.789 17.039 15.414 17.414 C 15.039 17.789 14.53 18 14 18 L 2 18 C 1.47 18 0.961 17.789 0.586 17.414 C 0.211 17.039 0 16.53 0 16 L 0 4 C 0 3.47 0.211 2.961 0.586 2.586 C 0.961 2.211 1.47 2 2 2 Z" transform="matrix(1 0 0 1 4 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 5 13 C 6 13.667 7 14 8 14 C 9 14 10 13.667 11 13 M 5 4 L 4 0 M 11 4 L 12 0 M 5 9 L 5 8 M 11 9 L 11 8" transform="matrix(1 0 0 1 4 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

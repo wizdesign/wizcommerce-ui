@@ -3,6 +3,6 @@ import { createIcon } from "../createIcon";
 
 export const FilesIcon = createIcon("files", "0 0 24 24", (
   <>
-      <path d="M 2 0 L 6 0 L 9 3 L 16 3 C 16.53 3 17.039 3.211 17.414 3.586 C 17.789 3.961 18 4.47 18 5 L 18 13 C 18 13.53 17.789 14.039 17.414 14.414 C 17.039 14.789 16.53 15 16 15 L 2 15 C 1.47 15 0.961 14.789 0.586 14.414 C 0.211 14.039 0 13.53 0 13 L 0 2 C 0 1.47 0.211 0.961 0.586 0.586 C 0.961 0.211 1.47 0 2 0 Z" transform="matrix(1 0 0 1 3 4)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 2 0 L 6 0 L 9 3 L 16 3 C 16.53 3 17.039 3.211 17.414 3.586 C 17.789 3.961 18 4.47 18 5 L 18 13 C 18 13.53 17.789 14.039 17.414 14.414 C 17.039 14.789 16.53 15 16 15 L 2 15 C 1.47 15 0.961 14.789 0.586 14.414 C 0.211 14.039 0 13.53 0 13 L 0 2 C 0 1.47 0.211 0.961 0.586 0.586 C 0.961 0.211 1.47 0 2 0 Z" transform="matrix(1 0 0 1 3 4)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

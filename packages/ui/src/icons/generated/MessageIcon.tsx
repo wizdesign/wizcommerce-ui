@@ -3,8 +3,8 @@ import { createIcon } from "../createIcon";
 
 export const MessageIcon = createIcon("message", "0 0 24 24", (
   <>
-      <path d="M 0 0 L 8 0" transform="matrix(1 0 0 1 8 9)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 6 0" transform="matrix(1 0 0 1 8 13)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 15 0 C 15.796 0 16.559 0.316 17.121 0.879 C 17.684 1.441 18 2.204 18 3 L 18 11 C 18 11.796 17.684 12.559 17.121 13.121 C 16.559 13.684 15.796 14 15 14 L 10 14 L 5 17 L 5 14 L 3 14 C 2.204 14 1.441 13.684 0.879 13.121 C 0.316 12.559 0 11.796 0 11 L 0 3 C 0 2.204 0.316 1.441 0.879 0.879 C 1.441 0.316 2.204 0 3 0 L 15 0 Z" transform="matrix(1 0 0 1 3 4)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 8 0" transform="matrix(1 0 0 1 8 9)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 6 0" transform="matrix(1 0 0 1 8 13)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 15 0 C 15.796 0 16.559 0.316 17.121 0.879 C 17.684 1.441 18 2.204 18 3 L 18 11 C 18 11.796 17.684 12.559 17.121 13.121 C 16.559 13.684 15.796 14 15 14 L 10 14 L 5 17 L 5 14 L 3 14 C 2.204 14 1.441 13.684 0.879 13.121 C 0.316 12.559 0 11.796 0 11 L 0 3 C 0 2.204 0.316 1.441 0.879 0.879 C 1.441 0.316 2.204 0 3 0 L 15 0 Z" transform="matrix(1 0 0 1 3 4)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

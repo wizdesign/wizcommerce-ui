@@ -3,6 +3,6 @@ import { createIcon } from "../createIcon";
 
 export const ListViewIcon = createIcon("list-view", "0 0 24 24", (
   <>
-      <path d="M 0 0 L 16 0 M 0 5 L 10.5 5" transform="matrix(1 0 0 1 4 9.5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 16 0 M 0 5 L 10.5 5" transform="matrix(1 0 0 1 4 9.5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

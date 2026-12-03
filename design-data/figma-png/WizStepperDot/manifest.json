@@ -1,0 +1,56 @@
+[
+  {
+    "variant": "State=Upcoming, Color=Success",
+    "nodeId": "53579:577401",
+    "file": "state-upcoming-color-success.png",
+    "story": {
+      "title": "Atoms/WizStepperDot/Figma variants",
+      "name": "State=Upcoming, Color=Success"
+    }
+  },
+  {
+    "variant": "State=Active, Color=Success",
+    "nodeId": "53579:577400",
+    "file": "state-active-color-success.png",
+    "story": {
+      "title": "Atoms/WizStepperDot/Figma variants",
+      "name": "State=Active, Color=Success"
+    }
+  },
+  {
+    "variant": "State=Completed, Color=Success",
+    "nodeId": "53579:577399",
+    "file": "state-completed-color-success.png",
+    "story": {
+      "title": "Atoms/WizStepperDot/Figma variants",
+      "name": "State=Completed, Color=Success"
+    }
+  },
+  {
+    "variant": "State=Upcoming, Color=Brand",
+    "nodeId": "60550:351853",
+    "file": "state-upcoming-color-brand.png",
+    "story": {
+      "title": "Atoms/WizStepperDot/Figma variants",
+      "name": "State=Upcoming, Color=Brand"
+    }
+  },
+  {
+    "variant": "State=Active, Color=Brand",
+    "nodeId": "60550:351851",
+    "file": "state-active-color-brand.png",
+    "story": {
+      "title": "Atoms/WizStepperDot/Figma variants",
+      "name": "State=Active, Color=Brand"
+    }
+  },
+  {
+    "variant": "State=Completed, Color=Brand",
+    "nodeId": "60550:351849",
+    "file": "state-completed-color-brand.png",
+    "story": {
+      "title": "Atoms/WizStepperDot/Figma variants",
+      "name": "State=Completed, Color=Brand"
+    }
+  }
+]

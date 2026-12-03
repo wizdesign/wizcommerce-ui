@@ -3,11 +3,11 @@ import { createIcon } from "../createIcon";
 
 export const ShoppingCartDiscountIcon = createIcon("shopping-cart-discount", "0 0 24 24", (
   <>
-      <path d="M 0 2 C 0 2.53 0.211 3.039 0.586 3.414 C 0.961 3.789 1.47 4 2 4 C 2.53 4 3.039 3.789 3.414 3.414 C 3.789 3.039 4 2.53 4 2 C 4 1.47 3.789 0.961 3.414 0.586 C 3.039 0.211 2.53 0 2 0 C 1.47 0 0.961 0.211 0.586 0.586 C 0.211 0.961 0 1.47 0 2 Z" transform="matrix(1 0 0 1 4 17)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 8.5 14 L 2 14 L 2 0 L 0 0" transform="matrix(1 0 0 1 4 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 14 1 L 13.141 7.011 M 7 8 L 0 8" transform="matrix(1 0 0 1 6 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 5 L 5 0" transform="matrix(1 0 0 1 16 16)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 0 0.01" transform="matrix(1 0 0 1 21 21)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 0 0.01" transform="matrix(1 0 0 1 16 16)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 2 C 0 2.53 0.211 3.039 0.586 3.414 C 0.961 3.789 1.47 4 2 4 C 2.53 4 3.039 3.789 3.414 3.414 C 3.789 3.039 4 2.53 4 2 C 4 1.47 3.789 0.961 3.414 0.586 C 3.039 0.211 2.53 0 2 0 C 1.47 0 0.961 0.211 0.586 0.586 C 0.211 0.961 0 1.47 0 2 Z" transform="matrix(1 0 0 1 4 17)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 8.5 14 L 2 14 L 2 0 L 0 0" transform="matrix(1 0 0 1 4 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 14 1 L 13.141 7.011 M 7 8 L 0 8" transform="matrix(1 0 0 1 6 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 5 L 5 0" transform="matrix(1 0 0 1 16 16)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 0 0.01" transform="matrix(1 0 0 1 21 21)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 0 0.01" transform="matrix(1 0 0 1 16 16)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

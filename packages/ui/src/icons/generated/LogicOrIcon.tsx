@@ -3,9 +3,9 @@ import { createIcon } from "../createIcon";
 
 export const LogicOrIcon = createIcon("logic-or", "0 0 24 24", (
   <>
-      <path d="M 6 0 L 0 0" transform="matrix(1 0 0 1 16 12)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 7 0" transform="matrix(1 0 0 1 2 9)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 7 0" transform="matrix(1 0 0 1 2 15)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 C 10.667 2.1 10.667 12.6 0 14 C 1.806 9.333 1.806 4.667 0 0 Z" transform="matrix(1 0 0 1 8 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 6 0 L 0 0" transform="matrix(1 0 0 1 16 12)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 7 0" transform="matrix(1 0 0 1 2 9)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 7 0" transform="matrix(1 0 0 1 2 15)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 C 10.667 2.1 10.667 12.6 0 14 C 1.806 9.333 1.806 4.667 0 0 Z" transform="matrix(1 0 0 1 8 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

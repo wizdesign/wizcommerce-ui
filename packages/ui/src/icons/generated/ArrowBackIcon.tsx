@@ -3,6 +3,6 @@ import { createIcon } from "../createIcon";
 
 export const ArrowBackIcon = createIcon("arrow-back", "0 0 24 24", (
   <>
-      <path d="M 0 6 L 14 6 M 0 6 L 6 12 M 0 6 L 6 0" transform="matrix(1 0 0 1 5 6)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 6 L 14 6 M 0 6 L 6 12 M 0 6 L 6 0" transform="matrix(1 0 0 1 5 6)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

@@ -3,6 +3,6 @@ import { createIcon } from "../createIcon";
 
 export const PhoneIcon = createIcon("phone", "0 0 24 24", (
   <>
-      <path d="M 2 0 L 6 0 L 8 5 L 5.5 6.5 C 6.571 8.672 8.328 10.429 10.5 11.5 L 12 9 L 17 11 L 17 15 C 17 15.53 16.789 16.039 16.414 16.414 C 16.039 16.789 15.53 17 15 17 C 11.099 16.763 7.42 15.106 4.657 12.343 C 1.894 9.58 0.237 5.901 0 2 C 0 1.47 0.211 0.961 0.586 0.586 C 0.961 0.211 1.47 0 2 0 Z" transform="matrix(1 0 0 1 3 4)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 2 0 L 6 0 L 8 5 L 5.5 6.5 C 6.571 8.672 8.328 10.429 10.5 11.5 L 12 9 L 17 11 L 17 15 C 17 15.53 16.789 16.039 16.414 16.414 C 16.039 16.789 15.53 17 15 17 C 11.099 16.763 7.42 15.106 4.657 12.343 C 1.894 9.58 0.237 5.901 0 2 C 0 1.47 0.211 0.961 0.586 0.586 C 0.961 0.211 1.47 0 2 0 Z" transform="matrix(1 0 0 1 3 4)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

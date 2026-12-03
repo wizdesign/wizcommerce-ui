@@ -3,8 +3,8 @@ import { createIcon } from "../createIcon";
 
 export const DownloadIcon = createIcon("download", "0 0 24 24", (
   <>
-      <path d="M 0 0 L 0 2 C 0 2.53 0.211 3.039 0.586 3.414 C 0.961 3.789 1.47 4 2 4 L 14 4 C 14.53 4 15.039 3.789 15.414 3.414 C 15.789 3.039 16 2.53 16 2 L 16 0" transform="matrix(1 0 0 1 4 17)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 5 5 L 10 0" transform="matrix(1 0 0 1 7 11)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 0 12" transform="matrix(1 0 0 1 12 4)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 0 2 C 0 2.53 0.211 3.039 0.586 3.414 C 0.961 3.789 1.47 4 2 4 L 14 4 C 14.53 4 15.039 3.789 15.414 3.414 C 15.789 3.039 16 2.53 16 2 L 16 0" transform="matrix(1 0 0 1 4 17)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 5 5 L 10 0" transform="matrix(1 0 0 1 7 11)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 0 12" transform="matrix(1 0 0 1 12 4)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

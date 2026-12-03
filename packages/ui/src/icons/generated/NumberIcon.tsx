@@ -3,8 +3,8 @@ import { createIcon } from "../createIcon";
 
 export const NumberIcon = createIcon("number", "0 0 24 24", (
   <>
-      <path d="M 0 10 L 0 0 L 7 10 L 7 0" transform="matrix(1 0 0 1 4 7)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 5 0" transform="matrix(1 0 0 1 15 17)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 3 C 0 3.796 0.263 4.559 0.732 5.121 C 1.201 5.684 1.837 6 2.5 6 C 3.163 6 3.799 5.684 4.268 5.121 C 4.737 4.559 5 3.796 5 3 C 5 2.204 4.737 1.441 4.268 0.879 C 3.799 0.316 3.163 0 2.5 0 C 1.837 0 1.201 0.316 0.732 0.879 C 0.263 1.441 0 2.204 0 3 Z" transform="matrix(1 0 0 1 15 7)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 10 L 0 0 L 7 10 L 7 0" transform="matrix(1 0 0 1 4 7)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 5 0" transform="matrix(1 0 0 1 15 17)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 3 C 0 3.796 0.263 4.559 0.732 5.121 C 1.201 5.684 1.837 6 2.5 6 C 3.163 6 3.799 5.684 4.268 5.121 C 4.737 4.559 5 3.796 5 3 C 5 2.204 4.737 1.441 4.268 0.879 C 3.799 0.316 3.163 0 2.5 0 C 1.837 0 1.201 0.316 0.732 0.879 C 0.263 1.441 0 2.204 0 3 Z" transform="matrix(1 0 0 1 15 7)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

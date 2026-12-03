@@ -15,7 +15,8 @@
     "storybook": "storybook dev -p 6006 --no-open",
     "build-storybook": "storybook build -o storybook-static",
     "visual": "tsx scripts/visual-diff.ts",
-    "dev": "pnpm --filter playground dev"
+    "dev": "pnpm --filter playground dev",
+    "variant-stories": "tsx scripts/generate-variant-stories.ts"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",
@@ -43,6 +44,7 @@
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
     "storybook": "^8.6.19",
+    "storybook-addon-pseudo-states": "^4.0.4",
     "tsx": "^4.23.15",
     "typescript": "^5.9.3",
     "typescript-eslint": "^8.74.0",

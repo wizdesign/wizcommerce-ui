@@ -3,11 +3,11 @@ import { createIcon } from "../createIcon";
 
 export const Text2Icon = createIcon("text-2", "0 0 24 24", (
   <>
-      <path d="M 0 2 L 0 0 L 13 0 L 13 2" transform="matrix(1 0 0 1 3 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 0 14" transform="matrix(1 0 0 1 10 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 4 0 L 0 0" transform="matrix(1 0 0 1 8 19)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 1 L 0 0 L 6 0 L 6 1" transform="matrix(1 0 0 1 15 12)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 0 7" transform="matrix(1 0 0 1 18 12)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 2 0" transform="matrix(1 0 0 1 17 19)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 2 L 0 0 L 13 0 L 13 2" transform="matrix(1 0 0 1 3 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 0 14" transform="matrix(1 0 0 1 10 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 4 0 L 0 0" transform="matrix(1 0 0 1 8 19)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 1 L 0 0 L 6 0 L 6 1" transform="matrix(1 0 0 1 15 12)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 0 7" transform="matrix(1 0 0 1 18 12)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 2 0" transform="matrix(1 0 0 1 17 19)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

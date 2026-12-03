@@ -1,0 +1,29 @@
+[
+  {
+    "variant": "Size=sm",
+    "storyId": "atoms-wiztooltip-figma-variants--size-sm",
+    "figmaSize": "208×52",
+    "storySize": "208×52",
+    "status": "diff",
+    "diffPixels": 530,
+    "diffPercent": 4.9
+  },
+  {
+    "variant": "Size=md",
+    "storyId": "atoms-wiztooltip-figma-variants--size-md",
+    "figmaSize": "244×72",
+    "storySize": "244×72",
+    "status": "diff",
+    "diffPixels": 279,
+    "diffPercent": 1.588
+  },
+  {
+    "variant": "Size=lg",
+    "storyId": "atoms-wiztooltip-figma-variants--size-lg",
+    "figmaSize": "284×80",
+    "storySize": "284×80",
+    "status": "diff",
+    "diffPixels": 1434,
+    "diffPercent": 6.312
+  }
+]

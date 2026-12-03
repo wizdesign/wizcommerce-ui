@@ -3,7 +3,7 @@ import { createIcon } from "../createIcon";
 
 export const UiIcon = createIcon("ui", "0 0 24 24", (
   <>
-      <path d="M 0 2 C 0 1.47 0.211 0.961 0.586 0.586 C 0.961 0.211 1.47 0 2 0 L 16 0 C 16.53 0 17.039 0.211 17.414 0.586 C 17.789 0.961 18 1.47 18 2 L 18 12 C 18 12.53 17.789 13.039 17.414 13.414 C 17.039 13.789 16.53 14 16 14 L 2 14 C 1.47 14 0.961 13.789 0.586 13.414 C 0.211 13.039 0 12.53 0 12 L 0 2 Z" transform="matrix(1 0 0 1 3 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 12 0 L 12 2 L 0 2 L 0 0 Z" transform="matrix(1 0 0 1 6 14)" fill="currentColor" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 2 C 0 1.47 0.211 0.961 0.586 0.586 C 0.961 0.211 1.47 0 2 0 L 16 0 C 16.53 0 17.039 0.211 17.414 0.586 C 17.789 0.961 18 1.47 18 2 L 18 12 C 18 12.53 17.789 13.039 17.414 13.414 C 17.039 13.789 16.53 14 16 14 L 2 14 C 1.47 14 0.961 13.789 0.586 13.414 C 0.211 13.039 0 12.53 0 12 L 0 2 Z" transform="matrix(1 0 0 1 3 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 12 0 L 12 2 L 0 2 L 0 0 Z" transform="matrix(1 0 0 1 6 14)" fill="currentColor" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

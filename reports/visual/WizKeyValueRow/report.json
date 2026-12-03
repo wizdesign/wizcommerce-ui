@@ -1,0 +1,11 @@
+[
+  {
+    "variant": "Property 1=Default",
+    "storyId": "atoms-wizkeyvaluerow-figma-variants--property-1-default",
+    "figmaSize": "960×72",
+    "storySize": "960×72",
+    "status": "match",
+    "diffPixels": 7,
+    "diffPercent": 0.01
+  }
+]

@@ -3,8 +3,8 @@ import { createIcon } from "../createIcon";
 
 export const DatabaseIcon = createIcon("database", "0 0 24 24", (
   <>
-      <path d="M 0 3 C 0 3.796 0.843 4.559 2.343 5.121 C 3.843 5.684 5.878 6 8 6 C 10.122 6 12.157 5.684 13.657 5.121 C 15.157 4.559 16 3.796 16 3 C 16 2.204 15.157 1.441 13.657 0.879 C 12.157 0.316 10.122 0 8 0 C 5.878 0 3.843 0.316 2.343 0.879 C 0.843 1.441 0 2.204 0 3 Z" transform="matrix(1 0 0 1 4 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 0 6 C 0 6.796 0.843 7.559 2.343 8.121 C 3.843 8.684 5.878 9 8 9 C 10.122 9 12.157 8.684 13.657 8.121 C 15.157 7.559 16 6.796 16 6 L 16 0" transform="matrix(1 0 0 1 4 6)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 0 6 C 0 6.796 0.843 7.559 2.343 8.121 C 3.843 8.684 5.878 9 8 9 C 10.122 9 12.157 8.684 13.657 8.121 C 15.157 7.559 16 6.796 16 6 L 16 0" transform="matrix(1 0 0 1 4 12)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 3 C 0 3.796 0.843 4.559 2.343 5.121 C 3.843 5.684 5.878 6 8 6 C 10.122 6 12.157 5.684 13.657 5.121 C 15.157 4.559 16 3.796 16 3 C 16 2.204 15.157 1.441 13.657 0.879 C 12.157 0.316 10.122 0 8 0 C 5.878 0 3.843 0.316 2.343 0.879 C 0.843 1.441 0 2.204 0 3 Z" transform="matrix(1 0 0 1 4 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 0 6 C 0 6.796 0.843 7.559 2.343 8.121 C 3.843 8.684 5.878 9 8 9 C 10.122 9 12.157 8.684 13.657 8.121 C 15.157 7.559 16 6.796 16 6 L 16 0" transform="matrix(1 0 0 1 4 6)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 0 6 C 0 6.796 0.843 7.559 2.343 8.121 C 3.843 8.684 5.878 9 8 9 C 10.122 9 12.157 8.684 13.657 8.121 C 15.157 7.559 16 6.796 16 6 L 16 0" transform="matrix(1 0 0 1 4 12)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

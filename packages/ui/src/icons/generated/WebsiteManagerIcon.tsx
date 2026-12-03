@@ -3,8 +3,8 @@ import { createIcon } from "../createIcon";
 
 export const WebsiteManagerIcon = createIcon("website-manager", "0 0 24 24", (
   <>
-      <path d="M 20 10 C 20 15.523 15.523 20 10 20 C 4.477 20 0 15.523 0 10 C 0 4.477 4.477 0 10 0 C 15.523 0 20 4.477 20 10 Z" transform="matrix(1 0 0 1 2 2)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 4 0 C 1.432 2.696 0 6.277 0 10 C 0 13.723 1.432 17.304 4 20 C 6.568 17.304 8 13.723 8 10 C 8 6.277 6.568 2.696 4 0 Z" transform="matrix(1 0 0 1 8 2)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 20 0" transform="matrix(1 0 0 1 2 12)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 20 10 C 20 15.523 15.523 20 10 20 C 4.477 20 0 15.523 0 10 C 0 4.477 4.477 0 10 0 C 15.523 0 20 4.477 20 10 Z" transform="matrix(1 0 0 1 2 2)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 4 0 C 1.432 2.696 0 6.277 0 10 C 0 13.723 1.432 17.304 4 20 C 6.568 17.304 8 13.723 8 10 C 8 6.277 6.568 2.696 4 0 Z" transform="matrix(1 0 0 1 8 2)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 20 0" transform="matrix(1 0 0 1 2 12)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

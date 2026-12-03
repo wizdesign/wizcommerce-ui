@@ -3,9 +3,9 @@ import { createIcon } from "../createIcon";
 
 export const LogicAndIcon = createIcon("logic-and", "0 0 24 24", (
   <>
-      <path d="M 5 0 L 0 0" transform="matrix(1 0 0 1 17 12)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 5 0" transform="matrix(1 0 0 1 2 9)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 5 0" transform="matrix(1 0 0 1 2 15)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 2 0 C 8 0 10 3.5 10 7 C 10 10.5 8 14 2 14 L 0 14 L 0 0 L 2 0 Z" transform="matrix(1 0 0 1 7 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 5 0 L 0 0" transform="matrix(1 0 0 1 17 12)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 5 0" transform="matrix(1 0 0 1 2 9)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 5 0" transform="matrix(1 0 0 1 2 15)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 2 0 C 8 0 10 3.5 10 7 C 10 10.5 8 14 2 14 L 0 14 L 0 0 L 2 0 Z" transform="matrix(1 0 0 1 7 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

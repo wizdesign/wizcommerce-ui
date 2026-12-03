@@ -1,0 +1,963 @@
+{
+ "name": "WizProgressBar",
+ "id": "820:11",
+ "description": "WizProgressBar — linear progress bar.\nVariant: Default (success/main green), Warning (warning/dark), Critical (error/main), Brand (primary/dark). Size: sm 4 px, lg 8 px tall. Track background/canvas with a 1 px border/hairline inside outline (decorative).\nSet the value with the track's right padding: padding = track width × (1 − value). The fill is Fill width on every variant; no minimum width.",
+ "defs": {
+  "Variant": {
+   "type": "VARIANT",
+   "default": "Default",
+   "options": [
+    "Default",
+    "Warning",
+    "Critical",
+    "Brand"
+   ]
+  },
+  "Size": {
+   "type": "VARIANT",
+   "default": "lg",
+   "options": [
+    "sm",
+    "lg"
+   ]
+  }
+ },
+ "variants": [
+  {
+   "name": "Variant=Default, Size=lg",
+   "id": "820:5",
+   "props": {
+    "Variant": "Default",
+    "Size": "lg"
+   },
+   "tree": {
+    "n": "Variant=Default, Size=lg",
+    "t": "COMPONENT",
+    "w": 320,
+    "h": 8,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      32,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "MIN"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "clip": true,
+    "fills": [
+     {
+      "c": "#fafaf9",
+      "v": "palette/background/canvas"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "fill",
+      "t": "FRAME",
+      "w": 288,
+      "h": 8,
+      "x": 0,
+      "y": 0,
+      "sizing": "FILL/FILL",
+      "grow": 1,
+      "bound": {
+       "topLeftRadius": "shape/radius/full",
+       "topRightRadius": "shape/radius/full",
+       "bottomLeftRadius": "shape/radius/full",
+       "bottomRightRadius": "shape/radius/full"
+      },
+      "radius": 999,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#49a479",
+        "v": "palette/success/main"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Variant=Default, Size=sm",
+   "id": "56336:174531",
+   "props": {
+    "Variant": "Default",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Variant=Default, Size=sm",
+    "t": "COMPONENT",
+    "w": 215,
+    "h": 4,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      25,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "MIN"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "clip": true,
+    "fills": [
+     {
+      "c": "#fafaf9",
+      "v": "palette/background/canvas"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "fill",
+      "t": "FRAME",
+      "w": 190,
+      "h": 4,
+      "x": 0,
+      "y": 0,
+      "sizing": "FILL/FILL",
+      "grow": 1,
+      "bound": {
+       "topLeftRadius": "shape/radius/full",
+       "topRightRadius": "shape/radius/full",
+       "bottomLeftRadius": "shape/radius/full",
+       "bottomRightRadius": "shape/radius/full"
+      },
+      "radius": 999,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#49a479",
+        "v": "palette/success/main"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Variant=Warning, Size=lg",
+   "id": "820:7",
+   "props": {
+    "Variant": "Warning",
+    "Size": "lg"
+   },
+   "tree": {
+    "n": "Variant=Warning, Size=lg",
+    "t": "COMPONENT",
+    "w": 320,
+    "h": 8,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      120,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "MIN"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "clip": true,
+    "fills": [
+     {
+      "c": "#fafaf9",
+      "v": "palette/background/canvas"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "fill",
+      "t": "FRAME",
+      "w": 200,
+      "h": 8,
+      "x": 0,
+      "y": 0,
+      "sizing": "FILL/FILL",
+      "grow": 1,
+      "bound": {
+       "topLeftRadius": "shape/radius/full",
+       "topRightRadius": "shape/radius/full",
+       "bottomLeftRadius": "shape/radius/full",
+       "bottomRightRadius": "shape/radius/full"
+      },
+      "radius": 999,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#d49800",
+        "v": "palette/warning/dark"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Variant=Warning, Size=sm",
+   "id": "56336:174533",
+   "props": {
+    "Variant": "Warning",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Variant=Warning, Size=sm",
+    "t": "COMPONENT",
+    "w": 215,
+    "h": 4,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      94,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "MIN"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "clip": true,
+    "fills": [
+     {
+      "c": "#fafaf9",
+      "v": "palette/background/canvas"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "fill",
+      "t": "FRAME",
+      "w": 121,
+      "h": 4,
+      "x": 0,
+      "y": 0,
+      "sizing": "FILL/FILL",
+      "grow": 1,
+      "bound": {
+       "topLeftRadius": "shape/radius/full",
+       "topRightRadius": "shape/radius/full",
+       "bottomLeftRadius": "shape/radius/full",
+       "bottomRightRadius": "shape/radius/full"
+      },
+      "radius": 999,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#d49800",
+        "v": "palette/warning/dark"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Variant=Critical, Size=lg",
+   "id": "820:9",
+   "props": {
+    "Variant": "Critical",
+    "Size": "lg"
+   },
+   "tree": {
+    "n": "Variant=Critical, Size=lg",
+    "t": "COMPONENT",
+    "w": 320,
+    "h": 8,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      10,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "MIN"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "clip": true,
+    "fills": [
+     {
+      "c": "#fafaf9",
+      "v": "palette/background/canvas"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "fill",
+      "t": "FRAME",
+      "w": 310,
+      "h": 8,
+      "x": 0,
+      "y": 0,
+      "sizing": "FILL/FILL",
+      "grow": 1,
+      "bound": {
+       "topLeftRadius": "shape/radius/full",
+       "topRightRadius": "shape/radius/full",
+       "bottomLeftRadius": "shape/radius/full",
+       "bottomRightRadius": "shape/radius/full"
+      },
+      "radius": 999,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#d32020",
+        "v": "palette/error/main"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Variant=Critical, Size=sm",
+   "id": "56336:174535",
+   "props": {
+    "Variant": "Critical",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Variant=Critical, Size=sm",
+    "t": "COMPONENT",
+    "w": 215,
+    "h": 4,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      12,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "MIN"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "clip": true,
+    "fills": [
+     {
+      "c": "#fafaf9",
+      "v": "palette/background/canvas"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "fill",
+      "t": "FRAME",
+      "w": 203,
+      "h": 4,
+      "x": 0,
+      "y": 0,
+      "sizing": "FILL/FILL",
+      "grow": 1,
+      "bound": {
+       "topLeftRadius": "shape/radius/full",
+       "topRightRadius": "shape/radius/full",
+       "bottomLeftRadius": "shape/radius/full",
+       "bottomRightRadius": "shape/radius/full"
+      },
+      "radius": 999,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#d32020",
+        "v": "palette/error/main"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Variant=Brand, Size=lg",
+   "id": "59230:590858",
+   "props": {
+    "Variant": "Brand",
+    "Size": "lg"
+   },
+   "tree": {
+    "n": "Variant=Brand, Size=lg",
+    "t": "COMPONENT",
+    "w": 320,
+    "h": 8,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      32,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "MIN"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "clip": true,
+    "fills": [
+     {
+      "c": "#fafaf9",
+      "v": "palette/background/canvas"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "fill",
+      "t": "FRAME",
+      "w": 288,
+      "h": 8,
+      "x": 0,
+      "y": 0,
+      "sizing": "FILL/FILL",
+      "grow": 1,
+      "bound": {
+       "topLeftRadius": "shape/radius/full",
+       "topRightRadius": "shape/radius/full",
+       "bottomLeftRadius": "shape/radius/full",
+       "bottomRightRadius": "shape/radius/full"
+      },
+      "radius": 999,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#b94100",
+        "v": "palette/primary/dark"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Variant=Brand, Size=sm",
+   "id": "59230:590860",
+   "props": {
+    "Variant": "Brand",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Variant=Brand, Size=sm",
+    "t": "COMPONENT",
+    "w": 215,
+    "h": 4,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      22,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "MIN"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "clip": true,
+    "fills": [
+     {
+      "c": "#fafaf9",
+      "v": "palette/background/canvas"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "fill",
+      "t": "FRAME",
+      "w": 193,
+      "h": 4,
+      "x": 0,
+      "y": 0,
+      "sizing": "FILL/FILL",
+      "grow": 1,
+      "bound": {
+       "topLeftRadius": "shape/radius/full",
+       "topRightRadius": "shape/radius/full",
+       "bottomLeftRadius": "shape/radius/full",
+       "bottomRightRadius": "shape/radius/full"
+      },
+      "radius": 999,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#b94100",
+        "v": "palette/primary/dark"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "docs": [
+  "56\t80\tPrimitives › Progress Bar",
+  "115\t865\tImporting Product_Catalog.xlsx",
+  "129\t1230\tCancel",
+  "143\t865\tStarted 20 Nov, 2026 at 10:42",
+  "158\t64\tWizProgressBar",
+  "177\t865\t1,340 of 2,000 rows",
+  "177\t1265\t67%",
+  "244\t64\tLinear bar that shows how far a task or quota has got. Four colours, two heights.",
+  "287\t865\tImage storage",
+  "301\t1205\tManage files",
+  "315\t865\tBusiness plan · 5 GB limit",
+  "349\t865\t4.2 of 5 GB used",
+  "349\t1263\t84%",
+  "392\t72\tAtom",
+  "392\t128\tShared across products",
+  "402\t64\tVariants",
+  "402\t168\tCombinations",
+  "402\t306\tMUI",
+  "402\t453\tUpdated",
+  "424\t64\t8",
+  "424\t168\t4 × 2",
+  "424\t306\tLinearProgress",
+  "424\t453\t20 Nov, 2026",
+  "565\t64\t01",
+  "587\t608\tShows how much of a known amount is done or used: rows imported, credits spent, capacity filled.",
+  "595\t64\tOverview",
+  "716\t97\tUse it when",
+  "716\t765\tDon't use it for",
+  "764\t125\tA job has a known total and you can count progress: 1,284 of 2,000 rows.",
+  "764\t793\tWaiting with no known end. Use WizStatusIcon (Loading).",
+  "808\t125\tShowing how much of a quota or capacity is used: storage, credits, warehouse space.",
+  "808\t793\tPlan allowance plus an overage zone. Use WizUsageMeter.",
+  "852\t793\tInput. The bar is read-only; use a slider or number field to set a value.",
+  "876\t125\tA step in a longer flow reports a percentage back to the user.",
+  "1078\t64\t02",
+  "1100\t608\tFour colours × two heights = 8 variants. Colour carries meaning; pick it from the value, not for decoration.",
+  "1108\t64\tVariants",
+  "1217\t1338\t1×",
+  "1252\t368\tDefault",
+  "1252\t752\tWarning",
+  "1284\t368\tsuccess/main",
+  "1284\t752\twarning/dark",
+  "1362\t368\tCritical",
+  "1362\t752\tBrand",
+  "1394\t368\terror/main",
+  "1394\t752\tprimary/dark",
+  "1501\t88\tSize lg · 320 × 8 track, 1 px border/hairline outline · fill 8 px tall. Main-component values: Default 90%, Warning 62.5%, Critical 97%, Brand 90% (right padding 32, 120, 10, 32). Use in cards and page-level jobs.",
+  "1614\t1338\t1×",
+  "1680\t242\tDefault",
+  "1680\t489\tWarning",
+  "1680\t736\tCritical",
+  "1680\t983\tBrand",
+  "1712\t242\tsuccess/main",
+  "1712\t489\twarning/dark",
+  "1712\t736\terror/main",
+  "1712\t983\tprimary/dark",
+  "1846\t88\tSize sm · 215 × 4 track, 1 px border/hairline outline · fill 4 px tall. Main-component values: Default 88%, Warning 56%, Critical 94%, Brand 90% (right padding 25, 94, 12, 22). Use in dense rows, uploaders and table cells.",
+  "1959\t1338\t1×",
+  "2012\t810\t10%  ·  padding right 288",
+  "2048\t810\t50%  ·  padding right 160",
+  "2084\t810\t100%  ·  padding right 0",
+  "2191\t88\tSetting the value, same on all 8 variants: the fill is Fill width and the track’s right padding = track width × (1 − value). Brand · lg at 10%, 50% and 100%.",
+  "2368\t64\t03",
+  "2398\t64\tAnatomy",
+  "2418\t608\tTwo layers: a track for the whole amount and a fill for the part that is done.",
+  "2507\t1335\t3×",
+  "2557\t657\t2",
+  "2557\t1158\t1",
+  "2739\t88\tDefault · lg at 3×. Track 320 × 8 with right padding 32, so the fill is 288 × 8 (90%).",
+  "2836\t89\tWIZPROGRESSBAR · DEFAULT · LG",
+  "2872\t125\tTrack",
+  "2873\t172\tRequired",
+  "2875\t99\t1",
+  "2896\t125\tThe whole amount. lg 320 × 8, sm 215 × 4. Radius full. background/canvas with a 1 px border/hairline outline (inside). Its right padding sets the value.",
+  "2936\t125\tFill",
+  "2937\t153\tRequired",
+  "2939\t98\t2",
+  "2960\t125\tThe done part. Fill width, same height as the track, radius full, no minimum width. Colour by Variant: success/main, warning/dark, error/main, primary/dark.",
+  "3150\t64\t04",
+  "3180\t64\tProperties",
+  "3200\t608\tTwo variant properties. The value is not a property: you set it with the track’s right padding.",
+  "3281\t81\tProperty",
+  "3281\t281\tValues",
+  "3281\t581\tType",
+  "3281\t741\tDefault",
+  "3281\t941\tWhat it changes",
+  "3327\t81\tVariant",
+  "3327\t281\tDefault · Warning · Critical · Brand",
+  "3327\t741\tDefault",
+  "3327\t941\tFill colour: success/main, warning/dark, error/main, primary/dark.",
+  "3328\t589\tVARIANT",
+  "3378\t81\tSize",
+  "3378\t281\tsm · lg",
+  "3378\t741\tlg",
+  "3378\t941\tTrack and fill height: 4 or 8 px.",
+  "3379\t589\tVARIANT",
+  "3426\t81\tValue (track padding)",
+  "3426\t281\t0–100%",
+  "3426\t581\tPadding right",
+  "3426\t741\tPer variant",
+  "3426\t941\tRight padding = track width × (1 − value). Same on all 8 variants.",
+  "3604\t64\t05",
+  "3634\t64\tSpecs",
+  "3654\t608\tMeasured from the main component set 820:11.",
+  "3735\t81\tSize",
+  "3735\t161\tPreview",
+  "3735\t521\tTrack",
+  "3735\t641\tFill height",
+  "3735\t741\tRadius",
+  "3735\t861\tOutline",
+  "3735\t1041\tPadding right",
+  "3735\t1291\tGap",
+  "3781\t81\tlg",
+  "3782\t529\t320 × 8",
+  "3782\t649\t8",
+  "3782\t749\tfull (999)",
+  "3782\t869\t1 px inside",
+  "3782\t1049\t320 × (1 − value)",
+  "3782\t1299\t0",
+  "3832\t81\tsm",
+  "3833\t529\t215 × 4",
+  "3833\t649\t4",
+  "3833\t749\tfull (999)",
+  "3833\t869\t1 px inside",
+  "3833\t1049\t215 × (1 − value)",
+  "3833\t1299\t0",
+  "3908\t64\tColours by variant",
+  "3965\t81\tVariant",
+  "3965\t211\tPreview",
+  "3965\t571\tTrack",
+  "3965\t801\tOutline",
+  "3965\t1011\tFill",
+  "3965\t1241\tFill on track",
+  "4011\t81\tDefault",
+  "4011\t587\tbackground/canvas",
+  "4011\t817\tborder/hairline",
+  "4011\t1027\tsuccess/main",
+  "4012\t1249\t2.93 : 1",
+  "4062\t81\tWarning",
+  "4062\t587\tbackground/canvas",
+  "4062\t817\tborder/hairline",
+  "4062\t1027\twarning/dark",
+  "4063\t1249\t6.43 : 1",
+  "4113\t81\tCritical",
+  "4113\t587\tbackground/canvas",
+  "4113\t817\tborder/hairline",
+  "4113\t1027\terror/main",
+  "4114\t1249\t5.03 : 1",
+  "4164\t81\tBrand",
+  "4164\t587\tbackground/canvas",
+  "4164\t817\tborder/hairline",
+  "4164\t1027\tprimary/dark",
+  "4165\t1249\t5.27 : 1",
+  "4240\t64\tColour tokens",
+  "4300\t125\tpalette/background/canvas",
+  "4300\t457\tpalette/border/hairline",
+  "4300\t789\tpalette/success/main",
+  "4300\t1121\tpalette/warning/dark",
+  "4322\t125\tTrack, all variants",
+  "4322\t457\tTrack outline, all variants",
+  "4322\t789\tFill · Default",
+  "4322\t1121\tFill · Warning",
+  "4388\t125\tpalette/error/main",
+  "4388\t457\tpalette/primary/dark",
+  "4410\t125\tFill · Critical",
+  "4410\t457\tFill · Brand",
+  "4589\t64\t06",
+  "4619\t64\tAccessibility",
+  "4639\t608\tThe bar is a non-text graphic: WCAG 1.4.11 needs 3 : 1 for the fill against what touches it.",
+  "4707\t64\tContrast",
+  "4764\t81\tPair",
+  "4764\t721\tRatio",
+  "4764\t941\tNeeds",
+  "4764\t1191\tResult",
+  "4810\t81\tDefault fill — success/main on background/canvas",
+  "4810\t941\t3 : 1 (1.4.11)",
+  "4811\t729\t2.93 : 1",
+  "4812\t1215\tFail",
+  "4861\t81\tWarning fill — warning/dark on background/canvas",
+  "4861\t941\t3 : 1 (1.4.11)",
+  "4862\t729\t6.43 : 1",
+  "4863\t1215\tPass",
+  "4912\t81\tCritical fill — error/main on background/canvas",
+  "4912\t941\t3 : 1 (1.4.11)",
+  "4913\t729\t5.03 : 1",
+  "4914\t1215\tPass",
+  "4963\t81\tBrand fill — primary/dark on background/canvas",
+  "4963\t941\t3 : 1 (1.4.11)",
+  "4964\t729\t5.27 : 1",
+  "4965\t1215\tPass",
+  "5014\t81\tDefault fill — success/main on background/surface",
+  "5014\t941\t3 : 1 (1.4.11)",
+  "5015\t729\t3.06 : 1",
+  "5016\t1215\tPass",
+  "5065\t81\tWarning fill — warning/dark on background/surface",
+  "5065\t941\t3 : 1 (1.4.11)",
+  "5066\t729\t6.72 : 1",
+  "5067\t1215\tPass",
+  "5116\t81\tCritical fill — error/main on background/surface",
+  "5116\t941\t3 : 1 (1.4.11)",
+  "5117\t729\t5.25 : 1",
+  "5118\t1215\tPass",
+  "5167\t81\tBrand fill — primary/dark on background/surface",
+  "5167\t941\t3 : 1 (1.4.11)",
+  "5168\t729\t5.50 : 1",
+  "5169\t1215\tPass",
+  "5218\t81\tTrack outline — border/hairline on background/surface",
+  "5218\t941\tNone (decorative)",
+  "5219\t729\t1.19 : 1",
+  "5220\t1215\tDecorative",
+  "5269\t81\tTrack outline — border/hairline on background/canvas",
+  "5269\t941\tNone (decorative)",
+  "5270\t729\t1.14 : 1",
+  "5271\t1215\tDecorative",
+  "5345\t64\tSemantic markup",
+  "5402\t81\tAttribute",
+  "5402\t341\tValue",
+  "5402\t721\tNotes",
+  "5448\t721\tOn the track element.",
+  "5449\t89\trole",
+  "5449\t349\tprogressbar",
+  "5499\t721\tCurrent value. Update it as the job moves.",
+  "5500\t89\taria-valuenow",
+  "5500\t349\t0–100",
+  "5550\t721\tAlways set both.",
+  "5551\t89\taria-valuemin / max",
+  "5551\t349\t0 / 100",
+  "5601\t721\tEvery bar needs a name, e.g. “Importing products”.",
+  "5602\t89\taria-labelledby",
+  "5602\t349\tid of the visible label",
+  "5652\t721\tUse when a percent alone is not the useful number.",
+  "5653\t89\taria-valuetext",
+  "5653\t349\t1,340 of 2,000 rows",
+  "5728\t64\tScreen readers and keyboard",
+  "5797\t89\tIt has a name.",
+  "5797\t423\tIt reports a value.",
+  "5797\t757\tColour is not the message.",
+  "5797\t1091\tIt takes no focus.",
+  "5829\t89\tLink the visible label with aria-labelledby. A bar with no name reads as “progress bar, 64%” and nothing else.",
+  "5829\t423\tSet aria-valuenow, min and max. Screen readers read the percent, or aria-valuetext if you set it.",
+  "5829\t757\tWarning and Critical need words next to them: “Near limit”, “Over capacity”. The colour alone fails 1.4.1.",
+  "5829\t1091\tThe bar is read-only. No tabindex, no click handler. Announce completion in text, e.g. a status message.",
+  "6059\t64\t07",
+  "6089\t64\tContent",
+  "6109\t608\tThe bar never stands alone. Put a label above it and the number next to it, in words people use.",
+  "6190\t81\tContext",
+  "6190\t341\tExample",
+  "6190\t661\tLabel pattern",
+  "6233\t341\t1,760 of 2,000 rows",
+  "6233\t528\t88%",
+  "6238\t81\tImport job",
+  "6238\t661\t“{done} of {total} {unit}” plus the percent. Thousands separators, no decimals.",
+  "6288\t341\tExporting orders · 860 of 1,000",
+  "6288\t528\t86%",
+  "6293\t81\tExport job",
+  "6293\t661\tName the task, then “{done} of {total}” and the percent.",
+  "6343\t341\tSpringfield DC · Near limit",
+  "6343\t528\t85%",
+  "6348\t81\tCapacity near limit",
+  "6348\t661\tName the thing, then say what the colour means: “Near limit”.",
+  "6398\t341\tReno DC · Reroute inbound",
+  "6398\t529\t94%",
+  "6403\t81\tOver capacity",
+  "6403\t661\tSay what to do next: “Reroute inbound”, “Upgrade plan”.",
+  "6456\t81\tPercent format",
+  "6456\t661\tWhole numbers, no space before %. Round down so 100% means done.",
+  "6457\t349\t64%",
+  "6637\t64\t08",
+  "6659\t608\tPick the bar only when there is a known total. Pick the colour from the value, and say it in words too.",
+  "6667\t64\tUsage",
+  "6755\t64\tProgress bar, status icon or usage meter",
+  "6812\t81\tSituation",
+  "6812\t521\tUse",
+  "6812\t781\tWhy",
+  "6855\t81\tA job or quota with a known total",
+  "6855\t521\tWizProgressBar",
+  "6855\t781\tShows how much is done out of the whole.",
+  "6900\t81\tWaiting with no known total",
+  "6900\t521\tWizStatusIcon",
+  "6900\t781\tLoading state; then Success or Error. No fake percent.",
+  "6945\t81\tPlan allowance with an overage zone up to a cap",
+  "6945\t521\tWizUsageMeter",
+  "6945\t781\tShows plan and overage as separate zones.",
+  "7018\t64\tDo and don't",
+  "7156\t226\tImporting products",
+  "7156\t515\t90%",
+  "7200\t226\t1,800 of 2,000 rows",
+  "7332\t113\tDo",
+  "7332\t781\tDon't",
+  "7360\t89\tPair the bar with a label and a number.",
+  "7360\t757\tDon't show a bar on its own.",
+  "7392\t89\tThe label names the job; the number gives the exact value.",
+  "7392\t757\tNobody can tell what it measures or how far along it is.",
+  "7547\t226\tReno DC",
+  "7547\t495\t97% full",
+  "7560\t894\tReno DC",
+  "7560\t1184\t97%",
+  "7591\t226\tOver capacity · Reroute inbound",
+  "7723\t113\tDo",
+  "7723\t781\tDon't",
+  "7751\t89\tSay what Critical means in words.",
+  "7751\t757\tDon't rely on colour alone.",
+  "7783\t89\tText carries the meaning; red backs it up.",
+  "7783\t757\tRed vs green fails for colour-blind users and screen readers (WCAG 1.4.1).",
+  "7973\t64\t09",
+  "8003\t64\tKnown issues",
+  "8023\t608\tMeasured problems on the component set. One open issue.",
+  "8107\t116\tDefault fill is 2.93 : 1 on the track",
+  "8131\t116\tsuccess/main on the background/canvas track is 2.93 : 1, below 3 : 1 (1.4.11). The owner chose the main colour token. Fix: always show the number next to the bar.",
+  "8207\t64\tChangelog",
+  "8264\t81\tDate",
+  "8264\t261\tChange",
+  "8307\t81\t23 Nov, 2026",
+  "8307\t261\tDefault fill uses success/main (no text tokens as fills).",
+  "8352\t261\tComponent fixes: darker fill tokens (success/text, warning/dark, primary/dark) reach 3 : 1; track gets a 1 px border/hairline outline; one value method (track right padding) on all variants; min fill width removed.",
+  "8362\t81\t20 Nov, 2026",
+  "8417\t81\t20 Nov, 2026",
+  "8417\t261\tDocs v2 created."
+ ]
+}

@@ -3,8 +3,8 @@ import { createIcon } from "../createIcon";
 
 export const ArrowDiagonalIcon = createIcon("arrow-diagonal", "0 0 24 24", (
   <>
-      <path d="M 0 4 L 4 0 L 8 4" transform="matrix(0.707 0.707 -0.707 0.707 15.536 2.808)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 4 4 L 8 0" transform="matrix(0.707 0.707 -0.707 0.707 5.636 12.707)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 0 18" transform="matrix(0.707 0.707 -0.707 0.707 18.364 5.636)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 4 L 4 0 L 8 4" transform="matrix(0.707 0.707 -0.707 0.707 15.536 2.808)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 4 4 L 8 0" transform="matrix(0.707 0.707 -0.707 0.707 5.636 12.707)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 0 18" transform="matrix(0.707 0.707 -0.707 0.707 18.364 5.636)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

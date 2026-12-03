@@ -3,8 +3,8 @@ import { createIcon } from "../createIcon";
 
 export const HamburgerIcon = createIcon("hamburger", "0 0 24 24", (
   <>
-      <path d="M 0 0 L 16 0" transform="matrix(1 0 0 1 4 6)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 16 0" transform="matrix(1 0 0 1 4 12)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 16 0" transform="matrix(1 0 0 1 4 18)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 16 0" transform="matrix(1 0 0 1 4 6)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 16 0" transform="matrix(1 0 0 1 4 12)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 16 0" transform="matrix(1 0 0 1 4 18)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

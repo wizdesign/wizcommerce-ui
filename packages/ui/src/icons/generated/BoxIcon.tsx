@@ -3,7 +3,7 @@ import { createIcon } from "../createIcon";
 
 export const BoxIcon = createIcon("box", "0 0 24 24", (
   <>
-      <path d="M 8 0 L 16 4.5 L 16 13.5 L 8 18 L 0 13.5 L 0 4.5 L 8 0 Z" transform="matrix(1 0 0 1 4 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 16 4.5 L 8 9 M 8 18 L 8 9 M 0 4.5 L 8 9" transform="matrix(1 0 0 1 4 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 8 0 L 16 4.5 L 16 13.5 L 8 18 L 0 13.5 L 0 4.5 L 8 0 Z" transform="matrix(1 0 0 1 4 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 16 4.5 L 8 9 M 8 18 L 8 9 M 0 4.5 L 8 9" transform="matrix(1 0 0 1 4 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

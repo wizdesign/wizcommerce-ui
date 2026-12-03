@@ -3,7 +3,7 @@ import { createIcon } from "../createIcon";
 
 export const XIcon = createIcon("x", "0 0 24 24", (
   <>
-      <path d="M 12 0 L 0 12" transform="matrix(1 0 0 1 6 6)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 12 12" transform="matrix(1 0 0 1 6 6)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 12 0 L 0 12" transform="matrix(1 0 0 1 6 6)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 12 12" transform="matrix(1 0 0 1 6 6)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

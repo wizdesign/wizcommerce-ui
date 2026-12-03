@@ -3,9 +3,9 @@ import { createIcon } from "../createIcon";
 
 export const FrameIcon = createIcon("frame", "0 0 24 24", (
   <>
-      <path d="M 0 4 L 0 2 C 0 1.47 0.211 0.961 0.586 0.586 C 0.961 0.211 1.47 0 2 0 L 4 0" transform="matrix(1 0 0 1 3 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 0 2 C 0 2.53 0.211 3.039 0.586 3.414 C 0.961 3.789 1.47 4 2 4 L 4 4" transform="matrix(1 0 0 1 3 17)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 2 0 C 2.53 0 3.039 0.211 3.414 0.586 C 3.789 0.961 4 1.47 4 2 L 4 4" transform="matrix(1 0 0 1 17 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 4 L 2 4 C 2.53 4 3.039 3.789 3.414 3.414 C 3.789 3.039 4 2.53 4 2 L 4 0" transform="matrix(1 0 0 1 17 17)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 4 L 0 2 C 0 1.47 0.211 0.961 0.586 0.586 C 0.961 0.211 1.47 0 2 0 L 4 0" transform="matrix(1 0 0 1 3 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 0 2 C 0 2.53 0.211 3.039 0.586 3.414 C 0.961 3.789 1.47 4 2 4 L 4 4" transform="matrix(1 0 0 1 3 17)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 2 0 C 2.53 0 3.039 0.211 3.414 0.586 C 3.789 0.961 4 1.47 4 2 L 4 4" transform="matrix(1 0 0 1 17 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 4 L 2 4 C 2.53 4 3.039 3.789 3.414 3.414 C 3.789 3.039 4 2.53 4 2 L 4 0" transform="matrix(1 0 0 1 17 17)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

@@ -3,8 +3,8 @@ import { createIcon } from "../createIcon";
 
 export const CartIcon = createIcon("cart", "0 0 24 24", (
   <>
-      <path d="M 4 2 C 4 3.105 3.105 4 2 4 C 0.895 4 0 3.105 0 2 C 0 0.895 0.895 0 2 0 C 3.105 0 4 0.895 4 2 Z" transform="matrix(1 0 0 1 7 17)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 4 2 C 4 3.105 3.105 4 2 4 C 0.895 4 0 3.105 0 2 C 0 0.895 0.895 0 2 0 C 3.105 0 4 0.895 4 2 Z" transform="matrix(1 0 0 1 15 17)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 2 0 L 4 12 C 4.216 12.613 4.625 13.14 5.166 13.501 C 5.707 13.862 6.351 14.037 7 14 L 14 14 C 14.649 14.037 15.293 13.862 15.834 13.501 C 16.375 13.14 16.784 12.613 17 12 L 18 5 L 2.8 5" transform="matrix(1 0 0 1 3 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 4 2 C 4 3.105 3.105 4 2 4 C 0.895 4 0 3.105 0 2 C 0 0.895 0.895 0 2 0 C 3.105 0 4 0.895 4 2 Z" transform="matrix(1 0 0 1 7 17)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 4 2 C 4 3.105 3.105 4 2 4 C 0.895 4 0 3.105 0 2 C 0 0.895 0.895 0 2 0 C 3.105 0 4 0.895 4 2 Z" transform="matrix(1 0 0 1 15 17)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 2 0 L 4 12 C 4.216 12.613 4.625 13.14 5.166 13.501 C 5.707 13.862 6.351 14.037 7 14 L 14 14 C 14.649 14.037 15.293 13.862 15.834 13.501 C 16.375 13.14 16.784 12.613 17 12 L 18 5 L 2.8 5" transform="matrix(1 0 0 1 3 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

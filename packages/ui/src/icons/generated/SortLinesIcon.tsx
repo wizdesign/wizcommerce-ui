@@ -3,7 +3,7 @@ import { createIcon } from "../createIcon";
 
 export const SortLinesIcon = createIcon("sort-lines", "0 0 24 24", (
   <>
-      <path d="M 12 13 L 15 10" transform="matrix(1 0 0 1 4.5 5.5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 1 L 8 1 M 0 6 L 5 6 M 0 11 L 2 11 M 12 0 L 12 13 L 9 10" transform="matrix(1 0 0 1 4.5 5.5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 12 13 L 15 10" transform="matrix(1 0 0 1 4.5 5.5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 1 L 8 1 M 0 6 L 5 6 M 0 11 L 2 11 M 12 0 L 12 13 L 9 10" transform="matrix(1 0 0 1 4.5 5.5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

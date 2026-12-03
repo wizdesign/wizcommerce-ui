@@ -3,6 +3,6 @@ import { createIcon } from "../createIcon";
 
 export const ImageDownloadIcon = createIcon("image-download", "0 0 24 24", (
   <>
-      <path d="M 12 5 L 12.01 5 M 9.5 18 L 3 18 C 2.204 18 1.441 17.684 0.879 17.121 C 0.316 16.559 0 15.796 0 15 L 0 3 C 0 2.204 0.316 1.441 0.879 0.879 C 1.441 0.316 2.204 0 3 0 L 15 0 C 15.796 0 16.559 0.316 17.121 0.879 C 17.684 1.441 18 2.204 18 3 L 18 9.5 M 0 13 L 5 8 C 5.928 7.107 7.072 7.107 8 8 L 12 12 M 11 11 L 12 10 C 12.653 9.371 13.413 9.185 14.13 9.441 M 16 13 L 16 19 M 16 19 L 19 16 M 16 19 L 13 16" transform="matrix(1 0 0 1 3 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 12 5 L 12.01 5 M 9.5 18 L 3 18 C 2.204 18 1.441 17.684 0.879 17.121 C 0.316 16.559 0 15.796 0 15 L 0 3 C 0 2.204 0.316 1.441 0.879 0.879 C 1.441 0.316 2.204 0 3 0 L 15 0 C 15.796 0 16.559 0.316 17.121 0.879 C 17.684 1.441 18 2.204 18 3 L 18 9.5 M 0 13 L 5 8 C 5.928 7.107 7.072 7.107 8 8 L 12 12 M 11 11 L 12 10 C 12.653 9.371 13.413 9.185 14.13 9.441 M 16 13 L 16 19 M 16 19 L 19 16 M 16 19 L 13 16" transform="matrix(1 0 0 1 3 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

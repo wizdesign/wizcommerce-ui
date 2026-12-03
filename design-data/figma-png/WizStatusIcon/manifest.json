@@ -1,0 +1,29 @@
+[
+  {
+    "variant": "State=Success",
+    "nodeId": "59795:584223",
+    "file": "state-success.png",
+    "story": {
+      "title": "Atoms/WizStatusIcon/Figma variants",
+      "name": "State=Success"
+    }
+  },
+  {
+    "variant": "State=Loading",
+    "nodeId": "59795:584220",
+    "file": "state-loading.png",
+    "story": {
+      "title": "Atoms/WizStatusIcon/Figma variants",
+      "name": "State=Loading"
+    }
+  },
+  {
+    "variant": "State=Error",
+    "nodeId": "59795:584227",
+    "file": "state-error.png",
+    "story": {
+      "title": "Atoms/WizStatusIcon/Figma variants",
+      "name": "State=Error"
+    }
+  }
+]

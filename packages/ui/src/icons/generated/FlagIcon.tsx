@@ -3,7 +3,7 @@ import { createIcon } from "../createIcon";
 
 export const FlagIcon = createIcon("flag", "0 0 24 24", (
   <>
-      <path d="M 0 1.429 C 0.935 0.513 2.191 0 3.5 0 C 4.809 0 6.065 0.513 7 1.429 C 7.935 2.345 9.191 2.859 10.5 2.859 C 11.809 2.859 13.065 2.345 14 1.429 L 14 10.429 C 13.065 11.345 11.809 11.859 10.5 11.859 C 9.191 11.859 7.935 11.345 7 10.429 C 6.065 9.513 4.809 9 3.5 9 C 2.191 9 0.935 9.513 0 10.429 L 0 1.429 Z" transform="matrix(1 0 0 1 5 3.571)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 7 L 0 0" transform="matrix(1 0 0 1 5 14)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 1.429 C 0.935 0.513 2.191 0 3.5 0 C 4.809 0 6.065 0.513 7 1.429 C 7.935 2.345 9.191 2.859 10.5 2.859 C 11.809 2.859 13.065 2.345 14 1.429 L 14 10.429 C 13.065 11.345 11.809 11.859 10.5 11.859 C 9.191 11.859 7.935 11.345 7 10.429 C 6.065 9.513 4.809 9 3.5 9 C 2.191 9 0.935 9.513 0 10.429 L 0 1.429 Z" transform="matrix(1 0 0 1 5 3.571)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 7 L 0 0" transform="matrix(1 0 0 1 5 14)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

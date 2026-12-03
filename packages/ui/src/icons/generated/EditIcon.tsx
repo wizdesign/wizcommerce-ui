@@ -3,7 +3,7 @@ import { createIcon } from "../createIcon";
 
 export const EditIcon = createIcon("edit", "0 0 24 24", (
   <>
-      <path d="M 0 15.328 L 4 15.328 L 14.5 4.828 C 14.763 4.566 14.971 4.254 15.113 3.911 C 15.255 3.568 15.328 3.2 15.328 2.828 C 15.328 2.457 15.255 2.089 15.113 1.746 C 14.971 1.403 14.763 1.091 14.5 0.828 C 14.237 0.566 13.926 0.357 13.582 0.215 C 13.239 0.073 12.871 0 12.5 0 C 12.129 0 11.761 0.073 11.418 0.215 C 11.074 0.357 10.763 0.566 10.5 0.828 L 0 11.328 L 0 15.328 Z" transform="matrix(1 0 0 1 4 4.672)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 4 4" transform="matrix(1 0 0 1 13.5 6.5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 15.328 L 4 15.328 L 14.5 4.828 C 14.763 4.566 14.971 4.254 15.113 3.911 C 15.255 3.568 15.328 3.2 15.328 2.828 C 15.328 2.457 15.255 2.089 15.113 1.746 C 14.971 1.403 14.763 1.091 14.5 0.828 C 14.237 0.566 13.926 0.357 13.582 0.215 C 13.239 0.073 12.871 0 12.5 0 C 12.129 0 11.761 0.073 11.418 0.215 C 11.074 0.357 10.763 0.566 10.5 0.828 L 0 11.328 L 0 15.328 Z" transform="matrix(1 0 0 1 4 4.672)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 4 4" transform="matrix(1 0 0 1 13.5 6.5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

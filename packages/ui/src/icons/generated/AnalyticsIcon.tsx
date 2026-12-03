@@ -3,11 +3,11 @@ import { createIcon } from "../createIcon";
 
 export const AnalyticsIcon = createIcon("analytics", "0 0 24 24", (
   <>
-      <path d="M 0 0 L 0 5" transform="matrix(1 0 0 1 12 16)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 0 6.361" transform="matrix(1 0 0 1 16 14.639)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 0 10.344" transform="matrix(1 0 0 1 20 10.656)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 20 0 L 11.354 8.646 C 11.308 8.693 11.252 8.73 11.192 8.755 C 11.131 8.78 11.066 8.793 11 8.793 C 10.934 8.793 10.869 8.78 10.808 8.755 C 10.748 8.73 10.692 8.693 10.646 8.646 L 7.354 5.354 C 7.26 5.26 7.133 5.208 7 5.208 C 6.868 5.208 6.741 5.26 6.647 5.354 L 0 12" transform="matrix(1 0 0 1 2 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 0 2.537" transform="matrix(1 0 0 1 4 18.463)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 0 6.344" transform="matrix(1 0 0 1 8 14.656)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 0 5" transform="matrix(1 0 0 1 12 16)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 0 6.361" transform="matrix(1 0 0 1 16 14.639)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 0 10.344" transform="matrix(1 0 0 1 20 10.656)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 20 0 L 11.354 8.646 C 11.308 8.693 11.252 8.73 11.192 8.755 C 11.131 8.78 11.066 8.793 11 8.793 C 10.934 8.793 10.869 8.78 10.808 8.755 C 10.748 8.73 10.692 8.693 10.646 8.646 L 7.354 5.354 C 7.26 5.26 7.133 5.208 7 5.208 C 6.868 5.208 6.741 5.26 6.647 5.354 L 0 12" transform="matrix(1 0 0 1 2 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 0 2.537" transform="matrix(1 0 0 1 4 18.463)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 0 6.344" transform="matrix(1 0 0 1 8 14.656)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

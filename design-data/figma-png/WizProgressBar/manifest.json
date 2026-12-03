@@ -1,0 +1,74 @@
+[
+  {
+    "variant": "Variant=Default, Size=lg",
+    "nodeId": "820:5",
+    "file": "variant-default-size-lg.png",
+    "story": {
+      "title": "Atoms/WizProgressBar/Figma variants",
+      "name": "Variant=Default, Size=lg"
+    }
+  },
+  {
+    "variant": "Variant=Default, Size=sm",
+    "nodeId": "56336:174531",
+    "file": "variant-default-size-sm.png",
+    "story": {
+      "title": "Atoms/WizProgressBar/Figma variants",
+      "name": "Variant=Default, Size=sm"
+    }
+  },
+  {
+    "variant": "Variant=Warning, Size=lg",
+    "nodeId": "820:7",
+    "file": "variant-warning-size-lg.png",
+    "story": {
+      "title": "Atoms/WizProgressBar/Figma variants",
+      "name": "Variant=Warning, Size=lg"
+    }
+  },
+  {
+    "variant": "Variant=Warning, Size=sm",
+    "nodeId": "56336:174533",
+    "file": "variant-warning-size-sm.png",
+    "story": {
+      "title": "Atoms/WizProgressBar/Figma variants",
+      "name": "Variant=Warning, Size=sm"
+    }
+  },
+  {
+    "variant": "Variant=Critical, Size=lg",
+    "nodeId": "820:9",
+    "file": "variant-critical-size-lg.png",
+    "story": {
+      "title": "Atoms/WizProgressBar/Figma variants",
+      "name": "Variant=Critical, Size=lg"
+    }
+  },
+  {
+    "variant": "Variant=Critical, Size=sm",
+    "nodeId": "56336:174535",
+    "file": "variant-critical-size-sm.png",
+    "story": {
+      "title": "Atoms/WizProgressBar/Figma variants",
+      "name": "Variant=Critical, Size=sm"
+    }
+  },
+  {
+    "variant": "Variant=Brand, Size=lg",
+    "nodeId": "59230:590858",
+    "file": "variant-brand-size-lg.png",
+    "story": {
+      "title": "Atoms/WizProgressBar/Figma variants",
+      "name": "Variant=Brand, Size=lg"
+    }
+  },
+  {
+    "variant": "Variant=Brand, Size=sm",
+    "nodeId": "59230:590860",
+    "file": "variant-brand-size-sm.png",
+    "story": {
+      "title": "Atoms/WizProgressBar/Figma variants",
+      "name": "Variant=Brand, Size=sm"
+    }
+  }
+]

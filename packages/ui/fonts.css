@@ -1,0 +1,84 @@
+@import url("https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap");
+/*
+  @wizcommerce/ui fonts. Import once in the app: import "@wizcommerce/ui/fonts.css".
+  Each face prefers the copy installed on the machine (the same files Figma renders with),
+  then falls back to the web font. RecifeText is licensed: it only loads where installed,
+  otherwise headings fall back to Georgia (see fontFamily in tokens.ts).
+*/
+@font-face {
+  font-family: "General Sans";
+  src:
+    local("GeneralSans-Light"),
+    local("General Sans Light"),
+    url("https://cdn.fontshare.com/wf/HFTXPYOBEE22ON2ZH2TDSTBQLGERA7LU/4AOH2PGTMHZO2YX5HMTOAV52ONC3WIXE/TW4KNQIPR4LNP4I6I6C6HKQ23B2EQAU5.woff2")
+      format("woff2");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "General Sans";
+  src:
+    local("GeneralSans-Regular"),
+    local("General Sans Regular"),
+    url("https://cdn.fontshare.com/wf/MFQT7HFGCR2L5ULQTW6YXYZXXHMPKLJ3/YWQ244D6TACUX5JBKATPOW5I5MGJ3G73/7YY3ZAAE3TRV2LANYOLXNHTPHLXVWTKH.woff2")
+      format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "General Sans";
+  src:
+    local("GeneralSans-Medium"),
+    local("General Sans Medium"),
+    url("https://cdn.fontshare.com/wf/3RZHWSNONLLWJK3RLPEKUZOMM56GO4LJ/BPDRY7AHVI3MCDXXVXTQQ76H3UXA63S3/SB2OEB6IKZPRR6JT4GFJ2TFT6HBB6AZN.woff2")
+      format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "General Sans";
+  src:
+    local("GeneralSans-Semibold"),
+    local("General Sans Semibold"),
+    url("https://cdn.fontshare.com/wf/K46YRH762FH3QJ25IQM3VAXAKCHEXXW4/ISLWQPUZHZF33LRIOTBMFOJL57GBGQ4B/3ZLMEXZEQPLTEPMHTQDAUXP5ZZXCZAEN.woff2")
+      format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "RecifeText";
+  src: local("RecifeText-Book"), local("RecifeText Book"), local("RecifeTextTESTFONT-Book");
+  font-weight: 350;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "RecifeText";
+  src:
+    local("RecifeText-Regular"), local("RecifeText Regular"),
+    local("RecifeTextTESTFONT-Regular");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "RecifeText";
+  src:
+    local("RecifeText-Medium"), local("RecifeText Medium"), local("RecifeTextTESTFONT-Medium");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "RecifeText";
+  src:
+    local("RecifeText-SemiBold"), local("RecifeText SemiBold"),
+    local("RecifeTextTESTFONT-SemiBold");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}

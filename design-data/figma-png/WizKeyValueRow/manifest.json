@@ -1,0 +1,11 @@
+[
+  {
+    "variant": "Property 1=Default",
+    "nodeId": "1018:2",
+    "file": "property-1-default.png",
+    "story": {
+      "title": "Atoms/WizKeyValueRow/Figma variants",
+      "name": "Property 1=Default"
+    }
+  }
+]

@@ -1,4 +1,5 @@
 import type { CSSObject, Theme } from "@mui/material/styles";
+import { createWizTheme, type WizTokens } from "./theme";
 import type {
   DelayToken,
   Density,
@@ -13,24 +14,33 @@ import type {
 
 const px = (n: number) => `${n}px`;
 
+let fallback: WizTokens | undefined;
+/**
+ * The design tokens on a theme. Without a WizThemeProvider (MUI's default theme) components
+ * still render, in the Light mode, rather than crash.
+ */
+export function wizTokens(theme: Theme): WizTokens {
+  return theme.wiz ?? (fallback ??= createWizTheme("light").wiz);
+}
+
 /** A semantic colour, e.g. `color(theme, "background/surface")`. */
 export function color(theme: Theme, token: PaletteToken): string {
-  return theme.wiz.palette[token];
+  return wizTokens(theme).palette[token];
 }
 
 /** A spacing token for the density, e.g. `space(theme, density, "component/sm")` → "8px". */
 export function space(theme: Theme, density: Density, token: SpaceToken): string {
-  return px(theme.wiz.spacing[density][token]);
+  return px(wizTokens(theme).spacing[density][token]);
 }
 
 /** Same as `space` but the raw number, for arithmetic (e.g. subtracting a border). */
 export function spaceValue(theme: Theme, density: Density, token: SpaceToken): number {
-  return theme.wiz.spacing[density][token];
+  return wizTokens(theme).spacing[density][token];
 }
 
 /** A corner radius token, e.g. `corner(theme, "md")` → "8px". */
 export function corner(theme: Theme, token: RadiusToken, density: Density = "desktop"): string {
-  return px(theme.wiz.radius[density][token]);
+  return px(wizTokens(theme).radius[density][token]);
 }
 
 /** A Figma text style resolved for the density, ready to spread into a styled() object. */
@@ -39,15 +49,15 @@ export function textStyle(
   style: TextStyleName,
   density: Density = "desktop",
 ): CSSObject {
-  const s = theme.wiz.textStyles[style];
-  const scale = theme.wiz.typeScale[density] as Record<string, number>;
+  const s = wizTokens(theme).textStyles[style];
+  const scale = wizTokens(theme).typeScale[density] as Record<string, number>;
   const size = scale[`size/${s.size}`];
   const leading = scale[`leading/${s.leading}`];
   const tracking = scale[`tracking/${s.tracking}`];
   if (size === undefined || leading === undefined || tracking === undefined)
     throw new Error(`Text style ${style} references a missing typography token`);
   return {
-    fontFamily: theme.wiz.fontFamily[s.family],
+    fontFamily: wizTokens(theme).fontFamily[s.family],
     fontWeight: s.fontWeight,
     fontSize: px(size),
     lineHeight: px(leading),
@@ -58,7 +68,7 @@ export function textStyle(
 
 /** An elevation effect style as a CSS box-shadow, e.g. `shadow(theme, "2")`. */
 export function shadow(theme: Theme, level: ElevationToken): string {
-  return theme.wiz.elevation[level].css;
+  return wizTokens(theme).elevation[level].css;
 }
 
 export interface FocusRingOptions {
@@ -79,7 +89,7 @@ export function focusRing(
   return {
     outline: "none",
     "&:focus-visible": {
-      outline: `2px solid ${theme.wiz.palette["border/focus"]}`,
+      outline: `2px solid ${wizTokens(theme).palette["border/focus"]}`,
       outlineOffset: px(offset),
       ...(radius ? { borderRadius: corner(theme, radius) } : null),
     },
@@ -100,7 +110,7 @@ export interface EaseOptions {
 export function ease(theme: Theme, ...args: (string | EaseOptions)[]): string {
   const opts = (typeof args[0] === "object" ? args.shift() : {}) as EaseOptions;
   const props = args as string[];
-  const m = theme.wiz.motion;
+  const m = wizTokens(theme).motion;
   const d = m.duration[opts.duration ?? "fast"];
   const e = m.easing[opts.easing ?? "standard"];
   const delay = m.delay[opts.delay ?? "none"];
@@ -114,4 +124,22 @@ export function ease(theme: Theme, ...args: (string | EaseOptions)[]): string {
 export function omitProps(...names: string[]) {
   const blocked = new Set([...names, "ownerState", "theme", "sx", "as"]);
   return (prop: PropertyKey): boolean => typeof prop !== "string" || !blocked.has(prop);
+}
+
+/**
+ * Figma's "inside" stroke: drawn on top of the content, inside the edge, without changing the
+ * layout (padding is measured from the outer edge, as in Figma). Adds `position: relative`.
+ */
+export function insideStroke(theme: Theme, token: PaletteToken, width = 1): CSSObject {
+  return {
+    position: "relative",
+    "&::after": {
+      content: '""',
+      position: "absolute",
+      inset: 0,
+      borderRadius: "inherit",
+      boxShadow: `inset 0 0 0 ${width}px ${wizTokens(theme).palette[token]}`,
+      pointerEvents: "none",
+    },
+  };
 }

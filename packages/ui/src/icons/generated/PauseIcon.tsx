@@ -3,6 +3,6 @@ import { createIcon } from "../createIcon";
 
 export const PauseIcon = createIcon("pause", "0 0 24 24", (
   <>
-      <path d="M 0 0 L 0 14 M 6 0 L 6 14" transform="matrix(1 0 0 1 9 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="miter" />
+      <path d="M 0 0 L 0 14 M 6 0 L 6 14" transform="matrix(1 0 0 1 9 5)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="miter" vectorEffect="non-scaling-stroke" />
   </>
 ));

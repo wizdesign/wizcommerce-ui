@@ -3,7 +3,7 @@ import { createIcon } from "../createIcon";
 
 export const ReceiptRefundIcon = createIcon("receipt-refund", "0 0 24 24", (
   <>
-      <path d="M 0 18 L 0 2 C 0 1.47 0.211 0.961 0.586 0.586 C 0.961 0.211 1.47 0 2 0 L 12 0 C 12.53 0 13.039 0.211 13.414 0.586 C 13.789 0.961 14 1.47 14 2 L 14 18 L 11 16 L 9 18 L 7 16 L 5 18 L 3 16 L 0 18 Z" transform="matrix(1 0 0 1 5 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 6 6 L 6 4 C 6 3.47 5.789 2.961 5.414 2.586 C 5.039 2.211 4.53 2 4 2 L 0 2 M 0 2 L 2 0 M 0 2 L 2 4" transform="matrix(1 0 0 1 9 8)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 18 L 0 2 C 0 1.47 0.211 0.961 0.586 0.586 C 0.961 0.211 1.47 0 2 0 L 12 0 C 12.53 0 13.039 0.211 13.414 0.586 C 13.789 0.961 14 1.47 14 2 L 14 18 L 11 16 L 9 18 L 7 16 L 5 18 L 3 16 L 0 18 Z" transform="matrix(1 0 0 1 5 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 6 6 L 6 4 C 6 3.47 5.789 2.961 5.414 2.586 C 5.039 2.211 4.53 2 4 2 L 0 2 M 0 2 L 2 0 M 0 2 L 2 4" transform="matrix(1 0 0 1 9 8)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

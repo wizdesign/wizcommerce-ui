@@ -3,7 +3,7 @@ import { createIcon } from "../createIcon";
 
 export const PromptLibraryIcon = createIcon("prompt-library", "0 0 24 24", (
   <>
-      <path d="M 0 16 L 0 2 C 0 1.47 0.211 0.961 0.586 0.586 C 0.961 0.211 1.47 0 2 0 L 14 0 C 14.53 0 15.039 0.211 15.414 0.586 C 15.789 0.961 16 1.47 16 2 L 16 11 C 16 11.53 15.789 12.039 15.414 12.414 C 15.039 12.789 14.53 13 14 13 L 4 13 L 0 16 Z" transform="matrix(1 0 0 1 4 4)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 9 0 L 9 6.5 L 11 5 L 13 6.5 L 13 0" transform="matrix(1 0 0 1 4 4)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 16 L 0 2 C 0 1.47 0.211 0.961 0.586 0.586 C 0.961 0.211 1.47 0 2 0 L 14 0 C 14.53 0 15.039 0.211 15.414 0.586 C 15.789 0.961 16 1.47 16 2 L 16 11 C 16 11.53 15.789 12.039 15.414 12.414 C 15.039 12.789 14.53 13 14 13 L 4 13 L 0 16 Z" transform="matrix(1 0 0 1 4 4)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 9 0 L 9 6.5 L 11 5 L 13 6.5 L 13 0" transform="matrix(1 0 0 1 4 4)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

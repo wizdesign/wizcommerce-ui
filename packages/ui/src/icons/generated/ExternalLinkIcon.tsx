@@ -3,6 +3,6 @@ import { createIcon } from "../createIcon";
 
 export const ExternalLinkIcon = createIcon("external-link", "0 0 24 24", (
   <>
-      <path d="M 8 2 L 2 2 C 1.47 2 0.961 2.211 0.586 2.586 C 0.211 2.961 0 3.47 0 4 L 0 14 C 0 14.53 0.211 15.039 0.586 15.414 C 0.961 15.789 1.47 16 2 16 L 12 16 C 12.53 16 13.039 15.789 13.414 15.414 C 13.789 15.039 14 14.53 14 14 L 14 8 M 7 9 L 16 0 M 16 0 L 11 0 M 16 0 L 16 5" transform="matrix(1 0 0 1 4 4)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 8 2 L 2 2 C 1.47 2 0.961 2.211 0.586 2.586 C 0.211 2.961 0 3.47 0 4 L 0 14 C 0 14.53 0.211 15.039 0.586 15.414 C 0.961 15.789 1.47 16 2 16 L 12 16 C 12.53 16 13.039 15.789 13.414 15.414 C 13.789 15.039 14 14.53 14 14 L 14 8 M 7 9 L 16 0 M 16 0 L 11 0 M 16 0 L 16 5" transform="matrix(1 0 0 1 4 4)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

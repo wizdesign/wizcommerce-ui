@@ -3,6 +3,6 @@ import { createIcon } from "../createIcon";
 
 export const MinusIcon = createIcon("minus", "0 0 24 24", (
   <>
-      <path d="M 0 0 L 12 0" transform="matrix(1 0 0 1 6 12)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="miter" />
+      <path d="M 0 0 L 12 0" transform="matrix(1 0 0 1 6 12)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="miter" vectorEffect="non-scaling-stroke" />
   </>
 ));

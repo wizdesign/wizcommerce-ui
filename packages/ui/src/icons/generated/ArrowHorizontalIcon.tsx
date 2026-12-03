@@ -3,8 +3,8 @@ import { createIcon } from "../createIcon";
 
 export const ArrowHorizontalIcon = createIcon("arrow-horizontal", "0 0 24 24", (
   <>
-      <path d="M 0 4 L 4 0 L 8 4" transform="matrix(0 1 -1 0 21 8)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 4 4 L 8 0" transform="matrix(0 1 -1 0 7 8)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 0 18" transform="matrix(0 1 -1 0 21 12)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 4 L 4 0 L 8 4" transform="matrix(0 1 -1 0 21 8)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 4 4 L 8 0" transform="matrix(0 1 -1 0 7 8)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 0 18" transform="matrix(0 1 -1 0 21 12)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

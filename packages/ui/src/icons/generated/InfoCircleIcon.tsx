@@ -3,8 +3,8 @@ import { createIcon } from "../createIcon";
 
 export const InfoCircleIcon = createIcon("info-circle", "0 0 24 24", (
   <>
-      <path d="M 0 0 L 0.01 0" transform="matrix(1 0 0 1 12 9)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 0 0 L 1 0 L 1 4 L 2 4" transform="matrix(1 0 0 1 11 12)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
-      <path d="M 9 0 C 16.2 0 18 1.8 18 9 C 18 16.2 16.2 18 9 18 C 1.8 18 0 16.2 0 9 C 0 1.8 1.8 0 9 0 Z" transform="matrix(1 0 0 1 3 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 0.01 0" transform="matrix(1 0 0 1 12 9)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 0 0 L 1 0 L 1 4 L 2 4" transform="matrix(1 0 0 1 11 12)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
+      <path d="M 9 0 C 16.2 0 18 1.8 18 9 C 18 16.2 16.2 18 9 18 C 1.8 18 0 16.2 0 9 C 0 1.8 1.8 0 9 0 Z" transform="matrix(1 0 0 1 3 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

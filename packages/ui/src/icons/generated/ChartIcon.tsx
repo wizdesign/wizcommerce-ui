@@ -3,6 +3,6 @@ import { createIcon } from "../createIcon";
 
 export const ChartIcon = createIcon("chart", "0 0 24 24", (
   <>
-      <path d="M 0 0 L 0 18 L 18 18 M 17 15 L 17 18 M 13 13 L 13 18 M 9 10 L 9 18 M 5 13 L 5 18 M 0 8 C 6 8 5 3 9 3 C 13 3 12 8 18 8" transform="matrix(1 0 0 1 3 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 0 18 L 18 18 M 17 15 L 17 18 M 13 13 L 13 18 M 9 10 L 9 18 M 5 13 L 5 18 M 0 8 C 6 8 5 3 9 3 C 13 3 12 8 18 8" transform="matrix(1 0 0 1 3 3)" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));

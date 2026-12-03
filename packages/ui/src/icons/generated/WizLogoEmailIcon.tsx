@@ -6,6 +6,6 @@ export const WizLogoEmailIcon = createIcon("wiz-logo-email", "0 0 24 24", (
       <defs><linearGradient id="wiz-wiz-logo-email-g59850_353_0" x1="12" y1="24" x2="12" y2="0" gradientUnits="userSpaceOnUse"><stop offset="0" stopColor="#1e51ee"/><stop offset="1" stopColor="#19e6ff"/></linearGradient></defs>
       <path d="M 5.4 0 L 18.6 0 C 21.582 0 24 2.418 24 5.4 L 24 18.6 C 24 21.582 21.582 24 18.6 24 L 5.4 24 C 2.418 24 0 21.582 0 18.6 L 0 5.4 C 0 2.418 2.418 0 5.4 0 Z" fill="url(#wiz-wiz-logo-email-g59850_353_0)" />
       <path d="M 1.6 0 L 13.4 0 C 14.284 0 15 0.716 15 1.6 L 15 8.9 C 15 9.784 14.284 10.5 13.4 10.5 L 1.6 10.5 C 0.716 10.5 0 9.784 0 8.9 L 0 1.6 C 0 0.716 0.716 0 1.6 0 Z" transform="matrix(1 0 0 1 4.5 7)" fill="#ffffff" />
-      <path d="M 0 0 L 6.8 5.1 L 13.6 0" transform="matrix(1 0 0 1 5.2 7.9)" fill="none" stroke="#1e7bff" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" />
+      <path d="M 0 0 L 6.8 5.1 L 13.6 0" transform="matrix(1 0 0 1 5.2 7.9)" fill="none" stroke="#1e7bff" strokeWidth="1.3" strokeLinecap="round" strokeLinejoin="round" vectorEffect="non-scaling-stroke" />
   </>
 ));
