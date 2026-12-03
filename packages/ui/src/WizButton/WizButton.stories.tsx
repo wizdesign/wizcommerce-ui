@@ -60,12 +60,42 @@ export const OnDarkSurface: StoryObj<typeof WizButton> = {
   },
 };
 
+/** Every WizPilot entry point: Ask, Summarize, the text button and the icon-only square. */
 export const WizPilot: StoryObj<typeof WizButton> = {
   render: () => (
-    <div style={{ display: "flex", gap: 12, alignItems: "center" }}>
-      <WizButton variant="wizpilot-ask" size="md" />
-      <WizButton variant="wizpilot-summarize" size="md" />
-      <WizButton variant="wizpilot" size="md" label="Draft reply" />
+    <div style={{ display: "grid", gap: 16 }}>
+      <div style={{ display: "flex", gap: 12, alignItems: "center" }}>
+        <WizButton variant="wizpilot-ask" size="md" />
+        <WizButton variant="wizpilot-summarize" size="md" />
+        <WizButton variant="wizpilot" size="md" label="Draft reply" />
+      </div>
+      {(["sm", "md", "lg"] as const).map((size) => (
+        <div key={size} style={{ display: "flex", gap: 12, alignItems: "center" }}>
+          <WizButton
+            variant="wizpilot"
+            size={size}
+            iconOnly
+            iconLeft="plus"
+            aria-label="Add with WizPilot"
+          />
+          <WizButton
+            variant="wizpilot"
+            size={size}
+            iconOnly
+            iconLeft="plus"
+            aria-label="Add with WizPilot"
+            disabled
+          />
+          <WizButton
+            variant="wizpilot"
+            size={size}
+            iconOnly
+            iconLeft="plus"
+            aria-label="Add with WizPilot"
+            loading
+          />
+        </div>
+      ))}
     </div>
   ),
 };
