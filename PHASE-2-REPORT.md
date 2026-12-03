@@ -177,8 +177,14 @@ wrong value crashed the component.
   buttons. Each Playground lists only the component's own props.
 - **Crashes:** components now fall back to their default when given a value they don't know
   (e.g. from data in a product app), instead of crashing the page.
-- **New check:** `pnpm check:playgrounds` opens all 18 Playgrounds and sets every option of
-  every control: 1,068 values, 0 errors.
+- **Every control is set by clicking.** Text props get a dropdown of realistic sample values from
+  the Figma designs, numbers get sliders, the swatch colour gets a colour picker, and photos get
+  a "sample / none / broken link" choice. Screen-reader names that follow from other controls
+  (the date's full name, the size in words) are worked out automatically and not shown.
+- **New check:** `pnpm check:playgrounds` opens every Playground and sets every option of every
+  control. It fails if any control is a text, number or code box, if a prop isn't read from
+  the component's types, or if a fixed-value prop has no dropdown. Now: 28 Playgrounds,
+  2,053 values, 0 errors (50 dropdowns, 42 switches, 34 radio groups, 5 sliders, 1 colour picker).
 
 ## Batch 4: 10 of 11 done (3 Dec 2026)
 
