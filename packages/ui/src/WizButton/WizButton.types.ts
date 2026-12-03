@@ -1,0 +1,46 @@
+import type { ButtonHTMLAttributes } from "react";
+import type { IconName } from "../icons";
+
+export type WizButtonVariant =
+  | "primary"
+  | "secondary"
+  | "tertiary"
+  | "error"
+  | "wizpilot"
+  | "wizpilot-ask"
+  | "wizpilot-summarize";
+
+export interface WizButtonProps extends Omit<
+  ButtonHTMLAttributes<HTMLButtonElement>,
+  "children"
+> {
+  /**
+   * Figma `Label`: a verb or verb + noun, sentence case. The accessible name.
+   * Fixed on wizpilot-ask ("Ask WizPilot") and wizpilot-summarize ("Summarize with WizPilot").
+   */
+  label?: string;
+  /**
+   * Figma `Type` (named `variant` here because `type` is the HTML button type).
+   * primary: main action · secondary: alternatives · tertiary: low-emphasis text action ·
+   * error: destructive · wizpilot*: WizPilot entry points only. Default primary.
+   */
+  variant?: WizButtonVariant;
+  /** Figma `Surface`. inverse is for dark surfaces; primary, secondary and tertiary only. */
+  surface?: "default" | "inverse";
+  /** Figma `Size`: 32 / 40 / 48 px (tertiary and wizpilot are 24 px at every size). Default sm. */
+  size?: "sm" | "md" | "lg";
+  /** Figma `Icon left` + `Left icon`: the icon before the label. */
+  iconLeft?: IconName;
+  /** Figma `Icon right` + `Right icon`: the icon after the label (menus, "next"). */
+  iconRight?: IconName;
+  /**
+   * Figma `Icon only`: a square showing `iconLeft`, label hidden. `aria-label` is required.
+   * Primary, secondary, tertiary, error (and wizpilot).
+   */
+  iconOnly?: boolean;
+  /**
+   * Figma State=Loading: centred spinner, label kept for width and as the name, aria-busy,
+   * clicks ignored. (Hover, Pressed and Focus are CSS states, not props.)
+   */
+  loading?: boolean;
+}

@@ -1,5 +1,5 @@
 import type { Meta, StoryObj } from "@storybook/react";
-import { WizIcon } from "../icons";
+import { WizButton } from "../WizButton";
 import { WizBadge } from "../WizBadge";
 import { WizTooltip } from "./WizTooltip";
 
@@ -28,16 +28,14 @@ export default meta;
 export const Playground: StoryObj<typeof WizTooltip> = {};
 export const Open: StoryObj<typeof WizTooltip> = { args: { open: true, size: "md" } };
 
-/** Names an icon-only control. (Switches to WizButton icon-only once WizButton is built.) */
+/** Names an icon-only WizButton: the tooltip is its accessible name, read once. */
 export const IconOnlyLabel: StoryObj<typeof WizTooltip> = {
   name: "Names an icon-only button",
-  args: { asLabel: true, text: "Order details" },
+  args: { asLabel: true, text: "More actions" },
   render: (args) => (
     <div style={{ padding: 64 }}>
       <WizTooltip {...args}>
-        <button type="button" style={{ display: "inline-flex", padding: 4 }}>
-          <WizIcon name="info-circle" />
-        </button>
+        <WizButton variant="secondary" size="md" iconOnly iconLeft="more-actions" />
       </WizTooltip>
     </div>
   ),

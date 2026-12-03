@@ -1,0 +1,1136 @@
+[
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Default, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "737:5",
+    "file": "action-view-similar-size-sm-state-default-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=sm, State=Default, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Default, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:228378",
+    "file": "action-view-similar-size-sm-state-default-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=sm, State=Default, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Default, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:239404",
+    "file": "action-view-similar-size-sm-state-default-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=sm, State=Default, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Hover, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "55647:111238",
+    "file": "action-view-similar-size-sm-state-hover-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=sm, State=Hover, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Hover, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:228381",
+    "file": "action-view-similar-size-sm-state-hover-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=sm, State=Hover, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Hover, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:239407",
+    "file": "action-view-similar-size-sm-state-hover-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=sm, State=Hover, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Selected, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "57509:250137",
+    "file": "action-view-similar-size-sm-state-selected-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=sm, State=Selected, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Selected, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:228384",
+    "file": "action-view-similar-size-sm-state-selected-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=sm, State=Selected, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Selected, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:239410",
+    "file": "action-view-similar-size-sm-state-selected-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=sm, State=Selected, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Default, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "1591:8862",
+    "file": "action-view-similar-size-md-state-default-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Default, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Default, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:228387",
+    "file": "action-view-similar-size-md-state-default-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Default, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Default, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:239413",
+    "file": "action-view-similar-size-md-state-default-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Default, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Hover, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "55647:111241",
+    "file": "action-view-similar-size-md-state-hover-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Hover, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Hover, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:228390",
+    "file": "action-view-similar-size-md-state-hover-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Hover, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Hover, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:239416",
+    "file": "action-view-similar-size-md-state-hover-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Hover, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Selected, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "57509:250140",
+    "file": "action-view-similar-size-md-state-selected-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Selected, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Selected, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:228393",
+    "file": "action-view-similar-size-md-state-selected-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Selected, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Selected, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:239419",
+    "file": "action-view-similar-size-md-state-selected-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Selected, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Default, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "nodeId": "763:3604",
+    "file": "action-view-similar-size-md-state-default-leading-icon-false-trailing-icon-false-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Default, Leading Icon=False, Trailing Icon=False, Icon Only=True"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Hover, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "nodeId": "55647:111244",
+    "file": "action-view-similar-size-md-state-hover-leading-icon-false-trailing-icon-false-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Hover, Leading Icon=False, Trailing Icon=False, Icon Only=True"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Selected, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "nodeId": "57509:250143",
+    "file": "action-view-similar-size-md-state-selected-leading-icon-false-trailing-icon-false-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Selected, Leading Icon=False, Trailing Icon=False, Icon Only=True"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Default, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "1207:10",
+    "file": "action-add-note-size-sm-state-default-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=sm, State=Default, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Default, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:228396",
+    "file": "action-add-note-size-sm-state-default-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=sm, State=Default, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Default, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:239422",
+    "file": "action-add-note-size-sm-state-default-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=sm, State=Default, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Hover, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "55647:111246",
+    "file": "action-add-note-size-sm-state-hover-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=sm, State=Hover, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Hover, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:228399",
+    "file": "action-add-note-size-sm-state-hover-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=sm, State=Hover, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Hover, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:239425",
+    "file": "action-add-note-size-sm-state-hover-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=sm, State=Hover, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Selected, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "57509:250145",
+    "file": "action-add-note-size-sm-state-selected-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=sm, State=Selected, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Selected, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:228402",
+    "file": "action-add-note-size-sm-state-selected-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=sm, State=Selected, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Selected, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:239428",
+    "file": "action-add-note-size-sm-state-selected-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=sm, State=Selected, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Default, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "1591:8876",
+    "file": "action-add-note-size-md-state-default-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Default, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Default, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:228405",
+    "file": "action-add-note-size-md-state-default-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Default, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Default, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:239431",
+    "file": "action-add-note-size-md-state-default-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Default, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Hover, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "55647:111249",
+    "file": "action-add-note-size-md-state-hover-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Hover, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Hover, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:228408",
+    "file": "action-add-note-size-md-state-hover-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Hover, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Hover, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:239434",
+    "file": "action-add-note-size-md-state-hover-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Hover, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Selected, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "57509:250148",
+    "file": "action-add-note-size-md-state-selected-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Selected, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Selected, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:228411",
+    "file": "action-add-note-size-md-state-selected-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Selected, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Selected, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:239437",
+    "file": "action-add-note-size-md-state-selected-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Selected, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Default, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "1283:9512",
+    "file": "action-variants-size-sm-state-default-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=sm, State=Default, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Default, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:228414",
+    "file": "action-variants-size-sm-state-default-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=sm, State=Default, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Default, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:239440",
+    "file": "action-variants-size-sm-state-default-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=sm, State=Default, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Hover, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "55647:111252",
+    "file": "action-variants-size-sm-state-hover-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=sm, State=Hover, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Hover, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:228417",
+    "file": "action-variants-size-sm-state-hover-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=sm, State=Hover, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Hover, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:239443",
+    "file": "action-variants-size-sm-state-hover-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=sm, State=Hover, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Selected, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "57509:250151",
+    "file": "action-variants-size-sm-state-selected-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=sm, State=Selected, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Selected, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:228420",
+    "file": "action-variants-size-sm-state-selected-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=sm, State=Selected, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Selected, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:239446",
+    "file": "action-variants-size-sm-state-selected-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=sm, State=Selected, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Default, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "1591:8889",
+    "file": "action-variants-size-md-state-default-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Default, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Default, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:228423",
+    "file": "action-variants-size-md-state-default-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Default, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Default, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:239449",
+    "file": "action-variants-size-md-state-default-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Default, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Hover, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "55647:111255",
+    "file": "action-variants-size-md-state-hover-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Hover, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Hover, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:228426",
+    "file": "action-variants-size-md-state-hover-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Hover, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Hover, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:239452",
+    "file": "action-variants-size-md-state-hover-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Hover, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Selected, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "57509:250154",
+    "file": "action-variants-size-md-state-selected-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Selected, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Selected, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:228429",
+    "file": "action-variants-size-md-state-selected-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Selected, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Selected, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "57708:239455",
+    "file": "action-variants-size-md-state-selected-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Selected, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Default, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "nodeId": "1207:22",
+    "file": "action-add-note-size-md-state-default-leading-icon-false-trailing-icon-false-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Default, Leading Icon=False, Trailing Icon=False, Icon Only=True"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Hover, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "nodeId": "55647:111258",
+    "file": "action-add-note-size-md-state-hover-leading-icon-false-trailing-icon-false-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Hover, Leading Icon=False, Trailing Icon=False, Icon Only=True"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Selected, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "nodeId": "57509:250157",
+    "file": "action-add-note-size-md-state-selected-leading-icon-false-trailing-icon-false-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Selected, Leading Icon=False, Trailing Icon=False, Icon Only=True"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Default, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "nodeId": "1283:9569",
+    "file": "action-variants-size-md-state-default-leading-icon-false-trailing-icon-false-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Default, Leading Icon=False, Trailing Icon=False, Icon Only=True"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Hover, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "nodeId": "55647:111260",
+    "file": "action-variants-size-md-state-hover-leading-icon-false-trailing-icon-false-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Hover, Leading Icon=False, Trailing Icon=False, Icon Only=True"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Selected, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "nodeId": "57509:250159",
+    "file": "action-variants-size-md-state-selected-leading-icon-false-trailing-icon-false-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Selected, Leading Icon=False, Trailing Icon=False, Icon Only=True"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Focus, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "60479:728191",
+    "file": "action-view-similar-size-sm-state-focus-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=sm, State=Focus, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Focus, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:728195",
+    "file": "action-view-similar-size-sm-state-focus-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=sm, State=Focus, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Focus, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:728199",
+    "file": "action-view-similar-size-sm-state-focus-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=sm, State=Focus, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Focus, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "60479:728204",
+    "file": "action-view-similar-size-md-state-focus-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Focus, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Focus, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:728208",
+    "file": "action-view-similar-size-md-state-focus-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Focus, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Focus, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:728212",
+    "file": "action-view-similar-size-md-state-focus-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Focus, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Focus, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "nodeId": "60479:728217",
+    "file": "action-view-similar-size-md-state-focus-leading-icon-false-trailing-icon-false-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Focus, Leading Icon=False, Trailing Icon=False, Icon Only=True"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Focus, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "60479:728220",
+    "file": "action-add-note-size-sm-state-focus-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=sm, State=Focus, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Focus, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:728224",
+    "file": "action-add-note-size-sm-state-focus-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=sm, State=Focus, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Focus, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:728228",
+    "file": "action-add-note-size-sm-state-focus-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=sm, State=Focus, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Focus, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "60479:728233",
+    "file": "action-add-note-size-md-state-focus-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Focus, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Focus, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:728237",
+    "file": "action-add-note-size-md-state-focus-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Focus, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Focus, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:728241",
+    "file": "action-add-note-size-md-state-focus-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Focus, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Focus, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "60479:728246",
+    "file": "action-variants-size-sm-state-focus-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=sm, State=Focus, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Focus, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:728250",
+    "file": "action-variants-size-sm-state-focus-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=sm, State=Focus, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Focus, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:728254",
+    "file": "action-variants-size-sm-state-focus-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=sm, State=Focus, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Focus, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "60479:728259",
+    "file": "action-variants-size-md-state-focus-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Focus, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Focus, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:728263",
+    "file": "action-variants-size-md-state-focus-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Focus, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Focus, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:728267",
+    "file": "action-variants-size-md-state-focus-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Focus, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Focus, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "nodeId": "60479:728272",
+    "file": "action-add-note-size-md-state-focus-leading-icon-false-trailing-icon-false-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Focus, Leading Icon=False, Trailing Icon=False, Icon Only=True"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Focus, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "nodeId": "60479:728275",
+    "file": "action-variants-size-md-state-focus-leading-icon-false-trailing-icon-false-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Focus, Leading Icon=False, Trailing Icon=False, Icon Only=True"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Pressed, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "60479:729905",
+    "file": "action-view-similar-size-sm-state-pressed-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=sm, State=Pressed, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Pressed, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:729908",
+    "file": "action-view-similar-size-sm-state-pressed-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=sm, State=Pressed, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Pressed, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:729911",
+    "file": "action-view-similar-size-sm-state-pressed-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=sm, State=Pressed, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Pressed, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "60479:729915",
+    "file": "action-view-similar-size-md-state-pressed-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Pressed, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Pressed, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:729918",
+    "file": "action-view-similar-size-md-state-pressed-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Pressed, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Pressed, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:729921",
+    "file": "action-view-similar-size-md-state-pressed-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Pressed, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Pressed, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "nodeId": "60479:729925",
+    "file": "action-view-similar-size-md-state-pressed-leading-icon-false-trailing-icon-false-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Pressed, Leading Icon=False, Trailing Icon=False, Icon Only=True"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Pressed, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "60479:729927",
+    "file": "action-add-note-size-sm-state-pressed-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=sm, State=Pressed, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Pressed, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:729930",
+    "file": "action-add-note-size-sm-state-pressed-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=sm, State=Pressed, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Pressed, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:729933",
+    "file": "action-add-note-size-sm-state-pressed-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=sm, State=Pressed, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Pressed, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "60479:729937",
+    "file": "action-add-note-size-md-state-pressed-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Pressed, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Pressed, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:729940",
+    "file": "action-add-note-size-md-state-pressed-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Pressed, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Pressed, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:729943",
+    "file": "action-add-note-size-md-state-pressed-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Pressed, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Pressed, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "60479:729947",
+    "file": "action-variants-size-sm-state-pressed-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=sm, State=Pressed, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Pressed, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:729950",
+    "file": "action-variants-size-sm-state-pressed-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=sm, State=Pressed, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Pressed, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:729953",
+    "file": "action-variants-size-sm-state-pressed-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=sm, State=Pressed, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Pressed, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "60479:729957",
+    "file": "action-variants-size-md-state-pressed-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Pressed, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Pressed, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:729960",
+    "file": "action-variants-size-md-state-pressed-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Pressed, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Pressed, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:729963",
+    "file": "action-variants-size-md-state-pressed-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Pressed, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Pressed, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "nodeId": "60479:729967",
+    "file": "action-add-note-size-md-state-pressed-leading-icon-false-trailing-icon-false-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Pressed, Leading Icon=False, Trailing Icon=False, Icon Only=True"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Pressed, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "nodeId": "60479:729969",
+    "file": "action-variants-size-md-state-pressed-leading-icon-false-trailing-icon-false-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Pressed, Leading Icon=False, Trailing Icon=False, Icon Only=True"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Disabled, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "60479:729971",
+    "file": "action-view-similar-size-sm-state-disabled-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=sm, State=Disabled, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Disabled, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:729978",
+    "file": "action-view-similar-size-sm-state-disabled-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=sm, State=Disabled, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Disabled, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:729983",
+    "file": "action-view-similar-size-sm-state-disabled-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=sm, State=Disabled, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Disabled, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "60479:729993",
+    "file": "action-view-similar-size-md-state-disabled-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Disabled, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Disabled, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:730000",
+    "file": "action-view-similar-size-md-state-disabled-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Disabled, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Disabled, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:730005",
+    "file": "action-view-similar-size-md-state-disabled-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Disabled, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Disabled, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "nodeId": "60479:730015",
+    "file": "action-view-similar-size-md-state-disabled-leading-icon-false-trailing-icon-false-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=ViewSimilar, Size=md, State=Disabled, Leading Icon=False, Trailing Icon=False, Icon Only=True"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Disabled, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "60479:730021",
+    "file": "action-add-note-size-sm-state-disabled-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=sm, State=Disabled, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Disabled, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:730028",
+    "file": "action-add-note-size-sm-state-disabled-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=sm, State=Disabled, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Disabled, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:730033",
+    "file": "action-add-note-size-sm-state-disabled-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=sm, State=Disabled, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Disabled, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "60479:730043",
+    "file": "action-add-note-size-md-state-disabled-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Disabled, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Disabled, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:730050",
+    "file": "action-add-note-size-md-state-disabled-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Disabled, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Disabled, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:730055",
+    "file": "action-add-note-size-md-state-disabled-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Disabled, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Disabled, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "60479:730065",
+    "file": "action-variants-size-sm-state-disabled-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=sm, State=Disabled, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Disabled, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:730071",
+    "file": "action-variants-size-sm-state-disabled-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=sm, State=Disabled, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Disabled, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:730076",
+    "file": "action-variants-size-sm-state-disabled-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=sm, State=Disabled, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Disabled, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "nodeId": "60479:730085",
+    "file": "action-variants-size-md-state-disabled-leading-icon-true-trailing-icon-false-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Disabled, Leading Icon=True, Trailing Icon=False, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Disabled, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:730091",
+    "file": "action-variants-size-md-state-disabled-leading-icon-false-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Disabled, Leading Icon=False, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Disabled, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "nodeId": "60479:730096",
+    "file": "action-variants-size-md-state-disabled-leading-icon-true-trailing-icon-true-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Disabled, Leading Icon=True, Trailing Icon=True, Icon Only=False"
+    }
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Disabled, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "nodeId": "60479:730105",
+    "file": "action-add-note-size-md-state-disabled-leading-icon-false-trailing-icon-false-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=AddNote, Size=md, State=Disabled, Leading Icon=False, Trailing Icon=False, Icon Only=True"
+    }
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Disabled, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "nodeId": "60479:730111",
+    "file": "action-variants-size-md-state-disabled-leading-icon-false-trailing-icon-false-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizActionChip/Figma variants",
+      "name": "Action=Variants, Size=md, State=Disabled, Leading Icon=False, Trailing Icon=False, Icon Only=True"
+    }
+  }
+]

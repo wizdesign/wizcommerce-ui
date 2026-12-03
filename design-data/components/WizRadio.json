@@ -1,0 +1,1992 @@
+{
+ "name": "WizRadio",
+ "id": "695:11",
+ "description": "WizRadio — single choice in a group.\nSelected: Unselected / Selected. State: Default / Hover / Pressed / Focus / Error (unselected only) / Disabled. Label: true / false (variant). Text: Label text.\n16 px ring inside a 24 × 24 target (4 px padding); 8 px gap to the label; label Text/SM/Regular in every state. Selected ring primary/main 5 px. Hover background/hover halo, Pressed background/selected halo, Focus 2 px border/focus ring, Error error/main ring, Disabled border/disabled or background/disabled.",
+ "defs": {
+  "Label text": {
+   "type": "TEXT",
+   "default": "Label"
+  },
+  "Selected": {
+   "type": "VARIANT",
+   "default": "Unselected",
+   "options": [
+    "Unselected",
+    "Selected"
+   ]
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Default",
+   "options": [
+    "Disabled",
+    "Default",
+    "Hover",
+    "Pressed",
+    "Focus",
+    "Error"
+   ]
+  },
+  "Label": {
+   "type": "VARIANT",
+   "default": "true",
+   "options": [
+    "true",
+    "false"
+   ]
+  }
+ },
+ "variants": [
+  {
+   "name": "Selected=Unselected, State=Default, Label=false",
+   "id": "789:80",
+   "props": {
+    "Selected": "Unselected",
+    "State": "Default",
+    "Label": "false"
+   },
+   "tree": {
+    "n": "Selected=Unselected, State=Default, Label=false",
+    "t": "COMPONENT",
+    "w": 24,
+    "h": 24,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "ring",
+      "t": "ELLIPSE",
+      "w": 16,
+      "h": 16,
+      "x": 4,
+      "y": 4,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#8c8c8a",
+        "v": "palette/border/strong"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "INSIDE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Selected=Unselected, State=Default, Label=true",
+   "id": "695:2",
+   "props": {
+    "Selected": "Unselected",
+    "State": "Default",
+    "Label": "true"
+   },
+   "tree": {
+    "n": "Selected=Unselected, State=Default, Label=true",
+    "t": "COMPONENT",
+    "w": 62,
+    "h": 28,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      0,
+      4,
+      4
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "ring",
+      "t": "ELLIPSE",
+      "w": 16,
+      "h": 16,
+      "x": 4,
+      "y": 6,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#8c8c8a",
+        "v": "palette/border/strong"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 34,
+      "h": 20,
+      "x": 28,
+      "y": 4,
+      "props": {
+       "characters": "Label text"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Label",
+      "style": "Text/SM/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Selected=Unselected, State=Hover, Label=true",
+   "id": "60545:250939",
+   "props": {
+    "Selected": "Unselected",
+    "State": "Hover",
+    "Label": "true"
+   },
+   "tree": {
+    "n": "Selected=Unselected, State=Hover, Label=true",
+    "t": "COMPONENT",
+    "w": 62,
+    "h": 28,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      0,
+      4,
+      4
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "hover-halo",
+      "t": "ELLIPSE",
+      "w": 24,
+      "h": 24,
+      "x": 0,
+      "y": 2,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "fills": [
+       {
+        "c": "#f0f0ef",
+        "v": "palette/background/hover"
+       }
+      ]
+     },
+     {
+      "n": "ring",
+      "t": "ELLIPSE",
+      "w": 16,
+      "h": 16,
+      "x": 4,
+      "y": 6,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#333333",
+        "v": "palette/border/bold"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 34,
+      "h": 20,
+      "x": 28,
+      "y": 4,
+      "props": {
+       "characters": "Label text"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Label",
+      "style": "Text/SM/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Selected=Unselected, State=Pressed, Label=true",
+   "id": "60545:250943",
+   "props": {
+    "Selected": "Unselected",
+    "State": "Pressed",
+    "Label": "true"
+   },
+   "tree": {
+    "n": "Selected=Unselected, State=Pressed, Label=true",
+    "t": "COMPONENT",
+    "w": 62,
+    "h": 28,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      0,
+      4,
+      4
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "pressed-halo",
+      "t": "ELLIPSE",
+      "w": 24,
+      "h": 24,
+      "x": 0,
+      "y": 2,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/background/selected"
+       }
+      ]
+     },
+     {
+      "n": "ring",
+      "t": "ELLIPSE",
+      "w": 16,
+      "h": 16,
+      "x": 4,
+      "y": 6,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#333333",
+        "v": "palette/border/bold"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 34,
+      "h": 20,
+      "x": 28,
+      "y": 4,
+      "props": {
+       "characters": "Label text"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Label",
+      "style": "Text/SM/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Selected=Unselected, State=Focus, Label=true",
+   "id": "60545:250947",
+   "props": {
+    "Selected": "Unselected",
+    "State": "Focus",
+    "Label": "true"
+   },
+   "tree": {
+    "n": "Selected=Unselected, State=Focus, Label=true",
+    "t": "COMPONENT",
+    "w": 62,
+    "h": 28,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      0,
+      4,
+      4
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "ring",
+      "t": "ELLIPSE",
+      "w": 16,
+      "h": 16,
+      "x": 4,
+      "y": 6,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#8c8c8a",
+        "v": "palette/border/strong"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 34,
+      "h": 20,
+      "x": 28,
+      "y": 4,
+      "props": {
+       "characters": "Label text"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Label",
+      "style": "Text/SM/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "focus-ring",
+      "t": "ELLIPSE",
+      "w": 24,
+      "h": 24,
+      "x": 0,
+      "y": 2,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Selected=Unselected, State=Error, Label=true",
+   "id": "60545:250951",
+   "props": {
+    "Selected": "Unselected",
+    "State": "Error",
+    "Label": "true"
+   },
+   "tree": {
+    "n": "Selected=Unselected, State=Error, Label=true",
+    "t": "COMPONENT",
+    "w": 62,
+    "h": 28,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      0,
+      4,
+      4
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "ring",
+      "t": "ELLIPSE",
+      "w": 16,
+      "h": 16,
+      "x": 4,
+      "y": 6,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#d32020",
+        "v": "palette/error/main"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 34,
+      "h": 20,
+      "x": 28,
+      "y": 4,
+      "props": {
+       "characters": "Label text"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Label",
+      "style": "Text/SM/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Selected=Unselected, State=Disabled, Label=true",
+   "id": "695:8",
+   "props": {
+    "Selected": "Unselected",
+    "State": "Disabled",
+    "Label": "true"
+   },
+   "tree": {
+    "n": "Selected=Unselected, State=Disabled, Label=true",
+    "t": "COMPONENT",
+    "w": 62,
+    "h": 28,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      0,
+      4,
+      4
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "ring",
+      "t": "ELLIPSE",
+      "w": 16,
+      "h": 16,
+      "x": 4,
+      "y": 6,
+      "opacity": 0.5,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/disabled"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 34,
+      "h": 20,
+      "x": 28,
+      "y": 4,
+      "props": {
+       "characters": "Label text"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "Label",
+      "style": "Text/SM/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Selected=Selected, State=Default, Label=true",
+   "id": "695:5",
+   "props": {
+    "Selected": "Selected",
+    "State": "Default",
+    "Label": "true"
+   },
+   "tree": {
+    "n": "Selected=Selected, State=Default, Label=true",
+    "t": "COMPONENT",
+    "w": 62,
+    "h": 28,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      0,
+      4,
+      4
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "ring",
+      "t": "ELLIPSE",
+      "w": 16,
+      "h": 16,
+      "x": 4,
+      "y": 6,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#fd691f",
+        "v": "palette/primary/main"
+       }
+      ],
+      "stroke": {
+       "w": 5,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 34,
+      "h": 20,
+      "x": 28,
+      "y": 4,
+      "props": {
+       "characters": "Label text"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Label",
+      "style": "Text/SM/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Selected=Selected, State=Hover, Label=true",
+   "id": "60545:250965",
+   "props": {
+    "Selected": "Selected",
+    "State": "Hover",
+    "Label": "true"
+   },
+   "tree": {
+    "n": "Selected=Selected, State=Hover, Label=true",
+    "t": "COMPONENT",
+    "w": 62,
+    "h": 28,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      0,
+      4,
+      4
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "hover-halo",
+      "t": "ELLIPSE",
+      "w": 24,
+      "h": 24,
+      "x": 0,
+      "y": 2,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "fills": [
+       {
+        "c": "#f0f0ef",
+        "v": "palette/background/hover"
+       }
+      ]
+     },
+     {
+      "n": "ring",
+      "t": "ELLIPSE",
+      "w": 16,
+      "h": 16,
+      "x": 4,
+      "y": 6,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#fd691f",
+        "v": "palette/primary/main"
+       }
+      ],
+      "stroke": {
+       "w": 5,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 34,
+      "h": 20,
+      "x": 28,
+      "y": 4,
+      "props": {
+       "characters": "Label text"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Label",
+      "style": "Text/SM/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Selected=Selected, State=Pressed, Label=true",
+   "id": "60545:250969",
+   "props": {
+    "Selected": "Selected",
+    "State": "Pressed",
+    "Label": "true"
+   },
+   "tree": {
+    "n": "Selected=Selected, State=Pressed, Label=true",
+    "t": "COMPONENT",
+    "w": 62,
+    "h": 28,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      0,
+      4,
+      4
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "pressed-halo",
+      "t": "ELLIPSE",
+      "w": 24,
+      "h": 24,
+      "x": 0,
+      "y": 2,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/background/selected"
+       }
+      ]
+     },
+     {
+      "n": "ring",
+      "t": "ELLIPSE",
+      "w": 16,
+      "h": 16,
+      "x": 4,
+      "y": 6,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#fd691f",
+        "v": "palette/primary/main"
+       }
+      ],
+      "stroke": {
+       "w": 5,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 34,
+      "h": 20,
+      "x": 28,
+      "y": 4,
+      "props": {
+       "characters": "Label text"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Label",
+      "style": "Text/SM/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Selected=Selected, State=Focus, Label=true",
+   "id": "60545:250973",
+   "props": {
+    "Selected": "Selected",
+    "State": "Focus",
+    "Label": "true"
+   },
+   "tree": {
+    "n": "Selected=Selected, State=Focus, Label=true",
+    "t": "COMPONENT",
+    "w": 62,
+    "h": 28,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      0,
+      4,
+      4
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "ring",
+      "t": "ELLIPSE",
+      "w": 16,
+      "h": 16,
+      "x": 4,
+      "y": 6,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#fd691f",
+        "v": "palette/primary/main"
+       }
+      ],
+      "stroke": {
+       "w": 5,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 34,
+      "h": 20,
+      "x": 28,
+      "y": 4,
+      "props": {
+       "characters": "Label text"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Label",
+      "style": "Text/SM/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "focus-ring",
+      "t": "ELLIPSE",
+      "w": 24,
+      "h": 24,
+      "x": 0,
+      "y": 2,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Selected=Selected, State=Disabled, Label=true",
+   "id": "60545:250977",
+   "props": {
+    "Selected": "Selected",
+    "State": "Disabled",
+    "Label": "true"
+   },
+   "tree": {
+    "n": "Selected=Selected, State=Disabled, Label=true",
+    "t": "COMPONENT",
+    "w": 62,
+    "h": 28,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      0,
+      4,
+      4
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "ring",
+      "t": "ELLIPSE",
+      "w": 16,
+      "h": 16,
+      "x": 4,
+      "y": 6,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/background/disabled"
+       }
+      ],
+      "stroke": {
+       "w": 5,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 34,
+      "h": 20,
+      "x": 28,
+      "y": 4,
+      "props": {
+       "characters": "Label text"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "Label",
+      "style": "Text/SM/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Selected=Unselected, State=Hover, Label=false",
+   "id": "60545:250954",
+   "props": {
+    "Selected": "Unselected",
+    "State": "Hover",
+    "Label": "false"
+   },
+   "tree": {
+    "n": "Selected=Unselected, State=Hover, Label=false",
+    "t": "COMPONENT",
+    "w": 24,
+    "h": 24,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "hover-halo",
+      "t": "ELLIPSE",
+      "w": 24,
+      "h": 24,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "fills": [
+       {
+        "c": "#f0f0ef",
+        "v": "palette/background/hover"
+       }
+      ]
+     },
+     {
+      "n": "ring",
+      "t": "ELLIPSE",
+      "w": 16,
+      "h": 16,
+      "x": 4,
+      "y": 4,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#333333",
+        "v": "palette/border/bold"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "INSIDE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Selected=Unselected, State=Pressed, Label=false",
+   "id": "60545:250957",
+   "props": {
+    "Selected": "Unselected",
+    "State": "Pressed",
+    "Label": "false"
+   },
+   "tree": {
+    "n": "Selected=Unselected, State=Pressed, Label=false",
+    "t": "COMPONENT",
+    "w": 24,
+    "h": 24,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "pressed-halo",
+      "t": "ELLIPSE",
+      "w": 24,
+      "h": 24,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/background/selected"
+       }
+      ]
+     },
+     {
+      "n": "ring",
+      "t": "ELLIPSE",
+      "w": 16,
+      "h": 16,
+      "x": 4,
+      "y": 4,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#333333",
+        "v": "palette/border/bold"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "INSIDE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Selected=Unselected, State=Focus, Label=false",
+   "id": "60545:250960",
+   "props": {
+    "Selected": "Unselected",
+    "State": "Focus",
+    "Label": "false"
+   },
+   "tree": {
+    "n": "Selected=Unselected, State=Focus, Label=false",
+    "t": "COMPONENT",
+    "w": 24,
+    "h": 24,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "ring",
+      "t": "ELLIPSE",
+      "w": 16,
+      "h": 16,
+      "x": 4,
+      "y": 4,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#8c8c8a",
+        "v": "palette/border/strong"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "focus-ring",
+      "t": "ELLIPSE",
+      "w": 24,
+      "h": 24,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Selected=Unselected, State=Error, Label=false",
+   "id": "60545:250963",
+   "props": {
+    "Selected": "Unselected",
+    "State": "Error",
+    "Label": "false"
+   },
+   "tree": {
+    "n": "Selected=Unselected, State=Error, Label=false",
+    "t": "COMPONENT",
+    "w": 24,
+    "h": 24,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "ring",
+      "t": "ELLIPSE",
+      "w": 16,
+      "h": 16,
+      "x": 4,
+      "y": 4,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#d32020",
+        "v": "palette/error/main"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "INSIDE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Selected=Unselected, State=Disabled, Label=false",
+   "id": "789:86",
+   "props": {
+    "Selected": "Unselected",
+    "State": "Disabled",
+    "Label": "false"
+   },
+   "tree": {
+    "n": "Selected=Unselected, State=Disabled, Label=false",
+    "t": "COMPONENT",
+    "w": 24,
+    "h": 24,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "ring",
+      "t": "ELLIPSE",
+      "w": 16,
+      "h": 16,
+      "x": 4,
+      "y": 4,
+      "opacity": 0.5,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/disabled"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "INSIDE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Selected=Selected, State=Default, Label=false",
+   "id": "789:83",
+   "props": {
+    "Selected": "Selected",
+    "State": "Default",
+    "Label": "false"
+   },
+   "tree": {
+    "n": "Selected=Selected, State=Default, Label=false",
+    "t": "COMPONENT",
+    "w": 24,
+    "h": 24,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "ring",
+      "t": "ELLIPSE",
+      "w": 16,
+      "h": 16,
+      "x": 4,
+      "y": 4,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#fd691f",
+        "v": "palette/primary/main"
+       }
+      ],
+      "stroke": {
+       "w": 5,
+       "align": "INSIDE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Selected=Selected, State=Hover, Label=false",
+   "id": "60545:250980",
+   "props": {
+    "Selected": "Selected",
+    "State": "Hover",
+    "Label": "false"
+   },
+   "tree": {
+    "n": "Selected=Selected, State=Hover, Label=false",
+    "t": "COMPONENT",
+    "w": 24,
+    "h": 24,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "hover-halo",
+      "t": "ELLIPSE",
+      "w": 24,
+      "h": 24,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "fills": [
+       {
+        "c": "#f0f0ef",
+        "v": "palette/background/hover"
+       }
+      ]
+     },
+     {
+      "n": "ring",
+      "t": "ELLIPSE",
+      "w": 16,
+      "h": 16,
+      "x": 4,
+      "y": 4,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#fd691f",
+        "v": "palette/primary/main"
+       }
+      ],
+      "stroke": {
+       "w": 5,
+       "align": "INSIDE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Selected=Selected, State=Pressed, Label=false",
+   "id": "60545:250983",
+   "props": {
+    "Selected": "Selected",
+    "State": "Pressed",
+    "Label": "false"
+   },
+   "tree": {
+    "n": "Selected=Selected, State=Pressed, Label=false",
+    "t": "COMPONENT",
+    "w": 24,
+    "h": 24,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "pressed-halo",
+      "t": "ELLIPSE",
+      "w": 24,
+      "h": 24,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/background/selected"
+       }
+      ]
+     },
+     {
+      "n": "ring",
+      "t": "ELLIPSE",
+      "w": 16,
+      "h": 16,
+      "x": 4,
+      "y": 4,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#fd691f",
+        "v": "palette/primary/main"
+       }
+      ],
+      "stroke": {
+       "w": 5,
+       "align": "INSIDE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Selected=Selected, State=Focus, Label=false",
+   "id": "60545:250986",
+   "props": {
+    "Selected": "Selected",
+    "State": "Focus",
+    "Label": "false"
+   },
+   "tree": {
+    "n": "Selected=Selected, State=Focus, Label=false",
+    "t": "COMPONENT",
+    "w": 24,
+    "h": 24,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "ring",
+      "t": "ELLIPSE",
+      "w": 16,
+      "h": 16,
+      "x": 4,
+      "y": 4,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#fd691f",
+        "v": "palette/primary/main"
+       }
+      ],
+      "stroke": {
+       "w": 5,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "focus-ring",
+      "t": "ELLIPSE",
+      "w": 24,
+      "h": 24,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Selected=Selected, State=Disabled, Label=false",
+   "id": "60545:250989",
+   "props": {
+    "Selected": "Selected",
+    "State": "Disabled",
+    "Label": "false"
+   },
+   "tree": {
+    "n": "Selected=Selected, State=Disabled, Label=false",
+    "t": "COMPONENT",
+    "w": 24,
+    "h": 24,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "ring",
+      "t": "ELLIPSE",
+      "w": 16,
+      "h": 16,
+      "x": 4,
+      "y": 4,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/background/disabled"
+       }
+      ],
+      "stroke": {
+       "w": 5,
+       "align": "INSIDE"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "docs": [
+  "56\t80\tPrimitives › Radio Button",
+  "90\t887\tShipping method",
+  "135\t936\tGround freight",
+  "144\t64\tWizRadio",
+  "145\t1211\t$72.00",
+  "157\t936\t5–7 business days",
+  "209\t936\tExpedited",
+  "219\t1205\t$148.00",
+  "230\t64\tWizRadio lets people pick exactly one option from a short list in forms and settings. It has Unselected and Selected values, six states and an optional label.",
+  "231\t936\t2–3 business days",
+  "283\t936\tWhite glove",
+  "293\t1202\t$320.00",
+  "305\t936\tScheduled delivery",
+  "357\t936\tWill call",
+  "367\t1226\tFree",
+  "379\t936\tPickup at Springfield DC",
+  "392\t72\tAtom",
+  "392\t128\tShared across products",
+  "402\t64\tVariants",
+  "402\t168\tCombinations",
+  "402\t306\tMUI",
+  "402\t391\tUpdated",
+  "424\t64\t22",
+  "424\t168\t2 × 6 × 2 − 2",
+  "424\t306\tRadio",
+  "424\t391\t20 Nov, 2026",
+  "565\t64\t01",
+  "587\t608\tA round control for choosing exactly one option from a short list. Selecting one option clears the others in the same group.",
+  "595\t64\tOverview",
+  "716\t97\tUse it when",
+  "716\t765\tDon't use it for",
+  "764\t125\tSomeone must pick exactly one option from 2 to about 6 visible choices.",
+  "764\t793\tMore than one option can be picked: use WizCheckbox.",
+  "808\t125\tSeeing every option side by side helps the choice, for example shipping or payment methods.",
+  "808\t793\tThe choice applies instantly, like turning a setting on or off: use a switch.",
+  "852\t793\tA single yes/no opt-in: use WizCheckbox.",
+  "876\t125\tOne option is a sensible default and can be pre-selected.",
+  "896\t793\tLong lists of more than about 6 options: use a select menu.",
+  "920\t125\tThe choice is saved with a form, not applied instantly.",
+  "1033\t116\tA selected radio cannot be cleared by clicking it",
+  "1057\t116\tOnce a group has a selection, people can change it but not empty it. Add a “None” option when no choice is valid.",
+  "1238\t64\t02",
+  "1260\t608\tUnselected and Selected, six states (Default, Hover, Pressed, Focus, Error, Disabled), with or without a label: 22 variants. Error applies only to Unselected.",
+  "1268\t64\tVariants",
+  "1377\t1338\t1×",
+  "1423\t360\tDefault",
+  "1423\t496\tHover",
+  "1423\t632\tPressed",
+  "1423\t768\tFocus",
+  "1423\t904\tError",
+  "1423\t1040\tDisabled",
+  "1478\t388\tLabel",
+  "1478\t524\tLabel",
+  "1478\t660\tLabel",
+  "1478\t796\tLabel",
+  "1478\t932\tLabel",
+  "1478\t1068\tLabel",
+  "1479\t264\tUnselected",
+  "1534\t388\tLabel",
+  "1534\t524\tLabel",
+  "1534\t660\tLabel",
+  "1534\t796\tLabel",
+  "1534\t1068\tLabel",
+  "1535\t264\tSelected",
+  "1535\t904\tNot in set",
+  "1607\t360\tDefault",
+  "1607\t496\tHover",
+  "1607\t632\tPressed",
+  "1607\t768\tFocus",
+  "1607\t904\tError",
+  "1607\t1040\tDisabled",
+  "1663\t264\tUnselected",
+  "1719\t264\tSelected",
+  "1719\t904\tNot in set",
+  "1817\t88\tAll 22 variants at 1×. Top: Label=true. Bottom: Label=false. Unselected · Default · Label=false is the default.",
+  "1994\t64\t03",
+  "2016\t608\tThree parts: the ring with its 4 px padded target, the open centre and the optional label. The ring’s stroke and the halo behind it change by state.",
+  "2024\t64\tAnatomy",
+  "2133\t1335\t4×",
+  "2179\t669\t2",
+  "2179\t737\t3",
+  "2264\t736\tLabel",
+  "2295\t578\t1",
+  "2437\t88\tEnlarged 4× so the parts are readable. Shown as Selected · Label=true.",
+  "2534\t89\tWIZRADIO · LABEL=TRUE",
+  "2570\t125\tRing",
+  "2571\t164\tRequired",
+  "2573\t99\t1",
+  "2594\t125\t16 × 16 px circle in a 4 px padded target: 24 × 24 px without a label, 28 px tall with one. Unselected: 1.5 px palette/border/strong (border/bold on Hover and Pressed, error/main on Error, border/disabled when Disabled). Selected: 5 px palette/primary/main inside stroke (background/disabled when Disabled). Hover and Pressed add a 24 px background/hover or background/selected halo; Focus adds a 24 px ring with a 2 px border/focus stroke.",
+  "2674\t125\tCentre",
+  "2675\t181\tSelected",
+  "2677\t98\t2",
+  "2698\t125\t6 px open centre left inside the 5 px stroke. It has no fill, so it shows whatever surface sits behind the radio.",
+  "2738\t125\tLabel",
+  "2739\t170\tOptional",
+  "2741\t98\t3",
+  "2762\t125\tText/SM/Regular in every state, palette/text/primary (palette/text/disabled when Disabled). 8 px gap from the ring. Set with Label text.",
+  "2952\t64\t04",
+  "2982\t64\tProperties",
+  "3002\t608\tWhat you can change in Figma, and what each property does.",
+  "3084\t81\tProperty",
+  "3084\t281\tValues in Figma",
+  "3084\t541\tDefault",
+  "3084\t691\tNotes",
+  "3138\t81\tSelected",
+  "3138\t281\tUnselected · Selected",
+  "3138\t691\tComes from the group value. One option per group is selected.",
+  "3139\t549\tUnselected",
+  "3194\t281\tDefault · Hover · Pressed · Focus · Error · Disabled",
+  "3204\t81\tState",
+  "3204\t691\tHover, Pressed and Focus are CSS states. Error exists only on Unselected.",
+  "3205\t549\tDefault",
+  "3262\t81\tLabel",
+  "3262\t281\ttrue · false",
+  "3262\t691\tfalse gives a 24 × 24 px ring-only radio. It then needs aria-label.",
+  "3263\t549\tfalse",
+  "3320\t81\tLabel text",
+  "3320\t281\tAny text",
+  "3320\t691\tText/SM/Regular in every state. text/primary; text/disabled when Disabled.",
+  "3321\t549\tLabel",
+  "3509\t64\t05",
+  "3539\t64\tSpecs",
+  "3559\t608\tMeasured from the main component (695:11). One size; colours come from State.",
+  "3640\t81\tLayout",
+  "3640\t251\tPreview",
+  "3640\t371\tFrame",
+  "3640\t571\tRing · border",
+  "3640\t731\tGap",
+  "3640\t795\tLabel text style",
+  "3640\t1035\tSelected ring",
+  "3640\t1235\tCorner radius",
+  "3686\t81\tLabel=true",
+  "3686\t275\tLabel",
+  "3686\t371\tHug × 28 px · 4/0/4/4",
+  "3686\t571\t16 × 16 px · 1.5 px",
+  "3686\t731\t8 px",
+  "3686\t1035\t5 px stroke · 6 px centre",
+  "3686\t1235\tFull circle",
+  "3687\t803\tText/SM/Regular · 14/20",
+  "3734\t81\tLabel=false",
+  "3734\t371\t24 × 24 px · 4 px padding",
+  "3734\t571\t16 × 16 px · 1.5 px",
+  "3734\t731\t—",
+  "3734\t795\t—",
+  "3734\t1035\t5 px stroke · 6 px centre",
+  "3734\t1235\tFull circle",
+  "3779\t81\tFocus ring",
+  "3779\t371\t24 × 24 px · around the ring",
+  "3779\t571\t2 px inside stroke",
+  "3779\t731\t—",
+  "3779\t795\t—",
+  "3779\t1035\t—",
+  "3779\t1235\tFull circle",
+  "3824\t81\tHover · pressed halo",
+  "3824\t371\t24 × 24 px · behind the ring",
+  "3824\t571\t—",
+  "3824\t731\t—",
+  "3824\t795\t—",
+  "3824\t1035\t—",
+  "3824\t1235\tFull circle",
+  "3897\t64\tColours by variant",
+  "3954\t81\tState",
+  "3954\t281\tPreview",
+  "3954\t471\tRing",
+  "3954\t771\tLabel",
+  "3954\t1071\tAdded layer",
+  "3997\t81\tUnselected",
+  "3997\t305\tLabel",
+  "3997\t487\tborder/strong",
+  "3997\t787\ttext/primary",
+  "3997\t1071\t—",
+  "4042\t81\tSelected",
+  "4042\t305\tLabel",
+  "4042\t487\tprimary/main",
+  "4042\t787\ttext/primary",
+  "4042\t1071\t—",
+  "4087\t81\tHover · Unselected",
+  "4087\t305\tLabel",
+  "4087\t487\tborder/bold",
+  "4087\t787\ttext/primary",
+  "4087\t1087\tbackground/hover",
+  "4132\t81\tHover · Selected",
+  "4132\t305\tLabel",
+  "4132\t487\tprimary/main",
+  "4132\t787\ttext/primary",
+  "4132\t1087\tbackground/hover",
+  "4177\t81\tPressed · Unselected",
+  "4177\t305\tLabel",
+  "4177\t487\tborder/bold",
+  "4177\t787\ttext/primary",
+  "4177\t1087\tbackground/selected",
+  "4222\t81\tPressed · Selected",
+  "4222\t305\tLabel",
+  "4222\t487\tprimary/main",
+  "4222\t787\ttext/primary",
+  "4222\t1087\tbackground/selected",
+  "4267\t81\tFocus · Unselected",
+  "4267\t305\tLabel",
+  "4267\t487\tborder/strong",
+  "4267\t787\ttext/primary",
+  "4267\t1087\tborder/focus",
+  "4312\t81\tFocus · Selected",
+  "4312\t305\tLabel",
+  "4312\t487\tprimary/main",
+  "4312\t787\ttext/primary",
+  "4312\t1087\tborder/focus",
+  "4357\t81\tError · Unselected",
+  "4357\t305\tLabel",
+  "4357\t487\terror/main",
+  "4357\t787\ttext/primary",
+  "4357\t1071\t—",
+  "4402\t81\tError · Selected",
+  "4402\t281\tNot in set",
+  "4402\t471\t—",
+  "4402\t771\t—",
+  "4402\t1071\t—",
+  "4447\t81\tDisabled · Unselected",
+  "4447\t305\tLabel",
+  "4447\t487\tborder/disabled",
+  "4447\t787\ttext/disabled",
+  "4447\t1071\t—",
+  "4492\t81\tDisabled · Selected",
+  "4492\t305\tLabel",
+  "4492\t487\tbackground/disabled",
+  "4492\t787\ttext/disabled",
+  "4492\t1071\t—",
+  "4565\t64\tColour tokens",
+  "4625\t125\tpalette/border/strong",
+  "4625\t457\tpalette/primary/main",
+  "4625\t789\tpalette/text/primary",
+  "4625\t1121\tpalette/border/bold",
+  "4647\t125\tUnselected · ring",
+  "4647\t457\tSelected · ring",
+  "4647\t789\tLabel",
+  "4647\t1121\tHover, pressed · ring",
+  "4713\t125\tpalette/background/hover",
+  "4713\t457\tpalette/background/selected",
+  "4713\t789\tpalette/border/focus",
+  "4713\t1121\tpalette/error/main",
+  "4735\t125\tHover · halo",
+  "4735\t457\tPressed · halo",
+  "4735\t789\tFocus · ring",
+  "4735\t1121\tError · ring",
+  "4801\t125\tpalette/border/disabled",
+  "4801\t457\tpalette/background/disabled",
+  "4801\t789\tpalette/text/disabled",
+  "4823\t125\tDisabled · ring",
+  "4823\t457\tDisabled selected · ring",
+  "4823\t789\tDisabled · label",
+  "5002\t64\t06",
+  "5024\t608\tContrast, target size, screen readers and keyboard. Ratios are computed (WCAG 2.2) from the resolved token colours.",
+  "5032\t64\tAccessibility",
+  "5120\t64\tContrast",
+  "5177\t81\tPair",
+  "5177\t901\tRatio",
+  "5177\t1051\tNeeds (WCAG 2.2 AA)",
+  "5177\t1251\tResult",
+  "5223\t81\tUnselected ring — border/strong on background/surface",
+  "5223\t1051\t3 : 1 · non-text",
+  "5224\t909\t3.37 : 1",
+  "5225\t1259\tPass",
+  "5274\t81\tHover, pressed ring — border/bold on background/surface",
+  "5274\t1051\t3 : 1 · non-text",
+  "5275\t909\t12.70 : 1",
+  "5276\t1259\tPass",
+  "5325\t81\tSelected ring — primary/main on background/surface",
+  "5325\t1051\t3 : 1 · non-text",
+  "5326\t909\t2.91 : 1",
+  "5327\t1259\tFail",
+  "5376\t81\tFocus ring — border/focus on background/surface",
+  "5376\t1051\t3 : 1 · non-text",
+  "5377\t909\t5.50 : 1",
+  "5378\t1259\tPass",
+  "5427\t81\tError ring — error/main on background/surface",
+  "5427\t1051\t3 : 1 · non-text",
+  "5428\t909\t5.25 : 1",
+  "5429\t1259\tPass",
+  "5478\t81\tLabel — text/primary on background/surface",
+  "5478\t1051\t4.5 : 1 · text",
+  "5479\t909\t19.80 : 1",
+  "5480\t1259\tPass",
+  "5529\t81\tDisabled ring — border/disabled on background/surface",
+  "5529\t1051\tExempt (1.4.11)",
+  "5530\t909\t1.30 : 1",
+  "5531\t1259\tExempt",
+  "5580\t81\tDisabled selected ring — background/disabled on background/surface",
+  "5580\t1051\tExempt (1.4.11)",
+  "5581\t909\t1.30 : 1",
+  "5582\t1259\tExempt",
+  "5631\t81\tDisabled label — text/disabled on background/surface",
+  "5631\t1051\tExempt (1.4.3)",
+  "5632\t909\t2.08 : 1",
+  "5633\t1259\tExempt",
+  "5707\t64\tTarget size",
+  "5765\t81\tLayout",
+  "5765\t321\tSmallest target",
+  "5765\t991\tNeeds (WCAG 2.2 AA · 2.5.8)",
+  "5765\t1251\tResult",
+  "5812\t81\tLabel=true",
+  "5812\t321\tHug × 28 px row · 24 × 24 px around the ring",
+  "5812\t991\t24 × 24 px",
+  "5814\t1259\tPass",
+  "5865\t81\tLabel=false",
+  "5865\t321\t24 × 24 px",
+  "5865\t991\t24 × 24 px",
+  "5867\t1259\tPass",
+  "5918\t64\t4 px padding makes the ring-only radio 24 × 24 px and labelled rows 28 px tall, so both pass 2.5.8. On touch screens use 44 × 44 px hit areas without changing how the ring looks.",
+  "5978\t64\tScreen readers and keyboard",
+  "6047\t89\tIt’s a radio group.",
+  "6047\t423\tArrow keys move the choice.",
+  "6047\t757\tOne tab stop for the group.",
+  "6047\t1091\tShow focus and errors.",
+  "6079\t89\tUse native <input type=\"radio\"> with a shared name, inside a fieldset with a legend, or role=\"radiogroup\" with aria-labelledby. Readers announce “radio button, checked, 1 of 3”. A custom control needs role=\"radio\" with aria-checked on each option. Ring-only radios (Label=false) need aria-label or aria-labelledby.",
+  "6079\t423\tDown/Right move to the next option, Up/Left to the previous, and select it; focus wraps at the ends. Space selects the focused option if none is selected.",
+  "6079\t757\tRoving tabindex: only the selected radio (or the first, if none) has tabindex=\"0\"; the rest have -1. Native radios with one name do this already. Tab leaves the group.",
+  "6079\t1091\tFocus draws a 24 px ring, 2 px border/focus; keep it visible. For Error set aria-invalid=\"true\" and link the message with aria-describedby. Disabled options are skipped by arrow keys.",
+  "6429\t64\t07",
+  "6451\t608\tHow to word each option. A label names one choice, and the group heading says what is being chosen.",
+  "6459\t64\tContent",
+  "6560\t81\tRule",
+  "6560\t616\tShows",
+  "6560\t856\tNot this",
+  "6613\t81\tSentence case",
+  "6613\t644\tGround freight",
+  "6613\t856\t\"Ground Freight\"",
+  "6678\t81\tName the choice, not the action",
+  "6678\t644\tPay on delivery",
+  "6678\t856\t\"Select to pay on delivery\"",
+  "6743\t81\tShort, one line",
+  "6743\t644\tExpedited",
+  "6743\t856\t\"Expedited shipping, which arrives in 2–3 business days\"",
+  "6808\t81\tNo trailing punctuation",
+  "6808\t644\tWill call",
+  "6808\t856\t\"Will call.\"",
+  "6871\t644\tNet 30",
+  "6889\t81\tSame pattern across the group",
+  "6889\t856\t\"Net 30\", \"Pay in 60 days\"",
+  "6907\t644\tNet 60",
+  "6964\t616\tShipping method",
+  "6996\t644\tGround freight",
+  "7000\t81\tGroup heading names the choice",
+  "7000\t856\t\"Choose one\"",
+  "7032\t644\tExpedited",
+  "7218\t64\t08",
+  "7240\t608\tUse a radio group when exactly one option from a short, visible set must be picked. Pick the control from the table first.",
+  "7248\t64\tUsage",
+  "7336\t64\tRadio, checkbox, switch or dropdown",
+  "7401\t81\tControl",
+  "7401\t421\tShows",
+  "7401\t621\tUse when",
+  "7454\t81\tWizRadio",
+  "7454\t449\tShip by air",
+  "7454\t621\tExactly one option from 2–6 must be picked, and all options should stay visible.",
+  "7519\t81\tWizCheckbox",
+  "7519\t453\tInclude tax in prices",
+  "7519\t621\tOptions can be combined, so people may pick none, one or several.",
+  "7584\t81\tWizSwitch",
+  "7584\t621\tA single setting turns on or off right away, with no Save.",
+  "7649\t81\tWizDropdown",
+  "7649\t437\tShip method",
+  "7649\t621\tOne option from a long list (more than 6), or where space is tight.",
+  "7732\t64\tDo and don't",
+  "7863\t353\tGround freight",
+  "7863\t1002\tGift wrap",
+  "7899\t353\tExpedited",
+  "7899\t1002\tPaper invoice",
+  "7935\t353\tWhite glove",
+  "7935\t1002\tSignature on delivery",
+  "8054\t113\tDo",
+  "8054\t781\tDon't",
+  "8082\t89\tUse radios when only one option can apply.",
+  "8082\t757\tDon't use radios for options that can be combined.",
+  "8114\t89\tAn order ships one way, so picking one option clears the others.",
+  "8114\t757\tRadios allow only one pick, so people cannot add gift wrap and an invoice together. Use WizCheckbox.",
+  "8282\t353\tGround freight",
+  "8282\t1021\tGround freight",
+  "8318\t353\tExpedited",
+  "8318\t1021\tExpedited",
+  "8354\t353\tWhite glove",
+  "8354\t1021\tWhite glove",
+  "8473\t113\tDo",
+  "8473\t781\tDon't",
+  "8501\t89\tPre-select the most common option.",
+  "8501\t757\tDon't leave a required group with nothing selected.",
+  "8533\t89\tThe group starts with a valid answer, and people change it only when they need to.",
+  "8533\t757\tOnce a radio is picked it cannot be cleared, so an empty start state cannot come back.",
+  "8645\t294\tGround freight, 5–7 business days",
+  "8681\t294\tExpedited, 2–3 business days",
+  "8681\t802\tGround freight, 5–7 business days",
+  "8681\t1067\tExpedited, 2–3 business days",
+  "8717\t294\tWhite glove, scheduled delivery",
+  "8717\t802\tWhite glove, scheduled delivery",
+  "8717\t1051\tWill call at Springfield DC",
+  "8753\t294\tWill call at Springfield DC",
+  "8753\t802\tNext-day air, order by 2 pm",
+  "8789\t294\tNext-day air, order by 2 pm",
+  "8872\t113\tDo",
+  "8872\t781\tDon't",
+  "8900\t89\tStack radios in one column.",
+  "8900\t757\tDon't put long or many options in a row.",
+  "8932\t89\tEach option gets its own line, so long labels stay readable and easy to scan.",
+  "8932\t757\tFive long labels crowd the row and wrap, so it is hard to tell which label belongs to which ring.",
+  "9098\t354\tPay now",
+  "9116\t1022\tPay on delivery",
+  "9134\t354\tPay on delivery",
+  "9271\t113\tDo",
+  "9271\t781\tDon't",
+  "9299\t89\tUse a group of two or more options.",
+  "9299\t757\tDon't use a single radio on its own.",
+  "9331\t89\tEach option is a real alternative, so the choice is clear.",
+  "9331\t757\tA lone radio cannot be unselected once picked, so it is not a real choice. For consent or a single yes or no, use WizCheckbox.",
+  "9541\t64\tChangelog",
+  "9598\t81\tDate",
+  "9598\t261\tChange",
+  "9641\t261\tComponent fixes: 4 px padding (24 × 24 target, 28 px labelled); Hover, Pressed, Focus, Error and Disabled · Selected added (22 variants); State split into Selected + State; gap 8; label Regular in every state.",
+  "9651\t81\t23 Nov, 2026",
+  "9706\t81\t20 Nov, 2026",
+  "9706\t261\tDocs v2 created."
+ ],
+ "renderOverflow": {}
+}

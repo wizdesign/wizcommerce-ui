@@ -1,0 +1,200 @@
+[
+  {
+    "variant": "Selected=Unselected, State=Default, Label=false",
+    "nodeId": "789:80",
+    "file": "selected-unselected-state-default-label-false.png",
+    "story": {
+      "title": "Atoms/WizRadio/Figma variants",
+      "name": "Selected=Unselected, State=Default, Label=false"
+    }
+  },
+  {
+    "variant": "Selected=Unselected, State=Default, Label=true",
+    "nodeId": "695:2",
+    "file": "selected-unselected-state-default-label-true.png",
+    "story": {
+      "title": "Atoms/WizRadio/Figma variants",
+      "name": "Selected=Unselected, State=Default, Label=true"
+    }
+  },
+  {
+    "variant": "Selected=Unselected, State=Hover, Label=true",
+    "nodeId": "60545:250939",
+    "file": "selected-unselected-state-hover-label-true.png",
+    "story": {
+      "title": "Atoms/WizRadio/Figma variants",
+      "name": "Selected=Unselected, State=Hover, Label=true"
+    }
+  },
+  {
+    "variant": "Selected=Unselected, State=Pressed, Label=true",
+    "nodeId": "60545:250943",
+    "file": "selected-unselected-state-pressed-label-true.png",
+    "story": {
+      "title": "Atoms/WizRadio/Figma variants",
+      "name": "Selected=Unselected, State=Pressed, Label=true"
+    }
+  },
+  {
+    "variant": "Selected=Unselected, State=Focus, Label=true",
+    "nodeId": "60545:250947",
+    "file": "selected-unselected-state-focus-label-true.png",
+    "story": {
+      "title": "Atoms/WizRadio/Figma variants",
+      "name": "Selected=Unselected, State=Focus, Label=true"
+    }
+  },
+  {
+    "variant": "Selected=Unselected, State=Error, Label=true",
+    "nodeId": "60545:250951",
+    "file": "selected-unselected-state-error-label-true.png",
+    "story": {
+      "title": "Atoms/WizRadio/Figma variants",
+      "name": "Selected=Unselected, State=Error, Label=true"
+    }
+  },
+  {
+    "variant": "Selected=Unselected, State=Disabled, Label=true",
+    "nodeId": "695:8",
+    "file": "selected-unselected-state-disabled-label-true.png",
+    "story": {
+      "title": "Atoms/WizRadio/Figma variants",
+      "name": "Selected=Unselected, State=Disabled, Label=true"
+    }
+  },
+  {
+    "variant": "Selected=Selected, State=Default, Label=true",
+    "nodeId": "695:5",
+    "file": "selected-selected-state-default-label-true.png",
+    "story": {
+      "title": "Atoms/WizRadio/Figma variants",
+      "name": "Selected=Selected, State=Default, Label=true"
+    }
+  },
+  {
+    "variant": "Selected=Selected, State=Hover, Label=true",
+    "nodeId": "60545:250965",
+    "file": "selected-selected-state-hover-label-true.png",
+    "story": {
+      "title": "Atoms/WizRadio/Figma variants",
+      "name": "Selected=Selected, State=Hover, Label=true"
+    }
+  },
+  {
+    "variant": "Selected=Selected, State=Pressed, Label=true",
+    "nodeId": "60545:250969",
+    "file": "selected-selected-state-pressed-label-true.png",
+    "story": {
+      "title": "Atoms/WizRadio/Figma variants",
+      "name": "Selected=Selected, State=Pressed, Label=true"
+    }
+  },
+  {
+    "variant": "Selected=Selected, State=Focus, Label=true",
+    "nodeId": "60545:250973",
+    "file": "selected-selected-state-focus-label-true.png",
+    "story": {
+      "title": "Atoms/WizRadio/Figma variants",
+      "name": "Selected=Selected, State=Focus, Label=true"
+    }
+  },
+  {
+    "variant": "Selected=Selected, State=Disabled, Label=true",
+    "nodeId": "60545:250977",
+    "file": "selected-selected-state-disabled-label-true.png",
+    "story": {
+      "title": "Atoms/WizRadio/Figma variants",
+      "name": "Selected=Selected, State=Disabled, Label=true"
+    }
+  },
+  {
+    "variant": "Selected=Unselected, State=Hover, Label=false",
+    "nodeId": "60545:250954",
+    "file": "selected-unselected-state-hover-label-false.png",
+    "story": {
+      "title": "Atoms/WizRadio/Figma variants",
+      "name": "Selected=Unselected, State=Hover, Label=false"
+    }
+  },
+  {
+    "variant": "Selected=Unselected, State=Pressed, Label=false",
+    "nodeId": "60545:250957",
+    "file": "selected-unselected-state-pressed-label-false.png",
+    "story": {
+      "title": "Atoms/WizRadio/Figma variants",
+      "name": "Selected=Unselected, State=Pressed, Label=false"
+    }
+  },
+  {
+    "variant": "Selected=Unselected, State=Focus, Label=false",
+    "nodeId": "60545:250960",
+    "file": "selected-unselected-state-focus-label-false.png",
+    "story": {
+      "title": "Atoms/WizRadio/Figma variants",
+      "name": "Selected=Unselected, State=Focus, Label=false"
+    }
+  },
+  {
+    "variant": "Selected=Unselected, State=Error, Label=false",
+    "nodeId": "60545:250963",
+    "file": "selected-unselected-state-error-label-false.png",
+    "story": {
+      "title": "Atoms/WizRadio/Figma variants",
+      "name": "Selected=Unselected, State=Error, Label=false"
+    }
+  },
+  {
+    "variant": "Selected=Unselected, State=Disabled, Label=false",
+    "nodeId": "789:86",
+    "file": "selected-unselected-state-disabled-label-false.png",
+    "story": {
+      "title": "Atoms/WizRadio/Figma variants",
+      "name": "Selected=Unselected, State=Disabled, Label=false"
+    }
+  },
+  {
+    "variant": "Selected=Selected, State=Default, Label=false",
+    "nodeId": "789:83",
+    "file": "selected-selected-state-default-label-false.png",
+    "story": {
+      "title": "Atoms/WizRadio/Figma variants",
+      "name": "Selected=Selected, State=Default, Label=false"
+    }
+  },
+  {
+    "variant": "Selected=Selected, State=Hover, Label=false",
+    "nodeId": "60545:250980",
+    "file": "selected-selected-state-hover-label-false.png",
+    "story": {
+      "title": "Atoms/WizRadio/Figma variants",
+      "name": "Selected=Selected, State=Hover, Label=false"
+    }
+  },
+  {
+    "variant": "Selected=Selected, State=Pressed, Label=false",
+    "nodeId": "60545:250983",
+    "file": "selected-selected-state-pressed-label-false.png",
+    "story": {
+      "title": "Atoms/WizRadio/Figma variants",
+      "name": "Selected=Selected, State=Pressed, Label=false"
+    }
+  },
+  {
+    "variant": "Selected=Selected, State=Focus, Label=false",
+    "nodeId": "60545:250986",
+    "file": "selected-selected-state-focus-label-false.png",
+    "story": {
+      "title": "Atoms/WizRadio/Figma variants",
+      "name": "Selected=Selected, State=Focus, Label=false"
+    }
+  },
+  {
+    "variant": "Selected=Selected, State=Disabled, Label=false",
+    "nodeId": "60545:250989",
+    "file": "selected-selected-state-disabled-label-false.png",
+    "story": {
+      "title": "Atoms/WizRadio/Figma variants",
+      "name": "Selected=Selected, State=Disabled, Label=false"
+    }
+  }
+]

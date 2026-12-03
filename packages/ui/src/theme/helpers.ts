@@ -72,26 +72,29 @@ export function shadow(theme: Theme, level: ElevationToken): string {
 }
 
 export interface FocusRingOptions {
-  /** Gap between the component edge and the ring, in px. */
-  offset?: number;
-  /** Ring corner radius token, when the outline should not follow the element's own radius. */
+  /**
+   * Corner radius of the ring. Figma draws it one step rounder than the component:
+   * xs (2) for square and slightly rounded controls, full for pills.
+   */
   radius?: RadiusToken;
 }
 
 /**
- * The design-system focus ring: 2px `border/focus`, shown for keyboard focus only.
- * Spread into the root style of any focusable element.
+ * The design-system focus ring, shown for keyboard focus only: a 2 px `border/focus` ring with a
+ * 2 px gap outside the component, as drawn in Figma (a ring 4 px outside the edge).
+ * Uses ::before, so it adds `position: relative`.
  */
-export function focusRing(
-  theme: Theme,
-  { offset = 2, radius }: FocusRingOptions = {},
-): CSSObject {
+export function focusRing(theme: Theme, { radius = "xs" }: FocusRingOptions = {}): CSSObject {
   return {
+    position: "relative",
     outline: "none",
-    "&:focus-visible": {
-      outline: `2px solid ${wizTokens(theme).palette["border/focus"]}`,
-      outlineOffset: px(offset),
-      ...(radius ? { borderRadius: corner(theme, radius) } : null),
+    "&:focus-visible::before": {
+      content: '""',
+      position: "absolute",
+      inset: -4,
+      border: `2px solid ${wizTokens(theme).palette["border/focus"]}`,
+      borderRadius: corner(theme, radius),
+      pointerEvents: "none",
     },
   };
 }

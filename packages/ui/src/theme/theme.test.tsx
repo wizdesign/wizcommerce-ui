@@ -40,7 +40,9 @@ describe("helpers", () => {
   });
   it("draws the focus ring with border/focus on :focus-visible only", () => {
     const ring = focusRing(theme) as Record<string, Record<string, string>>;
-    expect(ring["&:focus-visible"]?.outline).toBe(`2px solid ${palette.light["border/focus"]}`);
+    expect(ring["&:focus-visible::before"]?.border).toBe(
+      `2px solid ${palette.light["border/focus"]}`,
+    );
   });
   it("builds transitions from motion tokens", () => {
     expect(ease(theme, "color")).toBe("color 150ms cubic-bezier(0.4, 0, 0.2, 1) 0ms");

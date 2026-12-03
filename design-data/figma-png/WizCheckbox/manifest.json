@@ -1,0 +1,578 @@
+[
+  {
+    "variant": "Checked=Unchecked, State=Default, Label=true, Color=Orange",
+    "nodeId": "694:2",
+    "file": "checked-unchecked-state-default-label-true-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Default, Label=true, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Checked, State=Default, Label=true, Color=Orange",
+    "nodeId": "694:5",
+    "file": "checked-checked-state-default-label-true-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Checked, State=Default, Label=true, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Checked, State=Disabled, Label=true, Color=Orange",
+    "nodeId": "56202:45843",
+    "file": "checked-checked-state-disabled-label-true-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Checked, State=Disabled, Label=true, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Unchecked, State=Disabled, Label=true, Color=Orange",
+    "nodeId": "694:11",
+    "file": "checked-unchecked-state-disabled-label-true-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Disabled, Label=true, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Unchecked, State=Default, Label=false, Color=Orange",
+    "nodeId": "785:78",
+    "file": "checked-unchecked-state-default-label-false-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Default, Label=false, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Checked, State=Default, Label=false, Color=Orange",
+    "nodeId": "785:81",
+    "file": "checked-checked-state-default-label-false-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Checked, State=Default, Label=false, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Checked, State=Disabled, Label=false, Color=Orange",
+    "nodeId": "56202:88510",
+    "file": "checked-checked-state-disabled-label-false-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Checked, State=Disabled, Label=false, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Unchecked, State=Disabled, Label=false, Color=Orange",
+    "nodeId": "785:85",
+    "file": "checked-unchecked-state-disabled-label-false-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Disabled, Label=false, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Unchecked, State=Hover, Label=true, Color=Orange",
+    "nodeId": "60001:565537",
+    "file": "checked-unchecked-state-hover-label-true-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Hover, Label=true, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Unchecked, State=Focus, Label=true, Color=Orange",
+    "nodeId": "60001:565540",
+    "file": "checked-unchecked-state-focus-label-true-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Focus, Label=true, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Unchecked, State=Error, Label=true, Color=Orange",
+    "nodeId": "60001:565543",
+    "file": "checked-unchecked-state-error-label-true-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Error, Label=true, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Checked, State=Hover, Label=true, Color=Orange",
+    "nodeId": "60001:565546",
+    "file": "checked-checked-state-hover-label-true-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Checked, State=Hover, Label=true, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Checked, State=Focus, Label=true, Color=Orange",
+    "nodeId": "60001:565552",
+    "file": "checked-checked-state-focus-label-true-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Checked, State=Focus, Label=true, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Indeterminate, State=Default, Label=true, Color=Orange",
+    "nodeId": "60001:565564",
+    "file": "checked-indeterminate-state-default-label-true-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Indeterminate, State=Default, Label=true, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Indeterminate, State=Hover, Label=true, Color=Orange",
+    "nodeId": "60001:565571",
+    "file": "checked-indeterminate-state-hover-label-true-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Indeterminate, State=Hover, Label=true, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Indeterminate, State=Focus, Label=true, Color=Orange",
+    "nodeId": "60001:565578",
+    "file": "checked-indeterminate-state-focus-label-true-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Indeterminate, State=Focus, Label=true, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Indeterminate, State=Disabled, Label=true, Color=Orange",
+    "nodeId": "60001:565585",
+    "file": "checked-indeterminate-state-disabled-label-true-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Indeterminate, State=Disabled, Label=true, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Unchecked, State=Hover, Label=false, Color=Orange",
+    "nodeId": "60001:565599",
+    "file": "checked-unchecked-state-hover-label-false-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Hover, Label=false, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Unchecked, State=Focus, Label=false, Color=Orange",
+    "nodeId": "60001:565601",
+    "file": "checked-unchecked-state-focus-label-false-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Focus, Label=false, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Unchecked, State=Error, Label=false, Color=Orange",
+    "nodeId": "60001:565603",
+    "file": "checked-unchecked-state-error-label-false-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Error, Label=false, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Checked, State=Hover, Label=false, Color=Orange",
+    "nodeId": "60001:565605",
+    "file": "checked-checked-state-hover-label-false-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Checked, State=Hover, Label=false, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Checked, State=Focus, Label=false, Color=Orange",
+    "nodeId": "60001:565610",
+    "file": "checked-checked-state-focus-label-false-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Checked, State=Focus, Label=false, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Indeterminate, State=Default, Label=false, Color=Orange",
+    "nodeId": "60001:565620",
+    "file": "checked-indeterminate-state-default-label-false-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Indeterminate, State=Default, Label=false, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Indeterminate, State=Hover, Label=false, Color=Orange",
+    "nodeId": "60001:565626",
+    "file": "checked-indeterminate-state-hover-label-false-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Indeterminate, State=Hover, Label=false, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Indeterminate, State=Focus, Label=false, Color=Orange",
+    "nodeId": "60001:565632",
+    "file": "checked-indeterminate-state-focus-label-false-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Indeterminate, State=Focus, Label=false, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Indeterminate, State=Disabled, Label=false, Color=Orange",
+    "nodeId": "60001:565638",
+    "file": "checked-indeterminate-state-disabled-label-false-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Indeterminate, State=Disabled, Label=false, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Unchecked, State=Default, Label=true, Color=Black",
+    "nodeId": "60516:437981",
+    "file": "checked-unchecked-state-default-label-true-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Default, Label=true, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Checked, State=Default, Label=true, Color=Black",
+    "nodeId": "60516:437984",
+    "file": "checked-checked-state-default-label-true-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Checked, State=Default, Label=true, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Checked, State=Disabled, Label=true, Color=Black",
+    "nodeId": "60516:437990",
+    "file": "checked-checked-state-disabled-label-true-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Checked, State=Disabled, Label=true, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Unchecked, State=Disabled, Label=true, Color=Black",
+    "nodeId": "60516:437996",
+    "file": "checked-unchecked-state-disabled-label-true-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Disabled, Label=true, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Unchecked, State=Default, Label=false, Color=Black",
+    "nodeId": "60516:437999",
+    "file": "checked-unchecked-state-default-label-false-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Default, Label=false, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Checked, State=Default, Label=false, Color=Black",
+    "nodeId": "60516:438002",
+    "file": "checked-checked-state-default-label-false-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Checked, State=Default, Label=false, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Checked, State=Disabled, Label=false, Color=Black",
+    "nodeId": "60516:438008",
+    "file": "checked-checked-state-disabled-label-false-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Checked, State=Disabled, Label=false, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Unchecked, State=Disabled, Label=false, Color=Black",
+    "nodeId": "60516:438014",
+    "file": "checked-unchecked-state-disabled-label-false-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Disabled, Label=false, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Unchecked, State=Hover, Label=true, Color=Black",
+    "nodeId": "60516:438017",
+    "file": "checked-unchecked-state-hover-label-true-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Hover, Label=true, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Unchecked, State=Focus, Label=true, Color=Black",
+    "nodeId": "60516:438021",
+    "file": "checked-unchecked-state-focus-label-true-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Focus, Label=true, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Unchecked, State=Error, Label=true, Color=Black",
+    "nodeId": "60516:438025",
+    "file": "checked-unchecked-state-error-label-true-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Error, Label=true, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Checked, State=Hover, Label=true, Color=Black",
+    "nodeId": "60516:438028",
+    "file": "checked-checked-state-hover-label-true-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Checked, State=Hover, Label=true, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Checked, State=Focus, Label=true, Color=Black",
+    "nodeId": "60516:438035",
+    "file": "checked-checked-state-focus-label-true-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Checked, State=Focus, Label=true, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Indeterminate, State=Default, Label=true, Color=Black",
+    "nodeId": "60516:438042",
+    "file": "checked-indeterminate-state-default-label-true-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Indeterminate, State=Default, Label=true, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Indeterminate, State=Hover, Label=true, Color=Black",
+    "nodeId": "60516:438046",
+    "file": "checked-indeterminate-state-hover-label-true-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Indeterminate, State=Hover, Label=true, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Indeterminate, State=Focus, Label=true, Color=Black",
+    "nodeId": "60516:438051",
+    "file": "checked-indeterminate-state-focus-label-true-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Indeterminate, State=Focus, Label=true, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Indeterminate, State=Disabled, Label=true, Color=Black",
+    "nodeId": "60516:438056",
+    "file": "checked-indeterminate-state-disabled-label-true-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Indeterminate, State=Disabled, Label=true, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Unchecked, State=Hover, Label=false, Color=Black",
+    "nodeId": "60516:438060",
+    "file": "checked-unchecked-state-hover-label-false-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Hover, Label=false, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Unchecked, State=Focus, Label=false, Color=Black",
+    "nodeId": "60516:438064",
+    "file": "checked-unchecked-state-focus-label-false-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Focus, Label=false, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Unchecked, State=Error, Label=false, Color=Black",
+    "nodeId": "60516:438068",
+    "file": "checked-unchecked-state-error-label-false-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Error, Label=false, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Checked, State=Hover, Label=false, Color=Black",
+    "nodeId": "60516:438071",
+    "file": "checked-checked-state-hover-label-false-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Checked, State=Hover, Label=false, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Checked, State=Focus, Label=false, Color=Black",
+    "nodeId": "60516:438078",
+    "file": "checked-checked-state-focus-label-false-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Checked, State=Focus, Label=false, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Indeterminate, State=Default, Label=false, Color=Black",
+    "nodeId": "60516:438085",
+    "file": "checked-indeterminate-state-default-label-false-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Indeterminate, State=Default, Label=false, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Indeterminate, State=Hover, Label=false, Color=Black",
+    "nodeId": "60516:438089",
+    "file": "checked-indeterminate-state-hover-label-false-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Indeterminate, State=Hover, Label=false, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Indeterminate, State=Focus, Label=false, Color=Black",
+    "nodeId": "60516:438094",
+    "file": "checked-indeterminate-state-focus-label-false-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Indeterminate, State=Focus, Label=false, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Indeterminate, State=Disabled, Label=false, Color=Black",
+    "nodeId": "60516:438099",
+    "file": "checked-indeterminate-state-disabled-label-false-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Indeterminate, State=Disabled, Label=false, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Unchecked, State=Pressed, Label=true, Color=Orange",
+    "nodeId": "60517:453988",
+    "file": "checked-unchecked-state-pressed-label-true-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Pressed, Label=true, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Checked, State=Pressed, Label=true, Color=Orange",
+    "nodeId": "60517:453992",
+    "file": "checked-checked-state-pressed-label-true-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Checked, State=Pressed, Label=true, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Indeterminate, State=Pressed, Label=true, Color=Orange",
+    "nodeId": "60517:454001",
+    "file": "checked-indeterminate-state-pressed-label-true-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Indeterminate, State=Pressed, Label=true, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Unchecked, State=Pressed, Label=false, Color=Orange",
+    "nodeId": "60517:454006",
+    "file": "checked-unchecked-state-pressed-label-false-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Pressed, Label=false, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Checked, State=Pressed, Label=false, Color=Orange",
+    "nodeId": "60517:454010",
+    "file": "checked-checked-state-pressed-label-false-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Checked, State=Pressed, Label=false, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Indeterminate, State=Pressed, Label=false, Color=Orange",
+    "nodeId": "60517:454019",
+    "file": "checked-indeterminate-state-pressed-label-false-color-orange.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Indeterminate, State=Pressed, Label=false, Color=Orange"
+    }
+  },
+  {
+    "variant": "Checked=Unchecked, State=Pressed, Label=true, Color=Black",
+    "nodeId": "60517:454032",
+    "file": "checked-unchecked-state-pressed-label-true-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Pressed, Label=true, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Checked, State=Pressed, Label=true, Color=Black",
+    "nodeId": "60517:454036",
+    "file": "checked-checked-state-pressed-label-true-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Checked, State=Pressed, Label=true, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Indeterminate, State=Pressed, Label=true, Color=Black",
+    "nodeId": "60517:454045",
+    "file": "checked-indeterminate-state-pressed-label-true-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Indeterminate, State=Pressed, Label=true, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Unchecked, State=Pressed, Label=false, Color=Black",
+    "nodeId": "60517:454050",
+    "file": "checked-unchecked-state-pressed-label-false-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Unchecked, State=Pressed, Label=false, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Checked, State=Pressed, Label=false, Color=Black",
+    "nodeId": "60517:454054",
+    "file": "checked-checked-state-pressed-label-false-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Checked, State=Pressed, Label=false, Color=Black"
+    }
+  },
+  {
+    "variant": "Checked=Indeterminate, State=Pressed, Label=false, Color=Black",
+    "nodeId": "60517:454063",
+    "file": "checked-indeterminate-state-pressed-label-false-color-black.png",
+    "story": {
+      "title": "Atoms/WizCheckbox/Figma variants",
+      "name": "Checked=Indeterminate, State=Pressed, Label=false, Color=Black"
+    }
+  }
+]

@@ -1,0 +1,74 @@
+[
+  {
+    "variant": "State=default, Size=md",
+    "nodeId": "1249:10",
+    "file": "state-default-size-md.png",
+    "story": {
+      "title": "Atoms/WizNavIconButton/Figma variants",
+      "name": "State=default, Size=md"
+    }
+  },
+  {
+    "variant": "State=default, Size=sm",
+    "nodeId": "2895:12399",
+    "file": "state-default-size-sm.png",
+    "story": {
+      "title": "Atoms/WizNavIconButton/Figma variants",
+      "name": "State=default, Size=sm"
+    }
+  },
+  {
+    "variant": "State=hover, Size=sm",
+    "nodeId": "2895:12722",
+    "file": "state-hover-size-sm.png",
+    "story": {
+      "title": "Atoms/WizNavIconButton/Figma variants",
+      "name": "State=hover, Size=sm"
+    }
+  },
+  {
+    "variant": "State=active, Size=sm",
+    "nodeId": "2895:12730",
+    "file": "state-active-size-sm.png",
+    "story": {
+      "title": "Atoms/WizNavIconButton/Figma variants",
+      "name": "State=active, Size=sm"
+    }
+  },
+  {
+    "variant": "State=hover, Size=md",
+    "nodeId": "1249:14",
+    "file": "state-hover-size-md.png",
+    "story": {
+      "title": "Atoms/WizNavIconButton/Figma variants",
+      "name": "State=hover, Size=md"
+    }
+  },
+  {
+    "variant": "State=active, Size=md",
+    "nodeId": "1249:18",
+    "file": "state-active-size-md.png",
+    "story": {
+      "title": "Atoms/WizNavIconButton/Figma variants",
+      "name": "State=active, Size=md"
+    }
+  },
+  {
+    "variant": "State=focus, Size=sm",
+    "nodeId": "60635:912738",
+    "file": "state-focus-size-sm.png",
+    "story": {
+      "title": "Atoms/WizNavIconButton/Figma variants",
+      "name": "State=focus, Size=sm"
+    }
+  },
+  {
+    "variant": "State=focus, Size=md",
+    "nodeId": "60635:912741",
+    "file": "state-focus-size-md.png",
+    "story": {
+      "title": "Atoms/WizNavIconButton/Figma variants",
+      "name": "State=focus, Size=md"
+    }
+  }
+]

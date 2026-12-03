@@ -83,7 +83,7 @@ const Root = styled("span", {
   return {
     ...(t.outline ? insideStroke(theme, t.outline) : {}),
     ...textStyle(theme, TEXT[type][size]),
-    ...(focusable ? focusRing(theme) : {}),
+    ...(focusable ? focusRing(theme, { radius: shape === "squared" ? "sm" : "full" }) : {}),
     display: "inline-flex",
     alignItems: "center",
     flexShrink: 0,

@@ -1,0 +1,182 @@
+[
+  {
+    "variant": "Size=md, Checked=On, State=Default",
+    "nodeId": "892:5",
+    "file": "size-md-checked-on-state-default.png",
+    "story": {
+      "title": "Atoms/WizSwitch/Figma variants",
+      "name": "Size=md, Checked=On, State=Default"
+    }
+  },
+  {
+    "variant": "Size=sm, Checked=On, State=Default",
+    "nodeId": "53809:9929",
+    "file": "size-sm-checked-on-state-default.png",
+    "story": {
+      "title": "Atoms/WizSwitch/Figma variants",
+      "name": "Size=sm, Checked=On, State=Default"
+    }
+  },
+  {
+    "variant": "Size=md, Checked=Off, State=Default",
+    "nodeId": "892:7",
+    "file": "size-md-checked-off-state-default.png",
+    "story": {
+      "title": "Atoms/WizSwitch/Figma variants",
+      "name": "Size=md, Checked=Off, State=Default"
+    }
+  },
+  {
+    "variant": "Size=sm, Checked=Off, State=Default",
+    "nodeId": "53809:9931",
+    "file": "size-sm-checked-off-state-default.png",
+    "story": {
+      "title": "Atoms/WizSwitch/Figma variants",
+      "name": "Size=sm, Checked=Off, State=Default"
+    }
+  },
+  {
+    "variant": "Size=md, Checked=On, State=Disabled",
+    "nodeId": "977:5",
+    "file": "size-md-checked-on-state-disabled.png",
+    "story": {
+      "title": "Atoms/WizSwitch/Figma variants",
+      "name": "Size=md, Checked=On, State=Disabled"
+    }
+  },
+  {
+    "variant": "Size=sm, Checked=On, State=Disabled",
+    "nodeId": "53809:9933",
+    "file": "size-sm-checked-on-state-disabled.png",
+    "story": {
+      "title": "Atoms/WizSwitch/Figma variants",
+      "name": "Size=sm, Checked=On, State=Disabled"
+    }
+  },
+  {
+    "variant": "Size=md, Checked=Off, State=Disabled",
+    "nodeId": "977:7",
+    "file": "size-md-checked-off-state-disabled.png",
+    "story": {
+      "title": "Atoms/WizSwitch/Figma variants",
+      "name": "Size=md, Checked=Off, State=Disabled"
+    }
+  },
+  {
+    "variant": "Size=sm, Checked=Off, State=Disabled",
+    "nodeId": "53809:9935",
+    "file": "size-sm-checked-off-state-disabled.png",
+    "story": {
+      "title": "Atoms/WizSwitch/Figma variants",
+      "name": "Size=sm, Checked=Off, State=Disabled"
+    }
+  },
+  {
+    "variant": "Size=md, Checked=On, State=Hover",
+    "nodeId": "60552:370635",
+    "file": "size-md-checked-on-state-hover.png",
+    "story": {
+      "title": "Atoms/WizSwitch/Figma variants",
+      "name": "Size=md, Checked=On, State=Hover"
+    }
+  },
+  {
+    "variant": "Size=sm, Checked=On, State=Hover",
+    "nodeId": "60552:370638",
+    "file": "size-sm-checked-on-state-hover.png",
+    "story": {
+      "title": "Atoms/WizSwitch/Figma variants",
+      "name": "Size=sm, Checked=On, State=Hover"
+    }
+  },
+  {
+    "variant": "Size=md, Checked=Off, State=Hover",
+    "nodeId": "60552:370641",
+    "file": "size-md-checked-off-state-hover.png",
+    "story": {
+      "title": "Atoms/WizSwitch/Figma variants",
+      "name": "Size=md, Checked=Off, State=Hover"
+    }
+  },
+  {
+    "variant": "Size=sm, Checked=Off, State=Hover",
+    "nodeId": "60552:370644",
+    "file": "size-sm-checked-off-state-hover.png",
+    "story": {
+      "title": "Atoms/WizSwitch/Figma variants",
+      "name": "Size=sm, Checked=Off, State=Hover"
+    }
+  },
+  {
+    "variant": "Size=md, Checked=On, State=Pressed",
+    "nodeId": "60552:370647",
+    "file": "size-md-checked-on-state-pressed.png",
+    "story": {
+      "title": "Atoms/WizSwitch/Figma variants",
+      "name": "Size=md, Checked=On, State=Pressed"
+    }
+  },
+  {
+    "variant": "Size=sm, Checked=On, State=Pressed",
+    "nodeId": "60552:370650",
+    "file": "size-sm-checked-on-state-pressed.png",
+    "story": {
+      "title": "Atoms/WizSwitch/Figma variants",
+      "name": "Size=sm, Checked=On, State=Pressed"
+    }
+  },
+  {
+    "variant": "Size=md, Checked=Off, State=Pressed",
+    "nodeId": "60552:370653",
+    "file": "size-md-checked-off-state-pressed.png",
+    "story": {
+      "title": "Atoms/WizSwitch/Figma variants",
+      "name": "Size=md, Checked=Off, State=Pressed"
+    }
+  },
+  {
+    "variant": "Size=sm, Checked=Off, State=Pressed",
+    "nodeId": "60552:370656",
+    "file": "size-sm-checked-off-state-pressed.png",
+    "story": {
+      "title": "Atoms/WizSwitch/Figma variants",
+      "name": "Size=sm, Checked=Off, State=Pressed"
+    }
+  },
+  {
+    "variant": "Size=md, Checked=On, State=Focus",
+    "nodeId": "60552:370659",
+    "file": "size-md-checked-on-state-focus.png",
+    "story": {
+      "title": "Atoms/WizSwitch/Figma variants",
+      "name": "Size=md, Checked=On, State=Focus"
+    }
+  },
+  {
+    "variant": "Size=sm, Checked=On, State=Focus",
+    "nodeId": "60552:370661",
+    "file": "size-sm-checked-on-state-focus.png",
+    "story": {
+      "title": "Atoms/WizSwitch/Figma variants",
+      "name": "Size=sm, Checked=On, State=Focus"
+    }
+  },
+  {
+    "variant": "Size=md, Checked=Off, State=Focus",
+    "nodeId": "60552:370663",
+    "file": "size-md-checked-off-state-focus.png",
+    "story": {
+      "title": "Atoms/WizSwitch/Figma variants",
+      "name": "Size=md, Checked=Off, State=Focus"
+    }
+  },
+  {
+    "variant": "Size=sm, Checked=Off, State=Focus",
+    "nodeId": "60552:370666",
+    "file": "size-sm-checked-off-state-focus.png",
+    "story": {
+      "title": "Atoms/WizSwitch/Figma variants",
+      "name": "Size=sm, Checked=Off, State=Focus"
+    }
+  }
+]

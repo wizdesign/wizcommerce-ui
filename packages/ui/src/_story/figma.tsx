@@ -22,28 +22,36 @@ export interface FigmaMapping {
   density?: (p: FigmaProps) => Density | undefined;
 }
 
+export interface FigmaSize {
+  w: number;
+  h: number;
+  /** Room for drawing outside the frame (a focus ring), matching Figma's export bounds. */
+  outset?: { left: number; top: number; right: number; bottom: number };
+}
+
 /** Exactly the Figma frame size, so a size or position mismatch shows up in the pixel diff. */
-export function FigmaFrame({ w, h, children }: { w: number; h: number; children: ReactNode }) {
+export function FigmaFrame({ w, h, outset, children }: FigmaSize & { children: ReactNode }) {
+  const o = outset ?? { left: 0, top: 0, right: 0, bottom: 0 };
   return (
     <div
       data-visual-target
       style={{
-        width: w,
-        height: h,
-        display: "flex",
-        alignItems: "flex-start",
-        overflow: "visible",
+        width: "fit-content",
+        padding: `${o.top}px ${o.right}px ${o.bottom}px ${o.left}px`,
       }}
     >
-      {children}
+      <div style={{ width: w, height: h, display: "flex", alignItems: "flex-start" }}>
+        {children}
+      </div>
     </div>
   );
 }
 
+/** One generated story: the mapped component in its Figma-sized frame, with any forced state. */
 export function figmaStory(
   mapping: FigmaMapping,
   props: FigmaProps,
-  size: { w: number; h: number },
+  size: FigmaSize,
 ): StoryObj {
   const state = mapping.state?.(props);
   return {

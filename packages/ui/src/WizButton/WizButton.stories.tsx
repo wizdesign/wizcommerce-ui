@@ -1,0 +1,71 @@
+import type { Meta, StoryObj } from "@storybook/react";
+import { useTheme } from "@mui/material/styles";
+import { color } from "../theme";
+import { iconNames } from "../icons";
+import { WizButton } from "./WizButton";
+
+const meta: Meta<typeof WizButton> = {
+  title: "Atoms/WizButton",
+  component: WizButton,
+  args: { label: "Place order", variant: "primary", size: "md", surface: "default" },
+  argTypes: {
+    iconLeft: { control: "select", options: [undefined, ...iconNames] },
+    iconRight: { control: "select", options: [undefined, ...iconNames] },
+  },
+};
+export default meta;
+
+export const Playground: StoryObj<typeof WizButton> = {};
+
+/** A form footer: one primary action, a secondary alternative, a tertiary escape. */
+export const Actions: StoryObj<typeof WizButton> = {
+  render: () => (
+    <div style={{ display: "flex", gap: 12, alignItems: "center" }}>
+      <WizButton variant="tertiary" size="md" label="Cancel" />
+      <WizButton variant="secondary" size="md" label="Save draft" />
+      <WizButton size="md" label="Place order" iconRight="chevron-right" />
+      <WizButton
+        variant="secondary"
+        size="md"
+        iconOnly
+        iconLeft="more-actions"
+        aria-label="More actions"
+      />
+    </div>
+  ),
+};
+
+export const Loading: StoryObj<typeof WizButton> = {
+  args: { loading: true, label: "Placing order" },
+};
+
+/** Inverse buttons sit on dark surfaces such as toasts and coachmarks. */
+export const OnDarkSurface: StoryObj<typeof WizButton> = {
+  render: function OnDarkSurface() {
+    const theme = useTheme();
+    return (
+      <div
+        style={{
+          display: "flex",
+          gap: 12,
+          padding: 16,
+          background: color(theme, "background/bold"),
+        }}
+      >
+        <WizButton surface="inverse" size="md" label="View order" />
+        <WizButton surface="inverse" variant="secondary" size="md" label="Dismiss" />
+        <WizButton surface="inverse" variant="tertiary" size="md" label="Undo" />
+      </div>
+    );
+  },
+};
+
+export const WizPilot: StoryObj<typeof WizButton> = {
+  render: () => (
+    <div style={{ display: "flex", gap: 12, alignItems: "center" }}>
+      <WizButton variant="wizpilot-ask" size="md" />
+      <WizButton variant="wizpilot-summarize" size="md" />
+      <WizButton variant="wizpilot" size="md" label="Draft reply" />
+    </div>
+  ),
+};
