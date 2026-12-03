@@ -1,0 +1,20 @@
+[
+  {
+    "variant": "State=Live",
+    "nodeId": "60738:44664",
+    "file": "state-live.png",
+    "story": {
+      "title": "Atoms/WizWaveform/Figma variants",
+      "name": "State=Live"
+    }
+  },
+  {
+    "variant": "State=Paused",
+    "nodeId": "60738:44785",
+    "file": "state-paused.png",
+    "story": {
+      "title": "Atoms/WizWaveform/Figma variants",
+      "name": "State=Paused"
+    }
+  }
+]

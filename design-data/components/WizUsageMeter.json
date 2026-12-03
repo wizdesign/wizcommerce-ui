@@ -1,0 +1,1373 @@
+{
+ "name": "WizUsageMeter",
+ "id": "59230:590903",
+ "description": "Shared-credit usage meter: plan allowance + overage zone (up to cap). Over plan and Paused show a state word under the start of the track.\nSet usage with right padding on each zone: padding = zone width × (1 − used share). Plan zone fills the width; overage zone is 120 px. Height hugs (34 px).",
+ "defs": {
+  "Plan label": {
+   "type": "TEXT",
+   "default": "6,000 plan"
+  },
+  "Cap label": {
+   "type": "TEXT",
+   "default": "7,200 overage cap"
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "On track",
+   "options": [
+    "On track",
+    "Over plan",
+    "Paused"
+   ]
+  }
+ },
+ "variants": [
+  {
+   "name": "State=On track",
+   "id": "59230:590870",
+   "props": {
+    "State": "On track"
+   },
+   "tree": {
+    "n": "State=On track",
+    "t": "COMPONENT",
+    "w": 720,
+    "h": 34,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "MIN"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "itemSpacing": "spacing/2"
+    },
+    "c": [
+     {
+      "n": "track",
+      "t": "FRAME",
+      "w": 720,
+      "h": 8,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 4,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "sizing": "FILL/HUG",
+      "bound": {
+       "itemSpacing": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "plan",
+        "t": "FRAME",
+        "w": 596,
+        "h": 8,
+        "x": 0,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          321,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "clip": true,
+        "fills": [
+         {
+          "c": "#f5f5f4",
+          "v": "palette/background/muted"
+         }
+        ],
+        "c": [
+         {
+          "n": "used",
+          "t": "FRAME",
+          "w": 275,
+          "h": 8,
+          "x": 0,
+          "y": 0,
+          "sizing": "FILL/FILL",
+          "grow": 1,
+          "bound": {
+           "topLeftRadius": "shape/radius/full",
+           "topRightRadius": "shape/radius/full",
+           "bottomLeftRadius": "shape/radius/full",
+           "bottomRightRadius": "shape/radius/full"
+          },
+          "radius": 999,
+          "clip": true,
+          "fills": [
+           {
+            "c": "#b94100",
+            "v": "palette/primary/dark"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "n": "overage",
+        "t": "FRAME",
+        "w": 120,
+        "h": 8,
+        "x": 600,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          120,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FIXED/FILL",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "clip": true,
+        "fills": [
+         {
+          "c": "#fff8e6",
+          "v": "palette/warning/bg"
+         }
+        ],
+        "c": [
+         {
+          "n": "used",
+          "t": "FRAME",
+          "hidden": true,
+          "w": 1,
+          "h": 8,
+          "x": 600,
+          "y": 0,
+          "sizing": "FIXED/FIXED",
+          "grow": 1,
+          "bound": {
+           "topLeftRadius": "shape/radius/full",
+           "topRightRadius": "shape/radius/full",
+           "bottomLeftRadius": "shape/radius/full",
+           "bottomRightRadius": "shape/radius/full"
+          },
+          "radius": 999,
+          "clip": true,
+          "fills": [
+           {
+            "c": "#f5ba20",
+            "v": "palette/warning/main"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "labels",
+      "t": "FRAME",
+      "w": 720,
+      "h": 18,
+      "x": 0,
+      "y": 16,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 4,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "sizing": "FILL/HUG",
+      "bound": {
+       "itemSpacing": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "plan label",
+        "t": "FRAME",
+        "w": 596,
+        "h": 18,
+        "x": 0,
+        "y": 16,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "MAX",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "clip": true,
+        "c": [
+         {
+          "n": "Plan label",
+          "t": "TEXT",
+          "w": 58,
+          "h": 18,
+          "x": 538,
+          "y": 16,
+          "props": {
+           "characters": "Plan label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "6,000 plan",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         }
+        ]
+       },
+       {
+        "n": "cap label",
+        "t": "FRAME",
+        "w": 120,
+        "h": 18,
+        "x": 600,
+        "y": 16,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "MAX",
+         "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "c": [
+         {
+          "n": "Cap label",
+          "t": "TEXT",
+          "w": 101,
+          "h": 18,
+          "x": 619,
+          "y": 16,
+          "props": {
+           "characters": "Cap label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "7,200 overage cap",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Over plan",
+   "id": "59230:590881",
+   "props": {
+    "State": "Over plan"
+   },
+   "tree": {
+    "n": "State=Over plan",
+    "t": "COMPONENT",
+    "w": 720,
+    "h": 34,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "MIN"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "itemSpacing": "spacing/2"
+    },
+    "c": [
+     {
+      "n": "track",
+      "t": "FRAME",
+      "w": 720,
+      "h": 8,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 4,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "sizing": "FILL/HUG",
+      "bound": {
+       "itemSpacing": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "plan",
+        "t": "FRAME",
+        "w": 596,
+        "h": 8,
+        "x": 0,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "clip": true,
+        "fills": [
+         {
+          "c": "#f5f5f4",
+          "v": "palette/background/muted"
+         }
+        ],
+        "c": [
+         {
+          "n": "used",
+          "t": "FRAME",
+          "w": 596,
+          "h": 8,
+          "x": 0,
+          "y": 0,
+          "sizing": "FILL/FILL",
+          "grow": 1,
+          "bound": {
+           "topLeftRadius": "shape/radius/full",
+           "topRightRadius": "shape/radius/full",
+           "bottomLeftRadius": "shape/radius/full",
+           "bottomRightRadius": "shape/radius/full"
+          },
+          "radius": 999,
+          "clip": true,
+          "fills": [
+           {
+            "c": "#b94100",
+            "v": "palette/primary/dark"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "n": "overage",
+        "t": "FRAME",
+        "w": 120,
+        "h": 8,
+        "x": 600,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          72,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FIXED/FILL",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "clip": true,
+        "fills": [
+         {
+          "c": "#fff8e6",
+          "v": "palette/warning/bg"
+         }
+        ],
+        "c": [
+         {
+          "n": "used",
+          "t": "FRAME",
+          "w": 48,
+          "h": 8,
+          "x": 600,
+          "y": 0,
+          "sizing": "FILL/FILL",
+          "grow": 1,
+          "bound": {
+           "topLeftRadius": "shape/radius/full",
+           "topRightRadius": "shape/radius/full",
+           "bottomLeftRadius": "shape/radius/full",
+           "bottomRightRadius": "shape/radius/full"
+          },
+          "radius": 999,
+          "clip": true,
+          "fills": [
+           {
+            "c": "#f5ba20",
+            "v": "palette/warning/main"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "labels",
+      "t": "FRAME",
+      "w": 720,
+      "h": 18,
+      "x": 0,
+      "y": 16,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 4,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "sizing": "FILL/HUG",
+      "bound": {
+       "itemSpacing": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "plan label",
+        "t": "FRAME",
+        "w": 596,
+        "h": 18,
+        "x": 0,
+        "y": 16,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "SPACE_BETWEEN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "clip": true,
+        "c": [
+         {
+          "n": "State",
+          "t": "TEXT",
+          "w": 56,
+          "h": 18,
+          "x": 0,
+          "y": 16,
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#7a5500",
+            "v": "palette/warning/text"
+           }
+          ],
+          "text": "Over plan",
+          "style": "Text/XS/Medium",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Plan label",
+          "t": "TEXT",
+          "w": 58,
+          "h": 18,
+          "x": 538,
+          "y": 16,
+          "props": {
+           "characters": "Plan label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "6,000 plan",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         }
+        ]
+       },
+       {
+        "n": "cap label",
+        "t": "FRAME",
+        "w": 120,
+        "h": 18,
+        "x": 600,
+        "y": 16,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "MAX",
+         "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "c": [
+         {
+          "n": "Cap label",
+          "t": "TEXT",
+          "w": 101,
+          "h": 18,
+          "x": 619,
+          "y": 16,
+          "props": {
+           "characters": "Cap label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#d49800",
+            "v": "palette/warning/dark"
+           }
+          ],
+          "text": "7,200 overage cap",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Paused",
+   "id": "59230:590892",
+   "props": {
+    "State": "Paused"
+   },
+   "tree": {
+    "n": "State=Paused",
+    "t": "COMPONENT",
+    "w": 720,
+    "h": 34,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "MIN"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "itemSpacing": "spacing/2"
+    },
+    "c": [
+     {
+      "n": "track",
+      "t": "FRAME",
+      "w": 720,
+      "h": 8,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 4,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "sizing": "FILL/HUG",
+      "bound": {
+       "itemSpacing": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "plan",
+        "t": "FRAME",
+        "w": 596,
+        "h": 8,
+        "x": 0,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "clip": true,
+        "fills": [
+         {
+          "c": "#f5f5f4",
+          "v": "palette/background/muted"
+         }
+        ],
+        "c": [
+         {
+          "n": "used",
+          "t": "FRAME",
+          "w": 596,
+          "h": 8,
+          "x": 0,
+          "y": 0,
+          "sizing": "FILL/FILL",
+          "grow": 1,
+          "bound": {
+           "topLeftRadius": "shape/radius/full",
+           "topRightRadius": "shape/radius/full",
+           "bottomLeftRadius": "shape/radius/full",
+           "bottomRightRadius": "shape/radius/full"
+          },
+          "radius": 999,
+          "clip": true,
+          "fills": [
+           {
+            "c": "#b94100",
+            "v": "palette/primary/dark"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "n": "overage",
+        "t": "FRAME",
+        "w": 120,
+        "h": 8,
+        "x": 600,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FIXED/FILL",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "clip": true,
+        "fills": [
+         {
+          "c": "#fff8e6",
+          "v": "palette/warning/bg"
+         }
+        ],
+        "c": [
+         {
+          "n": "used",
+          "t": "FRAME",
+          "w": 120,
+          "h": 8,
+          "x": 600,
+          "y": 0,
+          "sizing": "FILL/FILL",
+          "grow": 1,
+          "bound": {
+           "topLeftRadius": "shape/radius/full",
+           "topRightRadius": "shape/radius/full",
+           "bottomLeftRadius": "shape/radius/full",
+           "bottomRightRadius": "shape/radius/full"
+          },
+          "radius": 999,
+          "clip": true,
+          "fills": [
+           {
+            "c": "#d32020",
+            "v": "palette/error/main"
+           }
+          ]
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "labels",
+      "t": "FRAME",
+      "w": 720,
+      "h": 18,
+      "x": 0,
+      "y": 16,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 4,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "sizing": "FILL/HUG",
+      "bound": {
+       "itemSpacing": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "plan label",
+        "t": "FRAME",
+        "w": 596,
+        "h": 18,
+        "x": 0,
+        "y": 16,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "SPACE_BETWEEN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "clip": true,
+        "c": [
+         {
+          "n": "State",
+          "t": "TEXT",
+          "w": 43,
+          "h": 18,
+          "x": 0,
+          "y": 16,
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#a81414",
+            "v": "palette/error/text"
+           }
+          ],
+          "text": "Paused",
+          "style": "Text/XS/Medium",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Plan label",
+          "t": "TEXT",
+          "w": 58,
+          "h": 18,
+          "x": 538,
+          "y": 16,
+          "props": {
+           "characters": "Plan label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "6,000 plan",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         }
+        ]
+       },
+       {
+        "n": "cap label",
+        "t": "FRAME",
+        "w": 120,
+        "h": 18,
+        "x": 600,
+        "y": 16,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "MAX",
+         "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "c": [
+         {
+          "n": "Cap label",
+          "t": "TEXT",
+          "w": 101,
+          "h": 18,
+          "x": 619,
+          "y": 16,
+          "props": {
+           "characters": "Cap label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#d32020",
+            "v": "palette/error/main"
+           }
+          ],
+          "text": "7,200 overage cap",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "docs": [
+  "56\t80\tPrimitives › Progress Bar",
+  "157\t865\tWizPilot credits",
+  "158\t64\tWizUsageMeter",
+  "172\t1243\tOn track",
+  "185\t865\tGrowth plan · Resets 1 Dec, 2026",
+  "219\t865\t4,210",
+  "233\t930\tof 6,000 credits used",
+  "244\t64\tMeter for shared credits: the plan allowance plus an overage zone up to the cap.",
+  "291\t1113\t6,000 plan",
+  "291\t1194\t7,200 overage cap",
+  "325\t865\t1,790 left in your plan. Overage is billed up to the 7,200 cap.",
+  "392\t72\tAtom",
+  "392\t128\tShared across products",
+  "402\t64\tVariants",
+  "402\t168\tProperties",
+  "402\t286\tMUI",
+  "402\t494\tUpdated",
+  "424\t64\t3",
+  "424\t168\t2 text",
+  "424\t286\tLinearProgress (custom)",
+  "424\t494\t20 Nov, 2026",
+  "565\t64\t01",
+  "587\t608\tA meter for shared credits. It shows use against the plan allowance, then an overage zone up to a hard cap. Over plan and Paused add a state word under the start of the track.",
+  "595\t64\tOverview",
+  "716\t97\tUse it when",
+  "716\t765\tDon't use it for",
+  "764\t125\tYou show credit or seat use against a paid plan allowance.",
+  "764\t793\tTask, upload or import progress. Use WizProgressBar.",
+  "808\t125\tThe plan allows overage up to a fixed cap.",
+  "808\t793\tA single limit with no overage zone. Use WizProgressBar.",
+  "852\t125\tIt sits on billing, usage or plan cards.",
+  "852\t793\tLoading or job status. Use WizStatusIcon.",
+  "1054\t64\t02",
+  "1076\t608\tThree states, set by State. Over plan and Paused show a state word at the left of the labels row; On track has none. Usage is set by right padding on each zone, not by a property.",
+  "1084\t64\tVariants",
+  "1193\t1338\t1×",
+  "1228\t440\tOn track — 4,210 of 6,000 used. Overage zone empty.",
+  "1270\t818\t6,000 plan",
+  "1270\t899\t7,200 overage cap",
+  "1320\t440\tOver plan — 6,480 used. Plan full, 480 into overage.",
+  "1362\t440\tOver plan",
+  "1362\t818\t6,000 plan",
+  "1362\t899\t7,200 overage cap",
+  "1412\t440\tPaused — 7,200 cap reached. Usage is paused until the next cycle.",
+  "1454\t440\tPaused",
+  "1454\t818\t6,000 plan",
+  "1454\t899\t7,200 overage cap",
+  "1541\t88\tAll three states at 1×, 560 px wide. Plan 6,000 credits, overage cap 7,200.",
+  "1634\t1338\t1×",
+  "1685\t723\t6,000 plan",
+  "1685\t804\t7,200 overage cap",
+  "1743\t535\tOver plan",
+  "1743\t723\t6,000 plan",
+  "1743\t804\t7,200 overage cap",
+  "1801\t535\tPaused",
+  "1801\t723\t6,000 plan",
+  "1801\t804\t7,200 overage cap",
+  "1888\t88\tNarrow, 370 px, as on the usage cards. The overage zone keeps its fixed 120 px width; the plan zone shrinks.",
+  "2065\t64\t03",
+  "2087\t608\tSeven parts: two zones in the track, a used fill inside each, a label under the end of each zone, and a state word in Over plan and Paused.",
+  "2095\t64\tAnatomy",
+  "2204\t1335\t4×",
+  "2250\t407\t2",
+  "2250\t758\t1",
+  "2250\t893\t6",
+  "2250\t1181\t3",
+  "2383\t160\tOver plan",
+  "2383\t552\t6,000 plan",
+  "2383\t877\t7,200 overage cap",
+  "2506\t372\t7",
+  "2506\t774\t4",
+  "2506\t1271\t5",
+  "2612\t88\tEnlarged 4× from a 280 px Over plan instance, on background/surface, so every part shows. In Over plan the plan used fill covers the whole plan zone.",
+  "2709\t89\tWIZUSAGEMETER · OVER PLAN",
+  "2745\t125\tPlan zone",
+  "2746\t197\tRequired",
+  "2748\t99\t1",
+  "2769\t125\tTrack for the plan allowance. background/muted, 8 px high, radius 999. Fills the width the overage zone leaves. Fully covered once the plan is used up.",
+  "2809\t125\tPlan used",
+  "2810\t198\tRequired",
+  "2812\t98\t2",
+  "2833\t125\tprimary/main fill inside the plan zone. Its width is set by the plan zone’s right padding.",
+  "2873\t125\tOverage zone",
+  "2874\t225\tRequired",
+  "2876\t98\t3",
+  "2897\t125\tTrack for overage up to the cap. warning/bg, fixed 120 px, 4 px after the plan zone.",
+  "2937\t125\tPlan label",
+  "2938\t197\tRequired",
+  "2940\t97\t4",
+  "2961\t125\tPlan label property. Text/XS/Regular, text/secondary, right-aligned to the end of the plan zone.",
+  "3001\t125\tCap label",
+  "3002\t196\tRequired",
+  "3004\t98\t5",
+  "3025\t125\tCap label property. Text/XS/Regular, right-aligned to the end of the overage zone. text/secondary, warning/dark in Over plan, error/main in Paused.",
+  "3065\t125\tOverage used",
+  "3066\t226\tBy state",
+  "3068\t98\t6",
+  "3089\t125\tFill inside the overage zone. Hidden in On track, warning/main in Over plan, error/main in Paused.",
+  "3129\t125\tState word",
+  "3130\t207\tBy state",
+  "3132\t98\t7",
+  "3153\t125\tLeft end of the labels row, Text/XS/Medium. “Over plan” in warning/text, “Paused” in error/text. None in On track. Not a property.",
+  "3343\t64\t04",
+  "3365\t608\tOne variant property and two text properties. How much is used is not a property: you resize the used layers.",
+  "3373\t64\tProperties",
+  "3474\t81\tProperty",
+  "3474\t261\tValues",
+  "3474\t581\tType",
+  "3474\t721\tDefault",
+  "3474\t941\tWhat it does",
+  "3517\t941\tSets the overage fill, the cap label colour and the state word (Over plan, Paused).",
+  "3527\t81\tState",
+  "3527\t581\tVariant",
+  "3528\t269\tOn track · Over plan · Paused",
+  "3528\t729\tOn track",
+  "3585\t81\tPlan label",
+  "3585\t581\tText",
+  "3585\t941\tPlan allowance, under the end of the plan zone.",
+  "3586\t269\tAny text",
+  "3586\t729\t6,000 plan",
+  "3636\t81\tCap label",
+  "3636\t581\tText",
+  "3636\t941\tHard cap, under the end of the overage zone.",
+  "3637\t269\tAny text",
+  "3637\t729\t7,200 overage cap",
+  "3684\t941\tRight padding = zone width × (1 − used share). Documented on the main component.",
+  "3694\t81\tUsage (not a property)",
+  "3694\t581\tLayer edit",
+  "3695\t269\tplan / overage › padding right",
+  "3695\t729\t—",
+  "3882\t64\t05",
+  "3904\t608\tMeasured from the main component (59230:590903). The meter is 720 wide by default and stretches; height hugs at 34. Only the overage zone has a fixed width.",
+  "3912\t64\tSpecs",
+  "4013\t81\tPart",
+  "4013\t281\tWidth",
+  "4013\t481\tHeight",
+  "4013\t601\tRadius",
+  "4013\t741\tSpacing",
+  "4013\t1001\tText style",
+  "4059\t81\tMeter",
+  "4060\t289\t720 (resizable)",
+  "4060\t489\t34 (hugs)",
+  "4060\t609\t—",
+  "4060\t749\tgap 8",
+  "4060\t1009\t—",
+  "4110\t81\tTrack",
+  "4111\t289\tFill",
+  "4111\t489\t8",
+  "4111\t609\t—",
+  "4111\t749\tgap 4",
+  "4111\t1009\t—",
+  "4161\t81\tPlan zone",
+  "4162\t289\tFill",
+  "4162\t489\t8",
+  "4162\t609\t999",
+  "4162\t749\tpadding right = unused",
+  "4162\t1009\t—",
+  "4212\t81\tOverage zone",
+  "4213\t289\t120 fixed",
+  "4213\t489\t8",
+  "4213\t609\t999",
+  "4213\t749\tpadding right = unused",
+  "4213\t1009\t—",
+  "4263\t81\tUsed fills",
+  "4264\t289\tFill (by padding)",
+  "4264\t489\t8",
+  "4264\t609\t999",
+  "4264\t749\t—",
+  "4264\t1009\t—",
+  "4314\t81\tLabels row",
+  "4315\t289\tFill",
+  "4315\t489\t18",
+  "4315\t609\t—",
+  "4315\t749\tgap 4 · space between",
+  "4315\t1009\tXS/Regular · XS/Medium (state word)",
+  "4390\t64\tColours in every state",
+  "4447\t81\tPart",
+  "4447\t341\tToken",
+  "4490\t81\tPlan zone",
+  "4490\t357\tbackground/muted",
+  "4535\t81\tPlan used",
+  "4535\t357\tprimary/main",
+  "4580\t81\tOverage zone",
+  "4580\t357\twarning/bg",
+  "4625\t81\tPlan label",
+  "4625\t357\ttext/secondary",
+  "4698\t64\tColours by variant",
+  "4755\t81\tState",
+  "4755\t261\tPreview",
+  "4755\t601\tOverage used",
+  "4755\t841\tCap label",
+  "4755\t1081\tState word",
+  "4809\t81\tOn track",
+  "4809\t601\tHidden",
+  "4809\t857\ttext/secondary",
+  "4809\t1081\tNone",
+  "4818\t387\t6,000 plan",
+  "4818\t468\t7,200 overage cap",
+  "4876\t81\tOver plan",
+  "4876\t617\twarning/main",
+  "4876\t857\twarning/dark",
+  "4876\t1097\twarning/text",
+  "4885\t261\tOver plan",
+  "4885\t387\t6,000 plan",
+  "4885\t468\t7,200 overage cap",
+  "4943\t81\tPaused",
+  "4943\t617\terror/main",
+  "4943\t857\terror/main",
+  "4943\t1097\terror/text",
+  "4952\t261\tPaused",
+  "4952\t387\t6,000 plan",
+  "4952\t468\t7,200 overage cap",
+  "5027\t64\tColour tokens",
+  "5087\t125\tpalette/primary/main",
+  "5087\t457\tpalette/background/muted",
+  "5087\t789\tpalette/warning/bg",
+  "5087\t1121\tpalette/warning/main",
+  "5109\t125\tPlan used",
+  "5109\t457\tPlan zone",
+  "5109\t789\tOverage zone",
+  "5109\t1121\tOverage used · Over plan",
+  "5175\t125\tpalette/error/main",
+  "5175\t457\tpalette/warning/dark",
+  "5175\t789\tpalette/text/secondary",
+  "5175\t1121\tpalette/warning/text",
+  "5197\t125\tOverage used, cap label · Paused",
+  "5197\t457\tCap label · Over plan",
+  "5197\t789\tPlan label, cap label · On track",
+  "5197\t1121\tState word · Over plan",
+  "5263\t125\tpalette/error/text",
+  "5285\t125\tState word · Paused",
+  "5464\t64\t06",
+  "5486\t608\tContrast, markup and screen reader behaviour. The fills and tracks are non-text graphics, so they need 3 : 1 against what is next to them (WCAG 1.4.11).",
+  "5494\t64\tAccessibility",
+  "5582\t64\tContrast",
+  "5639\t81\tPair",
+  "5639\t901\tRatio",
+  "5639\t1051\tNeeds",
+  "5639\t1251\tResult",
+  "5685\t81\tPlan used (primary/main) on plan zone (background/muted)",
+  "5685\t1051\t3 : 1 (1.4.11)",
+  "5686\t909\t2.67 : 1",
+  "5687\t1259\tFail",
+  "5736\t81\tPlan used (primary/main) on background/surface",
+  "5736\t1051\t3 : 1 (1.4.11)",
+  "5737\t909\t2.91 : 1",
+  "5738\t1259\tFail",
+  "5787\t81\tPlan zone (background/muted) on background/surface",
+  "5787\t1051\t3 : 1 (1.4.11)",
+  "5788\t909\t1.09 : 1",
+  "5789\t1259\tFail",
+  "5838\t81\tOverage zone (warning/bg) on background/surface",
+  "5838\t1051\t3 : 1 (1.4.11)",
+  "5839\t909\t1.06 : 1",
+  "5840\t1259\tFail",
+  "5889\t81\tOverage used, Over plan (warning/main) on warning/bg",
+  "5889\t1051\t3 : 1 (1.4.11)",
+  "5890\t909\t1.66 : 1",
+  "5891\t1259\tFail",
+  "5940\t81\tOver plan: plan used (primary/main) next to overage used (warning/main)",
+  "5940\t1051\t3 : 1 (1.4.11)",
+  "5941\t909\t1.65 : 1",
+  "5942\t1259\tFail",
+  "5991\t81\tPaused: plan used (primary/main) next to overage used (error/main)",
+  "5991\t1051\t3 : 1 (1.4.11)",
+  "5992\t909\t1.80 : 1",
+  "5993\t1259\tFail",
+  "6042\t81\tOn track: plan used (primary/main) next to overage zone (warning/bg)",
+  "6042\t1051\t3 : 1 (1.4.11)",
+  "6043\t909\t2.75 : 1",
+  "6044\t1259\tFail",
+  "6093\t81\tOverage used, Paused (error/main) on warning/bg",
+  "6093\t1051\t3 : 1 (1.4.11)",
+  "6094\t909\t4.96 : 1",
+  "6095\t1259\tPass",
+  "6144\t81\tPlan label (text/secondary) on background/surface",
+  "6144\t1051\t4.5 : 1 (1.4.3)",
+  "6145\t909\t7.80 : 1",
+  "6146\t1259\tPass",
+  "6195\t81\tCap label, Over plan (warning/dark) on background/surface",
+  "6195\t1051\t4.5 : 1 (1.4.3)",
+  "6196\t909\t6.72 : 1",
+  "6197\t1259\tPass",
+  "6246\t81\tState word, Over plan (warning/text) on background/surface",
+  "6246\t1051\t4.5 : 1 (1.4.3)",
+  "6247\t909\t6.72 : 1",
+  "6248\t1259\tPass",
+  "6297\t81\tState word, Paused (error/text) on background/surface",
+  "6297\t1051\t4.5 : 1 (1.4.3)",
+  "6298\t909\t7.57 : 1",
+  "6299\t1259\tPass",
+  "6348\t81\tCap label, Paused (error/main) on background/surface",
+  "6348\t1051\t4.5 : 1 (1.4.3)",
+  "6349\t909\t5.25 : 1",
+  "6350\t1259\tPass",
+  "6424\t64\tSemantic markup",
+  "6481\t81\tPart",
+  "6481\t321\tMarkup",
+  "6481\t801\tNotes",
+  "6527\t81\tMeter",
+  "6527\t801\tUse role=progressbar only for tasks.",
+  "6528\t329\trole=\"meter\"",
+  "6578\t81\tRange",
+  "6578\t801\tThe max is the cap, not the plan.",
+  "6579\t329\taria-valuemin=\"0\" aria-valuemax={cap}",
+  "6629\t81\tValue",
+  "6629\t801\tCredits used, not a percent.",
+  "6630\t329\taria-valuenow={used}",
+  "6680\t81\tValue text",
+  "6680\t801\t“6,480 of 6,000 plan credits used. Over plan. Cap 7,200.”",
+  "6681\t329\taria-valuetext",
+  "6731\t81\tName",
+  "6731\t801\tPoint to the card title, e.g. “WizPilot credits”.",
+  "6732\t329\taria-labelledby={titleId}",
+  "6807\t64\tScreen readers and keyboard",
+  "6876\t89\tRead the numbers.",
+  "6876\t423\tRead the state word too.",
+  "6876\t757\tAnnounce changes politely.",
+  "6876\t1091\tIt takes no focus.",
+  "6908\t89\tScreen readers read aria-valuetext. Say used, plan and cap in words. A bare percent is wrong here, because the bar ends at the cap.",
+  "6908\t423\tOver plan and Paused show a state word in the labels row, so colour isn’t the only signal. Put the same state in aria-valuetext.",
+  "6908\t757\tIf usage updates live, don’t make the meter a live region. Announce a state change once, e.g. “Usage paused”, in a role=\"status\" element.",
+  "6908\t1091\tThe meter is read-only: no tabindex, no keyboard actions. Put actions such as Buy credits in a WizButton next to it.",
+  "7158\t64\t07",
+  "7180\t608\tHow to word the two labels and the text around the meter. Numbers carry the meaning, so write them the same way everywhere.",
+  "7188\t64\tContent",
+  "7289\t81\tPart",
+  "7289\t281\tWrite",
+  "7289\t681\tExample",
+  "7289\t1001\tAvoid",
+  "7335\t81\tPlan label",
+  "7335\t281\tNumber, then “plan”.",
+  "7335\t1001\tPlan: 6000",
+  "7336\t689\t6,000 plan",
+  "7386\t81\tCap label",
+  "7386\t281\tNumber, then “overage cap”.",
+  "7386\t1001\tMax 7.2k",
+  "7387\t689\t7,200 overage cap",
+  "7437\t81\tNumbers",
+  "7437\t281\tThousands separator, no decimals, no k.",
+  "7437\t1001\t12500 · 12.5k",
+  "7438\t689\t12,500",
+  "7488\t81\tFigure",
+  "7488\t281\tUsed of plan, with the unit, above the meter.",
+  "7488\t1001\t70%",
+  "7489\t689\t4,210 of 6,000 credits used",
+  "7536\t281\tBuilt in for Over plan and Paused. Don’t repeat it in a badge next to the meter.",
+  "7546\t81\tState word",
+  "7546\t1001\tA second “Over plan” badge",
+  "7547\t689\tOver plan · Paused",
+  "7604\t81\tReset date",
+  "7604\t281\tDay month, year.",
+  "7604\t1001\t12/01/2026",
+  "7605\t689\tResets 1 Dec, 2026",
+  "7785\t64\t08",
+  "7807\t608\tUse the meter where people check how much of a shared credit pool they have used, and what happens past the plan.",
+  "7815\t64\tUsage",
+  "7903\t64\tUsage meter, progress bar or status icon",
+  "7968\t81\tYou need to show",
+  "7968\t641\tUse",
+  "8011\t81\tCredit use against a plan, with overage up to a cap",
+  "8011\t641\tWizUsageMeter",
+  "8056\t81\tProgress of one task toward 100%, e.g. an import",
+  "8056\t641\tWizProgressBar",
+  "8101\t81\tUpload progress, even with a count like “3 of 5 files”",
+  "8101\t641\tWizProgressBar",
+  "8146\t81\tWhether a job is loading, done or failed",
+  "8146\t641\tWizStatusIcon",
+  "8191\t81\tOnly the numbers, no bar",
+  "8191\t641\tWizKeyValueRow",
+  "8264\t64\tDo and don't",
+  "8410\t146\t6,480 of 6,000 credits used · 480 over plan",
+  "8440\t814\tOver plan",
+  "8440\t1112\t6,000 plan",
+  "8440\t1193\t7,200 overage cap",
+  "8454\t146\tOver plan",
+  "8454\t444\t6,000 plan",
+  "8454\t525\t7,200 overage cap",
+  "8586\t113\tDo",
+  "8586\t781\tDon't",
+  "8614\t89\tSay how far over the plan they are.",
+  "8614\t757\tDon’t show Over plan without the figure.",
+  "8646\t89\tThe meter shows the state word. Put the figure above it: credits used, and how many over the plan.",
+  "8646\t757\tThe state word says over plan, but not by how much or what it will cost.",
+  "8859\t440\t12,000 plan",
+  "8859\t519\t14,400 overage cap",
+  "8859\t1112\t6,000 plan",
+  "8859\t1193\t7,200 overage cap",
+  "9005\t113\tDo",
+  "9005\t781\tDon't",
+  "9033\t89\tKeep the labels in sync with the account.",
+  "9033\t757\tDon’t leave the default labels.",
+  "9065\t89\tPlan and cap labels come from the account’s plan. Here, a 12,000 plan with a 14,400 cap.",
+  "9065\t757\tThis account has a 12,000 plan, but the meter still says 6,000 plan and 7,200 overage cap.",
+  "9255\t64\t09",
+  "9285\t64\tKnown issues",
+  "9305\t608\tProblems found on the main component (59230:590903) and what changed.",
+  "9389\t116\tNo open issues",
+  "9413\t116\tFixed on 20 Nov, 2026: Over plan and Paused now show a state word, so state no longer relies on colour alone. Height hugs at 34 px. The plan and overage zones were already separated by a 4 px transparent gap, so the surface shows between them. The usage padding formula is in the main component description.",
+  "9509\t64\tChangelog",
+  "9566\t81\tDate",
+  "9566\t261\tChange",
+  "9612\t261\tComponent fixes: state word on Over plan and Paused; height hugs (34); usage padding formula in the description.",
+  "9613\t89\t20 Nov, 2026",
+  "9663\t261\tDocs v2 created.",
+  "9664\t89\t20 Nov, 2026"
+ ]
+}

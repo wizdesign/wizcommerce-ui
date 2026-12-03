@@ -1,0 +1,29 @@
+[
+  {
+    "variant": "State=On track",
+    "nodeId": "59230:590870",
+    "file": "state-on-track.png",
+    "story": {
+      "title": "Atoms/WizUsageMeter/Figma variants",
+      "name": "State=On track"
+    }
+  },
+  {
+    "variant": "State=Over plan",
+    "nodeId": "59230:590881",
+    "file": "state-over-plan.png",
+    "story": {
+      "title": "Atoms/WizUsageMeter/Figma variants",
+      "name": "State=Over plan"
+    }
+  },
+  {
+    "variant": "State=Paused",
+    "nodeId": "59230:590892",
+    "file": "state-paused.png",
+    "story": {
+      "title": "Atoms/WizUsageMeter/Figma variants",
+      "name": "State=Paused"
+    }
+  }
+]

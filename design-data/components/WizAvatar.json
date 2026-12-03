@@ -1,0 +1,2196 @@
+{
+ "name": "WizAvatar",
+ "id": "720:27",
+ "description": "Round avatar for a person: a photo (image), initials, or a generic person icon when there is no name or photo. Sizes xs 20, sm 28, md 36, lg 44. Initials come in Green (default), Red, Yellow, Purple and Blue: */bg fill with */dark letters. There are no grey initials and no orange. Image: replace the fill with the person’s photo; 1 px border/hairline outline. Icon: background/canvas with a 1 px border/strong outline.",
+ "defs": {
+  "Initials": {
+   "type": "TEXT",
+   "default": "TT"
+  },
+  "Size": {
+   "type": "VARIANT",
+   "default": "md",
+   "options": [
+    "sm",
+    "md",
+    "lg",
+    "xs"
+   ]
+  },
+  "Type": {
+   "type": "VARIANT",
+   "default": "initials",
+   "options": [
+    "initials",
+    "icon",
+    "image"
+   ]
+  },
+  "Color": {
+   "type": "VARIANT",
+   "default": "Green",
+   "options": [
+    "Neutral",
+    "Red",
+    "Yellow",
+    "Purple",
+    "Blue",
+    "Green"
+   ]
+  }
+ },
+ "variants": [
+  {
+   "name": "Size=md, Type=initials, Color=Green",
+   "id": "720:13",
+   "props": {
+    "Size": "md",
+    "Type": "initials",
+    "Color": "Green"
+   },
+   "tree": {
+    "n": "Size=md, Type=initials, Color=Green",
+    "t": "COMPONENT",
+    "w": 36,
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#b9e3d2",
+      "v": "palette/success/bg"
+     }
+    ],
+    "c": [
+     {
+      "n": "Initials",
+      "t": "TEXT",
+      "w": 16,
+      "h": 18,
+      "x": 10,
+      "y": 9,
+      "props": {
+       "characters": "Initials"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#1a4331",
+        "v": "palette/success/dark"
+       }
+      ],
+      "text": "TT",
+      "style": "Text/XS/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=md, Type=icon, Color=Neutral",
+   "id": "720:15",
+   "props": {
+    "Size": "md",
+    "Type": "icon",
+    "Color": "Neutral"
+   },
+   "tree": {
+    "n": "Size=md, Type=icon, Color=Neutral",
+    "t": "COMPONENT",
+    "w": 36,
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#fafaf9",
+      "v": "palette/background/canvas"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#8c8c8a",
+      "v": "palette/border/strong"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "user",
+      "t": "INSTANCE",
+      "w": 20,
+      "h": 20,
+      "x": 8,
+      "y": 8,
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "user"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=xs, Type=initials, Color=Green",
+   "id": "720:6",
+   "props": {
+    "Size": "xs",
+    "Type": "initials",
+    "Color": "Green"
+   },
+   "tree": {
+    "n": "Size=xs, Type=initials, Color=Green",
+    "t": "COMPONENT",
+    "w": 20,
+    "h": 20,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#b9e3d2",
+      "v": "palette/success/bg"
+     }
+    ],
+    "c": [
+     {
+      "n": "Initials",
+      "t": "TEXT",
+      "w": 13,
+      "h": 16,
+      "x": 3.5,
+      "y": 2,
+      "props": {
+       "characters": "Initials"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#1a4331",
+        "v": "palette/success/dark"
+       }
+      ],
+      "text": "TT",
+      "style": "Text/2XS/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=xs, Type=icon, Color=Neutral",
+   "id": "720:8",
+   "props": {
+    "Size": "xs",
+    "Type": "icon",
+    "Color": "Neutral"
+   },
+   "tree": {
+    "n": "Size=xs, Type=icon, Color=Neutral",
+    "t": "COMPONENT",
+    "w": 20,
+    "h": 20,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#fafaf9",
+      "v": "palette/background/canvas"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#8c8c8a",
+      "v": "palette/border/strong"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "user",
+      "t": "INSTANCE",
+      "w": 16,
+      "h": 16,
+      "x": 2,
+      "y": 2,
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "user"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=sm, Type=initials, Color=Green",
+   "id": "57880:319920",
+   "props": {
+    "Size": "sm",
+    "Type": "initials",
+    "Color": "Green"
+   },
+   "tree": {
+    "n": "Size=sm, Type=initials, Color=Green",
+    "t": "COMPONENT",
+    "w": 28,
+    "h": 28,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#b9e3d2",
+      "v": "palette/success/bg"
+     }
+    ],
+    "c": [
+     {
+      "n": "Initials",
+      "t": "TEXT",
+      "w": 13,
+      "h": 16,
+      "x": 7.5,
+      "y": 6,
+      "props": {
+       "characters": "Initials"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#1a4331",
+        "v": "palette/success/dark"
+       }
+      ],
+      "text": "TT",
+      "style": "Text/2XS/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=sm, Type=icon, Color=Neutral",
+   "id": "57880:319922",
+   "props": {
+    "Size": "sm",
+    "Type": "icon",
+    "Color": "Neutral"
+   },
+   "tree": {
+    "n": "Size=sm, Type=icon, Color=Neutral",
+    "t": "COMPONENT",
+    "w": 28,
+    "h": 28,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#fafaf9",
+      "v": "palette/background/canvas"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#8c8c8a",
+      "v": "palette/border/strong"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "user",
+      "t": "INSTANCE",
+      "w": 16,
+      "h": 16,
+      "x": 6,
+      "y": 6,
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "user"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=lg, Type=initials, Color=Green",
+   "id": "720:20",
+   "props": {
+    "Size": "lg",
+    "Type": "initials",
+    "Color": "Green"
+   },
+   "tree": {
+    "n": "Size=lg, Type=initials, Color=Green",
+    "t": "COMPONENT",
+    "w": 44,
+    "h": 44,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#b9e3d2",
+      "v": "palette/success/bg"
+     }
+    ],
+    "c": [
+     {
+      "n": "Initials",
+      "t": "TEXT",
+      "w": 18,
+      "h": 20,
+      "x": 13,
+      "y": 12,
+      "props": {
+       "characters": "Initials"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#1a4331",
+        "v": "palette/success/dark"
+       }
+      ],
+      "text": "TT",
+      "style": "Text/SM/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=lg, Type=icon, Color=Neutral",
+   "id": "720:22",
+   "props": {
+    "Size": "lg",
+    "Type": "icon",
+    "Color": "Neutral"
+   },
+   "tree": {
+    "n": "Size=lg, Type=icon, Color=Neutral",
+    "t": "COMPONENT",
+    "w": 44,
+    "h": 44,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#fafaf9",
+      "v": "palette/background/canvas"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#8c8c8a",
+      "v": "palette/border/strong"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "user",
+      "t": "INSTANCE",
+      "w": 24,
+      "h": 24,
+      "x": 10,
+      "y": 10,
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "user"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=xs, Type=initials, Color=Red",
+   "id": "60483:734792",
+   "props": {
+    "Size": "xs",
+    "Type": "initials",
+    "Color": "Red"
+   },
+   "tree": {
+    "n": "Size=xs, Type=initials, Color=Red",
+    "t": "COMPONENT",
+    "w": 20,
+    "h": 20,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#ffeaea",
+      "v": "palette/error/bg"
+     }
+    ],
+    "c": [
+     {
+      "n": "Initials",
+      "t": "TEXT",
+      "w": 13,
+      "h": 16,
+      "x": 3.5,
+      "y": 2,
+      "props": {
+       "characters": "Initials"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#a81414",
+        "v": "palette/error/dark"
+       }
+      ],
+      "text": "TT",
+      "style": "Text/2XS/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=sm, Type=initials, Color=Red",
+   "id": "60483:734794",
+   "props": {
+    "Size": "sm",
+    "Type": "initials",
+    "Color": "Red"
+   },
+   "tree": {
+    "n": "Size=sm, Type=initials, Color=Red",
+    "t": "COMPONENT",
+    "w": 28,
+    "h": 28,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#ffeaea",
+      "v": "palette/error/bg"
+     }
+    ],
+    "c": [
+     {
+      "n": "Initials",
+      "t": "TEXT",
+      "w": 13,
+      "h": 16,
+      "x": 7.5,
+      "y": 6,
+      "props": {
+       "characters": "Initials"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#a81414",
+        "v": "palette/error/dark"
+       }
+      ],
+      "text": "TT",
+      "style": "Text/2XS/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=md, Type=initials, Color=Red",
+   "id": "60483:734796",
+   "props": {
+    "Size": "md",
+    "Type": "initials",
+    "Color": "Red"
+   },
+   "tree": {
+    "n": "Size=md, Type=initials, Color=Red",
+    "t": "COMPONENT",
+    "w": 36,
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#ffeaea",
+      "v": "palette/error/bg"
+     }
+    ],
+    "c": [
+     {
+      "n": "Initials",
+      "t": "TEXT",
+      "w": 16,
+      "h": 18,
+      "x": 10,
+      "y": 9,
+      "props": {
+       "characters": "Initials"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#a81414",
+        "v": "palette/error/dark"
+       }
+      ],
+      "text": "TT",
+      "style": "Text/XS/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=lg, Type=initials, Color=Red",
+   "id": "60483:734798",
+   "props": {
+    "Size": "lg",
+    "Type": "initials",
+    "Color": "Red"
+   },
+   "tree": {
+    "n": "Size=lg, Type=initials, Color=Red",
+    "t": "COMPONENT",
+    "w": 44,
+    "h": 44,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#ffeaea",
+      "v": "palette/error/bg"
+     }
+    ],
+    "c": [
+     {
+      "n": "Initials",
+      "t": "TEXT",
+      "w": 18,
+      "h": 20,
+      "x": 13,
+      "y": 12,
+      "props": {
+       "characters": "Initials"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#a81414",
+        "v": "palette/error/dark"
+       }
+      ],
+      "text": "TT",
+      "style": "Text/SM/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=xs, Type=initials, Color=Yellow",
+   "id": "60483:734800",
+   "props": {
+    "Size": "xs",
+    "Type": "initials",
+    "Color": "Yellow"
+   },
+   "tree": {
+    "n": "Size=xs, Type=initials, Color=Yellow",
+    "t": "COMPONENT",
+    "w": 20,
+    "h": 20,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#fff8e6",
+      "v": "palette/warning/bg"
+     }
+    ],
+    "c": [
+     {
+      "n": "Initials",
+      "t": "TEXT",
+      "w": 13,
+      "h": 16,
+      "x": 3.5,
+      "y": 2,
+      "props": {
+       "characters": "Initials"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#d49800",
+        "v": "palette/warning/dark"
+       }
+      ],
+      "text": "TT",
+      "style": "Text/2XS/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=sm, Type=initials, Color=Yellow",
+   "id": "60483:734802",
+   "props": {
+    "Size": "sm",
+    "Type": "initials",
+    "Color": "Yellow"
+   },
+   "tree": {
+    "n": "Size=sm, Type=initials, Color=Yellow",
+    "t": "COMPONENT",
+    "w": 28,
+    "h": 28,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#fff8e6",
+      "v": "palette/warning/bg"
+     }
+    ],
+    "c": [
+     {
+      "n": "Initials",
+      "t": "TEXT",
+      "w": 13,
+      "h": 16,
+      "x": 7.5,
+      "y": 6,
+      "props": {
+       "characters": "Initials"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#d49800",
+        "v": "palette/warning/dark"
+       }
+      ],
+      "text": "TT",
+      "style": "Text/2XS/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=md, Type=initials, Color=Yellow",
+   "id": "60483:734804",
+   "props": {
+    "Size": "md",
+    "Type": "initials",
+    "Color": "Yellow"
+   },
+   "tree": {
+    "n": "Size=md, Type=initials, Color=Yellow",
+    "t": "COMPONENT",
+    "w": 36,
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#fff8e6",
+      "v": "palette/warning/bg"
+     }
+    ],
+    "c": [
+     {
+      "n": "Initials",
+      "t": "TEXT",
+      "w": 16,
+      "h": 18,
+      "x": 10,
+      "y": 9,
+      "props": {
+       "characters": "Initials"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#d49800",
+        "v": "palette/warning/dark"
+       }
+      ],
+      "text": "TT",
+      "style": "Text/XS/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=lg, Type=initials, Color=Yellow",
+   "id": "60483:734806",
+   "props": {
+    "Size": "lg",
+    "Type": "initials",
+    "Color": "Yellow"
+   },
+   "tree": {
+    "n": "Size=lg, Type=initials, Color=Yellow",
+    "t": "COMPONENT",
+    "w": 44,
+    "h": 44,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#fff8e6",
+      "v": "palette/warning/bg"
+     }
+    ],
+    "c": [
+     {
+      "n": "Initials",
+      "t": "TEXT",
+      "w": 18,
+      "h": 20,
+      "x": 13,
+      "y": 12,
+      "props": {
+       "characters": "Initials"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#d49800",
+        "v": "palette/warning/dark"
+       }
+      ],
+      "text": "TT",
+      "style": "Text/SM/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=xs, Type=initials, Color=Purple",
+   "id": "60483:734808",
+   "props": {
+    "Size": "xs",
+    "Type": "initials",
+    "Color": "Purple"
+   },
+   "tree": {
+    "n": "Size=xs, Type=initials, Color=Purple",
+    "t": "COMPONENT",
+    "w": 20,
+    "h": 20,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#f8eaff",
+      "v": "palette/secondary/bg"
+     }
+    ],
+    "c": [
+     {
+      "n": "Initials",
+      "t": "TEXT",
+      "w": 13,
+      "h": 16,
+      "x": 3.5,
+      "y": 2,
+      "props": {
+       "characters": "Initials"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#6a19a6",
+        "v": "palette/secondary/dark"
+       }
+      ],
+      "text": "TT",
+      "style": "Text/2XS/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=sm, Type=initials, Color=Purple",
+   "id": "60483:734810",
+   "props": {
+    "Size": "sm",
+    "Type": "initials",
+    "Color": "Purple"
+   },
+   "tree": {
+    "n": "Size=sm, Type=initials, Color=Purple",
+    "t": "COMPONENT",
+    "w": 28,
+    "h": 28,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#f8eaff",
+      "v": "palette/secondary/bg"
+     }
+    ],
+    "c": [
+     {
+      "n": "Initials",
+      "t": "TEXT",
+      "w": 13,
+      "h": 16,
+      "x": 7.5,
+      "y": 6,
+      "props": {
+       "characters": "Initials"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#6a19a6",
+        "v": "palette/secondary/dark"
+       }
+      ],
+      "text": "TT",
+      "style": "Text/2XS/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=md, Type=initials, Color=Purple",
+   "id": "60483:734812",
+   "props": {
+    "Size": "md",
+    "Type": "initials",
+    "Color": "Purple"
+   },
+   "tree": {
+    "n": "Size=md, Type=initials, Color=Purple",
+    "t": "COMPONENT",
+    "w": 36,
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#f8eaff",
+      "v": "palette/secondary/bg"
+     }
+    ],
+    "c": [
+     {
+      "n": "Initials",
+      "t": "TEXT",
+      "w": 16,
+      "h": 18,
+      "x": 10,
+      "y": 9,
+      "props": {
+       "characters": "Initials"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#6a19a6",
+        "v": "palette/secondary/dark"
+       }
+      ],
+      "text": "TT",
+      "style": "Text/XS/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=lg, Type=initials, Color=Purple",
+   "id": "60483:734814",
+   "props": {
+    "Size": "lg",
+    "Type": "initials",
+    "Color": "Purple"
+   },
+   "tree": {
+    "n": "Size=lg, Type=initials, Color=Purple",
+    "t": "COMPONENT",
+    "w": 44,
+    "h": 44,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#f8eaff",
+      "v": "palette/secondary/bg"
+     }
+    ],
+    "c": [
+     {
+      "n": "Initials",
+      "t": "TEXT",
+      "w": 18,
+      "h": 20,
+      "x": 13,
+      "y": 12,
+      "props": {
+       "characters": "Initials"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#6a19a6",
+        "v": "palette/secondary/dark"
+       }
+      ],
+      "text": "TT",
+      "style": "Text/SM/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=xs, Type=initials, Color=Blue",
+   "id": "60483:734816",
+   "props": {
+    "Size": "xs",
+    "Type": "initials",
+    "Color": "Blue"
+   },
+   "tree": {
+    "n": "Size=xs, Type=initials, Color=Blue",
+    "t": "COMPONENT",
+    "w": 20,
+    "h": 20,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#eff6f7",
+      "v": "palette/info/bg"
+     }
+    ],
+    "c": [
+     {
+      "n": "Initials",
+      "t": "TEXT",
+      "w": 13,
+      "h": 16,
+      "x": 3.5,
+      "y": 2,
+      "props": {
+       "characters": "Initials"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#267582",
+        "v": "palette/info/dark"
+       }
+      ],
+      "text": "TT",
+      "style": "Text/2XS/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=sm, Type=initials, Color=Blue",
+   "id": "60483:734818",
+   "props": {
+    "Size": "sm",
+    "Type": "initials",
+    "Color": "Blue"
+   },
+   "tree": {
+    "n": "Size=sm, Type=initials, Color=Blue",
+    "t": "COMPONENT",
+    "w": 28,
+    "h": 28,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#eff6f7",
+      "v": "palette/info/bg"
+     }
+    ],
+    "c": [
+     {
+      "n": "Initials",
+      "t": "TEXT",
+      "w": 13,
+      "h": 16,
+      "x": 7.5,
+      "y": 6,
+      "props": {
+       "characters": "Initials"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#267582",
+        "v": "palette/info/dark"
+       }
+      ],
+      "text": "TT",
+      "style": "Text/2XS/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=md, Type=initials, Color=Blue",
+   "id": "60483:734820",
+   "props": {
+    "Size": "md",
+    "Type": "initials",
+    "Color": "Blue"
+   },
+   "tree": {
+    "n": "Size=md, Type=initials, Color=Blue",
+    "t": "COMPONENT",
+    "w": 36,
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#eff6f7",
+      "v": "palette/info/bg"
+     }
+    ],
+    "c": [
+     {
+      "n": "Initials",
+      "t": "TEXT",
+      "w": 16,
+      "h": 18,
+      "x": 10,
+      "y": 9,
+      "props": {
+       "characters": "Initials"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#267582",
+        "v": "palette/info/dark"
+       }
+      ],
+      "text": "TT",
+      "style": "Text/XS/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=lg, Type=initials, Color=Blue",
+   "id": "60483:734822",
+   "props": {
+    "Size": "lg",
+    "Type": "initials",
+    "Color": "Blue"
+   },
+   "tree": {
+    "n": "Size=lg, Type=initials, Color=Blue",
+    "t": "COMPONENT",
+    "w": 44,
+    "h": 44,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#eff6f7",
+      "v": "palette/info/bg"
+     }
+    ],
+    "c": [
+     {
+      "n": "Initials",
+      "t": "TEXT",
+      "w": 18,
+      "h": 20,
+      "x": 13,
+      "y": 12,
+      "props": {
+       "characters": "Initials"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#267582",
+        "v": "palette/info/dark"
+       }
+      ],
+      "text": "TT",
+      "style": "Text/SM/Medium",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=xs, Type=image, Color=Neutral",
+   "id": "60483:735148",
+   "props": {
+    "Size": "xs",
+    "Type": "image",
+    "Color": "Neutral"
+   },
+   "tree": {
+    "n": "Size=xs, Type=image, Color=Neutral",
+    "t": "COMPONENT",
+    "w": 20,
+    "h": 20,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "image": true,
+      "scale": "FILL"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    }
+   }
+  },
+  {
+   "name": "Size=sm, Type=image, Color=Neutral",
+   "id": "60483:735153",
+   "props": {
+    "Size": "sm",
+    "Type": "image",
+    "Color": "Neutral"
+   },
+   "tree": {
+    "n": "Size=sm, Type=image, Color=Neutral",
+    "t": "COMPONENT",
+    "w": 28,
+    "h": 28,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "image": true,
+      "scale": "FILL"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    }
+   }
+  },
+  {
+   "name": "Size=md, Type=image, Color=Neutral",
+   "id": "60483:735158",
+   "props": {
+    "Size": "md",
+    "Type": "image",
+    "Color": "Neutral"
+   },
+   "tree": {
+    "n": "Size=md, Type=image, Color=Neutral",
+    "t": "COMPONENT",
+    "w": 36,
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "image": true,
+      "scale": "FILL"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    }
+   }
+  },
+  {
+   "name": "Size=lg, Type=image, Color=Neutral",
+   "id": "60483:735163",
+   "props": {
+    "Size": "lg",
+    "Type": "image",
+    "Color": "Neutral"
+   },
+   "tree": {
+    "n": "Size=lg, Type=image, Color=Neutral",
+    "t": "COMPONENT",
+    "w": 44,
+    "h": 44,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "image": true,
+      "scale": "FILL"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    }
+   }
+  }
+ ],
+ "docs": [
+  "56\t80\tPrimitives (Atoms) › Avatar",
+  "69\t905\tAccount team",
+  "97\t905\tHollis & Co. · Q4 lighting refresh",
+  "144\t64\tWizAvatar",
+  "148\t953\tPriya Shah",
+  "158\t915\tPS",
+  "168\t953\tAccount owner",
+  "202\t953\tArjun Rao",
+  "212\t915\tAR",
+  "222\t953\tSales rep",
+  "230\t64\tShows a person — a buyer, sales rep or teammate — as their initials, or as a generic user icon when we don't know who they are.",
+  "256\t953\tMeera Joshi",
+  "266\t914\tMJ",
+  "276\t953\tCustomer success",
+  "310\t953\tGuest buyer",
+  "330\t953\tViewed the proposal · no account",
+  "364\t953\tDevon Smith ",
+  "384\t953\tSales rep",
+  "392\t72\tAtom",
+  "392\t128\tShared across products",
+  "402\t64\tStatus",
+  "402\t155\tOwner",
+  "402\t308\tCode",
+  "402\t451\tMUI",
+  "424\t64\tBeta",
+  "424\t155\tDesign Systems",
+  "424\t308\t<WizAvatar />",
+  "424\t451\tAvatar",
+  "439\t956\tReal size · md (36 px) · names always shown",
+  "565\t64\t01",
+  "595\t64\tOverview",
+  "615\t608\tWhat WizAvatar is for, what it isn't for, and what it can't do yet.",
+  "716\t97\tUse it when",
+  "716\t765\tDon't use it for",
+  "764\t125\tYou're showing who did, owns or is assigned to something — an order owner, an activity's author, an account team.",
+  "764\t793\tCompanies, brands or suppliers — use WizImage with their logo.",
+  "808\t793\tProducts — use WizImage or a product thumbnail.",
+  "832\t125\tYou know the person's name, or you know they're a guest or unknown contact.",
+  "852\t793\tStatus, roles or counts — use WizBadge.",
+  "896\t793\tOrange (primary) fills, in any shade. They fail contrast or read as a button, so avatars stay neutral.",
+  "900\t125\tThe person's name sits right next to it, or a tooltip shows the full name.",
+  "964\t793\tDecoration. If it doesn't stand for a person, it shouldn't be here.",
+  "1077\t116\tNot in WizAvatar yet: a status dot and avatar groups",
+  "1101\t116\tThey’re planned. Until they ship, don’t fake them on screens with detached layers — ask the design system team so they’re designed once.",
+  "1282\t608\tThree types across four sizes: image, initials in five colours, and an icon. Use the photo when you have it, initials when you know the name, and the icon when you don’t. There are no grey or orange initials. Everything here is at real size.",
+  "1288\t64\t02",
+  "1318\t64\tVariants",
+  "1427\t1338\t1×",
+  "1479\t322\tType / Size",
+  "1479\t499\txs",
+  "1479\t673\tsm",
+  "1479\t848\tmd",
+  "1479\t1029\tlg",
+  "1480\t523\t20 px",
+  "1480\t702\t28 px",
+  "1480\t878\t36 px",
+  "1480\t1050\t44 px",
+  "1562\t322\tInitials · Green",
+  "1562\t1045\tTT",
+  "1563\t870\tTT",
+  "1564\t520\tTT",
+  "1564\t696\tTT",
+  "1675\t322\tInitials · Red",
+  "1675\t1045\tTT",
+  "1676\t870\tTT",
+  "1677\t520\tTT",
+  "1677\t696\tTT",
+  "1788\t322\tInitials · Yellow",
+  "1788\t1045\tTT",
+  "1789\t870\tTT",
+  "1790\t520\tTT",
+  "1790\t696\tTT",
+  "1901\t322\tInitials · Purple",
+  "1901\t1045\tTT",
+  "1902\t870\tTT",
+  "1903\t520\tTT",
+  "1903\t696\tTT",
+  "2014\t322\tInitials · Blue",
+  "2014\t1045\tTT",
+  "2015\t870\tTT",
+  "2016\t520\tTT",
+  "2016\t696\tTT",
+  "2127\t322\tImage",
+  "2240\t322\tIcon",
+  "2376\t88\tInitials in Green (the default), Red, Yellow, Purple and Blue, then the image and icon types. There are no grey or orange initials; image and icon ignore Color.",
+  "2553\t608\tEvery type is one circular container with one piece of content inside. Icon and Neutral initials add a border/strong outline; the image type adds a border/hairline outline so light photos keep an edge.",
+  "2559\t64\t03",
+  "2589\t64\tAnatomy",
+  "2698\t1335\t4×",
+  "2806\t654\t1",
+  "2806\t1018\t1",
+  "2821\t441\tTT",
+  "2852\t653\t2",
+  "2884\t1017\t2",
+  "2914\t1017\t3",
+  "2965\t454\tInitials",
+  "2965\t826\tIcon",
+  "3058\t88\tEnlarged 4× so the parts are readable. Sizes and colours are in Specs.",
+  "3155\t89\tINITIALS",
+  "3155\t757\tICON",
+  "3191\t125\tContainer",
+  "3191\t793\tContainer",
+  "3192\t201\tRequired",
+  "3192\t869\tRequired",
+  "3194\t99\t1",
+  "3194\t767\t1",
+  "3215\t125\tFilled circle. Its diameter comes from Size.",
+  "3215\t793\tCircle with a light fill so the glyph reads on any surface.",
+  "3271\t125\tInitials",
+  "3271\t793\tUser icon",
+  "3272\t178\tRequired",
+  "3272\t864\tRequired",
+  "3274\t98\t2",
+  "3274\t766\t2",
+  "3295\t125\tOne or two uppercase letters from the person's name. See Content.",
+  "3295\t793\tThe fixed “user” glyph. It can't be swapped.",
+  "3351\t793\tOutline",
+  "3352\t851\tRequired",
+  "3354\t766\t3",
+  "3375\t793\t1 px inside stroke that outlines the circle on white.",
+  "3581\t64\t04",
+  "3611\t64\tProperties",
+  "3631\t608\tWhat you can change in Figma, and what each property does.",
+  "3712\t81\tProperty",
+  "3712\t261\tValues in Figma",
+  "3712\t481\tDefault",
+  "3712\t611\tNotes",
+  "3757\t81\tSize",
+  "3757\t611\tPick it from the context — see Usage › Sizes.",
+  "3758\t269\txs · sm · md · lg",
+  "3758\t489\tmd",
+  "3804\t611\tImage when there’s a photo, initials when there’s a name, icon when there’s neither. In Figma, replace the image fill with the person’s photo.",
+  "3814\t81\tType",
+  "3815\t269\tinitials · icon · image",
+  "3815\t489\tinitials",
+  "3869\t611\tInitials only. Derive it from the name so a person keeps one colour. No grey and no orange. Image and icon ignore Color (they are Neutral in Figma).",
+  "3879\t81\tColor",
+  "3880\t269\tGreen · Red · Yellow · Purple · Blue",
+  "3880\t489\tGreen",
+  "3945\t81\tInitials (text)",
+  "3945\t611\tAlways replace TT with the person's real initials. TT should never reach a dev handoff.",
+  "3946\t269\t1–2 letters",
+  "3946\t489\tTT",
+  "4133\t64\t05",
+  "4155\t608\tMeasured from the main component. Colours are bound to variables, so read exact values in Dev Mode rather than from this page.",
+  "4163\t64\tSpecs",
+  "4264\t81\tSize",
+  "4264\t201\tDiameter",
+  "4264\t341\tInitials text style",
+  "4264\t661\tIcon",
+  "4264\t841\tCorner radius",
+  "4309\t81\txs",
+  "4309\t201\t20 px",
+  "4309\t661\tuser · 16 px",
+  "4309\t841\t14 px · shape/radius/full",
+  "4310\t349\tText/2XS/Medium · 10/16",
+  "4358\t81\tsm",
+  "4358\t201\t28 px",
+  "4358\t661\tuser · 16 px",
+  "4358\t841\t14 px · shape/radius/full",
+  "4359\t349\tText/2XS/Medium · 10/16",
+  "4407\t81\tmd",
+  "4407\t201\t36 px",
+  "4407\t661\tuser · 20 px",
+  "4407\t841\t18 px · shape/radius/full",
+  "4408\t349\tText/XS/Medium · 12/18",
+  "4457\t81\tlg",
+  "4457\t201\t44 px",
+  "4457\t661\tuser · 24 px",
+  "4457\t841\t22 px · shape/radius/full",
+  "4458\t349\tText/SM/Medium · 14/20",
+  "4532\t64\tInitials sit centred with no padding, on a */bg fill with */dark letters (Green by default; also Red, Yellow, Purple, Blue). The icon type has a background/canvas fill and a 1 px inside border/strong outline. The image type fills the circle with the photo (cover crop) and has a 1 px inside border/hairline outline. Radius is bound to shape/radius/full. No grey or orange initials.",
+  "4612\t64\tColour tokens",
+  "4673\t125\tpalette/success/bg",
+  "4673\t346\tpalette/success/dark",
+  "4682\t568\tpalette/background/canvas",
+  "4682\t789\tpalette/icon/primary",
+  "4682\t1010\tpalette/border/strong",
+  "4682\t1232\tpalette/border/hairline",
+  "4713\t125\tInitials · fill (Green, default)",
+  "4713\t346\tInitials · letters (Green)",
+  "4722\t568\tIcon · container",
+  "4722\t789\tIcon · glyph",
+  "4722\t1010\tIcon · outline",
+  "4722\t1232\tOutline · image",
+  "4911\t64\t06",
+  "4933\t608\tContrast, screen readers and keyboard. Every initials colour and the icon pass. Avatars never use grey or orange initials.",
+  "4941\t64\tAccessibility",
+  "5029\t64\tContrast",
+  "5086\t81\tPair",
+  "5086\t901\tRatio",
+  "5086\t1051\tNeeds (WCAG 2.2 AA)",
+  "5086\t1251\tResult",
+  "5133\t81\tInitials · Green — success/dark on success/bg",
+  "5133\t1051\t4.5 : 1 · text",
+  "5134\t909\t7.92 : 1",
+  "5135\t1259\tPass",
+  "5185\t81\tInitials · Red — error/dark on error/bg",
+  "5185\t1051\t4.5 : 1 · text",
+  "5186\t909\t6.56 : 1",
+  "5187\t1259\tPass",
+  "5237\t81\tInitials · Yellow — warning/dark on warning/bg",
+  "5237\t1051\t4.5 : 1 · text",
+  "5238\t909\t6.34 : 1",
+  "5239\t1259\tPass",
+  "5289\t81\tInitials · Purple — secondary/dark on secondary/bg",
+  "5289\t1051\t4.5 : 1 · text",
+  "5290\t909\t7.91 : 1",
+  "5291\t1259\tPass",
+  "5341\t81\tInitials · Blue — info/dark on info/bg",
+  "5341\t1051\t4.5 : 1 · text",
+  "5342\t909\t4.86 : 1",
+  "5343\t1259\tPass",
+  "5393\t81\tIcon glyph — icon/primary on background/canvas",
+  "5393\t1051\t3 : 1 · graphic",
+  "5394\t909\t18.96 : 1",
+  "5395\t1259\tPass",
+  "5445\t81\tIcon outline — border/strong on white",
+  "5445\t1051\t3 : 1 · graphic",
+  "5446\t909\t3.37 : 1",
+  "5447\t1259\tPass",
+  "5487\t1051\tNot required: the photo carries it",
+  "5497\t81\tImage outline — border/hairline on white",
+  "5498\t909\t1.20 : 1",
+  "5499\t1259\tAdvisory",
+  "5574\t64\tColour rule",
+  "5639\t1338\t1×",
+  "5683\t534\tTT",
+  "5683\t578\tTT",
+  "5683\t622\tTT",
+  "5683\t666\tTT",
+  "5683\t710\tTT",
+  "5718\t524\tInitials · five colours",
+  "5718\t768\tIcon",
+  "5746\t524\t*/bg + */dark",
+  "5746\t768\tborder/strong ⏎ on white",
+  "5776\t591\t4.86–7.92 · Pass",
+  "5794\t816\t3.37 · Pass",
+  "5882\t88\tInitials come in Green, Red, Yellow, Purple and Blue, and all pass. There are no grey initials and no orange avatars.",
+  "5954\t64\tScreen readers and keyboard",
+  "6023\t89\tNext to a name? Hide it.",
+  "6023\t534\tOn its own? Label it.",
+  "6023\t980\tNot a button by default.",
+  "6055\t89\tIf the name is already written beside the avatar, mark the avatar decorative (aria-hidden, or alt=\"\" on a photo) so the name isn’t read out twice.",
+  "6055\t534\tGive it the full name as its label (aria-label=\"Tanya Thomas\", or alt=\"Tanya Thomas\" on a photo — never \"photo\" or \"avatar\") and show a WizTooltip with the name on hover and on focus.",
+  "6055\t980\tIt isn't focusable. If clicking it does something, wrap it in a button and use the palette/focus/ring focus style.",
+  "6305\t64\t07",
+  "6335\t64\tContent",
+  "6355\t608\tHow to turn a name into initials, and what to show when there's no name.",
+  "6436\t81\tName in the data",
+  "6436\t381\tShows",
+  "6436\t521\tRule",
+  "6487\t81\tTanya Thomas",
+  "6487\t521\tFirst letter of the first name and the last name.",
+  "6488\t391\tTT",
+  "6548\t81\tPriya",
+  "6548\t521\tOnly one name? Use one letter.",
+  "6549\t395\tP",
+  "6609\t81\tMarcus Wright, at xs",
+  "6609\t521\tAt xs (20 px), use the first letter only. Wide pairs like MW fill the whole circle.",
+  "6611\t386\tM",
+  "6670\t81\tMary-Jane O'Neil",
+  "6670\t521\tHyphens and apostrophes don't add letters.",
+  "6671\t389\tMO",
+  "6731\t81\tAnna Maria de la Cruz",
+  "6731\t521\tSkip middle names and particles like “de la”.",
+  "6732\t390\tAC",
+  "6792\t81\travi kumar",
+  "6792\t521\tAlways uppercase, whatever the data says.",
+  "6793\t391\tRK",
+  "6854\t81\tNo name · guest · unknown",
+  "6854\t521\tUse the Icon type. Never “?”, “GU” or “NA”.",
+  "6935\t64\tFallback order",
+  "6996\t133\t1 · Photo",
+  "6996\t401\t2 · Initials",
+  "6996\t667\t3 · Icon",
+  "7006\t363\tTT",
+  "7016\t133\tWhen we have a photo",
+  "7016\t401\tWhen we have a name",
+  "7016\t667\tWhen we don't",
+  "7196\t64\t08",
+  "7218\t608\tPick the size for the context, then follow the rules below. Every example is a real product pattern at 1×.",
+  "7226\t64\tUsage",
+  "7314\t64\tSizes",
+  "7408\t498\tPriya Shah",
+  "7408\t594\tSO-1042",
+  "7409\t469\tPS",
+  "7416\t1190\tTanya Thomas",
+  "7420\t829\tTanya Thomas",
+  "7429\t115\tAssigned to",
+  "7429\t1143\tTT",
+  "7430\t232\tTanya Thomas",
+  "7430\t791\tTT",
+  "7431\t207\tTT",
+  "7440\t829\tSales rep · Atlanta showroom",
+  "7444\t1190\ttanya@hollisco.com",
+  "7453\t498\tArjun Rao",
+  "7453\t594\tSO-1043",
+  "7454\t468\tAR",
+  "7544\t89\txs · 20 px",
+  "7544\t423\tsm · 28 px",
+  "7544\t757\tmd · 36 px · default",
+  "7544\t1091\tlg · 44 px",
+  "7572\t89\tInline in text, chips and mentions.",
+  "7572\t423\tDense tables and compact lists.",
+  "7572\t757\tList rows, side panels and cards.",
+  "7572\t1091\tPage headers and profile panels.",
+  "7657\t64\tDo and don't",
+  "7815\t363\tTanya Thomas",
+  "7825\t325\tTT",
+  "7825\t998\tTT",
+  "7825\t1046\tTT",
+  "7825\t1094\tPS",
+  "7835\t363\tSales rep",
+  "7979\t113\tDo",
+  "7979\t781\tDon't",
+  "8007\t89\tShow the name next to the avatar.",
+  "8007\t757\tDon't use an avatar on its own with no name or tooltip.",
+  "8039\t89\tThe avatar helps people scan. The name is what they actually read.",
+  "8039\t757\tInitials alone are ambiguous — two people can both be TT.",
+  "8160\t357\tPriya Shah",
+  "8170\t319\tPS",
+  "8180\t357\tAccount owner",
+  "8214\t357\tArjun Rao",
+  "8223\t1014\tAR",
+  "8224\t318\tAR",
+  "8224\t1116\tTT",
+  "8225\t969\tPS",
+  "8225\t1068\tMJ",
+  "8234\t357\tSales rep",
+  "8268\t357\tMeera Joshi",
+  "8278\t317\tMJ",
+  "8288\t357\tCustomer success",
+  "8378\t113\tDo",
+  "8378\t781\tDon't",
+  "8406\t89\tUse one size in a list.",
+  "8406\t757\tDon't mix sizes in one row or list.",
+  "8438\t89\tSame-size avatars keep names lined up and rows the same height.",
+  "8438\t757\tDifferent sizes read as different importance when there isn't any.",
+  "8613\t370\tGuest buyer",
+  "8613\t1038\tGuest buyer",
+  "8623\t999\tGU",
+  "8633\t370\tNo account",
+  "8633\t1038\tNo account",
+  "8777\t113\tDo",
+  "8777\t781\tDon't",
+  "8805\t89\tUse the icon type for guests and unknown contacts.",
+  "8805\t757\tDon't invent initials for someone you don't know.",
+  "8837\t89\tIt says “we don't know who this is” honestly.",
+  "8837\t757\t“GU” looks like a real person called G. U.",
+  "9021\t355\tTT",
+  "9021\t1018\tTTH",
+  "9023\t410\tTT",
+  "9023\t1074\tTTH",
+  "9176\t113\tDo",
+  "9176\t781\tDon't",
+  "9204\t89\tKeep it to one or two letters.",
+  "9204\t757\tDon't squeeze in three letters.",
+  "9236\t89\tTwo letters fit sm and up. At xs, wide pairs like MW fill the full 20 px, so use one letter there.",
+  "9236\t757\tThey crowd the circle and break at small sizes.",
+  "9421\t330\tPS",
+  "9421\t378\tAR",
+  "9421\t425\tMJ",
+  "9421\t998\tPS",
+  "9421\t1046\tAR",
+  "9421\t1093\tMJ",
+  "9575\t113\tDo",
+  "9575\t781\tDon't",
+  "9603\t89\tGive each person one colour and keep it.",
+  "9603\t757\tDon’t use orange avatars, in any shade.",
+  "9635\t89\tPick it from the name so the same person gets the same colour on every screen. Any colour except orange.",
+  "9635\t757\tWhite on orange fails contrast, and darker or tonal orange still reads as a button.",
+  "9845\t64\t09",
+  "9867\t608\tWhat’s still open on the component, and what changed. The contrast, outline, radius, xs and description issues were fixed on 19 Nov, 2026.",
+  "9875\t64\tKnown issues",
+  "9979\t116\tNo status dot or group yet",
+  "10003\t116\tPlanned. Until then, don't build them by hand on screens.",
+  "10079\t64\tChangelog",
+  "10136\t81\tDate",
+  "10136\t261\tChange",
+  "10169\t261\tImage type added (4 sizes): photo fill, 1 px border/hairline outline. Grey initials removed: the Neutral initials variants became Green, so the 932 existing instances now show Green. Initials colours are Green (default), Red, Yellow, Purple, Blue. 28 variants.",
+  "10179\t81\t19 Nov, 2026",
+  "10224\t81\t19 Nov, 2026",
+  "10224\t261\tColor property added for initials: Neutral (default), Green, Red, Yellow, Purple, Blue (*/bg fill, */dark letters, 4.86–7.92 : 1). 20 variants, now 28. Orange stays excluded.",
+  "10269\t261\tKnown issues fixed. Orange removed: initials now use background/canvas with text/primary (18.96 : 1) and a 1 px border/strong outline like the icon type. Rule added: avatars never use orange (primary) fills. Icon outline to border/strong (3.37 : 1). Radius bound to shape/radius/full on every size. xs shows one initial. Description and documentation link added.",
+  "10289\t81\t19 Nov, 2026",
+  "10354\t81\t19 Nov, 2026",
+  "10354\t261\tDocs v2: real-size examples, accessibility, content rules, proposed code API, known issues. Built from the Doc kit v2 components.",
+  "10400\t81\t16 Nov, 2026",
+  "10400\t261\tDocs v1 pilot."
+ ]
+}

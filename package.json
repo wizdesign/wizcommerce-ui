@@ -16,7 +16,8 @@
     "build-storybook": "storybook build -o storybook-static",
     "visual": "tsx scripts/visual-diff.ts",
     "dev": "pnpm --filter playground dev",
-    "variant-stories": "tsx scripts/generate-variant-stories.ts"
+    "variant-stories": "tsx scripts/generate-variant-stories.ts",
+    "assets": "tsx scripts/generate-assets.ts"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",

@@ -1580,8 +1580,8 @@
     "figmaSize": "48×48",
     "storySize": "48×48",
     "status": "match",
-    "diffPixels": 1,
-    "diffPercent": 0.043
+    "diffPixels": 0,
+    "diffPercent": 0
   },
   {
     "variant": "dashboard",

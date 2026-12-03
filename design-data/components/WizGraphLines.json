@@ -1,0 +1,651 @@
+{
+ "name": "Graph Lines",
+ "id": "54179:419659",
+ "description": "Graph Lines — small preset sparkline (88 × 26) for stat cards and data panels.\nTrend: Up, Flat, Down. Line centred vertically in the frame.\nTone: Accent (palette/primary/main), Neutral (palette/icon/secondary), Positive (palette/icon/success), Negative (palette/icon/error). Colour is chosen by meaning, not by direction.\n1.5 px stroke, round caps. Use at 88 × 26; the shape stretches if resized.",
+ "defs": {
+  "Trend": {
+   "type": "VARIANT",
+   "default": "Up",
+   "options": [
+    "Flat",
+    "Up",
+    "Down"
+   ]
+  },
+  "Tone": {
+   "type": "VARIANT",
+   "default": "Accent",
+   "options": [
+    "Accent",
+    "Neutral",
+    "Positive",
+    "Negative"
+   ]
+  }
+ },
+ "variants": [
+  {
+   "name": "Trend=Up, Tone=Accent",
+   "id": "54179:419655",
+   "props": {
+    "Trend": "Up",
+    "Tone": "Accent"
+   },
+   "tree": {
+    "n": "Trend=Up, Tone=Accent",
+    "t": "COMPONENT",
+    "w": 88,
+    "h": 26,
+    "sizing": "FIXED/FIXED",
+    "clip": true,
+    "c": [
+     {
+      "n": "Vector",
+      "t": "VECTOR",
+      "w": 88,
+      "h": 10.4,
+      "x": 0,
+      "y": 8,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#fd691f",
+        "v": "palette/primary/main"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "CENTER",
+       "cap": "ROUND"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Trend=Up, Tone=Neutral",
+   "id": "60530:299952",
+   "props": {
+    "Trend": "Up",
+    "Tone": "Neutral"
+   },
+   "tree": {
+    "n": "Trend=Up, Tone=Neutral",
+    "t": "COMPONENT",
+    "w": 88,
+    "h": 26,
+    "sizing": "FIXED/FIXED",
+    "clip": true,
+    "c": [
+     {
+      "n": "Vector",
+      "t": "VECTOR",
+      "w": 88,
+      "h": 10.4,
+      "x": 0,
+      "y": 8,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#535251",
+        "v": "palette/icon/secondary"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "CENTER",
+       "cap": "ROUND"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Trend=Up, Tone=Positive",
+   "id": "60530:299954",
+   "props": {
+    "Trend": "Up",
+    "Tone": "Positive"
+   },
+   "tree": {
+    "n": "Trend=Up, Tone=Positive",
+    "t": "COMPONENT",
+    "w": 88,
+    "h": 26,
+    "sizing": "FIXED/FIXED",
+    "clip": true,
+    "c": [
+     {
+      "n": "Vector",
+      "t": "VECTOR",
+      "w": 88,
+      "h": 10.4,
+      "x": 0,
+      "y": 8,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#49a479",
+        "v": "palette/icon/success"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "CENTER",
+       "cap": "ROUND"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Trend=Up, Tone=Negative",
+   "id": "60530:299956",
+   "props": {
+    "Trend": "Up",
+    "Tone": "Negative"
+   },
+   "tree": {
+    "n": "Trend=Up, Tone=Negative",
+    "t": "COMPONENT",
+    "w": 88,
+    "h": 26,
+    "sizing": "FIXED/FIXED",
+    "clip": true,
+    "c": [
+     {
+      "n": "Vector",
+      "t": "VECTOR",
+      "w": 88,
+      "h": 10.4,
+      "x": 0,
+      "y": 8,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#d32020",
+        "v": "palette/icon/error"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "CENTER",
+       "cap": "ROUND"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Trend=Flat, Tone=Accent",
+   "id": "60530:300006",
+   "props": {
+    "Trend": "Flat",
+    "Tone": "Accent"
+   },
+   "tree": {
+    "n": "Trend=Flat, Tone=Accent",
+    "t": "COMPONENT",
+    "w": 88,
+    "h": 26,
+    "sizing": "FIXED/FIXED",
+    "clip": true,
+    "c": [
+     {
+      "n": "Vector",
+      "t": "VECTOR",
+      "w": 88,
+      "h": 3,
+      "x": 0,
+      "y": 11.5,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#fd691f",
+        "v": "palette/primary/main"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "CENTER",
+       "cap": "ROUND"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Trend=Flat, Tone=Neutral",
+   "id": "60530:299950",
+   "props": {
+    "Trend": "Flat",
+    "Tone": "Neutral"
+   },
+   "tree": {
+    "n": "Trend=Flat, Tone=Neutral",
+    "t": "COMPONENT",
+    "w": 88,
+    "h": 26,
+    "sizing": "FIXED/FIXED",
+    "clip": true,
+    "c": [
+     {
+      "n": "Vector",
+      "t": "VECTOR",
+      "w": 88,
+      "h": 3,
+      "x": 0,
+      "y": 11.5,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#535251",
+        "v": "palette/icon/secondary"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "CENTER",
+       "cap": "ROUND"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Trend=Flat, Tone=Positive",
+   "id": "60530:300008",
+   "props": {
+    "Trend": "Flat",
+    "Tone": "Positive"
+   },
+   "tree": {
+    "n": "Trend=Flat, Tone=Positive",
+    "t": "COMPONENT",
+    "w": 88,
+    "h": 26,
+    "sizing": "FIXED/FIXED",
+    "clip": true,
+    "c": [
+     {
+      "n": "Vector",
+      "t": "VECTOR",
+      "w": 88,
+      "h": 3,
+      "x": 0,
+      "y": 11.5,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#49a479",
+        "v": "palette/icon/success"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "CENTER",
+       "cap": "ROUND"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Trend=Flat, Tone=Negative",
+   "id": "60530:300010",
+   "props": {
+    "Trend": "Flat",
+    "Tone": "Negative"
+   },
+   "tree": {
+    "n": "Trend=Flat, Tone=Negative",
+    "t": "COMPONENT",
+    "w": 88,
+    "h": 26,
+    "sizing": "FIXED/FIXED",
+    "clip": true,
+    "c": [
+     {
+      "n": "Vector",
+      "t": "VECTOR",
+      "w": 88,
+      "h": 3,
+      "x": 0,
+      "y": 11.5,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#d32020",
+        "v": "palette/icon/error"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "CENTER",
+       "cap": "ROUND"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Trend=Down, Tone=Accent",
+   "id": "60530:299976",
+   "props": {
+    "Trend": "Down",
+    "Tone": "Accent"
+   },
+   "tree": {
+    "n": "Trend=Down, Tone=Accent",
+    "t": "COMPONENT",
+    "w": 88,
+    "h": 26,
+    "sizing": "FIXED/FIXED",
+    "clip": true,
+    "c": [
+     {
+      "n": "Vector",
+      "t": "VECTOR",
+      "w": 88,
+      "h": 10.5,
+      "x": 0,
+      "y": 8,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#fd691f",
+        "v": "palette/primary/main"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "CENTER",
+       "cap": "ROUND"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Trend=Down, Tone=Neutral",
+   "id": "54179:419654",
+   "props": {
+    "Trend": "Down",
+    "Tone": "Neutral"
+   },
+   "tree": {
+    "n": "Trend=Down, Tone=Neutral",
+    "t": "COMPONENT",
+    "w": 88,
+    "h": 26,
+    "sizing": "FIXED/FIXED",
+    "clip": true,
+    "c": [
+     {
+      "n": "Vector",
+      "t": "VECTOR",
+      "w": 88,
+      "h": 10.5,
+      "x": 0,
+      "y": 8,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#535251",
+        "v": "palette/icon/secondary"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "CENTER",
+       "cap": "ROUND"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Trend=Down, Tone=Positive",
+   "id": "60530:299978",
+   "props": {
+    "Trend": "Down",
+    "Tone": "Positive"
+   },
+   "tree": {
+    "n": "Trend=Down, Tone=Positive",
+    "t": "COMPONENT",
+    "w": 88,
+    "h": 26,
+    "sizing": "FIXED/FIXED",
+    "clip": true,
+    "c": [
+     {
+      "n": "Vector",
+      "t": "VECTOR",
+      "w": 88,
+      "h": 10.5,
+      "x": 0,
+      "y": 8,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#49a479",
+        "v": "palette/icon/success"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "CENTER",
+       "cap": "ROUND"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Trend=Down, Tone=Negative",
+   "id": "60530:299980",
+   "props": {
+    "Trend": "Down",
+    "Tone": "Negative"
+   },
+   "tree": {
+    "n": "Trend=Down, Tone=Negative",
+    "t": "COMPONENT",
+    "w": 88,
+    "h": 26,
+    "sizing": "FIXED/FIXED",
+    "clip": true,
+    "c": [
+     {
+      "n": "Vector",
+      "t": "VECTOR",
+      "w": 88,
+      "h": 10.5,
+      "x": 0,
+      "y": 8,
+      "sizing": "FIXED/FIXED",
+      "strokes": [
+       {
+        "c": "#d32020",
+        "v": "palette/icon/error"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "CENTER",
+       "cap": "ROUND"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "docs": [
+  "56\t80\tPrimitives › Graph Lines (Small)",
+  "133\t1012\tOrders",
+  "158\t64\tGraph Lines",
+  "159\t807\tRevenue",
+  "159\t1217\tReturns",
+  "163\t1012\t1,284",
+  "189\t807\t$84.2k",
+  "189\t1217\t2.1%",
+  "244\t64\tTiny sparkline graphics for stat cards — nine preset line shapes that hint at a trend.",
+  "267\t1012\t+3.1%",
+  "293\t807\t+12.4%",
+  "293\t1217\t−0.6%",
+  "392\t72\tAtom",
+  "392\t128\tShared across products",
+  "402\t64\tVariants",
+  "402\t168\tUses",
+  "402\t245\tMUI",
+  "402\t447\tUpdated",
+  "424\t64\t9",
+  "424\t168\t104",
+  "424\t245\tSparkLineChart (MUI X)",
+  "424\t447\t17 Nov, 2026",
+  "573\t80\t01",
+  "603\t80\tVariants",
+  "655\t80\t9 variants.",
+  "663\t634\t1",
+  "663\t837\t2",
+  "663\t1041\t3",
+  "763\t633\t4",
+  "763\t837\t5",
+  "763\t1041\t6",
+  "863\t633\t7",
+  "863\t836\t8",
+  "863\t1041\t9",
+  "933\t520\tPreviews are scaled to fit.",
+  "1096\t80\t02",
+  "1126\t80\tAnatomy",
+  "1168\t1078\t1",
+  "1178\t80\tShown as 1.",
+  "1386\t937\t2",
+  "1525\t583\tContainer",
+  "1525\t983\tVector",
+  "1529\t556\t1",
+  "1529\t955\t2",
+  "1547\t583\t88 × 26",
+  "1547\t983\t88 × 10 · border primary/main",
+  "1737\t80\t03",
+  "1750\t535\tPROPERTY",
+  "1750\t705\tVALUES",
+  "1750\t1205\tTYPE",
+  "1767\t80\tProperties",
+  "1796\t535\tType",
+  "1796\t713\t9",
+  "1796\t743\t1",
+  "1796\t770\t2",
+  "1796\t800\t3",
+  "1796\t831\t4",
+  "1796\t862\t5",
+  "1796\t892\t6",
+  "1796\t922\t7",
+  "1796\t951\t8",
+  "1796\t1205\tVariant",
+  "1819\t80\tProperties you can switch in the right-hand panel.",
+  "2012\t80\t04",
+  "2012\t520\tSIZE",
+  "2042\t80\tSpecs",
+  "2069\t535\tVARIANT",
+  "2069\t735\tSIZE",
+  "2069\t845\tPADDING · GAP",
+  "2069\t1015\tRADIUS",
+  "2069\t1085\tTEXT",
+  "2094\t80\tMeasured from the main component.",
+  "2112\t535\t1",
+  "2112\t735\t88 × 26",
+  "2112\t845\t—",
+  "2112\t1015\t0",
+  "2112\t1085\t—",
+  "2157\t535\t2",
+  "2157\t735\t88 × 26",
+  "2157\t845\t—",
+  "2157\t1015\t0",
+  "2157\t1085\t—",
+  "2202\t535\t3",
+  "2202\t735\t88 × 26",
+  "2202\t845\t—",
+  "2202\t1015\t0",
+  "2202\t1085\t—",
+  "2247\t535\t4",
+  "2247\t735\t88 × 26",
+  "2247\t845\t—",
+  "2247\t1015\t0",
+  "2247\t1085\t—",
+  "2292\t535\t5",
+  "2292\t735\t88 × 26",
+  "2292\t845\t—",
+  "2292\t1015\t0",
+  "2292\t1085\t—",
+  "2337\t535\t6",
+  "2337\t735\t88 × 26",
+  "2337\t845\t—",
+  "2337\t1015\t0",
+  "2337\t1085\t—",
+  "2382\t535\t7",
+  "2382\t735\t88 × 26",
+  "2382\t845\t—",
+  "2382\t1015\t0",
+  "2382\t1085\t—",
+  "2427\t535\t8",
+  "2427\t735\t88 × 26",
+  "2427\t845\t—",
+  "2427\t1015\t0",
+  "2427\t1085\t—",
+  "2484\t520\tCOLOUR",
+  "2541\t535\tVARIANT",
+  "2541\t755\tFILL",
+  "2541\t975\tBORDER",
+  "2541\t1175\tTEXT",
+  "2584\t535\t1",
+  "2584\t755\t—",
+  "2584\t975\t—",
+  "2584\t1175\t—",
+  "2629\t535\t2",
+  "2629\t755\t—",
+  "2629\t975\t—",
+  "2629\t1175\t—",
+  "2674\t535\t3",
+  "2674\t755\t—",
+  "2674\t975\t—",
+  "2674\t1175\t—",
+  "2719\t535\t4",
+  "2719\t755\t—",
+  "2719\t975\t—",
+  "2719\t1175\t—",
+  "2764\t535\t5",
+  "2764\t755\t—",
+  "2764\t975\t—",
+  "2764\t1175\t—",
+  "2809\t535\t6",
+  "2809\t755\t—",
+  "2809\t975\t—",
+  "2809\t1175\t—",
+  "2854\t535\t7",
+  "2854\t755\t—",
+  "2854\t975\t—",
+  "2854\t1175\t—",
+  "2899\t535\t8",
+  "2899\t755\t—",
+  "2899\t975\t—",
+  "2899\t1175\t—",
+  "2944\t535\t9",
+  "2944\t755\t—",
+  "2944\t975\t—",
+  "2944\t1175\t—",
+  "3122\t80\t05",
+  "3152\t80\tUsage",
+  "3154\t1089\tDo",
+  "3191\t1065\tUse inside stat cards next to the figure it describes.",
+  "3204\t80\tA quick visual hint of direction next to a number.",
+  "3243\t1065\tPick the shape that matches the real trend.",
+  "3295\t1065\tKeep it small and decorative.",
+  "3420\t1089\tDon’t",
+  "3457\t1065\tShape doesn’t match the data",
+  "3487\t1065\tDon’t use it as a real chart — use the Charts components.",
+  "3539\t1065\tDon’t stretch it out of proportion.",
+  "3571\t1065\tDon’t rely on it for exact values."
+ ]
+}

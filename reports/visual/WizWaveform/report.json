@@ -1,0 +1,20 @@
+[
+  {
+    "variant": "State=Live",
+    "storyId": "atoms-wizwaveform-figma-variants--state-live",
+    "figmaSize": "960×48",
+    "storySize": "960×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "State=Paused",
+    "storyId": "atoms-wizwaveform-figma-variants--state-paused",
+    "figmaSize": "960×48",
+    "storySize": "960×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  }
+]

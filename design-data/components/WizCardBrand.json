@@ -1,0 +1,205 @@
+{
+ "name": "WizCardBrand",
+ "id": "60625:844250",
+ "description": "Card network mark for payment UI. Visa, Mastercard and RuPay logos sit in a fixed 56 × 24 box, sized optically so they read at the same weight. Other shows the network name as text (AMEX, Discover, Diners Club, JCB).",
+ "defs": {
+  "Label": {
+   "type": "TEXT",
+   "default": "AMEX"
+  },
+  "Brand": {
+   "type": "VARIANT",
+   "default": "Visa",
+   "options": [
+    "Visa",
+    "Mastercard",
+    "RuPay",
+    "Other"
+   ]
+  }
+ },
+ "variants": [
+  {
+   "name": "Brand=Visa",
+   "id": "60625:844242",
+   "props": {
+    "Brand": "Visa"
+   },
+   "tree": {
+    "n": "Brand=Visa",
+    "t": "COMPONENT",
+    "w": 56,
+    "h": 24,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "c": [
+     {
+      "n": "Visa logo",
+      "t": "RECTANGLE",
+      "w": 52,
+      "h": 17,
+      "x": 2,
+      "y": 3.5,
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "image": true,
+        "scale": "FIT"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Brand=Mastercard",
+   "id": "60625:844244",
+   "props": {
+    "Brand": "Mastercard"
+   },
+   "tree": {
+    "n": "Brand=Mastercard",
+    "t": "COMPONENT",
+    "w": 56,
+    "h": 24,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "c": [
+     {
+      "n": "Mastercard logo",
+      "t": "RECTANGLE",
+      "w": 32,
+      "h": 20,
+      "x": 12,
+      "y": 2,
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "image": true,
+        "scale": "FIT"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Brand=RuPay",
+   "id": "60625:844246",
+   "props": {
+    "Brand": "RuPay"
+   },
+   "tree": {
+    "n": "Brand=RuPay",
+    "t": "COMPONENT",
+    "w": 56,
+    "h": 24,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "c": [
+     {
+      "n": "RuPay logo",
+      "t": "RECTANGLE",
+      "w": 56,
+      "h": 14.5,
+      "x": 0,
+      "y": 4.75,
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "image": true,
+        "scale": "FIT"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Brand=Other",
+   "id": "60625:844248",
+   "props": {
+    "Brand": "Other"
+   },
+   "tree": {
+    "n": "Brand=Other",
+    "t": "COMPONENT",
+    "w": 56,
+    "h": 24,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "minW": 56,
+    "c": [
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 56,
+      "h": 20,
+      "x": 0,
+      "y": 2,
+      "props": {
+       "characters": "Label"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "fills": [
+       {
+        "c": "#267582",
+        "v": "palette/info/text"
+       }
+      ],
+      "text": "AMEX",
+      "style": "Text/SM/Semibold",
+      "align": "LEFT",
+      "resize": "HEIGHT"
+     }
+    ]
+   }
+  }
+ ],
+ "docs": null
+}

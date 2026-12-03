@@ -7,6 +7,8 @@ const config: StorybookConfig = {
     "@storybook/addon-a11y",
     "storybook-addon-pseudo-states",
   ],
+  // Sample photos from Figma (e.g. the avatar sample) for stories only; never shipped.
+  staticDirs: [{ from: "../design-data/assets", to: "/figma-assets" }],
   framework: { name: "@storybook/react-vite", options: {} },
   core: { disableTelemetry: true },
   typescript: { reactDocgen: "react-docgen-typescript" },

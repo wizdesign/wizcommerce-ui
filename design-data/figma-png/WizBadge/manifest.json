@@ -1,0 +1,1334 @@
+[
+  {
+    "variant": "Type=Filled, Size=sm, Color=Green, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "736:5",
+    "file": "type-filled-size-sm-color-green-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Green, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Green, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242883",
+    "file": "type-filled-size-sm-color-green-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Green, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Red, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18351",
+    "file": "type-filled-size-sm-color-red-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Red, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Red, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242886",
+    "file": "type-filled-size-sm-color-red-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Red, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Yellow, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18412",
+    "file": "type-filled-size-sm-color-yellow-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Yellow, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Yellow, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242889",
+    "file": "type-filled-size-sm-color-yellow-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Yellow, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Blue, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18464",
+    "file": "type-filled-size-sm-color-blue-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Blue, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Blue, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242892",
+    "file": "type-filled-size-sm-color-blue-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Blue, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Purple, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18516",
+    "file": "type-filled-size-sm-color-purple-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Purple, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Purple, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242895",
+    "file": "type-filled-size-sm-color-purple-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Purple, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Orange, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:19633",
+    "file": "type-filled-size-sm-color-orange-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Orange, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Orange, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242898",
+    "file": "type-filled-size-sm-color-orange-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Orange, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Neutral, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:19687",
+    "file": "type-filled-size-sm-color-neutral-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Neutral, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Neutral, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242901",
+    "file": "type-filled-size-sm-color-neutral-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Neutral, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Neutral, Shape=Squared, Icon Position=Trailing",
+    "nodeId": "53099:792",
+    "file": "type-filled-size-sm-color-neutral-shape-squared-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Neutral, Shape=Squared, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Neutral, Shape=Squared, Icon Position=Leading",
+    "nodeId": "57507:242904",
+    "file": "type-filled-size-sm-color-neutral-shape-squared-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Neutral, Shape=Squared, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Neutral - Inverse, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:19750",
+    "file": "type-filled-size-sm-color-neutral-inverse-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Neutral - Inverse, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Neutral - Inverse, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242907",
+    "file": "type-filled-size-sm-color-neutral-inverse-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Neutral - Inverse, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Green, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "1593:9268",
+    "file": "type-filled-size-md-color-green-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Green, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Green, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242910",
+    "file": "type-filled-size-md-color-green-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Green, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Red, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18358",
+    "file": "type-filled-size-md-color-red-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Red, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Red, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242913",
+    "file": "type-filled-size-md-color-red-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Red, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Yellow, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18415",
+    "file": "type-filled-size-md-color-yellow-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Yellow, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Yellow, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242916",
+    "file": "type-filled-size-md-color-yellow-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Yellow, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Blue, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18467",
+    "file": "type-filled-size-md-color-blue-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Blue, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Blue, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242919",
+    "file": "type-filled-size-md-color-blue-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Blue, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Purple, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18519",
+    "file": "type-filled-size-md-color-purple-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Purple, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Purple, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242922",
+    "file": "type-filled-size-md-color-purple-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Purple, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Orange, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:19636",
+    "file": "type-filled-size-md-color-orange-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Orange, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Orange, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242925",
+    "file": "type-filled-size-md-color-orange-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Orange, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Neutral, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:19690",
+    "file": "type-filled-size-md-color-neutral-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Neutral, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Neutral, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242928",
+    "file": "type-filled-size-md-color-neutral-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Neutral, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Neutral, Shape=Squared, Icon Position=Trailing",
+    "nodeId": "53099:806",
+    "file": "type-filled-size-md-color-neutral-shape-squared-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Neutral, Shape=Squared, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Neutral, Shape=Squared, Icon Position=Leading",
+    "nodeId": "57507:242931",
+    "file": "type-filled-size-md-color-neutral-shape-squared-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Neutral, Shape=Squared, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Neutral - Inverse, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:19753",
+    "file": "type-filled-size-md-color-neutral-inverse-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Neutral - Inverse, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Neutral - Inverse, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242934",
+    "file": "type-filled-size-md-color-neutral-inverse-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Neutral - Inverse, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=sm, Color=Green, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "1494:51",
+    "file": "type-outlined-size-sm-color-green-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=sm, Color=Green, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=sm, Color=Green, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242937",
+    "file": "type-outlined-size-sm-color-green-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=sm, Color=Green, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=sm, Color=Green, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "53415:537388",
+    "file": "type-filled-with-indicator-size-sm-color-green-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=sm, Color=Green, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=sm, Color=Green, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242941",
+    "file": "type-filled-with-indicator-size-sm-color-green-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=sm, Color=Green, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=sm, Color=Red, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18361",
+    "file": "type-outlined-size-sm-color-red-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=sm, Color=Red, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=sm, Color=Red, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242945",
+    "file": "type-outlined-size-sm-color-red-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=sm, Color=Red, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=sm, Color=Red, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "53415:537391",
+    "file": "type-filled-with-indicator-size-sm-color-red-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=sm, Color=Red, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=sm, Color=Red, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242949",
+    "file": "type-filled-with-indicator-size-sm-color-red-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=sm, Color=Red, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=sm, Color=Yellow, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18418",
+    "file": "type-outlined-size-sm-color-yellow-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=sm, Color=Yellow, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=sm, Color=Yellow, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242953",
+    "file": "type-outlined-size-sm-color-yellow-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=sm, Color=Yellow, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=sm, Color=Yellow, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "53415:537394",
+    "file": "type-filled-with-indicator-size-sm-color-yellow-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=sm, Color=Yellow, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=sm, Color=Yellow, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242957",
+    "file": "type-filled-with-indicator-size-sm-color-yellow-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=sm, Color=Yellow, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=sm, Color=Blue, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18470",
+    "file": "type-outlined-size-sm-color-blue-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=sm, Color=Blue, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=sm, Color=Blue, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242961",
+    "file": "type-outlined-size-sm-color-blue-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=sm, Color=Blue, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=sm, Color=Blue, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "53415:537397",
+    "file": "type-filled-with-indicator-size-sm-color-blue-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=sm, Color=Blue, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=sm, Color=Blue, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242965",
+    "file": "type-filled-with-indicator-size-sm-color-blue-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=sm, Color=Blue, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=sm, Color=Purple, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18522",
+    "file": "type-outlined-size-sm-color-purple-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=sm, Color=Purple, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=sm, Color=Purple, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242969",
+    "file": "type-outlined-size-sm-color-purple-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=sm, Color=Purple, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=sm, Color=Purple, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "53415:537400",
+    "file": "type-filled-with-indicator-size-sm-color-purple-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=sm, Color=Purple, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=sm, Color=Purple, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242973",
+    "file": "type-filled-with-indicator-size-sm-color-purple-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=sm, Color=Purple, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=sm, Color=Orange, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:19639",
+    "file": "type-outlined-size-sm-color-orange-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=sm, Color=Orange, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=sm, Color=Orange, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242977",
+    "file": "type-outlined-size-sm-color-orange-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=sm, Color=Orange, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=sm, Color=Orange, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "53415:537403",
+    "file": "type-filled-with-indicator-size-sm-color-orange-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=sm, Color=Orange, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=sm, Color=Orange, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242981",
+    "file": "type-filled-with-indicator-size-sm-color-orange-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=sm, Color=Orange, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=sm, Color=Neutral, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:19693",
+    "file": "type-outlined-size-sm-color-neutral-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=sm, Color=Neutral, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=sm, Color=Neutral, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242985",
+    "file": "type-outlined-size-sm-color-neutral-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=sm, Color=Neutral, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=sm, Color=Neutral, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "53415:537406",
+    "file": "type-filled-with-indicator-size-sm-color-neutral-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=sm, Color=Neutral, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=sm, Color=Neutral, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242989",
+    "file": "type-filled-with-indicator-size-sm-color-neutral-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=sm, Color=Neutral, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=md, Color=Green, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "1593:9286",
+    "file": "type-outlined-size-md-color-green-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=md, Color=Green, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=md, Color=Green, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242993",
+    "file": "type-outlined-size-md-color-green-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=md, Color=Green, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=md, Color=Green, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "53415:537409",
+    "file": "type-filled-with-indicator-size-md-color-green-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=md, Color=Green, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=md, Color=Green, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:242997",
+    "file": "type-filled-with-indicator-size-md-color-green-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=md, Color=Green, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=md, Color=Red, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18364",
+    "file": "type-outlined-size-md-color-red-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=md, Color=Red, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=md, Color=Red, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243001",
+    "file": "type-outlined-size-md-color-red-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=md, Color=Red, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=md, Color=Red, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "53415:537412",
+    "file": "type-filled-with-indicator-size-md-color-red-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=md, Color=Red, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=md, Color=Red, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243005",
+    "file": "type-filled-with-indicator-size-md-color-red-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=md, Color=Red, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=md, Color=Yellow, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18421",
+    "file": "type-outlined-size-md-color-yellow-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=md, Color=Yellow, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=md, Color=Yellow, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243009",
+    "file": "type-outlined-size-md-color-yellow-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=md, Color=Yellow, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=md, Color=Yellow, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "53415:537415",
+    "file": "type-filled-with-indicator-size-md-color-yellow-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=md, Color=Yellow, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=md, Color=Yellow, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243013",
+    "file": "type-filled-with-indicator-size-md-color-yellow-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=md, Color=Yellow, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=md, Color=Blue, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18473",
+    "file": "type-outlined-size-md-color-blue-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=md, Color=Blue, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=md, Color=Blue, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243017",
+    "file": "type-outlined-size-md-color-blue-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=md, Color=Blue, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=md, Color=Blue, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "53415:537418",
+    "file": "type-filled-with-indicator-size-md-color-blue-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=md, Color=Blue, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=md, Color=Blue, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243021",
+    "file": "type-filled-with-indicator-size-md-color-blue-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=md, Color=Blue, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=md, Color=Purple, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18525",
+    "file": "type-outlined-size-md-color-purple-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=md, Color=Purple, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=md, Color=Purple, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243025",
+    "file": "type-outlined-size-md-color-purple-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=md, Color=Purple, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=md, Color=Purple, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "53415:537421",
+    "file": "type-filled-with-indicator-size-md-color-purple-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=md, Color=Purple, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=md, Color=Purple, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243029",
+    "file": "type-filled-with-indicator-size-md-color-purple-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=md, Color=Purple, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=md, Color=Orange, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:19642",
+    "file": "type-outlined-size-md-color-orange-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=md, Color=Orange, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=md, Color=Orange, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243033",
+    "file": "type-outlined-size-md-color-orange-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=md, Color=Orange, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=md, Color=Orange, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "53415:537424",
+    "file": "type-filled-with-indicator-size-md-color-orange-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=md, Color=Orange, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=md, Color=Orange, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243037",
+    "file": "type-filled-with-indicator-size-md-color-orange-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=md, Color=Orange, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=md, Color=Neutral, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:19696",
+    "file": "type-outlined-size-md-color-neutral-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=md, Color=Neutral, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Outlined, Size=md, Color=Neutral, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243041",
+    "file": "type-outlined-size-md-color-neutral-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Outlined, Size=md, Color=Neutral, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=md, Color=Neutral, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "53415:537427",
+    "file": "type-filled-with-indicator-size-md-color-neutral-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=md, Color=Neutral, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled with indicator, Size=md, Color=Neutral, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243045",
+    "file": "type-filled-with-indicator-size-md-color-neutral-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled with indicator, Size=md, Color=Neutral, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=sm, Color=Green, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52352:15641",
+    "file": "type-inline-size-sm-color-green-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=sm, Color=Green, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=sm, Color=Green, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243049",
+    "file": "type-inline-size-sm-color-green-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=sm, Color=Green, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=sm, Color=Red, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18367",
+    "file": "type-inline-size-sm-color-red-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=sm, Color=Red, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=sm, Color=Red, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243053",
+    "file": "type-inline-size-sm-color-red-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=sm, Color=Red, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=sm, Color=Yellow, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18424",
+    "file": "type-inline-size-sm-color-yellow-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=sm, Color=Yellow, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=sm, Color=Yellow, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243057",
+    "file": "type-inline-size-sm-color-yellow-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=sm, Color=Yellow, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=sm, Color=Blue, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18476",
+    "file": "type-inline-size-sm-color-blue-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=sm, Color=Blue, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=sm, Color=Blue, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243061",
+    "file": "type-inline-size-sm-color-blue-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=sm, Color=Blue, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=sm, Color=Purple, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18528",
+    "file": "type-inline-size-sm-color-purple-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=sm, Color=Purple, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=sm, Color=Purple, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243065",
+    "file": "type-inline-size-sm-color-purple-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=sm, Color=Purple, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=sm, Color=Orange, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:19645",
+    "file": "type-inline-size-sm-color-orange-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=sm, Color=Orange, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=sm, Color=Orange, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243069",
+    "file": "type-inline-size-sm-color-orange-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=sm, Color=Orange, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=sm, Color=Neutral, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:19699",
+    "file": "type-inline-size-sm-color-neutral-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=sm, Color=Neutral, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=sm, Color=Neutral, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243073",
+    "file": "type-inline-size-sm-color-neutral-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=sm, Color=Neutral, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=md, Color=Green, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52352:15649",
+    "file": "type-inline-size-md-color-green-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=md, Color=Green, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=md, Color=Green, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243077",
+    "file": "type-inline-size-md-color-green-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=md, Color=Green, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=md, Color=Red, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18370",
+    "file": "type-inline-size-md-color-red-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=md, Color=Red, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=md, Color=Red, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243081",
+    "file": "type-inline-size-md-color-red-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=md, Color=Red, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=md, Color=Yellow, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18427",
+    "file": "type-inline-size-md-color-yellow-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=md, Color=Yellow, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=md, Color=Yellow, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243085",
+    "file": "type-inline-size-md-color-yellow-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=md, Color=Yellow, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=md, Color=Blue, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18479",
+    "file": "type-inline-size-md-color-blue-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=md, Color=Blue, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=md, Color=Blue, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243089",
+    "file": "type-inline-size-md-color-blue-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=md, Color=Blue, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=md, Color=Purple, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:18531",
+    "file": "type-inline-size-md-color-purple-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=md, Color=Purple, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=md, Color=Purple, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243093",
+    "file": "type-inline-size-md-color-purple-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=md, Color=Purple, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=md, Color=Orange, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:19648",
+    "file": "type-inline-size-md-color-orange-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=md, Color=Orange, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=md, Color=Orange, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243097",
+    "file": "type-inline-size-md-color-orange-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=md, Color=Orange, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=md, Color=Neutral, Shape=Rounded, Icon Position=Trailing",
+    "nodeId": "52358:19702",
+    "file": "type-inline-size-md-color-neutral-shape-rounded-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=md, Color=Neutral, Shape=Rounded, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Inline, Size=md, Color=Neutral, Shape=Rounded, Icon Position=Leading",
+    "nodeId": "57507:243101",
+    "file": "type-inline-size-md-color-neutral-shape-rounded-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Inline, Size=md, Color=Neutral, Shape=Rounded, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Green, Shape=Squared, Icon Position=Trailing",
+    "nodeId": "60479:729491",
+    "file": "type-filled-size-sm-color-green-shape-squared-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Green, Shape=Squared, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Green, Shape=Squared, Icon Position=Leading",
+    "nodeId": "60479:729494",
+    "file": "type-filled-size-sm-color-green-shape-squared-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Green, Shape=Squared, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Green, Shape=Squared, Icon Position=Trailing",
+    "nodeId": "60479:729497",
+    "file": "type-filled-size-md-color-green-shape-squared-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Green, Shape=Squared, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Green, Shape=Squared, Icon Position=Leading",
+    "nodeId": "60479:729500",
+    "file": "type-filled-size-md-color-green-shape-squared-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Green, Shape=Squared, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Red, Shape=Squared, Icon Position=Trailing",
+    "nodeId": "60479:729503",
+    "file": "type-filled-size-sm-color-red-shape-squared-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Red, Shape=Squared, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Red, Shape=Squared, Icon Position=Leading",
+    "nodeId": "60479:729506",
+    "file": "type-filled-size-sm-color-red-shape-squared-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Red, Shape=Squared, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Red, Shape=Squared, Icon Position=Trailing",
+    "nodeId": "60479:729509",
+    "file": "type-filled-size-md-color-red-shape-squared-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Red, Shape=Squared, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Red, Shape=Squared, Icon Position=Leading",
+    "nodeId": "60479:729512",
+    "file": "type-filled-size-md-color-red-shape-squared-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Red, Shape=Squared, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Yellow, Shape=Squared, Icon Position=Trailing",
+    "nodeId": "60479:729515",
+    "file": "type-filled-size-sm-color-yellow-shape-squared-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Yellow, Shape=Squared, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Yellow, Shape=Squared, Icon Position=Leading",
+    "nodeId": "60479:729518",
+    "file": "type-filled-size-sm-color-yellow-shape-squared-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Yellow, Shape=Squared, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Yellow, Shape=Squared, Icon Position=Trailing",
+    "nodeId": "60479:729521",
+    "file": "type-filled-size-md-color-yellow-shape-squared-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Yellow, Shape=Squared, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Yellow, Shape=Squared, Icon Position=Leading",
+    "nodeId": "60479:729524",
+    "file": "type-filled-size-md-color-yellow-shape-squared-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Yellow, Shape=Squared, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Purple, Shape=Squared, Icon Position=Trailing",
+    "nodeId": "60479:729527",
+    "file": "type-filled-size-sm-color-purple-shape-squared-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Purple, Shape=Squared, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Purple, Shape=Squared, Icon Position=Leading",
+    "nodeId": "60479:729530",
+    "file": "type-filled-size-sm-color-purple-shape-squared-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Purple, Shape=Squared, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Purple, Shape=Squared, Icon Position=Trailing",
+    "nodeId": "60479:729533",
+    "file": "type-filled-size-md-color-purple-shape-squared-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Purple, Shape=Squared, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Purple, Shape=Squared, Icon Position=Leading",
+    "nodeId": "60479:729536",
+    "file": "type-filled-size-md-color-purple-shape-squared-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Purple, Shape=Squared, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Blue, Shape=Squared, Icon Position=Trailing",
+    "nodeId": "60479:729539",
+    "file": "type-filled-size-sm-color-blue-shape-squared-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Blue, Shape=Squared, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Blue, Shape=Squared, Icon Position=Leading",
+    "nodeId": "60479:729542",
+    "file": "type-filled-size-sm-color-blue-shape-squared-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Blue, Shape=Squared, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Blue, Shape=Squared, Icon Position=Trailing",
+    "nodeId": "60479:729545",
+    "file": "type-filled-size-md-color-blue-shape-squared-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Blue, Shape=Squared, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Blue, Shape=Squared, Icon Position=Leading",
+    "nodeId": "60479:729548",
+    "file": "type-filled-size-md-color-blue-shape-squared-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Blue, Shape=Squared, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Orange, Shape=Squared, Icon Position=Trailing",
+    "nodeId": "60479:729551",
+    "file": "type-filled-size-sm-color-orange-shape-squared-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Orange, Shape=Squared, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Orange, Shape=Squared, Icon Position=Leading",
+    "nodeId": "60479:729554",
+    "file": "type-filled-size-sm-color-orange-shape-squared-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Orange, Shape=Squared, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Orange, Shape=Squared, Icon Position=Trailing",
+    "nodeId": "60479:729557",
+    "file": "type-filled-size-md-color-orange-shape-squared-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Orange, Shape=Squared, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Orange, Shape=Squared, Icon Position=Leading",
+    "nodeId": "60479:729560",
+    "file": "type-filled-size-md-color-orange-shape-squared-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Orange, Shape=Squared, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Neutral - Inverse, Shape=Squared, Icon Position=Trailing",
+    "nodeId": "60479:729563",
+    "file": "type-filled-size-sm-color-neutral-inverse-shape-squared-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Neutral - Inverse, Shape=Squared, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=sm, Color=Neutral - Inverse, Shape=Squared, Icon Position=Leading",
+    "nodeId": "60479:729566",
+    "file": "type-filled-size-sm-color-neutral-inverse-shape-squared-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=sm, Color=Neutral - Inverse, Shape=Squared, Icon Position=Leading"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Neutral - Inverse, Shape=Squared, Icon Position=Trailing",
+    "nodeId": "60479:729569",
+    "file": "type-filled-size-md-color-neutral-inverse-shape-squared-icon-position-trailing.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Neutral - Inverse, Shape=Squared, Icon Position=Trailing"
+    }
+  },
+  {
+    "variant": "Type=Filled, Size=md, Color=Neutral - Inverse, Shape=Squared, Icon Position=Leading",
+    "nodeId": "60479:729572",
+    "file": "type-filled-size-md-color-neutral-inverse-shape-squared-icon-position-leading.png",
+    "story": {
+      "title": "Atoms/WizBadge/Figma variants",
+      "name": "Type=Filled, Size=md, Color=Neutral - Inverse, Shape=Squared, Icon Position=Leading"
+    }
+  }
+]

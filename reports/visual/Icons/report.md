@@ -179,7 +179,7 @@
 | device-mobile | ✅ match | 0 (0%) | 48×48 | 48×48 |
 | desktop | ✅ match | 0 (0%) | 48×48 | 48×48 |
 | deals | ✅ match | 0 (0%) | 48×48 | 48×48 |
-| database | ✅ match | 1 (0.043%) | 48×48 | 48×48 |
+| database | ✅ match | 0 (0%) | 48×48 | 48×48 |
 | dashboard | ✅ match | 0 (0%) | 48×48 | 48×48 |
 | cureency-dollar | ✅ match | 0 (0%) | 48×48 | 48×48 |
 | crown | ✅ match | 0 (0%) | 48×48 | 48×48 |

@@ -4,9 +4,16 @@
   Each face prefers the copy installed on the machine (the same files Figma renders with),
   then falls back to the web font. RecifeText is licensed: it only loads where installed,
   otherwise headings fall back to Georgia (see fontFamily in tokens.ts).
+
+  descent-override on General Sans: browsers round a font's ascent and descent to whole pixels
+  before placing the baseline in the line box; Figma doesn't. With General Sans's own descent
+  (24%), 12 px text on an 18 px line (Text/XS) and 20 px on 28 (Mobile Text/XL) sat 1 px higher
+  than in Figma. At 20.5% every General Sans text style lands on Figma's baseline. It only moves
+  the text inside its line; line heights and box sizes stay exactly as the tokens say.
 */
 @font-face {
   font-family: "General Sans";
+  descent-override: 20.5%;
   src:
     local("GeneralSans-Light"),
     local("General Sans Light"),
@@ -18,6 +25,7 @@
 }
 @font-face {
   font-family: "General Sans";
+  descent-override: 20.5%;
   src:
     local("GeneralSans-Regular"),
     local("General Sans Regular"),
@@ -29,6 +37,7 @@
 }
 @font-face {
   font-family: "General Sans";
+  descent-override: 20.5%;
   src:
     local("GeneralSans-Medium"),
     local("General Sans Medium"),
@@ -40,6 +49,7 @@
 }
 @font-face {
   font-family: "General Sans";
+  descent-override: 20.5%;
   src:
     local("GeneralSans-Semibold"),
     local("General Sans Semibold"),

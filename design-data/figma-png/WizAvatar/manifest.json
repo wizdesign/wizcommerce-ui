@@ -1,0 +1,254 @@
+[
+  {
+    "variant": "Size=md, Type=initials, Color=Green",
+    "nodeId": "720:13",
+    "file": "size-md-type-initials-color-green.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=md, Type=initials, Color=Green"
+    }
+  },
+  {
+    "variant": "Size=md, Type=icon, Color=Neutral",
+    "nodeId": "720:15",
+    "file": "size-md-type-icon-color-neutral.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=md, Type=icon, Color=Neutral"
+    }
+  },
+  {
+    "variant": "Size=xs, Type=initials, Color=Green",
+    "nodeId": "720:6",
+    "file": "size-xs-type-initials-color-green.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=xs, Type=initials, Color=Green"
+    }
+  },
+  {
+    "variant": "Size=xs, Type=icon, Color=Neutral",
+    "nodeId": "720:8",
+    "file": "size-xs-type-icon-color-neutral.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=xs, Type=icon, Color=Neutral"
+    }
+  },
+  {
+    "variant": "Size=sm, Type=initials, Color=Green",
+    "nodeId": "57880:319920",
+    "file": "size-sm-type-initials-color-green.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=sm, Type=initials, Color=Green"
+    }
+  },
+  {
+    "variant": "Size=sm, Type=icon, Color=Neutral",
+    "nodeId": "57880:319922",
+    "file": "size-sm-type-icon-color-neutral.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=sm, Type=icon, Color=Neutral"
+    }
+  },
+  {
+    "variant": "Size=lg, Type=initials, Color=Green",
+    "nodeId": "720:20",
+    "file": "size-lg-type-initials-color-green.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=lg, Type=initials, Color=Green"
+    }
+  },
+  {
+    "variant": "Size=lg, Type=icon, Color=Neutral",
+    "nodeId": "720:22",
+    "file": "size-lg-type-icon-color-neutral.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=lg, Type=icon, Color=Neutral"
+    }
+  },
+  {
+    "variant": "Size=xs, Type=initials, Color=Red",
+    "nodeId": "60483:734792",
+    "file": "size-xs-type-initials-color-red.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=xs, Type=initials, Color=Red"
+    }
+  },
+  {
+    "variant": "Size=sm, Type=initials, Color=Red",
+    "nodeId": "60483:734794",
+    "file": "size-sm-type-initials-color-red.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=sm, Type=initials, Color=Red"
+    }
+  },
+  {
+    "variant": "Size=md, Type=initials, Color=Red",
+    "nodeId": "60483:734796",
+    "file": "size-md-type-initials-color-red.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=md, Type=initials, Color=Red"
+    }
+  },
+  {
+    "variant": "Size=lg, Type=initials, Color=Red",
+    "nodeId": "60483:734798",
+    "file": "size-lg-type-initials-color-red.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=lg, Type=initials, Color=Red"
+    }
+  },
+  {
+    "variant": "Size=xs, Type=initials, Color=Yellow",
+    "nodeId": "60483:734800",
+    "file": "size-xs-type-initials-color-yellow.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=xs, Type=initials, Color=Yellow"
+    }
+  },
+  {
+    "variant": "Size=sm, Type=initials, Color=Yellow",
+    "nodeId": "60483:734802",
+    "file": "size-sm-type-initials-color-yellow.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=sm, Type=initials, Color=Yellow"
+    }
+  },
+  {
+    "variant": "Size=md, Type=initials, Color=Yellow",
+    "nodeId": "60483:734804",
+    "file": "size-md-type-initials-color-yellow.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=md, Type=initials, Color=Yellow"
+    }
+  },
+  {
+    "variant": "Size=lg, Type=initials, Color=Yellow",
+    "nodeId": "60483:734806",
+    "file": "size-lg-type-initials-color-yellow.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=lg, Type=initials, Color=Yellow"
+    }
+  },
+  {
+    "variant": "Size=xs, Type=initials, Color=Purple",
+    "nodeId": "60483:734808",
+    "file": "size-xs-type-initials-color-purple.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=xs, Type=initials, Color=Purple"
+    }
+  },
+  {
+    "variant": "Size=sm, Type=initials, Color=Purple",
+    "nodeId": "60483:734810",
+    "file": "size-sm-type-initials-color-purple.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=sm, Type=initials, Color=Purple"
+    }
+  },
+  {
+    "variant": "Size=md, Type=initials, Color=Purple",
+    "nodeId": "60483:734812",
+    "file": "size-md-type-initials-color-purple.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=md, Type=initials, Color=Purple"
+    }
+  },
+  {
+    "variant": "Size=lg, Type=initials, Color=Purple",
+    "nodeId": "60483:734814",
+    "file": "size-lg-type-initials-color-purple.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=lg, Type=initials, Color=Purple"
+    }
+  },
+  {
+    "variant": "Size=xs, Type=initials, Color=Blue",
+    "nodeId": "60483:734816",
+    "file": "size-xs-type-initials-color-blue.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=xs, Type=initials, Color=Blue"
+    }
+  },
+  {
+    "variant": "Size=sm, Type=initials, Color=Blue",
+    "nodeId": "60483:734818",
+    "file": "size-sm-type-initials-color-blue.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=sm, Type=initials, Color=Blue"
+    }
+  },
+  {
+    "variant": "Size=md, Type=initials, Color=Blue",
+    "nodeId": "60483:734820",
+    "file": "size-md-type-initials-color-blue.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=md, Type=initials, Color=Blue"
+    }
+  },
+  {
+    "variant": "Size=lg, Type=initials, Color=Blue",
+    "nodeId": "60483:734822",
+    "file": "size-lg-type-initials-color-blue.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=lg, Type=initials, Color=Blue"
+    }
+  },
+  {
+    "variant": "Size=xs, Type=image, Color=Neutral",
+    "nodeId": "60483:735148",
+    "file": "size-xs-type-image-color-neutral.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=xs, Type=image, Color=Neutral"
+    }
+  },
+  {
+    "variant": "Size=sm, Type=image, Color=Neutral",
+    "nodeId": "60483:735153",
+    "file": "size-sm-type-image-color-neutral.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=sm, Type=image, Color=Neutral"
+    }
+  },
+  {
+    "variant": "Size=md, Type=image, Color=Neutral",
+    "nodeId": "60483:735158",
+    "file": "size-md-type-image-color-neutral.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=md, Type=image, Color=Neutral"
+    }
+  },
+  {
+    "variant": "Size=lg, Type=image, Color=Neutral",
+    "nodeId": "60483:735163",
+    "file": "size-lg-type-image-color-neutral.png",
+    "story": {
+      "title": "Atoms/WizAvatar/Figma variants",
+      "name": "Size=lg, Type=image, Color=Neutral"
+    }
+  }
+]

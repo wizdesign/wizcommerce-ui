@@ -1,0 +1,38 @@
+[
+  {
+    "variant": "Brand=Visa",
+    "nodeId": "60625:844242",
+    "file": "brand-visa.png",
+    "story": {
+      "title": "Atoms/WizCardBrand/Figma variants",
+      "name": "Brand=Visa"
+    }
+  },
+  {
+    "variant": "Brand=Mastercard",
+    "nodeId": "60625:844244",
+    "file": "brand-mastercard.png",
+    "story": {
+      "title": "Atoms/WizCardBrand/Figma variants",
+      "name": "Brand=Mastercard"
+    }
+  },
+  {
+    "variant": "Brand=RuPay",
+    "nodeId": "60625:844246",
+    "file": "brand-ru-pay.png",
+    "story": {
+      "title": "Atoms/WizCardBrand/Figma variants",
+      "name": "Brand=RuPay"
+    }
+  },
+  {
+    "variant": "Brand=Other",
+    "nodeId": "60625:844248",
+    "file": "brand-other.png",
+    "story": {
+      "title": "Atoms/WizCardBrand/Figma variants",
+      "name": "Brand=Other"
+    }
+  }
+]
