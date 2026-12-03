@@ -20,6 +20,14 @@ const SWEEP = `async (storyId) => {
   const ctx = store.getStoryContext(await store.loadStory({ storyId }));
   const errors = [];
   let checks = 0;
+  // Every prop must come from the component's types (react-docgen), never guessed from the
+  // story's sample values; a guessed prop shows a text box where a choice belongs.
+  for (const [k, a] of Object.entries(ctx.argTypes)) {
+    if (a.control && !a.table?.type?.summary) errors.push(k + ": not read from the component's types (restart Storybook?)");
+    const part = '("[^"]*"|\\d+|true|false|boolean)';
+    const literal = new RegExp("^" + part + "( \\| " + part + ")+$").test(a.table?.type?.summary ?? "");
+    if (literal && !a.options) errors.push(k + ": has fixed values " + a.table.type.summary + " but no dropdown");
+  }
   for (const [k, a] of Object.entries(ctx.argTypes)) {
     const opts = a.options ?? (a.control?.type === "boolean" ? [true, false] : null);
     if (!opts) continue;

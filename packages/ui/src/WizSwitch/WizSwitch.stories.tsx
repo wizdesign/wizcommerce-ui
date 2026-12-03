@@ -4,6 +4,13 @@ import { WizSwitch } from "./WizSwitch";
 const meta: Meta<typeof WizSwitch> = {
   title: "Atoms/WizSwitch",
   component: WizSwitch,
+  argTypes: {
+    defaultChecked: {
+      control: "boolean",
+      description: "HTML defaultChecked: starts on (uncontrolled).",
+      table: { type: { summary: "boolean" } },
+    },
+  },
   args: { size: "md", defaultChecked: true },
 };
 export default meta;

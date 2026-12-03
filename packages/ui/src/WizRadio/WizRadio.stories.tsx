@@ -4,7 +4,14 @@ import { WizRadio } from "./WizRadio";
 const meta: Meta<typeof WizRadio> = {
   title: "Atoms/WizRadio",
   component: WizRadio,
-  argTypes: { label: { control: "text" } },
+  argTypes: {
+    label: { control: "text" },
+    name: {
+      control: "text",
+      description: "HTML name: radios with the same name form one group.",
+      table: { type: { summary: "string" } },
+    },
+  },
   args: { label: "Ship to billing address", name: "demo" },
 };
 export default meta;
