@@ -13,7 +13,6 @@ const SIZE: Record<
   WizTooltipSize,
   { text: TextStyleName; padY: SpaceToken; padX: SpaceToken; maxWidth: number }
 > = {
-  // Figma binds raw spacing/1–4; the spacing/component aliases have the same values.
   sm: { text: "Text/XS/Medium", padY: "component/xs", padX: "component/sm", maxWidth: 240 },
   md: { text: "Text/SM/Medium", padY: "component/sm", padX: "component/md", maxWidth: 280 },
   lg: { text: "Text/MD/Medium", padY: "component/sm", padX: "component/lg", maxWidth: 320 },

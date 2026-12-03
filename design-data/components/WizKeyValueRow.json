@@ -45,9 +45,9 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/2",
-     "paddingBottom": "spacing/2",
-     "itemSpacing": "spacing/4"
+     "paddingTop": "spacing/component/sm",
+     "paddingBottom": "spacing/component/sm",
+     "itemSpacing": "spacing/component/lg"
     },
     "c": [
      {

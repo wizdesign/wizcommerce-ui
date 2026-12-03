@@ -20,10 +20,10 @@
   {
     "variant": "Size=lg",
     "storyId": "atoms-wiztooltip-figma-variants--size-lg",
-    "figmaSize": "284×80",
-    "storySize": "284×80",
+    "figmaSize": "288×80",
+    "storySize": "288×80",
     "status": "diff",
-    "diffPixels": 1434,
-    "diffPercent": 6.312
+    "diffPixels": 313,
+    "diffPercent": 1.359
   }
 ]

@@ -19,6 +19,6 @@ export const SizeMd: StoryObj = {
   name: "Size=md",
 };
 export const SizeLg: StoryObj = {
-  ...figmaStory(mapping, { Text: "This is a tooltip", Size: "lg" }, { w: 142, h: 40 }),
+  ...figmaStory(mapping, { Text: "This is a tooltip", Size: "lg" }, { w: 144, h: 40 }),
   name: "Size=lg",
 };

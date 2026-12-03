@@ -7,7 +7,6 @@ const Row = styled("div")(({ theme }) => ({
   display: "flex",
   alignItems: "flex-start",
   width: "100%",
-  // Figma binds the raw spacing/2 and spacing/4; spacing/component/sm and /lg are the same values.
   padding: `${space(theme, "desktop", "component/sm")} 0`,
   gap: space(theme, "desktop", "component/lg"),
 }));
