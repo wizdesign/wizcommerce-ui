@@ -144,9 +144,9 @@ const Root = styled("button", {
       : inverse && ["primary", "secondary", "tertiary"].includes(kind)
         ? `${kind}-inverse`
         : kind;
-  const p = PALETTE[key]!;
+  const p = PALETTE[key] ?? PALETTE.primary!;
   const textLike = kind === "tertiary" || kind === "wizpilot";
-  const h = square || !textLike ? HEIGHT[size] : 24;
+  const h = square || !textLike ? (HEIGHT[size] ?? HEIGHT.sm) : 24;
   return {
     position: "relative",
     "&::after": {
@@ -160,7 +160,12 @@ const Root = styled("button", {
     ...focusRing(theme, {
       radius: pilot ? "full" : square && kind === "wizpilot" ? "lg" : "xs",
     }),
-    ...textStyle(theme, pilot || !textLike ? TEXT_BUTTON[size] : TEXT_LINK[size]),
+    ...textStyle(
+      theme,
+      pilot || !textLike
+        ? (TEXT_BUTTON[size] ?? TEXT_BUTTON.sm)
+        : (TEXT_LINK[size] ?? TEXT_LINK.sm),
+    ),
     ...look(theme, {}, p.rest),
     appearance: "none",
     border: 0,
@@ -224,7 +229,12 @@ const Root = styled("button", {
     "& .wiz-button-spinner": {
       ...(pilot
         ? {}
-        : { position: "absolute", left: "50%", top: "50%", margin: -ICON[size] / 2 }),
+        : {
+            position: "absolute",
+            left: "50%",
+            top: "50%",
+            margin: -(ICON[size] ?? ICON.sm) / 2,
+          }),
       color: c(theme, p.spinner),
       animation: `${spin} ${wizTokens(theme).motion.duration.slowest} ${wizTokens(theme).motion.easing.linear} infinite`,
       "@media (prefers-reduced-motion: reduce)": { animation: "none" },
@@ -321,7 +331,7 @@ export const WizButton = forwardRef<HTMLButtonElement, WizButtonProps>(function 
 ) {
   const pilot = variant === "wizpilot-ask" || variant === "wizpilot-summarize";
   const text = FIXED_LABEL[variant] ?? label ?? "";
-  const iconSize = ICON[size];
+  const iconSize = ICON[size] ?? ICON.sm;
   const handleClick = (e: MouseEvent<HTMLButtonElement>) => {
     if (loading) {
       e.preventDefault();

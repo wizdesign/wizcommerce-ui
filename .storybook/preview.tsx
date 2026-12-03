@@ -34,7 +34,8 @@ const preview: Preview = {
   initialGlobals: { mode: "light", density: "desktop" },
   parameters: {
     layout: "centered",
-    controls: { expanded: true },
+    // Event handlers, children and refs can't be edited in the panel, so they're not listed.
+    controls: { expanded: true, exclude: /^(on[A-Z].*|children|ref)$/ },
     a11y: { test: "error" },
   },
 };

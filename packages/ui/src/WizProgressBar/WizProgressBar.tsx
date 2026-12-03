@@ -27,7 +27,7 @@ const Fill = styled("div", { shouldForwardProp: omitProps("variant") })<{ varian
   ({ theme, variant }) => ({
     height: "100%",
     borderRadius: corner(theme, "full"),
-    background: color(theme, FILL[variant]),
+    background: color(theme, FILL[variant] ?? FILL.default),
   }),
 );
 

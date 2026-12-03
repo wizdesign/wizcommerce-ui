@@ -21,7 +21,7 @@ const SIZE: Record<
 const Bubble = styled("div", { shouldForwardProp: omitProps("size") })<{
   size: WizTooltipSize;
 }>(({ theme, size }) => {
-  const s = SIZE[size];
+  const s = SIZE[size] ?? SIZE.sm;
   return {
     ...textStyle(theme, s.text),
     ...insideStroke(theme, "border/bold"),

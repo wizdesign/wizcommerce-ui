@@ -44,7 +44,7 @@ const LINE: Record<
 
 function tokens(type: Type, color: WizBadgeColor) {
   if (type === "filled" || type === "filled-indicator") {
-    const [fill, fg, outline] = FILLED[color];
+    const [fill, fg, outline] = FILLED[color] ?? FILLED.green;
     // Filled with indicator, Neutral: Figma has no outline on it.
     return {
       fill,
@@ -53,7 +53,8 @@ function tokens(type: Type, color: WizBadgeColor) {
       outline: type === "filled" ? outline : undefined,
     } as const;
   }
-  const [label, mark, outline] = LINE[color === "neutral-inverse" ? "neutral" : color];
+  const [label, mark, outline] =
+    LINE[color === "neutral-inverse" ? "neutral" : color] ?? LINE.green;
   return {
     fill: undefined,
     label,
@@ -82,7 +83,7 @@ const Root = styled("span", {
   const inline = type === "inline";
   return {
     ...(t.outline ? insideStroke(theme, t.outline) : {}),
-    ...textStyle(theme, TEXT[type][size]),
+    ...textStyle(theme, TEXT[type]?.[size] ?? "Text/2XS/Medium"),
     ...(focusable ? focusRing(theme, { radius: shape === "squared" ? "sm" : "full" }) : {}),
     display: "inline-flex",
     alignItems: "center",

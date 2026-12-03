@@ -1,0 +1,1136 @@
+[
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Default, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-sm-state-default-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "244×80",
+    "storySize": "244×80",
+    "status": "diff",
+    "diffPixels": 70,
+    "diffPercent": 0.359
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Default, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-sm-state-default-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "244×80",
+    "storySize": "244×80",
+    "status": "diff",
+    "diffPixels": 42,
+    "diffPercent": 0.215
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Default, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-sm-state-default-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "284×80",
+    "storySize": "284×80",
+    "status": "diff",
+    "diffPixels": 104,
+    "diffPercent": 0.458
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Hover, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-sm-state-hover-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "244×80",
+    "storySize": "244×80",
+    "status": "diff",
+    "diffPixels": 69,
+    "diffPercent": 0.353
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Hover, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-sm-state-hover-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "244×80",
+    "storySize": "244×80",
+    "status": "match",
+    "diffPixels": 15,
+    "diffPercent": 0.077
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Hover, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-sm-state-hover-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "284×80",
+    "storySize": "284×80",
+    "status": "diff",
+    "diffPixels": 76,
+    "diffPercent": 0.335
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Selected, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-sm-state-selected-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "244×80",
+    "storySize": "244×80",
+    "status": "diff",
+    "diffPixels": 70,
+    "diffPercent": 0.359
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Selected, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-sm-state-selected-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "244×80",
+    "storySize": "244×80",
+    "status": "match",
+    "diffPixels": 16,
+    "diffPercent": 0.082
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Selected, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-sm-state-selected-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "284×80",
+    "storySize": "284×80",
+    "status": "diff",
+    "diffPixels": 79,
+    "diffPercent": 0.348
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Default, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-default-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "276×96",
+    "storySize": "276×96",
+    "status": "diff",
+    "diffPixels": 72,
+    "diffPercent": 0.272
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Default, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-default-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "276×96",
+    "storySize": "276×96",
+    "status": "diff",
+    "diffPixels": 44,
+    "diffPercent": 0.166
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Default, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-default-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "316×96",
+    "storySize": "316×96",
+    "status": "diff",
+    "diffPixels": 108,
+    "diffPercent": 0.356
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Hover, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-hover-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "276×96",
+    "storySize": "276×96",
+    "status": "diff",
+    "diffPixels": 68,
+    "diffPercent": 0.257
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Hover, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-hover-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "276×96",
+    "storySize": "276×96",
+    "status": "match",
+    "diffPixels": 14,
+    "diffPercent": 0.053
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Hover, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-hover-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "316×96",
+    "storySize": "316×96",
+    "status": "diff",
+    "diffPixels": 77,
+    "diffPercent": 0.254
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Selected, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-selected-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "276×96",
+    "storySize": "276×96",
+    "status": "diff",
+    "diffPixels": 99,
+    "diffPercent": 0.374
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Selected, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-selected-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "276×96",
+    "storySize": "276×96",
+    "status": "diff",
+    "diffPixels": 45,
+    "diffPercent": 0.17
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Selected, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-selected-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "316×96",
+    "storySize": "316×96",
+    "status": "diff",
+    "diffPixels": 109,
+    "diffPercent": 0.359
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Default, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-default-leading-icon-false-trailing-icon-false-icon-only-true",
+    "figmaSize": "96×96",
+    "storySize": "96×96",
+    "status": "diff",
+    "diffPixels": 73,
+    "diffPercent": 0.792
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Hover, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-hover-leading-icon-false-trailing-icon-false-icon-only-true",
+    "figmaSize": "96×96",
+    "storySize": "96×96",
+    "status": "diff",
+    "diffPixels": 68,
+    "diffPercent": 0.738
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Selected, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-selected-leading-icon-false-trailing-icon-false-icon-only-true",
+    "figmaSize": "96×96",
+    "storySize": "96×96",
+    "status": "diff",
+    "diffPixels": 98,
+    "diffPercent": 1.063
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Default, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-sm-state-default-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "210×80",
+    "storySize": "210×80",
+    "status": "diff",
+    "diffPixels": 93,
+    "diffPercent": 0.554
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Default, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-sm-state-default-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "210×80",
+    "storySize": "210×80",
+    "status": "diff",
+    "diffPixels": 39,
+    "diffPercent": 0.232
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Default, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-sm-state-default-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "250×80",
+    "storySize": "250×80",
+    "status": "diff",
+    "diffPixels": 127,
+    "diffPercent": 0.635
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Hover, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-sm-state-hover-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "210×80",
+    "storySize": "210×80",
+    "status": "diff",
+    "diffPixels": 85,
+    "diffPercent": 0.506
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Hover, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-sm-state-hover-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "210×80",
+    "storySize": "210×80",
+    "status": "match",
+    "diffPixels": 10,
+    "diffPercent": 0.06
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Hover, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-sm-state-hover-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "250×80",
+    "storySize": "250×80",
+    "status": "diff",
+    "diffPixels": 92,
+    "diffPercent": 0.46
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Selected, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-sm-state-selected-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "210×80",
+    "storySize": "210×80",
+    "status": "diff",
+    "diffPixels": 86,
+    "diffPercent": 0.512
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Selected, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-sm-state-selected-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "210×80",
+    "storySize": "210×80",
+    "status": "match",
+    "diffPixels": 11,
+    "diffPercent": 0.065
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Selected, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-sm-state-selected-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "250×80",
+    "storySize": "250×80",
+    "status": "diff",
+    "diffPixels": 93,
+    "diffPercent": 0.465
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Default, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-default-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "238×96",
+    "storySize": "238×96",
+    "status": "diff",
+    "diffPixels": 98,
+    "diffPercent": 0.429
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Default, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-default-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "238×96",
+    "storySize": "238×96",
+    "status": "diff",
+    "diffPixels": 44,
+    "diffPercent": 0.193
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Default, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-default-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "278×96",
+    "storySize": "278×96",
+    "status": "diff",
+    "diffPixels": 132,
+    "diffPercent": 0.495
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Hover, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-hover-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "238×96",
+    "storySize": "238×96",
+    "status": "diff",
+    "diffPixels": 90,
+    "diffPercent": 0.394
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Hover, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-hover-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "238×96",
+    "storySize": "238×96",
+    "status": "match",
+    "diffPixels": 15,
+    "diffPercent": 0.066
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Hover, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-hover-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "278×96",
+    "storySize": "278×96",
+    "status": "diff",
+    "diffPixels": 97,
+    "diffPercent": 0.363
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Selected, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-selected-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "238×96",
+    "storySize": "238×96",
+    "status": "diff",
+    "diffPixels": 119,
+    "diffPercent": 0.521
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Selected, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-selected-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "238×96",
+    "storySize": "238×96",
+    "status": "diff",
+    "diffPixels": 44,
+    "diffPercent": 0.193
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Selected, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-selected-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "278×96",
+    "storySize": "278×96",
+    "status": "diff",
+    "diffPixels": 126,
+    "diffPercent": 0.472
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Default, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-sm-state-default-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "218×80",
+    "storySize": "218×80",
+    "status": "diff",
+    "diffPixels": 186,
+    "diffPercent": 1.067
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Default, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-sm-state-default-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "218×80",
+    "storySize": "218×80",
+    "status": "diff",
+    "diffPixels": 242,
+    "diffPercent": 1.388
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Default, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-sm-state-default-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "258×80",
+    "storySize": "258×80",
+    "status": "diff",
+    "diffPixels": 243,
+    "diffPercent": 1.177
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Hover, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-sm-state-hover-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "218×80",
+    "storySize": "218×80",
+    "status": "diff",
+    "diffPixels": 183,
+    "diffPercent": 1.049
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Hover, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-sm-state-hover-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "218×80",
+    "storySize": "218×80",
+    "status": "diff",
+    "diffPixels": 226,
+    "diffPercent": 1.296
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Hover, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-sm-state-hover-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "258×80",
+    "storySize": "258×80",
+    "status": "diff",
+    "diffPixels": 227,
+    "diffPercent": 1.1
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Selected, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-sm-state-selected-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "218×80",
+    "storySize": "218×80",
+    "status": "diff",
+    "diffPixels": 192,
+    "diffPercent": 1.101
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Selected, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-sm-state-selected-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "218×80",
+    "storySize": "218×80",
+    "status": "diff",
+    "diffPixels": 235,
+    "diffPercent": 1.347
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Selected, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-sm-state-selected-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "258×80",
+    "storySize": "258×80",
+    "status": "diff",
+    "diffPixels": 236,
+    "diffPercent": 1.143
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Default, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-default-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "246×96",
+    "storySize": "246×96",
+    "status": "match",
+    "diffPixels": 10,
+    "diffPercent": 0.042
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Default, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-default-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "246×96",
+    "storySize": "246×96",
+    "status": "diff",
+    "diffPixels": 44,
+    "diffPercent": 0.186
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Default, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-default-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "286×96",
+    "storySize": "286×96",
+    "status": "diff",
+    "diffPixels": 43,
+    "diffPercent": 0.157
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Hover, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-hover-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "246×96",
+    "storySize": "246×96",
+    "status": "match",
+    "diffPixels": 8,
+    "diffPercent": 0.034
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Hover, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-hover-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "246×96",
+    "storySize": "246×96",
+    "status": "match",
+    "diffPixels": 15,
+    "diffPercent": 0.064
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Hover, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-hover-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "286×96",
+    "storySize": "286×96",
+    "status": "match",
+    "diffPixels": 13,
+    "diffPercent": 0.047
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Selected, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-selected-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "246×96",
+    "storySize": "246×96",
+    "status": "diff",
+    "diffPixels": 37,
+    "diffPercent": 0.157
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Selected, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-selected-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "246×96",
+    "storySize": "246×96",
+    "status": "diff",
+    "diffPixels": 44,
+    "diffPercent": 0.186
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Selected, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-selected-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "286×96",
+    "storySize": "286×96",
+    "status": "diff",
+    "diffPixels": 43,
+    "diffPercent": 0.157
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Default, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-default-leading-icon-false-trailing-icon-false-icon-only-true",
+    "figmaSize": "96×96",
+    "storySize": "96×96",
+    "status": "diff",
+    "diffPixels": 99,
+    "diffPercent": 1.074
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Hover, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-hover-leading-icon-false-trailing-icon-false-icon-only-true",
+    "figmaSize": "96×96",
+    "storySize": "96×96",
+    "status": "diff",
+    "diffPixels": 89,
+    "diffPercent": 0.966
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Selected, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-selected-leading-icon-false-trailing-icon-false-icon-only-true",
+    "figmaSize": "96×96",
+    "storySize": "96×96",
+    "status": "diff",
+    "diffPixels": 119,
+    "diffPercent": 1.291
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Default, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-default-leading-icon-false-trailing-icon-false-icon-only-true",
+    "figmaSize": "96×96",
+    "storySize": "96×96",
+    "status": "diff",
+    "diffPixels": 11,
+    "diffPercent": 0.119
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Hover, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-hover-leading-icon-false-trailing-icon-false-icon-only-true",
+    "figmaSize": "96×96",
+    "storySize": "96×96",
+    "status": "match",
+    "diffPixels": 7,
+    "diffPercent": 0.076
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Selected, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-selected-leading-icon-false-trailing-icon-false-icon-only-true",
+    "figmaSize": "96×96",
+    "storySize": "96×96",
+    "status": "diff",
+    "diffPixels": 37,
+    "diffPercent": 0.401
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Focus, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-sm-state-focus-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "260×96",
+    "storySize": "260×96",
+    "status": "diff",
+    "diffPixels": 70,
+    "diffPercent": 0.28
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Focus, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-sm-state-focus-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "260×96",
+    "storySize": "260×96",
+    "status": "diff",
+    "diffPixels": 42,
+    "diffPercent": 0.168
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Focus, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-sm-state-focus-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "300×96",
+    "storySize": "300×96",
+    "status": "diff",
+    "diffPixels": 105,
+    "diffPercent": 0.365
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Focus, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-focus-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "292×112",
+    "storySize": "292×112",
+    "status": "diff",
+    "diffPixels": 68,
+    "diffPercent": 0.208
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Focus, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-focus-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "292×112",
+    "storySize": "292×112",
+    "status": "diff",
+    "diffPixels": 40,
+    "diffPercent": 0.122
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Focus, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-focus-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "332×112",
+    "storySize": "332×112",
+    "status": "diff",
+    "diffPixels": 103,
+    "diffPercent": 0.277
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Focus, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-focus-leading-icon-false-trailing-icon-false-icon-only-true",
+    "figmaSize": "112×112",
+    "storySize": "112×112",
+    "status": "diff",
+    "diffPixels": 67,
+    "diffPercent": 0.534
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Focus, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-sm-state-focus-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "226×96",
+    "storySize": "226×96",
+    "status": "diff",
+    "diffPixels": 93,
+    "diffPercent": 0.429
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Focus, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-sm-state-focus-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "226×96",
+    "storySize": "226×96",
+    "status": "diff",
+    "diffPixels": 39,
+    "diffPercent": 0.18
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Focus, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-sm-state-focus-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "266×96",
+    "storySize": "266×96",
+    "status": "diff",
+    "diffPixels": 127,
+    "diffPercent": 0.497
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Focus, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-focus-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "254×112",
+    "storySize": "254×112",
+    "status": "diff",
+    "diffPixels": 94,
+    "diffPercent": 0.33
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Focus, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-focus-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "254×112",
+    "storySize": "254×112",
+    "status": "diff",
+    "diffPixels": 40,
+    "diffPercent": 0.141
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Focus, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-focus-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "294×112",
+    "storySize": "294×112",
+    "status": "diff",
+    "diffPixels": 127,
+    "diffPercent": 0.386
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Focus, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-sm-state-focus-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "234×96",
+    "storySize": "234×96",
+    "status": "diff",
+    "diffPixels": 300,
+    "diffPercent": 1.335
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Focus, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-sm-state-focus-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "234×96",
+    "storySize": "234×96",
+    "status": "diff",
+    "diffPixels": 356,
+    "diffPercent": 1.585
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Focus, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-sm-state-focus-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "274×96",
+    "storySize": "274×96",
+    "status": "diff",
+    "diffPixels": 351,
+    "diffPercent": 1.334
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Focus, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-focus-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "262×112",
+    "storySize": "262×112",
+    "status": "match",
+    "diffPixels": 6,
+    "diffPercent": 0.02
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Focus, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-focus-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "262×112",
+    "storySize": "262×112",
+    "status": "diff",
+    "diffPixels": 40,
+    "diffPercent": 0.136
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Focus, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-focus-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "302×112",
+    "storySize": "302×112",
+    "status": "diff",
+    "diffPixels": 39,
+    "diffPercent": 0.115
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Focus, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-focus-leading-icon-false-trailing-icon-false-icon-only-true",
+    "figmaSize": "112×112",
+    "storySize": "112×112",
+    "status": "diff",
+    "diffPixels": 93,
+    "diffPercent": 0.741
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Focus, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-focus-leading-icon-false-trailing-icon-false-icon-only-true",
+    "figmaSize": "112×112",
+    "storySize": "112×112",
+    "status": "match",
+    "diffPixels": 5,
+    "diffPercent": 0.04
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Pressed, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-sm-state-pressed-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "244×80",
+    "storySize": "244×80",
+    "status": "diff",
+    "diffPixels": 66,
+    "diffPercent": 0.338
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Pressed, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-sm-state-pressed-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "244×80",
+    "storySize": "244×80",
+    "status": "diff",
+    "diffPixels": 39,
+    "diffPercent": 0.2
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Pressed, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-sm-state-pressed-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "284×80",
+    "storySize": "284×80",
+    "status": "diff",
+    "diffPixels": 100,
+    "diffPercent": 0.44
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Pressed, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-pressed-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "276×96",
+    "storySize": "276×96",
+    "status": "diff",
+    "diffPixels": 65,
+    "diffPercent": 0.245
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Pressed, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-pressed-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "276×96",
+    "storySize": "276×96",
+    "status": "diff",
+    "diffPixels": 38,
+    "diffPercent": 0.143
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Pressed, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-pressed-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "316×96",
+    "storySize": "316×96",
+    "status": "diff",
+    "diffPixels": 100,
+    "diffPercent": 0.33
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Pressed, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-pressed-leading-icon-false-trailing-icon-false-icon-only-true",
+    "figmaSize": "96×96",
+    "storySize": "96×96",
+    "status": "diff",
+    "diffPixels": 64,
+    "diffPercent": 0.694
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Pressed, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-sm-state-pressed-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "210×80",
+    "storySize": "210×80",
+    "status": "diff",
+    "diffPixels": 90,
+    "diffPercent": 0.536
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Pressed, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-sm-state-pressed-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "210×80",
+    "storySize": "210×80",
+    "status": "diff",
+    "diffPixels": 37,
+    "diffPercent": 0.22
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Pressed, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-sm-state-pressed-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "250×80",
+    "storySize": "250×80",
+    "status": "diff",
+    "diffPixels": 124,
+    "diffPercent": 0.62
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Pressed, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-pressed-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "238×96",
+    "storySize": "238×96",
+    "status": "diff",
+    "diffPixels": 91,
+    "diffPercent": 0.398
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Pressed, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-pressed-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "238×96",
+    "storySize": "238×96",
+    "status": "diff",
+    "diffPixels": 38,
+    "diffPercent": 0.166
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Pressed, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-pressed-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "278×96",
+    "storySize": "278×96",
+    "status": "diff",
+    "diffPixels": 126,
+    "diffPercent": 0.472
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Pressed, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-sm-state-pressed-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "218×80",
+    "storySize": "218×80",
+    "status": "diff",
+    "diffPixels": 181,
+    "diffPercent": 1.038
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Pressed, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-sm-state-pressed-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "218×80",
+    "storySize": "218×80",
+    "status": "diff",
+    "diffPixels": 237,
+    "diffPercent": 1.359
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Pressed, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-sm-state-pressed-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "258×80",
+    "storySize": "258×80",
+    "status": "diff",
+    "diffPixels": 238,
+    "diffPercent": 1.153
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Pressed, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-pressed-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "246×96",
+    "storySize": "246×96",
+    "status": "match",
+    "diffPixels": 5,
+    "diffPercent": 0.021
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Pressed, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-pressed-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "246×96",
+    "storySize": "246×96",
+    "status": "diff",
+    "diffPixels": 39,
+    "diffPercent": 0.165
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Pressed, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-pressed-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "286×96",
+    "storySize": "286×96",
+    "status": "diff",
+    "diffPixels": 37,
+    "diffPercent": 0.135
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Pressed, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-pressed-leading-icon-false-trailing-icon-false-icon-only-true",
+    "figmaSize": "96×96",
+    "storySize": "96×96",
+    "status": "diff",
+    "diffPixels": 90,
+    "diffPercent": 0.977
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Pressed, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-pressed-leading-icon-false-trailing-icon-false-icon-only-true",
+    "figmaSize": "96×96",
+    "storySize": "96×96",
+    "status": "match",
+    "diffPixels": 3,
+    "diffPercent": 0.033
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Disabled, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-sm-state-disabled-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "244×80",
+    "storySize": "244×80",
+    "status": "diff",
+    "diffPixels": 20,
+    "diffPercent": 0.102
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Disabled, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-sm-state-disabled-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "244×80",
+    "storySize": "244×80",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=sm, State=Disabled, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-sm-state-disabled-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "284×80",
+    "storySize": "284×80",
+    "status": "match",
+    "diffPixels": 20,
+    "diffPercent": 0.088
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Disabled, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-disabled-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "276×96",
+    "storySize": "276×96",
+    "status": "match",
+    "diffPixels": 20,
+    "diffPercent": 0.075
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Disabled, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-disabled-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "276×96",
+    "storySize": "276×96",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Disabled, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-disabled-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "316×96",
+    "storySize": "316×96",
+    "status": "match",
+    "diffPixels": 20,
+    "diffPercent": 0.066
+  },
+  {
+    "variant": "Action=ViewSimilar, Size=md, State=Disabled, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "storyId": "atoms-wizactionchip-figma-variants--action-view-similar-size-md-state-disabled-leading-icon-false-trailing-icon-false-icon-only-true",
+    "figmaSize": "96×96",
+    "storySize": "96×96",
+    "status": "diff",
+    "diffPixels": 20,
+    "diffPercent": 0.217
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Disabled, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-sm-state-disabled-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "210×80",
+    "storySize": "210×80",
+    "status": "match",
+    "diffPixels": 5,
+    "diffPercent": 0.03
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Disabled, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-sm-state-disabled-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "210×80",
+    "storySize": "210×80",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Action=AddNote, Size=sm, State=Disabled, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-sm-state-disabled-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "250×80",
+    "storySize": "250×80",
+    "status": "match",
+    "diffPixels": 5,
+    "diffPercent": 0.025
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Disabled, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-disabled-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "238×96",
+    "storySize": "238×96",
+    "status": "match",
+    "diffPixels": 5,
+    "diffPercent": 0.022
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Disabled, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-disabled-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "238×96",
+    "storySize": "238×96",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Disabled, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-disabled-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "278×96",
+    "storySize": "278×96",
+    "status": "match",
+    "diffPixels": 5,
+    "diffPercent": 0.019
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Disabled, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-sm-state-disabled-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "218×80",
+    "storySize": "218×80",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Disabled, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-sm-state-disabled-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "218×80",
+    "storySize": "218×80",
+    "status": "diff",
+    "diffPixels": 40,
+    "diffPercent": 0.229
+  },
+  {
+    "variant": "Action=Variants, Size=sm, State=Disabled, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-sm-state-disabled-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "258×80",
+    "storySize": "258×80",
+    "status": "diff",
+    "diffPixels": 40,
+    "diffPercent": 0.194
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Disabled, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-disabled-leading-icon-true-trailing-icon-false-icon-only-false",
+    "figmaSize": "246×96",
+    "storySize": "246×96",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Disabled, Leading Icon=False, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-disabled-leading-icon-false-trailing-icon-true-icon-only-false",
+    "figmaSize": "246×96",
+    "storySize": "246×96",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Disabled, Leading Icon=True, Trailing Icon=True, Icon Only=False",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-disabled-leading-icon-true-trailing-icon-true-icon-only-false",
+    "figmaSize": "286×96",
+    "storySize": "286×96",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Action=AddNote, Size=md, State=Disabled, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "storyId": "atoms-wizactionchip-figma-variants--action-add-note-size-md-state-disabled-leading-icon-false-trailing-icon-false-icon-only-true",
+    "figmaSize": "96×96",
+    "storySize": "96×96",
+    "status": "match",
+    "diffPixels": 5,
+    "diffPercent": 0.054
+  },
+  {
+    "variant": "Action=Variants, Size=md, State=Disabled, Leading Icon=False, Trailing Icon=False, Icon Only=True",
+    "storyId": "atoms-wizactionchip-figma-variants--action-variants-size-md-state-disabled-leading-icon-false-trailing-icon-false-icon-only-true",
+    "figmaSize": "96×96",
+    "storySize": "96×96",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  }
+]

@@ -4,6 +4,7 @@ import { WizKeyValueRow } from "./WizKeyValueRow";
 const meta: Meta<typeof WizKeyValueRow> = {
   title: "Atoms/WizKeyValueRow",
   component: WizKeyValueRow,
+  argTypes: { label: { control: "text" }, value: { control: "text" } },
   args: { label: "Payment terms", value: "Net 30" },
   render: (args) => (
     <dl style={{ margin: 0, width: 480 }}>

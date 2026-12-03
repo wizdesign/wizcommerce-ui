@@ -1,0 +1,70 @@
+# WizCheckbox: Figma vs Storybook
+
+64/64 variants match (pixelmatch threshold 0.1, anti-aliasing ignored, max 0.1% differing pixels).
+
+| Variant | Result | Differing pixels | Figma size | Story size |
+|---|---|---|---|---|
+| Checked=Unchecked, State=Default, Label=true, Color=Orange | ✅ match | 2 (0.027%) | 132×56 | 132×56 |
+| Checked=Checked, State=Default, Label=true, Color=Orange | ✅ match | 3 (0.041%) | 132×56 | 132×56 |
+| Checked=Checked, State=Disabled, Label=true, Color=Orange | ✅ match | 0 (0%) | 132×56 | 132×56 |
+| Checked=Unchecked, State=Disabled, Label=true, Color=Orange | ✅ match | 0 (0%) | 132×56 | 132×56 |
+| Checked=Unchecked, State=Default, Label=false, Color=Orange | ✅ match | 0 (0%) | 56×56 | 56×56 |
+| Checked=Checked, State=Default, Label=false, Color=Orange | ✅ match | 1 (0.032%) | 56×56 | 56×56 |
+| Checked=Checked, State=Disabled, Label=false, Color=Orange | ✅ match | 0 (0%) | 56×56 | 56×56 |
+| Checked=Unchecked, State=Disabled, Label=false, Color=Orange | ✅ match | 0 (0%) | 56×56 | 56×56 |
+| Checked=Unchecked, State=Hover, Label=true, Color=Orange | ✅ match | 2 (0.027%) | 132×56 | 132×56 |
+| Checked=Unchecked, State=Focus, Label=true, Color=Orange | ✅ match | 2 (0.027%) | 132×56 | 132×56 |
+| Checked=Unchecked, State=Error, Label=true, Color=Orange | ✅ match | 2 (0.027%) | 132×56 | 132×56 |
+| Checked=Checked, State=Hover, Label=true, Color=Orange | ✅ match | 3 (0.041%) | 132×56 | 132×56 |
+| Checked=Checked, State=Focus, Label=true, Color=Orange | ✅ match | 3 (0.041%) | 132×56 | 132×56 |
+| Checked=Indeterminate, State=Default, Label=true, Color=Orange | ✅ match | 2 (0.027%) | 132×56 | 132×56 |
+| Checked=Indeterminate, State=Hover, Label=true, Color=Orange | ✅ match | 2 (0.027%) | 132×56 | 132×56 |
+| Checked=Indeterminate, State=Focus, Label=true, Color=Orange | ✅ match | 2 (0.027%) | 132×56 | 132×56 |
+| Checked=Indeterminate, State=Disabled, Label=true, Color=Orange | ✅ match | 0 (0%) | 132×56 | 132×56 |
+| Checked=Unchecked, State=Hover, Label=false, Color=Orange | ✅ match | 0 (0%) | 56×56 | 56×56 |
+| Checked=Unchecked, State=Focus, Label=false, Color=Orange | ✅ match | 0 (0%) | 56×56 | 56×56 |
+| Checked=Unchecked, State=Error, Label=false, Color=Orange | ✅ match | 0 (0%) | 56×56 | 56×56 |
+| Checked=Checked, State=Hover, Label=false, Color=Orange | ✅ match | 1 (0.032%) | 56×56 | 56×56 |
+| Checked=Checked, State=Focus, Label=false, Color=Orange | ✅ match | 1 (0.032%) | 56×56 | 56×56 |
+| Checked=Indeterminate, State=Default, Label=false, Color=Orange | ✅ match | 0 (0%) | 56×56 | 56×56 |
+| Checked=Indeterminate, State=Hover, Label=false, Color=Orange | ✅ match | 0 (0%) | 56×56 | 56×56 |
+| Checked=Indeterminate, State=Focus, Label=false, Color=Orange | ✅ match | 0 (0%) | 56×56 | 56×56 |
+| Checked=Indeterminate, State=Disabled, Label=false, Color=Orange | ✅ match | 0 (0%) | 56×56 | 56×56 |
+| Checked=Unchecked, State=Default, Label=true, Color=Black | ✅ match | 2 (0.027%) | 132×56 | 132×56 |
+| Checked=Checked, State=Default, Label=true, Color=Black | ✅ match | 3 (0.041%) | 132×56 | 132×56 |
+| Checked=Checked, State=Disabled, Label=true, Color=Black | ✅ match | 0 (0%) | 132×56 | 132×56 |
+| Checked=Unchecked, State=Disabled, Label=true, Color=Black | ✅ match | 0 (0%) | 132×56 | 132×56 |
+| Checked=Unchecked, State=Default, Label=false, Color=Black | ✅ match | 0 (0%) | 56×56 | 56×56 |
+| Checked=Checked, State=Default, Label=false, Color=Black | ✅ match | 1 (0.032%) | 56×56 | 56×56 |
+| Checked=Checked, State=Disabled, Label=false, Color=Black | ✅ match | 0 (0%) | 56×56 | 56×56 |
+| Checked=Unchecked, State=Disabled, Label=false, Color=Black | ✅ match | 0 (0%) | 56×56 | 56×56 |
+| Checked=Unchecked, State=Hover, Label=true, Color=Black | ✅ match | 2 (0.027%) | 132×56 | 132×56 |
+| Checked=Unchecked, State=Focus, Label=true, Color=Black | ✅ match | 2 (0.027%) | 132×56 | 132×56 |
+| Checked=Unchecked, State=Error, Label=true, Color=Black | ✅ match | 2 (0.027%) | 132×56 | 132×56 |
+| Checked=Checked, State=Hover, Label=true, Color=Black | ✅ match | 3 (0.041%) | 132×56 | 132×56 |
+| Checked=Checked, State=Focus, Label=true, Color=Black | ✅ match | 3 (0.041%) | 132×56 | 132×56 |
+| Checked=Indeterminate, State=Default, Label=true, Color=Black | ✅ match | 2 (0.027%) | 132×56 | 132×56 |
+| Checked=Indeterminate, State=Hover, Label=true, Color=Black | ✅ match | 2 (0.027%) | 132×56 | 132×56 |
+| Checked=Indeterminate, State=Focus, Label=true, Color=Black | ✅ match | 2 (0.027%) | 132×56 | 132×56 |
+| Checked=Indeterminate, State=Disabled, Label=true, Color=Black | ✅ match | 0 (0%) | 132×56 | 132×56 |
+| Checked=Unchecked, State=Hover, Label=false, Color=Black | ✅ match | 0 (0%) | 56×56 | 56×56 |
+| Checked=Unchecked, State=Focus, Label=false, Color=Black | ✅ match | 0 (0%) | 56×56 | 56×56 |
+| Checked=Unchecked, State=Error, Label=false, Color=Black | ✅ match | 0 (0%) | 56×56 | 56×56 |
+| Checked=Checked, State=Hover, Label=false, Color=Black | ✅ match | 1 (0.032%) | 56×56 | 56×56 |
+| Checked=Checked, State=Focus, Label=false, Color=Black | ✅ match | 1 (0.032%) | 56×56 | 56×56 |
+| Checked=Indeterminate, State=Default, Label=false, Color=Black | ✅ match | 0 (0%) | 56×56 | 56×56 |
+| Checked=Indeterminate, State=Hover, Label=false, Color=Black | ✅ match | 0 (0%) | 56×56 | 56×56 |
+| Checked=Indeterminate, State=Focus, Label=false, Color=Black | ✅ match | 0 (0%) | 56×56 | 56×56 |
+| Checked=Indeterminate, State=Disabled, Label=false, Color=Black | ✅ match | 0 (0%) | 56×56 | 56×56 |
+| Checked=Unchecked, State=Pressed, Label=true, Color=Orange | ✅ match | 2 (0.027%) | 132×56 | 132×56 |
+| Checked=Checked, State=Pressed, Label=true, Color=Orange | ✅ match | 3 (0.041%) | 132×56 | 132×56 |
+| Checked=Indeterminate, State=Pressed, Label=true, Color=Orange | ✅ match | 2 (0.027%) | 132×56 | 132×56 |
+| Checked=Unchecked, State=Pressed, Label=false, Color=Orange | ✅ match | 0 (0%) | 56×56 | 56×56 |
+| Checked=Checked, State=Pressed, Label=false, Color=Orange | ✅ match | 1 (0.032%) | 56×56 | 56×56 |
+| Checked=Indeterminate, State=Pressed, Label=false, Color=Orange | ✅ match | 0 (0%) | 56×56 | 56×56 |
+| Checked=Unchecked, State=Pressed, Label=true, Color=Black | ✅ match | 2 (0.027%) | 132×56 | 132×56 |
+| Checked=Checked, State=Pressed, Label=true, Color=Black | ✅ match | 3 (0.041%) | 132×56 | 132×56 |
+| Checked=Indeterminate, State=Pressed, Label=true, Color=Black | ✅ match | 2 (0.027%) | 132×56 | 132×56 |
+| Checked=Unchecked, State=Pressed, Label=false, Color=Black | ✅ match | 0 (0%) | 56×56 | 56×56 |
+| Checked=Checked, State=Pressed, Label=false, Color=Black | ✅ match | 1 (0.032%) | 56×56 | 56×56 |
+| Checked=Indeterminate, State=Pressed, Label=false, Color=Black | ✅ match | 0 (0%) | 56×56 | 56×56 |

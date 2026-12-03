@@ -77,7 +77,7 @@ export const WizActionChip = forwardRef<HTMLButtonElement, WizActionChipProps>(
     },
     ref,
   ) {
-    const a = ACTION[action];
+    const a = ACTION[action] ?? ACTION["view-similar"];
     const text = label ?? a.label;
     return (
       <Root

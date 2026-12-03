@@ -30,13 +30,13 @@ const Label = styled("span")(({ theme }) => ({
 /** Card network mark for payment UI. The logo's alt text names the network. */
 export const WizCardBrand = forwardRef<HTMLSpanElement, WizCardBrandProps>(
   function WizCardBrand({ brand, label = "AMEX", ...rest }, ref) {
-    if (brand === "other")
+    if (brand === "other" || !(brand in LOGO))
       return (
         <Box ref={ref} {...rest}>
           <Label>{label}</Label>
         </Box>
       );
-    const l = LOGO[brand];
+    const l = LOGO[brand as keyof typeof LOGO];
     return (
       <Box ref={ref} {...rest}>
         <img src={cardLogos[brand]} alt={l.alt} width={l.w} height={l.h} />

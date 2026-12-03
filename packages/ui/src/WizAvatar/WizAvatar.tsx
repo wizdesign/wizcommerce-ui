@@ -40,7 +40,7 @@ const Root = styled("span", { shouldForwardProp: omitProps("size", "kind", "tone
   kind: Kind;
   tone: WizAvatarColor;
 }>(({ theme, size, kind, tone }) => {
-  const s = SIZE[size];
+  const s = SIZE[size] ?? SIZE.md;
   return {
     ...(kind === "icon" ? insideStroke(theme, "border/strong") : {}),
     ...(kind === "image" ? insideStroke(theme, "border/hairline") : {}),
@@ -55,11 +55,12 @@ const Root = styled("span", { shouldForwardProp: omitProps("size", "kind", "tone
     borderRadius: corner(theme, "full"),
     background:
       kind === "initials"
-        ? c(theme, TONE[tone][0])
+        ? c(theme, (TONE[tone] ?? TONE.green)[0])
         : kind === "icon"
           ? c(theme, "background/canvas")
           : "none",
-    color: kind === "initials" ? c(theme, TONE[tone][1]) : c(theme, "icon/primary"),
+    color:
+      kind === "initials" ? c(theme, (TONE[tone] ?? TONE.green)[1]) : c(theme, "icon/primary"),
     "& img": { width: "100%", height: "100%", objectFit: "cover", display: "block" },
   };
 });
@@ -88,7 +89,7 @@ export const WizAvatar = forwardRef<HTMLSpanElement, WizAvatarProps>(function Wi
     >
       {kind === "image" ? <img src={src} alt="" onError={() => setFailed(src)} /> : null}
       {kind === "initials" ? letters : null}
-      {kind === "icon" ? <UserIcon size={SIZE[size].icon} /> : null}
+      {kind === "icon" ? <UserIcon size={(SIZE[size] ?? SIZE.md).icon} /> : null}
     </Root>
   );
 });

@@ -5,6 +5,7 @@ import { WizWaveform } from "./WizWaveform";
 const meta: Meta<typeof WizWaveform> = {
   title: "Atoms/WizWaveform",
   component: WizWaveform,
+  argTypes: { levels: { control: "object" } },
   args: { state: "live", levels: [0.1, 0.4, 0.2, 0.8, 0.5, 0.3, 0.9, 0.6, 0.2, 0.4] },
   render: (args) => (
     <div style={{ width: 320 }}>

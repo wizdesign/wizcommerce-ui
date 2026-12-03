@@ -19,7 +19,7 @@ const TONE: Record<NonNullable<WizGraphLinesProps["tone"]>, PaletteToken> = {
 export const WizGraphLines = forwardRef<SVGSVGElement, WizGraphLinesProps>(
   function WizGraphLines({ trend = "up", tone = "accent", ...rest }, ref) {
     const theme = useTheme();
-    const p = graphPaths[trend];
+    const p = graphPaths[trend] ?? graphPaths.up;
     return (
       <svg
         ref={ref}
@@ -33,7 +33,7 @@ export const WizGraphLines = forwardRef<SVGSVGElement, WizGraphLinesProps>(
         <path
           d={p.d}
           transform={`translate(${p.x} ${p.y})`}
-          stroke={color(theme, TONE[tone])}
+          stroke={color(theme, TONE[tone] ?? TONE.accent)}
           strokeWidth={1.5}
           strokeLinecap="round"
           strokeLinejoin="round"

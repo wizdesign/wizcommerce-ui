@@ -5,6 +5,7 @@ import { WizCheckbox } from "./WizCheckbox";
 const meta: Meta<typeof WizCheckbox> = {
   title: "Atoms/WizCheckbox",
   component: WizCheckbox,
+  argTypes: { label: { control: "text" } },
   args: { label: "In stock only", color: "orange" },
 };
 export default meta;

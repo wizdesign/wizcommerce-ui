@@ -72,7 +72,7 @@ unchanged. Safari ignores the setting, so on Safari 12px text may still sit 1px 
 | WizUsageMeter | 3              | 3/3                           | 0/3             | 0.2% (letter edges)                          |
 | WizAvatar     | 28             | 28/28                         | 5/28            | 1.6% (photo scaling, icon edges)             |
 | WizCardBrand  | 4              | 4/4                           | 2/4             | 1.3% (logo image scaling)                    |
-| WizBadge      | 148            | 148/148                       | 31/148          | 3.0% (letter and outline edges; median 0.3%) |
+| WizBadge      | 148            | 148/148                       | 43/148          | 3.0% (letter and outline edges; median 0.2%) |
 
 Batch 1 after the font fix: Divider, KeyValueRow, ProgressBar, StatusIcon and StepperDot are
 pixel-identical. WizTooltip matches in size and layout and differs by 0.3–1.6% at letter edges.
@@ -120,6 +120,67 @@ The icon-only tooltip story will switch to WizButton once WizButton is built.
    the avatar "isn't focusable". In code it isn't focusable; wrap it in a button when it does
    something.
 
+## Batch 3: done (3 Dec 2026)
+
+| Component        | Figma variants | Same size and layout as Figma | Pixel-identical | Largest difference                        |
+| ---------------- | -------------- | ----------------------------- | --------------- | ----------------------------------------- |
+| WizCheckbox      | 64             | 64/64                         | 64/64 ✅        | —                                         |
+| WizRadio         | 22             | 22/22                         | 22/22 ✅        | —                                         |
+| WizSwitch        | 20             | 20/20                         | 20/20 ✅        | —                                         |
+| WizNavIconButton | 8              | 8/8                           | 8/8 ✅          | —                                         |
+| WizButton        | 324            | 324/324                       | 262/324         | 3.2% (letter and ring edges; median 0.2%) |
+| WizActionChip    | 126            | 126/126                       | 32/126          | 1.6% (letter and shadow edges)            |
+
+Hover, pressed and focus are real CSS states in code. The stories force them on so each Figma
+state can be compared exactly.
+
+**Keyboard and screen readers** (tests for each doc's section 06):
+
+- **WizButton** is a native button: Tab focuses it, Enter and Space activate it.
+  - Loading sets aria-busy, keeps the label as its name, keeps its width and ignores clicks.
+  - Icon-only buttons need an aria-label.
+- **WizCheckbox, WizRadio and WizSwitch** are real form inputs drawn in Figma's style.
+  - Space toggles them; arrow keys move between radios in a group.
+  - Indeterminate and error are announced. The switch is announced as a switch.
+- **WizActionChip** says when its panel is open (aria-expanded). Icon-only chips are named by
+  their label.
+- **WizNavIconButton** says when it's on (aria-pressed).
+- **The focus ring** is Figma's: 2px `border/focus`, 2px outside the control, keyboard focus only.
+
+**Storybook:** the tooltip's icon-only story now uses an icon-only WizButton, and the action chip
+story shows an icon-only chip with its tooltip.
+
+### Figma issues in batch 3 (flagged, not changed)
+
+1. **WizButton docs:**
+   - Tertiary Pressed is documented as `tonal/pressed`, which isn't a token. The component uses
+     `primary/bg`, the same as Hover, so Hover and Pressed look identical. Code follows the
+     component.
+   - The doc says Icon only is for Primary, Secondary, Tertiary and Error, but the set also has
+     WizPilot icon-only variants (a filled purple square). Code supports them.
+   - WizPilot Ask and Summarize have a gradient border in the doc, but it's switched off in the
+     component.
+2. **WizNavIconButton:** its description talks about borders and a primary-coloured active state
+   that the component doesn't have (only Active has a `border/bold` outline). It has no Docs v2
+   frame.
+3. **WizCheckbox "On colour"** is marked "Design only" in its doc (a circle behind the box for
+   coloured backgrounds). It isn't in code; tell me if product needs it.
+4. **Raw value:** WizButton's 90px minimum width isn't bound to a token (there's no width token
+   for it). Code uses 90px as drawn.
+
+## Storybook Playgrounds fixed (3 Dec 2026)
+
+Toshib found that Playground controls showed free text where they should offer a choice, and a
+wrong value crashed the component.
+
+- **Controls:** every option prop (size, variant, colour, icon…) is now a dropdown or radio
+  buttons. Each Playground lists only the component's own props.
+- **Crashes:** components now fall back to their default when given a value they don't know
+  (e.g. from data in a product app), instead of crashing the page.
+- **New check:** `pnpm check:playgrounds` opens all 18 Playgrounds and sets every option of
+  every control: 1,068 values, 0 errors.
+
 ## Next
 
-Batch 3: WizButton, WizNavIconButton, WizActionChip, WizCheckbox, WizRadio, WizSwitch.
+Batch 4: WizCategoryPill, WizFilterDropdown, WizFilterTabItem, WizTreeNode, WizSizePill,
+WizVariantSwatch, WizTab, WizModeSwitch, WizImage, WizWeekDay, WizCalendarDay.

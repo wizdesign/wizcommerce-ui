@@ -1,0 +1,182 @@
+[
+  {
+    "variant": "Size=md, Checked=On, State=Default",
+    "storyId": "atoms-wizswitch-figma-variants--size-md-checked-on-state-default",
+    "figmaSize": "88×48",
+    "storySize": "88×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Size=sm, Checked=On, State=Default",
+    "storyId": "atoms-wizswitch-figma-variants--size-sm-checked-on-state-default",
+    "figmaSize": "64×32",
+    "storySize": "64×32",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Size=md, Checked=Off, State=Default",
+    "storyId": "atoms-wizswitch-figma-variants--size-md-checked-off-state-default",
+    "figmaSize": "88×48",
+    "storySize": "88×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Size=sm, Checked=Off, State=Default",
+    "storyId": "atoms-wizswitch-figma-variants--size-sm-checked-off-state-default",
+    "figmaSize": "64×32",
+    "storySize": "64×32",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Size=md, Checked=On, State=Disabled",
+    "storyId": "atoms-wizswitch-figma-variants--size-md-checked-on-state-disabled",
+    "figmaSize": "88×48",
+    "storySize": "88×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Size=sm, Checked=On, State=Disabled",
+    "storyId": "atoms-wizswitch-figma-variants--size-sm-checked-on-state-disabled",
+    "figmaSize": "64×32",
+    "storySize": "64×32",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Size=md, Checked=Off, State=Disabled",
+    "storyId": "atoms-wizswitch-figma-variants--size-md-checked-off-state-disabled",
+    "figmaSize": "88×48",
+    "storySize": "88×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Size=sm, Checked=Off, State=Disabled",
+    "storyId": "atoms-wizswitch-figma-variants--size-sm-checked-off-state-disabled",
+    "figmaSize": "64×32",
+    "storySize": "64×32",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Size=md, Checked=On, State=Hover",
+    "storyId": "atoms-wizswitch-figma-variants--size-md-checked-on-state-hover",
+    "figmaSize": "92×56",
+    "storySize": "92×56",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Size=sm, Checked=On, State=Hover",
+    "storyId": "atoms-wizswitch-figma-variants--size-sm-checked-on-state-hover",
+    "figmaSize": "68×40",
+    "storySize": "68×40",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Size=md, Checked=Off, State=Hover",
+    "storyId": "atoms-wizswitch-figma-variants--size-md-checked-off-state-hover",
+    "figmaSize": "92×56",
+    "storySize": "92×56",
+    "status": "match",
+    "diffPixels": 1,
+    "diffPercent": 0.019
+  },
+  {
+    "variant": "Size=sm, Checked=Off, State=Hover",
+    "storyId": "atoms-wizswitch-figma-variants--size-sm-checked-off-state-hover",
+    "figmaSize": "68×40",
+    "storySize": "68×40",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Size=md, Checked=On, State=Pressed",
+    "storyId": "atoms-wizswitch-figma-variants--size-md-checked-on-state-pressed",
+    "figmaSize": "92×56",
+    "storySize": "92×56",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Size=sm, Checked=On, State=Pressed",
+    "storyId": "atoms-wizswitch-figma-variants--size-sm-checked-on-state-pressed",
+    "figmaSize": "68×40",
+    "storySize": "68×40",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Size=md, Checked=Off, State=Pressed",
+    "storyId": "atoms-wizswitch-figma-variants--size-md-checked-off-state-pressed",
+    "figmaSize": "92×56",
+    "storySize": "92×56",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Size=sm, Checked=Off, State=Pressed",
+    "storyId": "atoms-wizswitch-figma-variants--size-sm-checked-off-state-pressed",
+    "figmaSize": "68×40",
+    "storySize": "68×40",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Size=md, Checked=On, State=Focus",
+    "storyId": "atoms-wizswitch-figma-variants--size-md-checked-on-state-focus",
+    "figmaSize": "104×64",
+    "storySize": "104×64",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Size=sm, Checked=On, State=Focus",
+    "storyId": "atoms-wizswitch-figma-variants--size-sm-checked-on-state-focus",
+    "figmaSize": "80×48",
+    "storySize": "80×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Size=md, Checked=Off, State=Focus",
+    "storyId": "atoms-wizswitch-figma-variants--size-md-checked-off-state-focus",
+    "figmaSize": "104×64",
+    "storySize": "104×64",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Size=sm, Checked=Off, State=Focus",
+    "storyId": "atoms-wizswitch-figma-variants--size-sm-checked-off-state-focus",
+    "figmaSize": "80×48",
+    "storySize": "80×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  }
+]
