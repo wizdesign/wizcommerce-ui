@@ -1,0 +1,1824 @@
+{
+ "name": "WizCalendarDay",
+ "id": "59261:606835",
+ "description": "WizCalendarDay — one day cell in the date picker (WizDropdownMenu / WizContextMenu).\nState: Default, Hover (background/hover), Focus (2 px border/focus), Today (1 px border/bold ring), Selected (background/bold + text/inverse), Today selected (Selected + dot), Range start / In range / Range end (joined square band: background/bold ends, background/selected middle), Disabled (text/disabled), Outside month (text/tertiary).\nFocused (boolean) adds a 2 px border/focus ring with a 2 px surface gap on any state.\nText: Date. 40 × 40, square (radius none).",
+ "defs": {
+  "Date": {
+   "type": "TEXT",
+   "default": "12"
+  },
+  "Focused": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Default",
+   "options": [
+    "Default",
+    "Hover",
+    "Today",
+    "Range start",
+    "Range end",
+    "In range",
+    "Disabled",
+    "Outside month",
+    "Selected",
+    "Today selected",
+    "Focus"
+   ]
+  }
+ },
+ "variants": [
+  {
+   "name": "State=Default",
+   "id": "59261:606819",
+   "props": {
+    "State": "Default"
+   },
+   "tree": {
+    "n": "State=Default",
+    "t": "COMPONENT",
+    "w": 40,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "c": [
+     {
+      "n": "Date",
+      "t": "TEXT",
+      "w": 24,
+      "h": 20,
+      "x": 8,
+      "y": 10,
+      "props": {
+       "characters": "Date"
+      },
+      "sizing": "FIXED/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "12",
+      "style": "Text/SM/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT"
+     },
+     {
+      "n": "focus-ring",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 40,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "props": {
+       "visible": "Focused"
+      },
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/none",
+       "topRightRadius": "shape/radius/none",
+       "bottomLeftRadius": "shape/radius/none",
+       "bottomRightRadius": "shape/radius/none"
+      },
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "gap",
+        "t": "RECTANGLE",
+        "w": 36,
+        "h": 36,
+        "x": 2,
+        "y": 2,
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/none",
+         "topRightRadius": "shape/radius/none",
+         "bottomLeftRadius": "shape/radius/none",
+         "bottomRightRadius": "shape/radius/none"
+        },
+        "strokes": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Hover",
+   "id": "59261:606821",
+   "props": {
+    "State": "Hover"
+   },
+   "tree": {
+    "n": "State=Hover",
+    "t": "COMPONENT",
+    "w": 40,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "fills": [
+     {
+      "c": "#f0f0ef",
+      "v": "palette/background/hover"
+     }
+    ],
+    "c": [
+     {
+      "n": "Date",
+      "t": "TEXT",
+      "w": 24,
+      "h": 20,
+      "x": 8,
+      "y": 10,
+      "props": {
+       "characters": "Date"
+      },
+      "sizing": "FIXED/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "12",
+      "style": "Text/SM/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT"
+     },
+     {
+      "n": "focus-ring",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 40,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "props": {
+       "visible": "Focused"
+      },
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/none",
+       "topRightRadius": "shape/radius/none",
+       "bottomLeftRadius": "shape/radius/none",
+       "bottomRightRadius": "shape/radius/none"
+      },
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "gap",
+        "t": "RECTANGLE",
+        "w": 36,
+        "h": 36,
+        "x": 2,
+        "y": 2,
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/none",
+         "topRightRadius": "shape/radius/none",
+         "bottomLeftRadius": "shape/radius/none",
+         "bottomRightRadius": "shape/radius/none"
+        },
+        "strokes": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Focus",
+   "id": "60122:3244",
+   "props": {
+    "State": "Focus"
+   },
+   "tree": {
+    "n": "State=Focus",
+    "t": "COMPONENT",
+    "w": 40,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "c": [
+     {
+      "n": "Date",
+      "t": "TEXT",
+      "w": 24,
+      "h": 20,
+      "x": 8,
+      "y": 10,
+      "props": {
+       "characters": "Date"
+      },
+      "sizing": "FIXED/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "12",
+      "style": "Text/SM/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT"
+     },
+     {
+      "n": "focus-ring",
+      "t": "RECTANGLE",
+      "w": 48,
+      "h": 48,
+      "x": -4,
+      "y": -4,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Today",
+   "id": "59261:606823",
+   "props": {
+    "State": "Today"
+   },
+   "tree": {
+    "n": "State=Today",
+    "t": "COMPONENT",
+    "w": 40,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "strokes": [
+     {
+      "c": "#333333",
+      "v": "palette/border/bold"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Date",
+      "t": "TEXT",
+      "w": 24,
+      "h": 20,
+      "x": 8,
+      "y": 10,
+      "props": {
+       "characters": "Date"
+      },
+      "sizing": "FIXED/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "12",
+      "style": "Text/SM/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT"
+     },
+     {
+      "n": "focus-ring",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 40,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "props": {
+       "visible": "Focused"
+      },
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/none",
+       "topRightRadius": "shape/radius/none",
+       "bottomLeftRadius": "shape/radius/none",
+       "bottomRightRadius": "shape/radius/none"
+      },
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "gap",
+        "t": "RECTANGLE",
+        "w": 36,
+        "h": 36,
+        "x": 2,
+        "y": 2,
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/none",
+         "topRightRadius": "shape/radius/none",
+         "bottomLeftRadius": "shape/radius/none",
+         "bottomRightRadius": "shape/radius/none"
+        },
+        "strokes": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Selected",
+   "id": "60122:3239",
+   "props": {
+    "State": "Selected"
+   },
+   "tree": {
+    "n": "State=Selected",
+    "t": "COMPONENT",
+    "w": 40,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "fills": [
+     {
+      "c": "#0a0a0a",
+      "v": "palette/background/bold"
+     }
+    ],
+    "c": [
+     {
+      "n": "Date",
+      "t": "TEXT",
+      "w": 24,
+      "h": 20,
+      "x": 8,
+      "y": 10,
+      "props": {
+       "characters": "Date"
+      },
+      "sizing": "FIXED/HUG",
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/text/inverse"
+       }
+      ],
+      "text": "12",
+      "style": "Text/SM/Medium",
+      "align": "CENTER",
+      "resize": "HEIGHT"
+     },
+     {
+      "n": "focus-ring",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 40,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "props": {
+       "visible": "Focused"
+      },
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/none",
+       "topRightRadius": "shape/radius/none",
+       "bottomLeftRadius": "shape/radius/none",
+       "bottomRightRadius": "shape/radius/none"
+      },
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "gap",
+        "t": "RECTANGLE",
+        "w": 36,
+        "h": 36,
+        "x": 2,
+        "y": 2,
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/none",
+         "topRightRadius": "shape/radius/none",
+         "bottomLeftRadius": "shape/radius/none",
+         "bottomRightRadius": "shape/radius/none"
+        },
+        "strokes": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Today selected",
+   "id": "60122:3241",
+   "props": {
+    "State": "Today selected"
+   },
+   "tree": {
+    "n": "State=Today selected",
+    "t": "COMPONENT",
+    "w": 40,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "fills": [
+     {
+      "c": "#0a0a0a",
+      "v": "palette/background/bold"
+     }
+    ],
+    "c": [
+     {
+      "n": "Date",
+      "t": "TEXT",
+      "w": 24,
+      "h": 20,
+      "x": 8,
+      "y": 10,
+      "props": {
+       "characters": "Date"
+      },
+      "sizing": "FIXED/HUG",
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/text/inverse"
+       }
+      ],
+      "text": "12",
+      "style": "Text/SM/Medium",
+      "align": "CENTER",
+      "resize": "HEIGHT"
+     },
+     {
+      "n": "today-dot",
+      "t": "ELLIPSE",
+      "w": 4,
+      "h": 4,
+      "x": 18,
+      "y": 31,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/icon/inverse"
+       }
+      ]
+     },
+     {
+      "n": "focus-ring",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 40,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "props": {
+       "visible": "Focused"
+      },
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/none",
+       "topRightRadius": "shape/radius/none",
+       "bottomLeftRadius": "shape/radius/none",
+       "bottomRightRadius": "shape/radius/none"
+      },
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "gap",
+        "t": "RECTANGLE",
+        "w": 36,
+        "h": 36,
+        "x": 2,
+        "y": 2,
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/none",
+         "topRightRadius": "shape/radius/none",
+         "bottomLeftRadius": "shape/radius/none",
+         "bottomRightRadius": "shape/radius/none"
+        },
+        "strokes": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Range start",
+   "id": "59261:606825",
+   "props": {
+    "State": "Range start"
+   },
+   "tree": {
+    "n": "State=Range start",
+    "t": "COMPONENT",
+    "w": 40,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "fills": [
+     {
+      "c": "#0a0a0a",
+      "v": "palette/background/bold"
+     }
+    ],
+    "c": [
+     {
+      "n": "Date",
+      "t": "TEXT",
+      "w": 24,
+      "h": 20,
+      "x": 8,
+      "y": 10,
+      "props": {
+       "characters": "Date"
+      },
+      "sizing": "FIXED/HUG",
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/text/inverse"
+       }
+      ],
+      "text": "12",
+      "style": "Text/SM/Medium",
+      "align": "CENTER",
+      "resize": "HEIGHT"
+     },
+     {
+      "n": "focus-ring",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 40,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "props": {
+       "visible": "Focused"
+      },
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/none",
+       "topRightRadius": "shape/radius/none",
+       "bottomLeftRadius": "shape/radius/none",
+       "bottomRightRadius": "shape/radius/none"
+      },
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "gap",
+        "t": "RECTANGLE",
+        "w": 36,
+        "h": 36,
+        "x": 2,
+        "y": 2,
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/none",
+         "topRightRadius": "shape/radius/none",
+         "bottomLeftRadius": "shape/radius/none",
+         "bottomRightRadius": "shape/radius/none"
+        },
+        "strokes": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=In range",
+   "id": "59261:606829",
+   "props": {
+    "State": "In range"
+   },
+   "tree": {
+    "n": "State=In range",
+    "t": "COMPONENT",
+    "w": 40,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "fills": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/background/selected"
+     }
+    ],
+    "c": [
+     {
+      "n": "Date",
+      "t": "TEXT",
+      "w": 24,
+      "h": 20,
+      "x": 8,
+      "y": 10,
+      "props": {
+       "characters": "Date"
+      },
+      "sizing": "FIXED/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "12",
+      "style": "Text/SM/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT"
+     },
+     {
+      "n": "focus-ring",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 40,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "props": {
+       "visible": "Focused"
+      },
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/none",
+       "topRightRadius": "shape/radius/none",
+       "bottomLeftRadius": "shape/radius/none",
+       "bottomRightRadius": "shape/radius/none"
+      },
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "gap",
+        "t": "RECTANGLE",
+        "w": 36,
+        "h": 36,
+        "x": 2,
+        "y": 2,
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/none",
+         "topRightRadius": "shape/radius/none",
+         "bottomLeftRadius": "shape/radius/none",
+         "bottomRightRadius": "shape/radius/none"
+        },
+        "strokes": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Range end",
+   "id": "59261:606827",
+   "props": {
+    "State": "Range end"
+   },
+   "tree": {
+    "n": "State=Range end",
+    "t": "COMPONENT",
+    "w": 40,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "fills": [
+     {
+      "c": "#0a0a0a",
+      "v": "palette/background/bold"
+     }
+    ],
+    "c": [
+     {
+      "n": "Date",
+      "t": "TEXT",
+      "w": 24,
+      "h": 20,
+      "x": 8,
+      "y": 10,
+      "props": {
+       "characters": "Date"
+      },
+      "sizing": "FIXED/HUG",
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/text/inverse"
+       }
+      ],
+      "text": "12",
+      "style": "Text/SM/Medium",
+      "align": "CENTER",
+      "resize": "HEIGHT"
+     },
+     {
+      "n": "focus-ring",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 40,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "props": {
+       "visible": "Focused"
+      },
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/none",
+       "topRightRadius": "shape/radius/none",
+       "bottomLeftRadius": "shape/radius/none",
+       "bottomRightRadius": "shape/radius/none"
+      },
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "gap",
+        "t": "RECTANGLE",
+        "w": 36,
+        "h": 36,
+        "x": 2,
+        "y": 2,
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/none",
+         "topRightRadius": "shape/radius/none",
+         "bottomLeftRadius": "shape/radius/none",
+         "bottomRightRadius": "shape/radius/none"
+        },
+        "strokes": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Disabled",
+   "id": "59261:606831",
+   "props": {
+    "State": "Disabled"
+   },
+   "tree": {
+    "n": "State=Disabled",
+    "t": "COMPONENT",
+    "w": 40,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "c": [
+     {
+      "n": "Date",
+      "t": "TEXT",
+      "w": 24,
+      "h": 20,
+      "x": 8,
+      "y": 10,
+      "props": {
+       "characters": "Date"
+      },
+      "sizing": "FIXED/HUG",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "12",
+      "style": "Text/SM/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT"
+     },
+     {
+      "n": "focus-ring",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 40,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "props": {
+       "visible": "Focused"
+      },
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/none",
+       "topRightRadius": "shape/radius/none",
+       "bottomLeftRadius": "shape/radius/none",
+       "bottomRightRadius": "shape/radius/none"
+      },
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "gap",
+        "t": "RECTANGLE",
+        "w": 36,
+        "h": 36,
+        "x": 2,
+        "y": 2,
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/none",
+         "topRightRadius": "shape/radius/none",
+         "bottomLeftRadius": "shape/radius/none",
+         "bottomRightRadius": "shape/radius/none"
+        },
+        "strokes": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Outside month",
+   "id": "59261:606833",
+   "props": {
+    "State": "Outside month"
+   },
+   "tree": {
+    "n": "State=Outside month",
+    "t": "COMPONENT",
+    "w": 40,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "c": [
+     {
+      "n": "Date",
+      "t": "TEXT",
+      "w": 24,
+      "h": 20,
+      "x": 8,
+      "y": 10,
+      "props": {
+       "characters": "Date"
+      },
+      "sizing": "FIXED/HUG",
+      "fills": [
+       {
+        "c": "#6f6f6d",
+        "v": "palette/text/tertiary"
+       }
+      ],
+      "text": "12",
+      "style": "Text/SM/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT"
+     },
+     {
+      "n": "focus-ring",
+      "t": "FRAME",
+      "hidden": true,
+      "w": 40,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "props": {
+       "visible": "Focused"
+      },
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/none",
+       "topRightRadius": "shape/radius/none",
+       "bottomLeftRadius": "shape/radius/none",
+       "bottomRightRadius": "shape/radius/none"
+      },
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "gap",
+        "t": "RECTANGLE",
+        "w": 36,
+        "h": 36,
+        "x": 2,
+        "y": 2,
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/none",
+         "topRightRadius": "shape/radius/none",
+         "bottomLeftRadius": "shape/radius/none",
+         "bottomRightRadius": "shape/radius/none"
+        },
+        "strokes": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "docs": [
+  "56\t80\tPrimitives › Day",
+  "82\t933\tNovember 2026",
+  "118\t950\tS",
+  "118\t991\tM",
+  "118\t1034\tT",
+  "118\t1075\tW",
+  "118\t1118\tT",
+  "118\t1161\tF",
+  "118\t1202\tS",
+  "144\t64\tWizCalendarDay",
+  "159\t941\t1",
+  "159\t983\t2",
+  "159\t1025\t3",
+  "159\t1067\t4",
+  "159\t1109\t5",
+  "159\t1151\t6",
+  "159\t1193\t7",
+  "216\t941\t8",
+  "216\t983\t9",
+  "216\t1025\t10",
+  "216\t1067\t11",
+  "216\t1109\t12",
+  "216\t1151\t13",
+  "216\t1193\t14",
+  "230\t64\tOne date cell in a calendar grid. Shows today, a single selected date, a selected range, and dates that cannot be picked.",
+  "273\t941\t15",
+  "273\t983\t16",
+  "273\t1025\t17",
+  "273\t1067\t18",
+  "273\t1109\t19",
+  "273\t1151\t20",
+  "273\t1193\t21",
+  "329\t941\t22",
+  "329\t983\t23",
+  "329\t1025\t24",
+  "329\t1067\t25",
+  "329\t1109\t26",
+  "329\t1151\t27",
+  "329\t1193\t28",
+  "386\t941\t29",
+  "386\t983\t30",
+  "386\t1025\t1",
+  "386\t1067\t2",
+  "386\t1109\t3",
+  "386\t1151\t4",
+  "386\t1193\t5",
+  "392\t72\tAtom",
+  "392\t128\tShared across products",
+  "402\t64\tVariants",
+  "402\t168\tCombinations",
+  "402\t349\tMUI",
+  "402\t470\tUpdated",
+  "424\t64\t11",
+  "424\t168\t22 (State × Focused)",
+  "424\t349\tPickersDay",
+  "424\t470\t20 Nov, 2026",
+  "565\t64\t01",
+  "595\t64\tOverview",
+  "615\t608\tWizCalendarDay is the single date button inside a date picker grid. It is never used on its own.",
+  "716\t97\tUse it when",
+  "716\t765\tDon't use it for",
+  "764\t125\tBuilding a month grid in a date picker or calendar.",
+  "764\t793\tPicking a day in a single-week strip (use WizWeekDay).",
+  "808\t125\tMarking today, a selected date, or a selected date range.",
+  "808\t793\tStandalone date chips or tags.",
+  "852\t125\tShowing dates outside the current month in leading and trailing grid rows.",
+  "852\t793\tEvent or schedule cells that hold more than a date number.",
+  "896\t125\tBlocking dates that cannot be picked (past dates, holidays, cut-off days).",
+  "896\t793\tPicking a month or year.",
+  "1009\t116\tDefault state",
+  "1033\t116\tState=Default with a date between 1 and 31 is the resting cell. The grid sets State from the picker value; the cell itself holds no logic.",
+  "1214\t64\t02",
+  "1236\t608\tAll 11 states at 1×, grouped by what they mean: single-date states, range states, and dates that cannot be picked.",
+  "1244\t64\tVariants",
+  "1353\t1338\t1×",
+  "1429\t458\t12",
+  "1429\t548\t12",
+  "1429\t636\t12",
+  "1429\t724\t12",
+  "1429\t818\t12",
+  "1429\t936\t12",
+  "1467\t449\tDefault",
+  "1467\t543\tHover",
+  "1467\t630\tFocus",
+  "1467\t718\tToday",
+  "1467\t804\tSelected",
+  "1467\t904\tToday selected",
+  "1585\t88\tSingle-date states at 1×. Default is the resting state. Today selected = today is also the picked date.",
+  "1678\t1338\t1×",
+  "1754\t606\t12",
+  "1754\t712\t12",
+  "1754\t814\t12",
+  "1792\t584\tRange start",
+  "1792\t700\tIn range",
+  "1792\t795\tRange end",
+  "1910\t88\tRange states at 1×. Range start and Range end use the Selected fill; In range fills every date between them, forming one square band.",
+  "2003\t1338\t1×",
+  "2079\t641\t12",
+  "2079\t758\t12",
+  "2117\t627\tDisabled",
+  "2117\t726\tOutside month",
+  "2235\t88\tUnavailable at 1×. Disabled cannot be picked. Outside month belongs to the previous or next month.",
+  "2328\t1338\t1×",
+  "2404\t561\t12",
+  "2404\t711\t12",
+  "2404\t858\t12",
+  "2442\t518\tSelected · Focused",
+  "2442\t676\tToday · Focused",
+  "2442\t817\tIn range · Focused",
+  "2560\t88\tFocused=true at 1×. Adds a 2 px border/focus ring with a 2 px background/surface gap inside it, following the square cell. Works on every state.",
+  "2737\t64\t03",
+  "2759\t608\tFour parts: the cell, the date label, the today dot and the focus ring. The dot only appears in Today selected; the ring only when Focused=true.",
+  "2767\t64\tAnatomy",
+  "2876\t1335\t4×",
+  "2922\t658\t1",
+  "2922\t689\t2",
+  "2922\t742\t4",
+  "3031\t644\t12",
+  "3114\t813\t3",
+  "3228\t88\tEnlarged 4× so the parts are readable. Shown as State=Today selected, Focused=true.",
+  "3325\t89\tWIZCALENDARDAY · STATE=TODAY SELECTED · FOCUSED=TRUE",
+  "3361\t125\tCell",
+  "3362\t160\tRequired",
+  "3364\t99\t1",
+  "3385\t125\t40 × 40 px square, shape/radius/none on every state; range cells join into a square band. Fill and Today ring (1 px palette/border/bold) change by state.",
+  "3425\t125\tDate label",
+  "3426\t200\tRequired",
+  "3428\t98\t2",
+  "3449\t125\tLinked to Date. Fixed 24 × 20 px at x 8, text centred. Text/SM/Regular; Text/SM/Medium on Selected, Today selected, Range start and Range end.",
+  "3489\t125\tToday dot",
+  "3490\t199\tToday selected only",
+  "3492\t98\t3",
+  "3513\t125\t4 × 4 px ellipse, palette/icon/inverse, 5 px above the bottom edge, centred.",
+  "3553\t125\tFocus ring",
+  "3554\t203\tFocused=true",
+  "3556\t97\t4",
+  "3577\t125\tLayer \"focus-ring\": 2 px palette/border/focus ring with a 2 px palette/background/surface gap, shape/radius/none. Hidden unless Focused=true.",
+  "3767\t64\t04",
+  "3789\t608\tThree Figma properties. State follows the selected date, today and the month shown; Focused is keyboard focus.",
+  "3797\t64\tProperties",
+  "3898\t81\tProperty",
+  "3898\t221\tValues in Figma",
+  "3898\t621\tDefault",
+  "3898\t741\tNotes",
+  "3944\t81\tDate",
+  "3944\t221\tAny day number",
+  "3944\t741\tDay of month",
+  "3945\t629\t12",
+  "3992\t221\tDefault, Hover, Focus, Today, Selected, Today selected, Range start, In range, Range end, Disabled, Outside month",
+  "4002\t81\tState",
+  "4002\t741\tFollows the selected date, today and the month shown",
+  "4003\t629\tDefault",
+  "4060\t81\tFocused",
+  "4060\t221\ttrue, false",
+  "4060\t741\t:focus-visible ring",
+  "4061\t629\tfalse",
+  "4241\t64\t05",
+  "4263\t608\tMeasured from the WizCalendarDay set. Every state is a fixed 40 × 40 px cell with a 24 px date label centred.",
+  "4271\t64\tSpecs",
+  "4372\t81\tPart",
+  "4372\t251\tPreview",
+  "4372\t371\tSize",
+  "4372\t555\tAlignment",
+  "4372\t695\tRadius",
+  "4372\t815\tType style",
+  "4372\t1005\tStroke",
+  "4372\t1205\tFill",
+  "4421\t81\tCell",
+  "4421\t255\t12",
+  "4421\t371\t40 × 40 px",
+  "4421\t555\tCentred",
+  "4421\t695\tNone",
+  "4421\t815\t—",
+  "4421\t1005\t—",
+  "4421\t1205\tNone",
+  "4478\t81\tCell, Range start",
+  "4478\t255\t12",
+  "4478\t371\t40 × 40 px",
+  "4478\t555\tCentred",
+  "4478\t695\tNone",
+  "4478\t815\t—",
+  "4478\t1005\t—",
+  "4478\t1205\tbackground/bold",
+  "4535\t81\tCell, In range",
+  "4535\t255\t12",
+  "4535\t371\t40 × 40 px",
+  "4535\t555\tCentred",
+  "4535\t695\tNone",
+  "4535\t815\t—",
+  "4535\t1005\t—",
+  "4535\t1205\tbackground/selected",
+  "4592\t81\tCell, Range end",
+  "4592\t255\t12",
+  "4592\t371\t40 × 40 px",
+  "4592\t555\tCentred",
+  "4592\t695\tNone",
+  "4592\t815\t—",
+  "4592\t1005\t—",
+  "4592\t1205\tbackground/bold",
+  "4649\t81\tDate label",
+  "4649\t255\t12",
+  "4649\t371\t24 × 20 px fixed",
+  "4649\t555\tCentred, x 8",
+  "4649\t695\t—",
+  "4649\t815\tText/SM/Regular",
+  "4649\t1005\t—",
+  "4649\t1205\tNone",
+  "4706\t81\tDate label, filled",
+  "4706\t255\t12",
+  "4706\t371\t24 × 20 px fixed",
+  "4706\t555\tCentred, x 8",
+  "4706\t695\t—",
+  "4706\t815\tText/SM/Medium",
+  "4706\t1005\t—",
+  "4706\t1205\tNone",
+  "4763\t81\tToday ring",
+  "4763\t255\t12",
+  "4763\t371\t40 × 40 px",
+  "4763\t555\tCentred",
+  "4763\t695\tNone",
+  "4763\t815\t—",
+  "4763\t1005\t1 px inside",
+  "4763\t1205\tNone",
+  "4820\t81\tFocus ring",
+  "4820\t255\t12",
+  "4820\t371\t40 × 40 px",
+  "4820\t555\tCentred",
+  "4820\t695\tNone",
+  "4820\t815\t—",
+  "4820\t1005\t2 px + 2 px gap",
+  "4820\t1205\tNone",
+  "4877\t81\tToday dot",
+  "4877\t255\t12",
+  "4877\t371\t4 × 4 px",
+  "4877\t555\tCentred",
+  "4877\t695\tEllipse",
+  "4877\t815\t—",
+  "4877\t1005\t—",
+  "4877\t1205\ticon/inverse",
+  "4956\t64\tColours by state",
+  "5013\t81\tState",
+  "5013\t281\tPreview",
+  "5013\t471\tFill",
+  "5013\t681\tDate text",
+  "5013\t911\tStroke",
+  "5013\t1141\tToday dot",
+  "5062\t81\tDefault",
+  "5062\t285\t12",
+  "5062\t471\tNone",
+  "5062\t697\ttext/primary",
+  "5062\t911\t—",
+  "5062\t1141\t—",
+  "5119\t81\tHover",
+  "5119\t285\t12",
+  "5119\t487\tbackground/hover",
+  "5119\t697\ttext/primary",
+  "5119\t911\t—",
+  "5119\t1141\t—",
+  "5176\t81\tFocus",
+  "5176\t285\t12",
+  "5176\t471\tNone",
+  "5176\t697\ttext/primary",
+  "5176\t927\tborder/focus",
+  "5176\t1141\t—",
+  "5233\t81\tToday",
+  "5233\t285\t12",
+  "5233\t471\tNone",
+  "5233\t697\ttext/primary",
+  "5233\t927\tborder/bold",
+  "5233\t1141\t—",
+  "5290\t81\tSelected",
+  "5290\t285\t12",
+  "5290\t487\tbackground/bold",
+  "5290\t697\ttext/inverse",
+  "5290\t911\t—",
+  "5290\t1141\t—",
+  "5347\t81\tToday selected",
+  "5347\t285\t12",
+  "5347\t487\tbackground/bold",
+  "5347\t697\ttext/inverse",
+  "5347\t911\t—",
+  "5347\t1157\ticon/inverse",
+  "5404\t81\tRange start",
+  "5404\t285\t12",
+  "5404\t487\tbackground/bold",
+  "5404\t697\ttext/inverse",
+  "5404\t911\t—",
+  "5404\t1141\t—",
+  "5461\t81\tIn range",
+  "5461\t285\t12",
+  "5461\t487\tbackground/selected",
+  "5461\t697\ttext/primary",
+  "5461\t911\t—",
+  "5461\t1141\t—",
+  "5518\t81\tRange end",
+  "5518\t285\t12",
+  "5518\t487\tbackground/bold",
+  "5518\t697\ttext/inverse",
+  "5518\t911\t—",
+  "5518\t1141\t—",
+  "5575\t81\tDisabled",
+  "5575\t285\t12",
+  "5575\t471\tNone",
+  "5575\t697\ttext/disabled",
+  "5575\t911\t—",
+  "5575\t1141\t—",
+  "5632\t81\tOutside month",
+  "5632\t285\t12",
+  "5632\t471\tNone",
+  "5632\t697\ttext/tertiary",
+  "5632\t911\t—",
+  "5632\t1141\t—",
+  "5689\t81\tFocused=true",
+  "5689\t285\t12",
+  "5689\t471\tUnchanged",
+  "5689\t681\tUnchanged",
+  "5689\t927\tborder/focus",
+  "5689\t1141\t—",
+  "5768\t64\tColour tokens",
+  "5819\t125\tpalette/background/bold",
+  "5828\t457\tpalette/border/bold",
+  "5828\t789\tpalette/background/selected",
+  "5828\t1121\tpalette/background/hover",
+  "5841\t125\tSelected, Today selected, Range start/end fill",
+  "5850\t457\tToday ring",
+  "5850\t789\tIn range fill",
+  "5850\t1121\tHover fill",
+  "5916\t125\tpalette/border/focus",
+  "5916\t457\tpalette/text/primary",
+  "5916\t789\tpalette/text/inverse",
+  "5916\t1121\tpalette/text/tertiary",
+  "5938\t125\tFocus ring",
+  "5938\t457\tDate text",
+  "5938\t789\tDate text on primary/main",
+  "5938\t1121\tOutside month text",
+  "6004\t125\tpalette/text/disabled",
+  "6004\t457\tpalette/icon/inverse",
+  "6026\t125\tDisabled text",
+  "6026\t457\tToday dot",
+  "6205\t64\t06",
+  "6227\t608\tContrast, target size, screen readers and keyboard. Ratios are computed (WCAG 2.2) from the resolved token colours.",
+  "6235\t64\tAccessibility",
+  "6323\t64\tContrast",
+  "6380\t81\tPair",
+  "6380\t901\tRatio",
+  "6380\t1051\tNeeds (WCAG 2.2 AA)",
+  "6380\t1251\tResult",
+  "6426\t81\tDefault Date label — text/primary on background/surface",
+  "6426\t1051\t4.5 : 1 · text",
+  "6427\t909\t19.80 : 1",
+  "6428\t1259\tPass",
+  "6477\t81\tHover Date label — text/primary on background/hover",
+  "6477\t1051\t4.5 : 1 · text",
+  "6478\t909\t17.36 : 1",
+  "6479\t1259\tPass",
+  "6528\t81\tToday Date label — text/primary on background/surface",
+  "6528\t1051\t4.5 : 1 · text",
+  "6529\t909\t19.80 : 1",
+  "6530\t1259\tPass",
+  "6579\t81\tToday ring — border/bold on background/surface",
+  "6579\t1051\t3 : 1 · non-text",
+  "6580\t909\t12.70 : 1",
+  "6581\t1259\tPass",
+  "6630\t81\tSelected, Range start, Range end Date label — text/inverse on background/bold",
+  "6630\t1051\t4.5 : 1 · text",
+  "6631\t909\t19.80 : 1",
+  "6632\t1259\tPass",
+  "6681\t81\tToday selected Date label — text/inverse on background/bold",
+  "6681\t1051\t4.5 : 1 · text",
+  "6682\t909\t19.80 : 1",
+  "6683\t1259\tPass",
+  "6732\t81\tToday dot — icon/inverse on background/bold",
+  "6732\t1051\t3 : 1 · non-text",
+  "6733\t909\t19.80 : 1",
+  "6734\t1259\tPass",
+  "6783\t81\tIn range Date label — text/primary on background/selected",
+  "6783\t1051\t4.5 : 1 · text",
+  "6784\t909\t16.59 : 1",
+  "6785\t1259\tPass",
+  "6834\t81\tOutside month Date label — text/tertiary on background/surface",
+  "6834\t1051\t4.5 : 1 · text",
+  "6835\t909\t5.04 : 1",
+  "6836\t1259\tPass",
+  "6885\t81\tFocus ring — border/focus on background/surface",
+  "6885\t1051\t3 : 1 · non-text",
+  "6886\t909\t5.50 : 1",
+  "6887\t1259\tPass",
+  "6936\t81\tFocus ring on Selected — border/focus on background/bold",
+  "6936\t1051\t3 : 1 · non-text",
+  "6937\t909\t3.60 : 1",
+  "6938\t1259\tPass",
+  "6987\t81\tDisabled Date label — text/disabled on background/surface",
+  "6987\t1051\tExempt (1.4.3)",
+  "6988\t909\t2.08 : 1",
+  "6989\t1259\tExempt",
+  "7063\t64\tTarget size",
+  "7120\t81\tLayout",
+  "7120\t321\tSmallest target",
+  "7120\t991\tNeeds (WCAG 2.2 AA · 2.5.8)",
+  "7120\t1251\tResult",
+  "7167\t81\tAll 11 states",
+  "7167\t321\t40 × 40 px Cell",
+  "7167\t991\t24 × 24 px",
+  "7169\t1259\tPass",
+  "7220\t64\tEvery state is a 40 × 40 px Cell, so all pass 2.5.8. Keep Cells edge to edge in the grid; do not shrink them below 40 px.",
+  "7280\t64\tScreen readers and keyboard",
+  "7349\t89\tIt’s a grid cell.",
+  "7349\t423\tArrows move by day.",
+  "7349\t757\tName the full date.",
+  "7349\t1091\tDisabled stays announced.",
+  "7381\t89\tRender the month as role=\"grid\" with rows of role=\"gridcell\". The selected cell gets aria-selected=\"true\"; in a range, start, end and every day between are selected.",
+  "7381\t423\tOne Cell is in the tab order (roving tabindex). Left/Right move a day, Up/Down a week, Home/End go to the start/end of the week, PageUp/PageDown to the previous/next month. Enter or Space selects. The focused Cell shows the 2 px focus ring on every state (Focused / :focus-visible).",
+  "7381\t757\tThe cell shows only the number; the accessible name is the full date, e.g. aria-label=\"Friday, 20 Nov, 2026\". Today adds aria-current=\"date\".",
+  "7381\t1091\tDisabled cells stay reachable with the arrow keys and are announced as unavailable. Outside-month cells are named with their own month.",
+  "7711\t64\t07",
+  "7733\t608\tThe cell shows the day number only. The full date lives in the accessible name, never as visible text in the cell.",
+  "7741\t64\tContent",
+  "7842\t81\tRule",
+  "7842\t616\tShows",
+  "7842\t856\tNot this",
+  "7895\t81\tDay number only",
+  "7895\t624\t20",
+  "7895\t856\t\"20 Nov\", \"Fri 20\"",
+  "7959\t81\tNo leading zero",
+  "7959\t624\t5",
+  "7959\t856\t\"05\"",
+  "8023\t81\tNo ordinals or suffixes",
+  "8023\t624\t21",
+  "8023\t856\t\"21st\"",
+  "8087\t81\tNo labels inside the cell; state comes from the variant",
+  "8087\t624\t20",
+  "8087\t856\t\"Today\", \"Due\", prices or counts in the cell",
+  "8151\t81\tFull date in the accessible name: day month, year",
+  "8151\t624\t20",
+  "8151\t856\taria-label=\"20\" or \"11/20/2026\"",
+  "8339\t64\t08",
+  "8361\t608\tUse WizCalendarDay inside a month grid. Pick single date or range mode first, then follow the rules below.",
+  "8369\t64\tUsage",
+  "8457\t64\tSingle date or range",
+  "8522\t81\tMode",
+  "8522\t421\tShows",
+  "8522\t621\tUse when",
+  "8575\t81\tSingle date",
+  "8575\t429\t19",
+  "8575\t469\t20",
+  "8575\t509\t21",
+  "8575\t621\tPeople pick one day, e.g. a delivery or follow-up date. One cell is Selected at a time.",
+  "8639\t81\tRange",
+  "8639\t429\t18",
+  "8639\t469\t19",
+  "8639\t509\t20",
+  "8639\t549\t21",
+  "8639\t621\tPeople pick a start and end, e.g. a report period. First click sets Range start, second sets Range end.",
+  "8722\t64\tDo and don't",
+  "8889\t314\t18",
+  "8889\t354\t19",
+  "8889\t394\t20",
+  "8889\t434\t21",
+  "8889\t982\t18",
+  "8889\t1022\t19",
+  "8889\t1062\t20",
+  "8889\t1102\t21",
+  "9044\t113\tDo",
+  "9044\t781\tDon't",
+  "9072\t89\tMark a range with Range start, In range and Range end.",
+  "9072\t757\tDon't mark every day of a range as Selected.",
+  "9104\t89\tThe ends and the fill between them read as one span.",
+  "9104\t757\tFour Selected cells read as four separate dates, not one span.",
+  "9288\t314\t30",
+  "9288\t354\t31",
+  "9288\t394\t1",
+  "9288\t434\t2",
+  "9288\t982\t30",
+  "9288\t1022\t31",
+  "9288\t1062\t1",
+  "9288\t1102\t2",
+  "9443\t113\tDo",
+  "9443\t781\tDon't",
+  "9471\t89\tUse Outside month for days from the next or previous month.",
+  "9471\t757\tDon't show other months' days as Default.",
+  "9503\t89\tMuted text tells people these days belong to another month.",
+  "9503\t757\tThey look like part of this month, so 30 and 31 read before 1.",
+  "9687\t314\t20",
+  "9687\t354\t21",
+  "9687\t394\t22",
+  "9687\t434\t23",
+  "9687\t982\t20",
+  "9687\t1022\t21",
+  "9687\t1062\t22",
+  "9687\t1102\t23",
+  "9842\t113\tDo",
+  "9842\t781\tDon't",
+  "9870\t89\tUse Disabled for days that cannot be picked.",
+  "9870\t757\tDon't use Outside month for unavailable days.",
+  "9902\t89\tDisabled tells people and screen readers the day is unavailable.",
+  "9902\t757\tOutside month means another month; it hides that the day is blocked.",
+  "10092\t64\tChangelog",
+  "10149\t81\tDate",
+  "10149\t261\tChange",
+  "10192\t81\t20 Nov, 2026",
+  "10192\t261\tBlack and square: selected and range ends background/bold, In range background/selected, Today ring border/bold, all radii none.",
+  "10237\t261\tComponent fixes: Date label linked and centred at 24 px; circle and joined-pill radii; Today ring on primary/text; Focused boolean adds a double focus ring (border/focus + surface gap) to every state.",
+  "10247\t81\t20 Nov, 2026",
+  "10302\t81\t20 Nov, 2026",
+  "10302\t261\tDocs v2 created."
+ ],
+ "renderOverflow": {
+  "State=Focus": {
+   "dx": -4,
+   "dy": -4,
+   "w": 48,
+   "h": 48
+  }
+ }
+}

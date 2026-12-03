@@ -180,7 +180,79 @@ wrong value crashed the component.
 - **New check:** `pnpm check:playgrounds` opens all 18 Playgrounds and sets every option of
   every control: 1,068 values, 0 errors.
 
+## Batch 4: 10 of 11 done (3 Dec 2026)
+
+| Component         | Figma variants | Same size and layout | Pixel-identical | Largest difference                                          |
+| ----------------- | -------------- | -------------------- | --------------- | ----------------------------------------------------------- |
+| WizFilterTabItem  | 5              | 5/5                  | 5/5 ✅          | —                                                           |
+| WizWeekDay        | 7              | 7/7                  | 7/7 ✅          | —                                                           |
+| WizCalendarDay    | 11             | 11/11                | 11/11 ✅        | —                                                           |
+| WizCategoryPill   | 24             | 24/24                | 8/24            | 0.3% (letter edges)                                         |
+| WizTreeNode       | 36             | 36/36                | 9/36            | 1.6% (circle edges)                                         |
+| WizVariantSwatch  | 36             | 36/36                | 12/36           | 3.4% (photo scaling)                                        |
+| WizSizePill       | 7              | 7/7                  | 0/7             | 3.6%: the ′ (prime) character, see issue 3                  |
+| WizFilterDropdown | 42             | 42/42                | 11/42           | 3.8%; Open has no menu yet, see below                       |
+| WizTab            | 42             | 42/42                | 12/42           | 7.7% (segment-icon glyph size, see issue 6)                 |
+| WizModeSwitch     | 20             | 20/20                | 10/20           | 16.5%: Figma's Order + Light variants disagree, see issue 5 |
+
+**Still to build:** WizImage (162 variants of sample product photos). It needs its own photo
+extraction, so it's a separate small step.
+
+**Keyboard and screen readers** (each doc's section 06, all tested):
+
+- **WizCategoryPill** is a toggle (aria-pressed), or a radio inside a radiogroup. The remove (×)
+  is its own button, "Remove {label}".
+- **WizSizePill** is a radio named in words ("8 by 10 feet"); sold out adds ", sold out" and
+  aria-disabled.
+- **WizFilterTabItem** is a vertical tab whose name says "Category, 3 applied".
+- **WizTreeNode** is a treeitem with level, expanded and checked (true, false, mixed): Right opens,
+  Left closes, Space checks.
+- **WizFilterDropdown** is a menu button (aria-haspopup, aria-expanded).
+- **WizTab** is a tab; only the selected tab is in the Tab order; badges are read ("Quotes, 3 new").
+- **WizModeSwitch** is a switch always named "Select mode".
+- **WizWeekDay** is a listbox option named by the full date; today is aria-current.
+- **WizCalendarDay** is a grid cell named by the full date; a range selects every day in it.
+- **WizVariantSwatch** is a radio named by the option even when its label is hidden; sold-out
+  swatches stay focusable but can't be chosen.
+
+Moving between items with the arrow keys belongs to the group around them. Those groups are
+Phase 3 molecules (WeekStrip, Filter Tree, Variant Bar, the date picker…).
+
+### Not buildable from atoms yet
+
+- **WizFilterDropdown State=Open** draws a WizDropdownMenu below the trigger. The menu is a Phase 3
+  molecule, so in code the trigger takes any menu in a `menu` slot. Until then the Open stories
+  show the trigger only, and its border and chevron change are checked.
+
+### Figma issues in batch 4 (flagged, not changed)
+
+1. **Focus rings vs docs:** WizCategoryPill's and WizFilterTabItem's docs say the ring is
+   "inside", but the components draw it 4px outside like every other component. Code follows
+   the components.
+2. **Descriptions out of date:**
+   - WizWeekDay says radius 12 and Today = `primary/bg` + `primary/dark`; the component uses
+     radius 4 and a 1px `primary/main` ring.
+   - WizModeSwitch says height 32 (118 / 121 wide); the variants are 36 tall (120 / 123 wide).
+   - WizFilterTabItem says the selected bar is `text/primary`; it's `background/bold` (fixed
+     earlier).
+   - Code follows the components.
+3. **The ′ (prime) in size labels** (23′ × 23′) isn't in General Sans. Figma and Chrome each
+   borrow it from a different font, so it looks slightly different. Consider writing sizes as
+   "23 ft × 23 ft", or adding the glyph to the font.
+4. **WizTreeNode toggle:** the plus fills the 14px circle, but the minus is a 12px line inside an
+   8px frame (it overflows). Code draws both as Figma shows them.
+5. **WizModeSwitch, Order + Light:**
+   - Hover is 32px tall where every other variant is 36.
+   - Hover, Pressed and Focus add a `success/light` outline that Default and every Select variant
+     don't have.
+   - Code uses one consistent look.
+6. **WizTab Segment - icon:** the Active variant shows a different icon (grid-view) from the
+   others (list-view), and its glyph is drawn larger than its 20px frame. In code the icon is a
+   prop.
+7. **Text/2XS/Semibold:** WizTab's badge uses the second (UPPER, true Semibold) of the two styles
+   with this name, so the code uses that one. The duplicate name is still worth fixing.
+
 ## Next
 
-Batch 4: WizCategoryPill, WizFilterDropdown, WizFilterTabItem, WizTreeNode, WizSizePill,
-WizVariantSwatch, WizTab, WizModeSwitch, WizImage, WizWeekDay, WizCalendarDay.
+WizImage (last atom), then Phase 3 molecules. Scrollbar is marked "Need review" in Figma and is
+waiting for your decision.

@@ -1,0 +1,326 @@
+[
+  {
+    "variant": "Content=Image, State=Default, Size=md",
+    "nodeId": "52413:15463",
+    "file": "content-image-state-default-size-md.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Image, State=Default, Size=md"
+    }
+  },
+  {
+    "variant": "Content=Image, State=Selected, Size=md",
+    "nodeId": "52413:15466",
+    "file": "content-image-state-selected-size-md.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Image, State=Selected, Size=md"
+    }
+  },
+  {
+    "variant": "Content=Image, State=Focus, Size=md",
+    "nodeId": "60571:71597",
+    "file": "content-image-state-focus-size-md.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Image, State=Focus, Size=md"
+    }
+  },
+  {
+    "variant": "Content=Image, State=Unavailable, Size=md",
+    "nodeId": "60571:71601",
+    "file": "content-image-state-unavailable-size-md.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Image, State=Unavailable, Size=md"
+    }
+  },
+  {
+    "variant": "Content=Image, State=Default, Size=sm",
+    "nodeId": "52413:15487",
+    "file": "content-image-state-default-size-sm.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Image, State=Default, Size=sm"
+    }
+  },
+  {
+    "variant": "Content=Image, State=Selected, Size=sm",
+    "nodeId": "52413:15490",
+    "file": "content-image-state-selected-size-sm.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Image, State=Selected, Size=sm"
+    }
+  },
+  {
+    "variant": "Content=Image, State=Focus, Size=sm",
+    "nodeId": "60571:71613",
+    "file": "content-image-state-focus-size-sm.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Image, State=Focus, Size=sm"
+    }
+  },
+  {
+    "variant": "Content=Image, State=Unavailable, Size=sm",
+    "nodeId": "60571:71617",
+    "file": "content-image-state-unavailable-size-sm.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Image, State=Unavailable, Size=sm"
+    }
+  },
+  {
+    "variant": "Content=Image, State=Default, Size=lg",
+    "nodeId": "1016:2",
+    "file": "content-image-state-default-size-lg.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Image, State=Default, Size=lg"
+    }
+  },
+  {
+    "variant": "Content=Image, State=Selected, Size=lg",
+    "nodeId": "52403:256",
+    "file": "content-image-state-selected-size-lg.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Image, State=Selected, Size=lg"
+    }
+  },
+  {
+    "variant": "Content=Image, State=Focus, Size=lg",
+    "nodeId": "60571:71605",
+    "file": "content-image-state-focus-size-lg.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Image, State=Focus, Size=lg"
+    }
+  },
+  {
+    "variant": "Content=Image, State=Unavailable, Size=lg",
+    "nodeId": "60571:71609",
+    "file": "content-image-state-unavailable-size-lg.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Image, State=Unavailable, Size=lg"
+    }
+  },
+  {
+    "variant": "Content=Color, State=Default, Size=sm",
+    "nodeId": "52413:15493",
+    "file": "content-color-state-default-size-sm.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Color, State=Default, Size=sm"
+    }
+  },
+  {
+    "variant": "Content=Color, State=Selected, Size=sm",
+    "nodeId": "52413:15496",
+    "file": "content-color-state-selected-size-sm.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Color, State=Selected, Size=sm"
+    }
+  },
+  {
+    "variant": "Content=Color, State=Focus, Size=sm",
+    "nodeId": "60571:71637",
+    "file": "content-color-state-focus-size-sm.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Color, State=Focus, Size=sm"
+    }
+  },
+  {
+    "variant": "Content=Color, State=Unavailable, Size=sm",
+    "nodeId": "60571:71641",
+    "file": "content-color-state-unavailable-size-sm.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Color, State=Unavailable, Size=sm"
+    }
+  },
+  {
+    "variant": "Content=Color, State=Default, Size=md",
+    "nodeId": "52413:15469",
+    "file": "content-color-state-default-size-md.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Color, State=Default, Size=md"
+    }
+  },
+  {
+    "variant": "Content=Color, State=Selected, Size=md",
+    "nodeId": "52413:15472",
+    "file": "content-color-state-selected-size-md.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Color, State=Selected, Size=md"
+    }
+  },
+  {
+    "variant": "Content=Color, State=Focus, Size=md",
+    "nodeId": "60571:71629",
+    "file": "content-color-state-focus-size-md.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Color, State=Focus, Size=md"
+    }
+  },
+  {
+    "variant": "Content=Color, State=Unavailable, Size=md",
+    "nodeId": "60571:71633",
+    "file": "content-color-state-unavailable-size-md.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Color, State=Unavailable, Size=md"
+    }
+  },
+  {
+    "variant": "Content=Color, State=Default, Size=lg",
+    "nodeId": "52370:2258",
+    "file": "content-color-state-default-size-lg.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Color, State=Default, Size=lg"
+    }
+  },
+  {
+    "variant": "Content=Color, State=Selected, Size=lg",
+    "nodeId": "52403:259",
+    "file": "content-color-state-selected-size-lg.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Color, State=Selected, Size=lg"
+    }
+  },
+  {
+    "variant": "Content=Color, State=Focus, Size=lg",
+    "nodeId": "60571:71621",
+    "file": "content-color-state-focus-size-lg.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Color, State=Focus, Size=lg"
+    }
+  },
+  {
+    "variant": "Content=Color, State=Unavailable, Size=lg",
+    "nodeId": "60571:71625",
+    "file": "content-color-state-unavailable-size-lg.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Color, State=Unavailable, Size=lg"
+    }
+  },
+  {
+    "variant": "Content=Text, State=Default, Size=sm",
+    "nodeId": "52413:15499",
+    "file": "content-text-state-default-size-sm.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Text, State=Default, Size=sm"
+    }
+  },
+  {
+    "variant": "Content=Text, State=Selected, Size=sm",
+    "nodeId": "52413:15483",
+    "file": "content-text-state-selected-size-sm.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Text, State=Selected, Size=sm"
+    }
+  },
+  {
+    "variant": "Content=Text, State=Focus, Size=sm",
+    "nodeId": "60571:71663",
+    "file": "content-text-state-focus-size-sm.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Text, State=Focus, Size=sm"
+    }
+  },
+  {
+    "variant": "Content=Text, State=Unavailable, Size=sm",
+    "nodeId": "60571:71668",
+    "file": "content-text-state-unavailable-size-sm.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Text, State=Unavailable, Size=sm"
+    }
+  },
+  {
+    "variant": "Content=Text, State=Default, Size=md",
+    "nodeId": "52413:15475",
+    "file": "content-text-state-default-size-md.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Text, State=Default, Size=md"
+    }
+  },
+  {
+    "variant": "Content=Text, State=Selected, Size=md",
+    "nodeId": "52413:15479",
+    "file": "content-text-state-selected-size-md.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Text, State=Selected, Size=md"
+    }
+  },
+  {
+    "variant": "Content=Text, State=Focus, Size=md",
+    "nodeId": "60571:71654",
+    "file": "content-text-state-focus-size-md.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Text, State=Focus, Size=md"
+    }
+  },
+  {
+    "variant": "Content=Text, State=Unavailable, Size=md",
+    "nodeId": "60571:71659",
+    "file": "content-text-state-unavailable-size-md.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Text, State=Unavailable, Size=md"
+    }
+  },
+  {
+    "variant": "Content=Text, State=Default, Size=lg",
+    "nodeId": "52402:257",
+    "file": "content-text-state-default-size-lg.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Text, State=Default, Size=lg"
+    }
+  },
+  {
+    "variant": "Content=Text, State=Selected, Size=lg",
+    "nodeId": "52403:262",
+    "file": "content-text-state-selected-size-lg.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Text, State=Selected, Size=lg"
+    }
+  },
+  {
+    "variant": "Content=Text, State=Focus, Size=lg",
+    "nodeId": "60571:71645",
+    "file": "content-text-state-focus-size-lg.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Text, State=Focus, Size=lg"
+    }
+  },
+  {
+    "variant": "Content=Text, State=Unavailable, Size=lg",
+    "nodeId": "60571:71650",
+    "file": "content-text-state-unavailable-size-lg.png",
+    "story": {
+      "title": "Atoms/WizVariantSwatch/Figma variants",
+      "name": "Content=Text, State=Unavailable, Size=lg"
+    }
+  }
+]

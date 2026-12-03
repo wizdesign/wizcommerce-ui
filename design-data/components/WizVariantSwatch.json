@@ -1,0 +1,4694 @@
+{
+ "name": "WizVariantSwatch",
+ "id": "1016:8",
+ "description": "WizVariantSwatch — pick a product variant (colour, finish, size).\nContent: Image / Color / Text. State: Default / Selected / Focus / Unavailable (sold out). Size: sm / md (default) / lg.\nImage and Color swatches are fixed width (sm 40, md 60, lg 80); the label underneath truncates. Boolean Label shows the name under Image/Color swatches and the Caption under Text swatches. Caption is used by Text swatches only.\nThe purple in Color swatches is a sample (secondary/main) — override the tile fill with the product colour.\nEdges: Default and Focus 1 px border/strong, Selected 2 px border/bold, Unavailable 1 px border/default. Keep Label text plain: formatting on one layer copies to every variant.",
+ "defs": {
+  "Label": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Label text": {
+   "type": "TEXT",
+   "default": "Variant name"
+  },
+  "Caption": {
+   "type": "TEXT",
+   "default": "Label"
+  },
+  "Content": {
+   "type": "VARIANT",
+   "default": "Image",
+   "options": [
+    "Image",
+    "Color",
+    "Text"
+   ]
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Default",
+   "options": [
+    "Default",
+    "Selected",
+    "Focus",
+    "Unavailable"
+   ]
+  },
+  "Size": {
+   "type": "VARIANT",
+   "default": "md",
+   "options": [
+    "sm",
+    "md",
+    "lg"
+   ]
+  }
+ },
+ "variants": [
+  {
+   "name": "Content=Image, State=Default, Size=md",
+   "id": "52413:15463",
+   "props": {
+    "Content": "Image",
+    "State": "Default",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Content=Image, State=Default, Size=md",
+    "t": "COMPONENT",
+    "w": 60,
+    "h": 86,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 60,
+      "h": 60,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#fafaf9",
+        "v": "palette/background/canvas"
+       },
+       {
+        "image": true,
+        "scale": "FILL"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#8c8c8a",
+        "v": "palette/border/strong"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 60,
+      "h": 18,
+      "x": 0,
+      "y": 68,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Image, State=Selected, Size=md",
+   "id": "52413:15466",
+   "props": {
+    "Content": "Image",
+    "State": "Selected",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Content=Image, State=Selected, Size=md",
+    "t": "COMPONENT",
+    "w": 60,
+    "h": 86,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 60,
+      "h": 60,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#fafaf9",
+        "v": "palette/background/canvas"
+       },
+       {
+        "image": true,
+        "scale": "FILL"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#333333",
+        "v": "palette/border/bold"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 60,
+      "h": 18,
+      "x": 0,
+      "y": 68,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Image, State=Focus, Size=md",
+   "id": "60571:71597",
+   "props": {
+    "Content": "Image",
+    "State": "Focus",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Content=Image, State=Focus, Size=md",
+    "t": "COMPONENT",
+    "w": 60,
+    "h": 86,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 60,
+      "h": 60,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "fills": [
+       {
+        "c": "#fafaf9",
+        "v": "palette/background/canvas"
+       },
+       {
+        "image": true,
+        "scale": "FILL"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#8c8c8a",
+        "v": "palette/border/strong"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "focus-ring",
+        "t": "RECTANGLE",
+        "w": 68,
+        "h": 68,
+        "x": -4,
+        "y": -4,
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/sm",
+         "topRightRadius": "shape/radius/sm",
+         "bottomLeftRadius": "shape/radius/sm",
+         "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "strokes": [
+         {
+          "c": "#1450d2",
+          "v": "palette/border/focus"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        }
+       }
+      ]
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 60,
+      "h": 18,
+      "x": 0,
+      "y": 68,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Image, State=Unavailable, Size=md",
+   "id": "60571:71601",
+   "props": {
+    "Content": "Image",
+    "State": "Unavailable",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Content=Image, State=Unavailable, Size=md",
+    "t": "COMPONENT",
+    "w": 60,
+    "h": 86,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 60,
+      "h": 60,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#fafaf9",
+        "v": "palette/background/canvas"
+       },
+       {
+        "image": true,
+        "scale": "FILL"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "unavailable-strike",
+        "t": "VECTOR",
+        "w": 60,
+        "h": 60,
+        "x": 0,
+        "y": 0,
+        "sizing": "FIXED/FIXED",
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "CENTER",
+         "cap": "ROUND"
+        }
+       }
+      ]
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 60,
+      "h": 18,
+      "x": 0,
+      "y": 68,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Image, State=Default, Size=sm",
+   "id": "52413:15487",
+   "props": {
+    "Content": "Image",
+    "State": "Default",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Content=Image, State=Default, Size=sm",
+    "t": "COMPONENT",
+    "w": 40,
+    "h": 66,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 40,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#fafaf9",
+        "v": "palette/background/canvas"
+       },
+       {
+        "image": true,
+        "scale": "FILL"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#8c8c8a",
+        "v": "palette/border/strong"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 40,
+      "h": 18,
+      "x": 0,
+      "y": 48,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Image, State=Selected, Size=sm",
+   "id": "52413:15490",
+   "props": {
+    "Content": "Image",
+    "State": "Selected",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Content=Image, State=Selected, Size=sm",
+    "t": "COMPONENT",
+    "w": 40,
+    "h": 66,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 40,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#fafaf9",
+        "v": "palette/background/canvas"
+       },
+       {
+        "image": true,
+        "scale": "FILL"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#333333",
+        "v": "palette/border/bold"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 40,
+      "h": 18,
+      "x": 0,
+      "y": 48,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Image, State=Focus, Size=sm",
+   "id": "60571:71613",
+   "props": {
+    "Content": "Image",
+    "State": "Focus",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Content=Image, State=Focus, Size=sm",
+    "t": "COMPONENT",
+    "w": 40,
+    "h": 66,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 40,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "fills": [
+       {
+        "c": "#fafaf9",
+        "v": "palette/background/canvas"
+       },
+       {
+        "image": true,
+        "scale": "FILL"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#8c8c8a",
+        "v": "palette/border/strong"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "focus-ring",
+        "t": "RECTANGLE",
+        "w": 48,
+        "h": 48,
+        "x": -4,
+        "y": -4,
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/sm",
+         "topRightRadius": "shape/radius/sm",
+         "bottomLeftRadius": "shape/radius/sm",
+         "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "strokes": [
+         {
+          "c": "#1450d2",
+          "v": "palette/border/focus"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        }
+       }
+      ]
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 40,
+      "h": 18,
+      "x": 0,
+      "y": 48,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Image, State=Unavailable, Size=sm",
+   "id": "60571:71617",
+   "props": {
+    "Content": "Image",
+    "State": "Unavailable",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Content=Image, State=Unavailable, Size=sm",
+    "t": "COMPONENT",
+    "w": 40,
+    "h": 66,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 40,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#fafaf9",
+        "v": "palette/background/canvas"
+       },
+       {
+        "image": true,
+        "scale": "FILL"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "unavailable-strike",
+        "t": "VECTOR",
+        "w": 40,
+        "h": 40,
+        "x": 0,
+        "y": 0,
+        "sizing": "FIXED/FIXED",
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "CENTER",
+         "cap": "ROUND"
+        }
+       }
+      ]
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 40,
+      "h": 18,
+      "x": 0,
+      "y": 48,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Image, State=Default, Size=lg",
+   "id": "1016:2",
+   "props": {
+    "Content": "Image",
+    "State": "Default",
+    "Size": "lg"
+   },
+   "tree": {
+    "n": "Content=Image, State=Default, Size=lg",
+    "t": "COMPONENT",
+    "w": 80,
+    "h": 106,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 80,
+      "h": 80,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#fafaf9",
+        "v": "palette/background/canvas"
+       },
+       {
+        "image": true,
+        "scale": "FILL"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#8c8c8a",
+        "v": "palette/border/strong"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 80,
+      "h": 18,
+      "x": 0,
+      "y": 88,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Image, State=Selected, Size=lg",
+   "id": "52403:256",
+   "props": {
+    "Content": "Image",
+    "State": "Selected",
+    "Size": "lg"
+   },
+   "tree": {
+    "n": "Content=Image, State=Selected, Size=lg",
+    "t": "COMPONENT",
+    "w": 80,
+    "h": 106,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 80,
+      "h": 80,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#fafaf9",
+        "v": "palette/background/canvas"
+       },
+       {
+        "image": true,
+        "scale": "FILL"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#333333",
+        "v": "palette/border/bold"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 80,
+      "h": 18,
+      "x": 0,
+      "y": 88,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Image, State=Focus, Size=lg",
+   "id": "60571:71605",
+   "props": {
+    "Content": "Image",
+    "State": "Focus",
+    "Size": "lg"
+   },
+   "tree": {
+    "n": "Content=Image, State=Focus, Size=lg",
+    "t": "COMPONENT",
+    "w": 80,
+    "h": 106,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 80,
+      "h": 80,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "fills": [
+       {
+        "c": "#fafaf9",
+        "v": "palette/background/canvas"
+       },
+       {
+        "image": true,
+        "scale": "FILL"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#8c8c8a",
+        "v": "palette/border/strong"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "focus-ring",
+        "t": "RECTANGLE",
+        "w": 88,
+        "h": 88,
+        "x": -4,
+        "y": -4,
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/sm",
+         "topRightRadius": "shape/radius/sm",
+         "bottomLeftRadius": "shape/radius/sm",
+         "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "strokes": [
+         {
+          "c": "#1450d2",
+          "v": "palette/border/focus"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        }
+       }
+      ]
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 80,
+      "h": 18,
+      "x": 0,
+      "y": 88,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Image, State=Unavailable, Size=lg",
+   "id": "60571:71609",
+   "props": {
+    "Content": "Image",
+    "State": "Unavailable",
+    "Size": "lg"
+   },
+   "tree": {
+    "n": "Content=Image, State=Unavailable, Size=lg",
+    "t": "COMPONENT",
+    "w": 80,
+    "h": 106,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 80,
+      "h": 80,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#fafaf9",
+        "v": "palette/background/canvas"
+       },
+       {
+        "image": true,
+        "scale": "FILL"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "unavailable-strike",
+        "t": "VECTOR",
+        "w": 80,
+        "h": 80,
+        "x": 0,
+        "y": 0,
+        "sizing": "FIXED/FIXED",
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "CENTER",
+         "cap": "ROUND"
+        }
+       }
+      ]
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 80,
+      "h": 18,
+      "x": 0,
+      "y": 88,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Color, State=Default, Size=sm",
+   "id": "52413:15493",
+   "props": {
+    "Content": "Color",
+    "State": "Default",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Content=Color, State=Default, Size=sm",
+    "t": "COMPONENT",
+    "w": 40,
+    "h": 66,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 40,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#8a2fc8",
+        "v": "palette/secondary/main"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#8c8c8a",
+        "v": "palette/border/strong"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 40,
+      "h": 18,
+      "x": 0,
+      "y": 48,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Color, State=Selected, Size=sm",
+   "id": "52413:15496",
+   "props": {
+    "Content": "Color",
+    "State": "Selected",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Content=Color, State=Selected, Size=sm",
+    "t": "COMPONENT",
+    "w": 40,
+    "h": 66,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 40,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#8a2fc8",
+        "v": "palette/secondary/main"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#333333",
+        "v": "palette/border/bold"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 40,
+      "h": 18,
+      "x": 0,
+      "y": 48,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Color, State=Focus, Size=sm",
+   "id": "60571:71637",
+   "props": {
+    "Content": "Color",
+    "State": "Focus",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Content=Color, State=Focus, Size=sm",
+    "t": "COMPONENT",
+    "w": 40,
+    "h": 66,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 40,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "fills": [
+       {
+        "c": "#8a2fc8",
+        "v": "palette/secondary/main"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#8c8c8a",
+        "v": "palette/border/strong"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "focus-ring",
+        "t": "RECTANGLE",
+        "w": 48,
+        "h": 48,
+        "x": -4,
+        "y": -4,
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/sm",
+         "topRightRadius": "shape/radius/sm",
+         "bottomLeftRadius": "shape/radius/sm",
+         "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "strokes": [
+         {
+          "c": "#1450d2",
+          "v": "palette/border/focus"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        }
+       }
+      ]
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 40,
+      "h": 18,
+      "x": 0,
+      "y": 48,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Color, State=Unavailable, Size=sm",
+   "id": "60571:71641",
+   "props": {
+    "Content": "Color",
+    "State": "Unavailable",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Content=Color, State=Unavailable, Size=sm",
+    "t": "COMPONENT",
+    "w": 40,
+    "h": 66,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 40,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#8a2fc8",
+        "v": "palette/secondary/main"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "unavailable-strike",
+        "t": "VECTOR",
+        "w": 40,
+        "h": 40,
+        "x": 0,
+        "y": 0,
+        "sizing": "FIXED/FIXED",
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "CENTER",
+         "cap": "ROUND"
+        }
+       }
+      ]
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 40,
+      "h": 18,
+      "x": 0,
+      "y": 48,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Color, State=Default, Size=md",
+   "id": "52413:15469",
+   "props": {
+    "Content": "Color",
+    "State": "Default",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Content=Color, State=Default, Size=md",
+    "t": "COMPONENT",
+    "w": 60,
+    "h": 86,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 60,
+      "h": 60,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#8a2fc8",
+        "v": "palette/secondary/main"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#8c8c8a",
+        "v": "palette/border/strong"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 60,
+      "h": 18,
+      "x": 0,
+      "y": 68,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Color, State=Selected, Size=md",
+   "id": "52413:15472",
+   "props": {
+    "Content": "Color",
+    "State": "Selected",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Content=Color, State=Selected, Size=md",
+    "t": "COMPONENT",
+    "w": 60,
+    "h": 86,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 60,
+      "h": 60,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#8a2fc8",
+        "v": "palette/secondary/main"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#333333",
+        "v": "palette/border/bold"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 60,
+      "h": 18,
+      "x": 0,
+      "y": 68,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Color, State=Focus, Size=md",
+   "id": "60571:71629",
+   "props": {
+    "Content": "Color",
+    "State": "Focus",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Content=Color, State=Focus, Size=md",
+    "t": "COMPONENT",
+    "w": 60,
+    "h": 86,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 60,
+      "h": 60,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "fills": [
+       {
+        "c": "#8a2fc8",
+        "v": "palette/secondary/main"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#8c8c8a",
+        "v": "palette/border/strong"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "focus-ring",
+        "t": "RECTANGLE",
+        "w": 68,
+        "h": 68,
+        "x": -4,
+        "y": -4,
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/sm",
+         "topRightRadius": "shape/radius/sm",
+         "bottomLeftRadius": "shape/radius/sm",
+         "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "strokes": [
+         {
+          "c": "#1450d2",
+          "v": "palette/border/focus"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        }
+       }
+      ]
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 60,
+      "h": 18,
+      "x": 0,
+      "y": 68,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Color, State=Unavailable, Size=md",
+   "id": "60571:71633",
+   "props": {
+    "Content": "Color",
+    "State": "Unavailable",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Content=Color, State=Unavailable, Size=md",
+    "t": "COMPONENT",
+    "w": 60,
+    "h": 86,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 60,
+      "h": 60,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#8a2fc8",
+        "v": "palette/secondary/main"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "unavailable-strike",
+        "t": "VECTOR",
+        "w": 60,
+        "h": 60,
+        "x": 0,
+        "y": 0,
+        "sizing": "FIXED/FIXED",
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "CENTER",
+         "cap": "ROUND"
+        }
+       }
+      ]
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 60,
+      "h": 18,
+      "x": 0,
+      "y": 68,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Color, State=Default, Size=lg",
+   "id": "52370:2258",
+   "props": {
+    "Content": "Color",
+    "State": "Default",
+    "Size": "lg"
+   },
+   "tree": {
+    "n": "Content=Color, State=Default, Size=lg",
+    "t": "COMPONENT",
+    "w": 80,
+    "h": 106,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 80,
+      "h": 80,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#8a2fc8",
+        "v": "palette/secondary/main"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#8c8c8a",
+        "v": "palette/border/strong"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 80,
+      "h": 18,
+      "x": 0,
+      "y": 88,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Color, State=Selected, Size=lg",
+   "id": "52403:259",
+   "props": {
+    "Content": "Color",
+    "State": "Selected",
+    "Size": "lg"
+   },
+   "tree": {
+    "n": "Content=Color, State=Selected, Size=lg",
+    "t": "COMPONENT",
+    "w": 80,
+    "h": 106,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 80,
+      "h": 80,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#8a2fc8",
+        "v": "palette/secondary/main"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#333333",
+        "v": "palette/border/bold"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 80,
+      "h": 18,
+      "x": 0,
+      "y": 88,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Color, State=Focus, Size=lg",
+   "id": "60571:71621",
+   "props": {
+    "Content": "Color",
+    "State": "Focus",
+    "Size": "lg"
+   },
+   "tree": {
+    "n": "Content=Color, State=Focus, Size=lg",
+    "t": "COMPONENT",
+    "w": 80,
+    "h": 106,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 80,
+      "h": 80,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "fills": [
+       {
+        "c": "#8a2fc8",
+        "v": "palette/secondary/main"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#8c8c8a",
+        "v": "palette/border/strong"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "focus-ring",
+        "t": "RECTANGLE",
+        "w": 88,
+        "h": 88,
+        "x": -4,
+        "y": -4,
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/sm",
+         "topRightRadius": "shape/radius/sm",
+         "bottomLeftRadius": "shape/radius/sm",
+         "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "strokes": [
+         {
+          "c": "#1450d2",
+          "v": "palette/border/focus"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        }
+       }
+      ]
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 80,
+      "h": 18,
+      "x": 0,
+      "y": 88,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Color, State=Unavailable, Size=lg",
+   "id": "60571:71625",
+   "props": {
+    "Content": "Color",
+    "State": "Unavailable",
+    "Size": "lg"
+   },
+   "tree": {
+    "n": "Content=Color, State=Unavailable, Size=lg",
+    "t": "COMPONENT",
+    "w": 80,
+    "h": 106,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 80,
+      "h": 80,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#8a2fc8",
+        "v": "palette/secondary/main"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "unavailable-strike",
+        "t": "VECTOR",
+        "w": 80,
+        "h": 80,
+        "x": 0,
+        "y": 0,
+        "sizing": "FIXED/FIXED",
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "CENTER",
+         "cap": "ROUND"
+        }
+       }
+      ]
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 80,
+      "h": 18,
+      "x": 0,
+      "y": 88,
+      "props": {
+       "visible": "Label",
+       "characters": "Label text"
+      },
+      "sizing": "FILL/HUG",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "Variant name",
+      "style": "Text/XS/Regular",
+      "align": "CENTER",
+      "resize": "HEIGHT",
+      "truncate": 1
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Text, State=Default, Size=sm",
+   "id": "52413:15499",
+   "props": {
+    "Content": "Text",
+    "State": "Default",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Content=Text, State=Default, Size=sm",
+    "t": "COMPONENT",
+    "w": 108,
+    "h": 62,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 108,
+      "h": 36,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        8,
+        12,
+        8,
+        12
+       ],
+       "gap": 8,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/sm",
+       "paddingRight": "spacing/3",
+       "paddingBottom": "spacing/component/sm",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/2",
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "strokes": [
+       {
+        "c": "#8c8c8a",
+        "v": "palette/border/strong"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "Variant name",
+        "t": "TEXT",
+        "w": 84,
+        "h": 20,
+        "x": 12,
+        "y": 8,
+        "props": {
+         "characters": "Label text"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "Variant name",
+        "style": "Text/SM/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Caption",
+      "t": "TEXT",
+      "w": 31,
+      "h": 18,
+      "x": 38.5,
+      "y": 44,
+      "props": {
+       "visible": "Label",
+       "characters": "Caption"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "Label",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Text, State=Selected, Size=sm",
+   "id": "52413:15483",
+   "props": {
+    "Content": "Text",
+    "State": "Selected",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Content=Text, State=Selected, Size=sm",
+    "t": "COMPONENT",
+    "w": 108,
+    "h": 62,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 108,
+      "h": 36,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        8,
+        12,
+        8,
+        12
+       ],
+       "gap": 8,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/sm",
+       "paddingRight": "spacing/3",
+       "paddingBottom": "spacing/component/sm",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/2",
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "strokes": [
+       {
+        "c": "#333333",
+        "v": "palette/border/bold"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "Variant name",
+        "t": "TEXT",
+        "w": 84,
+        "h": 20,
+        "x": 12,
+        "y": 8,
+        "props": {
+         "characters": "Label text"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "Variant name",
+        "style": "Text/SM/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Caption",
+      "t": "TEXT",
+      "w": 31,
+      "h": 18,
+      "x": 38.5,
+      "y": 44,
+      "props": {
+       "visible": "Label",
+       "characters": "Caption"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Label",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Text, State=Focus, Size=sm",
+   "id": "60571:71663",
+   "props": {
+    "Content": "Text",
+    "State": "Focus",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Content=Text, State=Focus, Size=sm",
+    "t": "COMPONENT",
+    "w": 108,
+    "h": 62,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 108,
+      "h": 36,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        8,
+        12,
+        8,
+        12
+       ],
+       "gap": 8,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/sm",
+       "paddingRight": "spacing/3",
+       "paddingBottom": "spacing/component/sm",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/2",
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "strokes": [
+       {
+        "c": "#8c8c8a",
+        "v": "palette/border/strong"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "Variant name",
+        "t": "TEXT",
+        "w": 84,
+        "h": 20,
+        "x": 12,
+        "y": 8,
+        "props": {
+         "characters": "Label text"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "Variant name",
+        "style": "Text/SM/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       },
+       {
+        "n": "focus-ring",
+        "t": "RECTANGLE",
+        "w": 116,
+        "h": 44,
+        "x": -4,
+        "y": -4,
+        "sizing": "FIXED/FIXED",
+        "abs": true,
+        "bound": {
+         "topLeftRadius": "shape/radius/sm",
+         "topRightRadius": "shape/radius/sm",
+         "bottomLeftRadius": "shape/radius/sm",
+         "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "strokes": [
+         {
+          "c": "#1450d2",
+          "v": "palette/border/focus"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        }
+       }
+      ]
+     },
+     {
+      "n": "Caption",
+      "t": "TEXT",
+      "w": 31,
+      "h": 18,
+      "x": 38.5,
+      "y": 44,
+      "props": {
+       "visible": "Label",
+       "characters": "Caption"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "Label",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Text, State=Unavailable, Size=sm",
+   "id": "60571:71668",
+   "props": {
+    "Content": "Text",
+    "State": "Unavailable",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Content=Text, State=Unavailable, Size=sm",
+    "t": "COMPONENT",
+    "w": 108,
+    "h": 62,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 108,
+      "h": 36,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        8,
+        12,
+        8,
+        12
+       ],
+       "gap": 8,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/sm",
+       "paddingRight": "spacing/3",
+       "paddingBottom": "spacing/component/sm",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/2",
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "Variant name",
+        "t": "TEXT",
+        "w": 84,
+        "h": 20,
+        "x": 12,
+        "y": 8,
+        "props": {
+         "characters": "Label text"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#b4b4b2",
+          "v": "palette/text/disabled"
+         }
+        ],
+        "text": "Variant name",
+        "style": "Text/SM/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       },
+       {
+        "n": "unavailable-strike",
+        "t": "VECTOR",
+        "w": 108,
+        "h": 36,
+        "x": 0,
+        "y": 0,
+        "sizing": "FIXED/FIXED",
+        "abs": true,
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "CENTER",
+         "cap": "ROUND"
+        }
+       }
+      ]
+     },
+     {
+      "n": "Caption",
+      "t": "TEXT",
+      "w": 31,
+      "h": 18,
+      "x": 38.5,
+      "y": 44,
+      "props": {
+       "visible": "Label",
+       "characters": "Caption"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "Label",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Text, State=Default, Size=md",
+   "id": "52413:15475",
+   "props": {
+    "Content": "Text",
+    "State": "Default",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Content=Text, State=Default, Size=md",
+    "t": "COMPONENT",
+    "w": 128,
+    "h": 66,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 128,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        8,
+        16,
+        8,
+        16
+       ],
+       "gap": 8,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/sm",
+       "paddingRight": "spacing/4",
+       "paddingBottom": "spacing/component/sm",
+       "paddingLeft": "spacing/4",
+       "itemSpacing": "spacing/2",
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "strokes": [
+       {
+        "c": "#8c8c8a",
+        "v": "palette/border/strong"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "Variant name",
+        "t": "TEXT",
+        "w": 96,
+        "h": 24,
+        "x": 16,
+        "y": 8,
+        "props": {
+         "characters": "Label text"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "Variant name",
+        "style": "Text/MD/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Caption",
+      "t": "TEXT",
+      "w": 31,
+      "h": 18,
+      "x": 48.5,
+      "y": 48,
+      "props": {
+       "visible": "Label",
+       "characters": "Caption"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "Label",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Text, State=Selected, Size=md",
+   "id": "52413:15479",
+   "props": {
+    "Content": "Text",
+    "State": "Selected",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Content=Text, State=Selected, Size=md",
+    "t": "COMPONENT",
+    "w": 128,
+    "h": 66,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 128,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        8,
+        16,
+        8,
+        16
+       ],
+       "gap": 8,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/sm",
+       "paddingRight": "spacing/4",
+       "paddingBottom": "spacing/component/sm",
+       "paddingLeft": "spacing/4",
+       "itemSpacing": "spacing/2",
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "strokes": [
+       {
+        "c": "#333333",
+        "v": "palette/border/bold"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "Variant name",
+        "t": "TEXT",
+        "w": 96,
+        "h": 24,
+        "x": 16,
+        "y": 8,
+        "props": {
+         "characters": "Label text"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "Variant name",
+        "style": "Text/MD/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Caption",
+      "t": "TEXT",
+      "w": 31,
+      "h": 18,
+      "x": 48.5,
+      "y": 48,
+      "props": {
+       "visible": "Label",
+       "characters": "Caption"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Label",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Text, State=Focus, Size=md",
+   "id": "60571:71654",
+   "props": {
+    "Content": "Text",
+    "State": "Focus",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Content=Text, State=Focus, Size=md",
+    "t": "COMPONENT",
+    "w": 128,
+    "h": 66,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 128,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        8,
+        16,
+        8,
+        16
+       ],
+       "gap": 8,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/sm",
+       "paddingRight": "spacing/4",
+       "paddingBottom": "spacing/component/sm",
+       "paddingLeft": "spacing/4",
+       "itemSpacing": "spacing/2",
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "strokes": [
+       {
+        "c": "#8c8c8a",
+        "v": "palette/border/strong"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "Variant name",
+        "t": "TEXT",
+        "w": 96,
+        "h": 24,
+        "x": 16,
+        "y": 8,
+        "props": {
+         "characters": "Label text"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "Variant name",
+        "style": "Text/MD/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       },
+       {
+        "n": "focus-ring",
+        "t": "RECTANGLE",
+        "w": 136,
+        "h": 48,
+        "x": -4,
+        "y": -4,
+        "sizing": "FIXED/FIXED",
+        "abs": true,
+        "bound": {
+         "topLeftRadius": "shape/radius/sm",
+         "topRightRadius": "shape/radius/sm",
+         "bottomLeftRadius": "shape/radius/sm",
+         "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "strokes": [
+         {
+          "c": "#1450d2",
+          "v": "palette/border/focus"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        }
+       }
+      ]
+     },
+     {
+      "n": "Caption",
+      "t": "TEXT",
+      "w": 31,
+      "h": 18,
+      "x": 48.5,
+      "y": 48,
+      "props": {
+       "visible": "Label",
+       "characters": "Caption"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "Label",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Text, State=Unavailable, Size=md",
+   "id": "60571:71659",
+   "props": {
+    "Content": "Text",
+    "State": "Unavailable",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Content=Text, State=Unavailable, Size=md",
+    "t": "COMPONENT",
+    "w": 128,
+    "h": 66,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 128,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        8,
+        16,
+        8,
+        16
+       ],
+       "gap": 8,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/sm",
+       "paddingRight": "spacing/4",
+       "paddingBottom": "spacing/component/sm",
+       "paddingLeft": "spacing/4",
+       "itemSpacing": "spacing/2",
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "Variant name",
+        "t": "TEXT",
+        "w": 96,
+        "h": 24,
+        "x": 16,
+        "y": 8,
+        "props": {
+         "characters": "Label text"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#b4b4b2",
+          "v": "palette/text/disabled"
+         }
+        ],
+        "text": "Variant name",
+        "style": "Text/MD/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       },
+       {
+        "n": "unavailable-strike",
+        "t": "VECTOR",
+        "w": 128,
+        "h": 40,
+        "x": 0,
+        "y": 0,
+        "sizing": "FIXED/FIXED",
+        "abs": true,
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "CENTER",
+         "cap": "ROUND"
+        }
+       }
+      ]
+     },
+     {
+      "n": "Caption",
+      "t": "TEXT",
+      "w": 31,
+      "h": 18,
+      "x": 48.5,
+      "y": 48,
+      "props": {
+       "visible": "Label",
+       "characters": "Caption"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "Label",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Text, State=Default, Size=lg",
+   "id": "52402:257",
+   "props": {
+    "Content": "Text",
+    "State": "Default",
+    "Size": "lg"
+   },
+   "tree": {
+    "n": "Content=Text, State=Default, Size=lg",
+    "t": "COMPONENT",
+    "w": 156,
+    "h": 70,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 156,
+      "h": 44,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        8,
+        24,
+        8,
+        24
+       ],
+       "gap": 8,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/sm",
+       "paddingRight": "spacing/6",
+       "paddingBottom": "spacing/component/sm",
+       "paddingLeft": "spacing/6",
+       "itemSpacing": "spacing/2",
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "strokes": [
+       {
+        "c": "#8c8c8a",
+        "v": "palette/border/strong"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "Variant name",
+        "t": "TEXT",
+        "w": 108,
+        "h": 28,
+        "x": 24,
+        "y": 8,
+        "props": {
+         "characters": "Label text"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "Variant name",
+        "style": "Text/LG/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Caption",
+      "t": "TEXT",
+      "w": 31,
+      "h": 18,
+      "x": 62.5,
+      "y": 52,
+      "props": {
+       "visible": "Label",
+       "characters": "Caption"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "Label",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Text, State=Selected, Size=lg",
+   "id": "52403:262",
+   "props": {
+    "Content": "Text",
+    "State": "Selected",
+    "Size": "lg"
+   },
+   "tree": {
+    "n": "Content=Text, State=Selected, Size=lg",
+    "t": "COMPONENT",
+    "w": 156,
+    "h": 70,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 156,
+      "h": 44,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        8,
+        24,
+        8,
+        24
+       ],
+       "gap": 8,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/sm",
+       "paddingRight": "spacing/6",
+       "paddingBottom": "spacing/component/sm",
+       "paddingLeft": "spacing/6",
+       "itemSpacing": "spacing/2",
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "strokes": [
+       {
+        "c": "#333333",
+        "v": "palette/border/bold"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "Variant name",
+        "t": "TEXT",
+        "w": 108,
+        "h": 28,
+        "x": 24,
+        "y": 8,
+        "props": {
+         "characters": "Label text"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "Variant name",
+        "style": "Text/LG/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Caption",
+      "t": "TEXT",
+      "w": 31,
+      "h": 18,
+      "x": 62.5,
+      "y": 52,
+      "props": {
+       "visible": "Label",
+       "characters": "Caption"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Label",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Text, State=Focus, Size=lg",
+   "id": "60571:71645",
+   "props": {
+    "Content": "Text",
+    "State": "Focus",
+    "Size": "lg"
+   },
+   "tree": {
+    "n": "Content=Text, State=Focus, Size=lg",
+    "t": "COMPONENT",
+    "w": 156,
+    "h": 70,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 156,
+      "h": 44,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        8,
+        24,
+        8,
+        24
+       ],
+       "gap": 8,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/sm",
+       "paddingRight": "spacing/6",
+       "paddingBottom": "spacing/component/sm",
+       "paddingLeft": "spacing/6",
+       "itemSpacing": "spacing/2",
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "strokes": [
+       {
+        "c": "#8c8c8a",
+        "v": "palette/border/strong"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "Variant name",
+        "t": "TEXT",
+        "w": 108,
+        "h": 28,
+        "x": 24,
+        "y": 8,
+        "props": {
+         "characters": "Label text"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "Variant name",
+        "style": "Text/LG/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       },
+       {
+        "n": "focus-ring",
+        "t": "RECTANGLE",
+        "w": 164,
+        "h": 52,
+        "x": -4,
+        "y": -4,
+        "sizing": "FIXED/FIXED",
+        "abs": true,
+        "bound": {
+         "topLeftRadius": "shape/radius/sm",
+         "topRightRadius": "shape/radius/sm",
+         "bottomLeftRadius": "shape/radius/sm",
+         "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "strokes": [
+         {
+          "c": "#1450d2",
+          "v": "palette/border/focus"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        }
+       }
+      ]
+     },
+     {
+      "n": "Caption",
+      "t": "TEXT",
+      "w": 31,
+      "h": 18,
+      "x": 62.5,
+      "y": 52,
+      "props": {
+       "visible": "Label",
+       "characters": "Caption"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "Label",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Content=Text, State=Unavailable, Size=lg",
+   "id": "60571:71650",
+   "props": {
+    "Content": "Text",
+    "State": "Unavailable",
+    "Size": "lg"
+   },
+   "tree": {
+    "n": "Content=Text, State=Unavailable, Size=lg",
+    "t": "COMPONENT",
+    "w": 156,
+    "h": 70,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "c": [
+     {
+      "n": "Wizvariant",
+      "t": "FRAME",
+      "w": 156,
+      "h": 44,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        8,
+        24,
+        8,
+        24
+       ],
+       "gap": 8,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/sm",
+       "paddingRight": "spacing/6",
+       "paddingBottom": "spacing/component/sm",
+       "paddingLeft": "spacing/6",
+       "itemSpacing": "spacing/2",
+       "topLeftRadius": "shape/radius/xs",
+       "topRightRadius": "shape/radius/xs",
+       "bottomLeftRadius": "shape/radius/xs",
+       "bottomRightRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "clip": true,
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "Variant name",
+        "t": "TEXT",
+        "w": 108,
+        "h": 28,
+        "x": 24,
+        "y": 8,
+        "props": {
+         "characters": "Label text"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#b4b4b2",
+          "v": "palette/text/disabled"
+         }
+        ],
+        "text": "Variant name",
+        "style": "Text/LG/Regular",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       },
+       {
+        "n": "unavailable-strike",
+        "t": "VECTOR",
+        "w": 156,
+        "h": 44,
+        "x": 0,
+        "y": 0,
+        "sizing": "FIXED/FIXED",
+        "abs": true,
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "CENTER",
+         "cap": "ROUND"
+        }
+       }
+      ]
+     },
+     {
+      "n": "Caption",
+      "t": "TEXT",
+      "w": 31,
+      "h": 18,
+      "x": 62.5,
+      "y": 52,
+      "props": {
+       "visible": "Label",
+       "characters": "Caption"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "Label",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  }
+ ],
+ "docs": [
+  "-92\t1091\tPreston · 3-light",
+  "-69\t1091\tFinish",
+  "9\t1091\tChampagne",
+  "9\t1154\tBlack",
+  "9\t1208\tNickel",
+  "32\t1091\tChampagne bronze",
+  "56\t80\tPrimitives › Variant Swatch",
+  "56\t1091\t$272.00",
+  "140\t1091\tPreston · 3-light",
+  "158\t64\tWizVariantSwatch",
+  "168\t1091\tFinish",
+  "244\t64\tProduct variant option shown as an image, colour or text swatch, in three sizes.",
+  "266\t1091\tChampagne",
+  "266\t1169\tBlack",
+  "266\t1237\tNickel",
+  "294\t1091\tChampagne bronze",
+  "324\t1091\t$272.00",
+  "392\t72\tAtom",
+  "392\t128\tShared across products",
+  "402\t64\tVariants",
+  "402\t168\tUses",
+  "402\t245\tMUI",
+  "402\t382\tUpdated",
+  "414\t1091\tPreston · 3-light",
+  "424\t64\t18",
+  "424\t168\t401",
+  "424\t245\tToggleButton",
+  "424\t382\t17 Nov, 2026",
+  "437\t1091\tFinish",
+  "439\t835\t",
+  "516\t1091\tChampagne",
+  "516\t1154\tBlack",
+  "516\t1208\tNickel",
+  "539\t1091\tChampagne bronze",
+  "563\t1091\t$272.00",
+  "565\t608\tWizVariantSwatch is one option in a product variant picker: a finish, colour or size. Three content types (Image, Color, Text), four states and three sizes. Exactly one swatch per group is selected.",
+  "571\t64\t01",
+  "601\t64\tOverview",
+  "710\t1338\t1×",
+  "745\t582\tFinish · Image · md",
+  "845\t582\tBrass",
+  "845\t654\tBlack",
+  "845\t726\tNickel",
+  "845\t798\tBronze",
+  "887\t582\tShade · Color · sm",
+  "967\t582\tSage",
+  "967\t634\tPlum",
+  "967\t686\tRust",
+  "967\t738\tNavy",
+  "1009\t582\tPack size · Text · sm",
+  "1049\t594\tSingle",
+  "1049\t666\tPack of 6",
+  "1049\t755\tPack of 12",
+  "1146\t88\tReal WizVariantSwatch instances (1×) in a product page picker. Colour fills are product colours set per instance (semantic samples here). One Selected per group; options that can’t be bought use Unavailable.",
+  "1271\t97\tUse it when",
+  "1271\t765\tDon't use it for",
+  "1319\t125\tChoosing one variant of a product: finish, colour, pack size.",
+  "1319\t793\tPicking several options at once: use WizCheckbox or WizCategoryPill.",
+  "1363\t125\tImage swatches when the options look different.",
+  "1363\t793\tApparel sizes with many options: use WizSizePill.",
+  "1407\t125\tColor swatches for plain colours, with the name shown.",
+  "1407\t793\tNavigation between pages or sections: use WizTab.",
+  "1451\t125\tText swatches for names or numbers without a picture.",
+  "1451\t793\tMixing swatch sizes or content types in one row.",
+  "1564\t116\tUnavailable options stay visible",
+  "1588\t116\tShow options that can’t be bought with State=Unavailable instead of hiding them, so buyers see the full range. They stay focusable and are announced as “sold out”, but can’t be selected.",
+  "1769\t64\t02",
+  "1791\t608\t3 content types × 4 states × 3 sizes = 36 variants. Default variant: Image · Default · md. Image and Color swatches are fixed width (sm 40, md 60, lg 80); Text swatches hug their name.",
+  "1799\t64\tVariants",
+  "1908\t1338\t1×",
+  "1943\t499\tDefault",
+  "1943\t686\tSelected",
+  "1943\t887\tFocus",
+  "1943\t1063\tUnavailable",
+  "2002\t248\tImage · sm",
+  "2024\t248\t40 × 40",
+  "2037\t500\tOak",
+  "2037\t692\tOak",
+  "2037\t884\tOak",
+  "2037\t1076\tOak",
+  "2110\t248\tImage · md",
+  "2132\t248\t60 × 60",
+  "2155\t490\tOak",
+  "2155\t682\tOak",
+  "2155\t874\tOak",
+  "2155\t1066\tOak",
+  "2238\t248\tImage · lg",
+  "2260\t248\t80 × 80",
+  "2293\t480\tOak",
+  "2293\t672\tOak",
+  "2293\t864\tOak",
+  "2293\t1056\tOak",
+  "2356\t248\tColor · sm",
+  "2378\t248\t40 × 40",
+  "2391\t500\tPlum",
+  "2391\t692\tPlum",
+  "2391\t884\tPlum",
+  "2391\t1076\tPlum",
+  "2464\t248\tColor · md",
+  "2486\t248\t60 × 60",
+  "2509\t490\tPlum",
+  "2509\t682\tPlum",
+  "2509\t874\tPlum",
+  "2509\t1066\tPlum",
+  "2592\t248\tColor · lg",
+  "2614\t248\t80 × 80",
+  "2647\t480\tPlum",
+  "2647\t672\tPlum",
+  "2647\t864\tPlum",
+  "2647\t1056\tPlum",
+  "2705\t492\tPack of 6",
+  "2705\t684\tPack of 6",
+  "2705\t876\tPack of 6",
+  "2705\t1068\tPack of 6",
+  "2708\t248\tText · sm",
+  "2730\t248\t36 tall",
+  "2741\t501\t$48.00",
+  "2741\t693\t$48.00",
+  "2741\t885\t$48.00",
+  "2741\t1077\t$48.00",
+  "2799\t488\tPack of 6",
+  "2799\t680\tPack of 6",
+  "2799\t872\tPack of 6",
+  "2799\t1064\tPack of 6",
+  "2804\t248\tText · md",
+  "2826\t248\t40 tall",
+  "2839\t501\t$48.00",
+  "2839\t693\t$48.00",
+  "2839\t885\t$48.00",
+  "2839\t1077\t$48.00",
+  "2897\t484\tPack of 6",
+  "2897\t676\tPack of 6",
+  "2897\t868\tPack of 6",
+  "2897\t1060\tPack of 6",
+  "2904\t248\tText · lg",
+  "2926\t248\t44 tall",
+  "2941\t501\t$48.00",
+  "2941\t693\t$48.00",
+  "2941\t885\t$48.00",
+  "2941\t1077\t$48.00",
+  "3032\t88\tContent × State × Size (1×), with short sample names. Selected: 2 px border/bold. Focus: 2 px border/focus ring 4 px outside the tile. Unavailable: grey name and a diagonal border/strong strike. Long names truncate (see Content).",
+  "3145\t1338\t1×",
+  "3214\t946\tPack of 6",
+  "3240\t1108\tPack of 6",
+  "3254\t273\tOak",
+  "3254\t615\tPlum",
+  "3254\t959\t$48.00",
+  "3284\t250\tImage · Label=true",
+  "3284\t420\tImage · Label=false",
+  "3284\t594\tColor · Label=true",
+  "3284\t760\tColor · Label=false",
+  "3284\t931\tText · Label=true",
+  "3284\t1091\tText · Label=false",
+  "3377\t88\tLabel boolean (md). On Image and Color it shows the name under the tile; on Text it shows the Caption. Turn it off only when the name is shown elsewhere, such as “Finish: Brass” above the row.",
+  "3554\t64\t03",
+  "3576\t608\tA tile, an edge and a label. Text swatches put the name inside the tile and add a Caption. Focus adds a ring; Unavailable adds a strike.",
+  "3584\t64\tAnatomy",
+  "3693\t1338\t1×",
+  "3747\t362\t1",
+  "3747\t499\t2",
+  "3747\t696\t5",
+  "3747\t1139\t4",
+  "3886\t934\tPack of 6",
+  "3986\t967\t$48.00",
+  "4011\t624\tPlum",
+  "4036\t304\tBrass",
+  "4132\t401\t3",
+  "4132\t1012\t6",
+  "4238\t88\tAt 2.5×: Image · Selected · lg, Color · Unavailable · md, Text · Focus · md.",
+  "4335\t89\tWIZVARIANTSWATCH · PARTS",
+  "4371\t125\tTile",
+  "4372\t158\tRequired",
+  "4374\t99\t1",
+  "4395\t125\tThe option itself: a product image, a colour fill or the name (Text). shape/radius/xs. Image and Color: sm 40, md 60, lg 80 square. Text: 36 / 40 / 44 tall, hugs the name.",
+  "4435\t125\tEdge",
+  "4436\t167\tRequired",
+  "4438\t98\t2",
+  "4459\t125\tDefault and Focus 1 px border/strong; Selected 2 px border/bold; Unavailable 1 px border/default. Inside stroke, so the size never changes.",
+  "4499\t125\tLabel",
+  "4500\t170\tOptional",
+  "4502\t98\t3",
+  "4523\t125\tName under Image and Color tiles: Text/XS/Regular, centred, one line, truncates. text/secondary; text/primary when Selected. Shown by the Label boolean.",
+  "4563\t125\tFocus ring",
+  "4564\t203\tFocus only",
+  "4566\t97\t4",
+  "4587\t125\t2 px border/focus, 4 px outside the tile, shape/radius/sm.",
+  "4627\t125\tUnavailable strike",
+  "4628\t252\tUnavailable only",
+  "4630\t98\t5",
+  "4651\t125\t2 px border/strong diagonal across the tile; label in text/disabled.",
+  "4691\t125\tCaption",
+  "4692\t187\tText only",
+  "4694\t98\t6",
+  "4715\t125\tText/XS/Regular under the tile, for a price or note. Shown by the Label boolean.",
+  "4905\t64\t04",
+  "4927\t608\tThree variant properties, one boolean and two text properties. State is set by the product (Default, Selected, Unavailable) or by keyboard (Focus).",
+  "4935\t64\tProperties",
+  "5036\t81\tProperty",
+  "5036\t301\tDefault",
+  "5036\t481\tWhat it does",
+  "5082\t81\tContent",
+  "5082\t481\tWhat the tile shows. Image: a product photo. Color: a flat colour fill. Text: the option name inside the tile.",
+  "5083\t309\tImage",
+  "5133\t81\tState",
+  "5133\t481\tDefault or Selected marks the chosen option. Focus is keyboard focus. Unavailable is a sold-out option: visible, not selectable.",
+  "5134\t309\tDefault",
+  "5184\t81\tSize",
+  "5184\t481\tTile size. sm 40, md 60, lg 80 (Text: 36 / 40 / 44 tall).",
+  "5185\t309\tmd",
+  "5235\t81\tLabel",
+  "5235\t481\tShows the name under Image and Color tiles, and the Caption under Text tiles.",
+  "5236\t309\ttrue",
+  "5286\t81\tLabel text",
+  "5286\t481\tThe option name: under the tile for Image and Color, inside it for Text. Plain text only: formatting one layer copies to every variant.",
+  "5287\t309\tVariant name",
+  "5337\t81\tCaption",
+  "5337\t481\tSmall text under Text swatches, e.g. a price. Not used by Image or Color.",
+  "5338\t309\tLabel",
+  "5518\t64\t05",
+  "5540\t608\tMeasured from the component. Radius, padding and colours are bound to tokens; the product image or colour is set per instance.",
+  "5548\t64\tSpecs",
+  "5636\t64\tSize",
+  "5693\t81\tContent · Size",
+  "5693\t281\tTile",
+  "5693\t441\tPadding (V / H)",
+  "5693\t621\tGap",
+  "5693\t741\tRadius",
+  "5693\t941\tName style",
+  "5693\t1181\tPreview",
+  "5759\t81\tImage, Color · sm",
+  "5759\t281\t40 × 40",
+  "5759\t441\t—",
+  "5759\t621\t8",
+  "5759\t741\tshape/radius/xs (2)",
+  "5759\t941\tText/XS/Regular",
+  "5784\t1181\tOak",
+  "5784\t1229\tPlum",
+  "5860\t81\tImage, Color · md",
+  "5860\t281\t60 × 60",
+  "5860\t441\t—",
+  "5860\t621\t8",
+  "5860\t741\tshape/radius/xs (2)",
+  "5860\t941\tText/XS/Regular",
+  "5895\t1181\tOak",
+  "5895\t1249\tPlum",
+  "5981\t81\tImage, Color · lg",
+  "5981\t281\t80 × 80",
+  "5981\t441\t—",
+  "5981\t621\t8",
+  "5981\t741\tshape/radius/xs (2)",
+  "5981\t941\tText/XS/Regular",
+  "6026\t1181\tOak",
+  "6077\t1193\tPack of 6",
+  "6090\t81\tText · sm",
+  "6090\t281\thug × 36",
+  "6090\t441\t8 / 12",
+  "6090\t621\t8",
+  "6090\t741\tshape/radius/xs (2)",
+  "6090\t941\tText/SM/Regular",
+  "6113\t1202\t$48.00",
+  "6164\t1197\tPack of 6",
+  "6179\t81\tText · md",
+  "6179\t281\thug × 40",
+  "6179\t441\t8 / 16",
+  "6179\t621\t8",
+  "6179\t741\tshape/radius/xs (2)",
+  "6179\t941\tText/MD/Regular",
+  "6204\t1210\t$48.00",
+  "6255\t1205\tPack of 6",
+  "6272\t81\tText · lg",
+  "6272\t281\thug × 44",
+  "6272\t441\t8 / 24",
+  "6272\t621\t8",
+  "6272\t741\tshape/radius/xs (2)",
+  "6272\t941\tText/LG/Regular",
+  "6299\t1222\t$48.00",
+  "6346\t64\tGap is between the tile and the label or caption. Image and Color swatches are as wide as the tile; Caption on Text swatches is Text/XS/Regular.",
+  "6406\t64\tColours by state",
+  "6463\t81\tState",
+  "6463\t281\tPreview",
+  "6463\t561\tEdge",
+  "6463\t821\tName",
+  "6463\t1121\tExtra",
+  "6516\t341\tPack of 6",
+  "6529\t81\tDefault",
+  "6529\t577\tborder/strong (1 px)",
+  "6529\t837\ttext/secondary (Text tile: text/primary)",
+  "6529\t1121\t—",
+  "6552\t350\t$48.00",
+  "6554\t281\tOak",
+  "6607\t341\tPack of 6",
+  "6620\t81\tSelected",
+  "6620\t577\tborder/bold (2 px)",
+  "6620\t837\ttext/primary",
+  "6620\t1121\t—",
+  "6643\t350\t$48.00",
+  "6645\t281\tOak",
+  "6698\t341\tPack of 6",
+  "6711\t81\tFocus",
+  "6711\t577\tborder/strong (1 px)",
+  "6711\t837\ttext/secondary (Text tile: text/primary)",
+  "6711\t1137\tborder/focus ring (2 px, 4 px out)",
+  "6734\t350\t$48.00",
+  "6736\t281\tOak",
+  "6789\t341\tPack of 6",
+  "6802\t81\tUnavailable",
+  "6802\t577\tborder/default (1 px)",
+  "6802\t837\ttext/disabled",
+  "6802\t1137\tborder/strong strike (2 px)",
+  "6825\t350\t$48.00",
+  "6827\t281\tOak",
+  "6898\t64\tTile fill",
+  "6955\t81\tContent",
+  "6955\t281\tPreview",
+  "6955\t561\tFill",
+  "7031\t81\tImage",
+  "7031\t577\tbackground/canvas behind the product image (image set per instance)",
+  "7066\t281\tOak",
+  "7142\t81\tColor",
+  "7142\t577\tsecondary/main as a sample; override with the product colour",
+  "7177\t281\tPlum",
+  "7228\t297\tPack of 6",
+  "7243\t81\tText",
+  "7243\t561\tnone",
+  "7268\t310\t$48.00",
+  "7339\t64\tColour tokens",
+  "7399\t125\tborder/default",
+  "7399\t457\tborder/bold",
+  "7399\t789\tborder/focus",
+  "7399\t1121\tborder/strong",
+  "7421\t125\tUnavailable edge",
+  "7421\t457\tSelected edge",
+  "7421\t789\tFocus ring",
+  "7421\t1121\tDefault and Focus edge; Unavailable strike",
+  "7478\t457\ttext/secondary",
+  "7487\t125\ttext/primary",
+  "7487\t789\ttext/disabled",
+  "7487\t1121\tbackground/canvas",
+  "7500\t457\tDefault and Focus name; caption (follows the name colour)",
+  "7509\t125\tSelected name; Text tile name",
+  "7509\t789\tUnavailable name",
+  "7509\t1121\tImage tile behind the photo",
+  "7575\t125\tsecondary/main",
+  "7597\t125\tSample colour (override per product)",
+  "7776\t64\t06",
+  "7798\t608\tNames pass 4.5 : 1; the Selected edge, focus ring and Unavailable strike pass 3 : 1. Every size is at least 36 px. Built as a radio group; Unavailable options stay focusable and are announced.",
+  "7806\t64\tAccessibility",
+  "7894\t64\tContrast",
+  "7951\t81\tPair",
+  "7951\t393\tForeground",
+  "7951\t613\tBackground",
+  "7951\t833\tRatio",
+  "7951\t993\tNeeds",
+  "7951\t1153\tResult",
+  "7997\t81\tDefault name, Caption",
+  "7997\t833\t7.80 : 1",
+  "7997\t993\t4.5 : 1",
+  "7998\t401\ttext/secondary",
+  "7998\t621\tbackground/surface",
+  "7999\t1177\tPass",
+  "8048\t81\tSelected name, Text tile name",
+  "8048\t833\t19.80 : 1",
+  "8048\t993\t4.5 : 1",
+  "8049\t401\ttext/primary",
+  "8049\t621\tbackground/surface",
+  "8050\t1177\tPass",
+  "8099\t81\tSelected edge",
+  "8099\t833\t12.70 : 1",
+  "8099\t993\t3 : 1",
+  "8100\t401\tborder/bold",
+  "8100\t621\tbackground/surface",
+  "8101\t1177\tPass",
+  "8150\t81\tFocus ring",
+  "8150\t833\t6.77 : 1",
+  "8150\t993\t3 : 1",
+  "8151\t401\tborder/focus",
+  "8151\t621\tbackground/surface",
+  "8152\t1177\tPass",
+  "8201\t81\tUnavailable strike on Image tile",
+  "8201\t833\t3.23 : 1",
+  "8201\t993\t3 : 1",
+  "8202\t401\tborder/strong",
+  "8202\t621\tbackground/canvas",
+  "8203\t1177\tPass",
+  "8252\t81\tUnavailable strike on Text tile",
+  "8252\t833\t3.37 : 1",
+  "8252\t993\t3 : 1",
+  "8253\t401\tborder/strong",
+  "8253\t621\tbackground/surface",
+  "8254\t1177\tPass",
+  "8303\t81\tDefault edge",
+  "8303\t833\t3.37 : 1",
+  "8303\t993\t3 : 1",
+  "8304\t401\tborder/strong",
+  "8304\t621\tbackground/surface",
+  "8305\t1177\tPass",
+  "8354\t81\tUnavailable name",
+  "8354\t833\t2.08 : 1",
+  "8354\t993\tExempt",
+  "8355\t401\ttext/disabled",
+  "8355\t621\tbackground/surface",
+  "8356\t1177\tExempt",
+  "8406\t64\tSelected is marked by a 2 px border/bold edge, not by colour alone. Colour swatches show product colours, which can’t be guaranteed against the page; keep the name visible or in aria-label.",
+  "8466\t64\tTarget size",
+  "8523\t81\tContent · Size",
+  "8523\t393\tTarget",
+  "8523\t653\tNeeds (2.5.8)",
+  "8523\t913\tResult",
+  "8523\t1153\tNote",
+  "8568\t81\tImage, Color · sm",
+  "8568\t393\t40 × 40",
+  "8568\t653\t24 × 24",
+  "8568\t1153\tUse md on touch screens",
+  "8570\t937\tPass",
+  "8617\t81\tImage, Color · md / lg",
+  "8617\t393\t60 × 60 / 80 × 80",
+  "8617\t653\t24 × 24",
+  "8617\t1153\t—",
+  "8619\t937\tPass",
+  "8666\t81\tText · sm / md / lg",
+  "8666\t393\thug × 36 / 40 / 44",
+  "8666\t653\t24 × 24",
+  "8666\t1153\t—",
+  "8668\t937\tPass",
+  "8741\t64\tScreen readers and keyboard",
+  "8810\t89\tIt’s a radio group.",
+  "8810\t423\tName every swatch.",
+  "8810\t757\tOne tab stop.",
+  "8810\t1091\tUnavailable, not hidden.",
+  "8842\t89\tThe row has role=\"radiogroup\", named by its heading (“Finish: Champagne”). Each swatch is role=\"radio\" with aria-checked.",
+  "8842\t423\tImage and Color swatches need the option name as text or aria-label, even with Label off. Colour alone is not a name.",
+  "8842\t757\tTab lands on the selected swatch, or the first if none. Arrow keys move focus and select, except Unavailable swatches, which take focus but stay unselected.",
+  "8842\t1091\tUnavailable swatches stay focusable with aria-disabled=\"true\" and a name like “Bronze, sold out”. They can’t be selected.",
+  "9092\t64\t07",
+  "9114\t608\tThe name is what a buyer would say in a shop: short, sentence case, the same kind of name across the row.",
+  "9122\t64\tContent",
+  "9223\t81\tRule",
+  "9223\t481\tDo",
+  "9223\t937\tDon’t",
+  "9315\t81\tUse the shopper’s name",
+  "9334\t481\tBrass",
+  "9334\t549\tBlack",
+  "9334\t937\tCHMP-02",
+  "9334\t1005\tBLK-01",
+  "9360\t509\tThe finish as it’s sold.",
+  "9360\t965\tSKU codes mean nothing to buyers.",
+  "9458\t81\tKeep it short",
+  "9477\t481\tNavy",
+  "9477\t549\tSage",
+  "9477\t937\tMidnight navy heather",
+  "9477\t1005\tSage",
+  "9503\t509\tOne or two words fit the md label.",
+  "9503\t965\tLong names truncate under the tile.",
+  "9560\t493\tPack of 6",
+  "9560\t582\tPack of 12",
+  "9560\t949\tPACK OF 6",
+  "9560\t1050\tPack Of 12",
+  "9576\t81\tSentence case",
+  "9596\t509\tCapitalise the first word only.",
+  "9596\t965\tAll caps and title case.",
+  "9653\t493\tSingle",
+  "9653\t565\tPack of 6",
+  "9653\t654\tPack of 12",
+  "9653\t949\tSingle",
+  "9653\t1021\t6pk",
+  "9653\t1077\tTwelve",
+  "9669\t81\tSame kind of name",
+  "9689\t509\tParallel names are easy to compare.",
+  "9689\t965\tMixed forms slow buyers down.",
+  "9746\t493\tPack of 6",
+  "9746\t582\tPack of 12",
+  "9746\t978\tPack of 6",
+  "9746\t1096\tPack of 12",
+  "9775\t81\tShort caption",
+  "9782\t502\t$48.00",
+  "9782\t593\t$90.00",
+  "9782\t937\tSave 20% this week only",
+  "9782\t1107\t$90.00",
+  "9808\t509\tA price or short note under each option.",
+  "9808\t965\tLong promo text crowds the row; put offers above it.",
+  "9990\t64\t08",
+  "10012\t608\tOne group per variant type, one swatch selected, one content type and size per row. Show sold-out options; never hide the name.",
+  "10020\t64\tUsage",
+  "10108\t64\tWhich control",
+  "10165\t81\tYou need to",
+  "10165\t561\tUse",
+  "10208\t81\tPick one finish, colour or pack of a product",
+  "10208\t561\tWizVariantSwatch",
+  "10253\t81\tPick an apparel or dimension size from a list",
+  "10253\t561\tWizSizePill",
+  "10298\t81\tFilter a list by several values",
+  "10298\t561\tWizCategoryPill or WizCheckbox",
+  "10343\t81\tSwitch between sections of a page",
+  "10343\t561\tWizTab",
+  "10388\t81\tSet a quantity",
+  "10388\t561\tA number input (WizInput)",
+  "10461\t64\tDo and don't",
+  "10663\t288\tBrass",
+  "10663\t356\tBlack",
+  "10663\t424\tNickel",
+  "10663\t956\tBrass",
+  "10663\t1024\tBlack",
+  "10663\t1092\tNickel",
+  "10783\t113\tDo",
+  "10783\t781\tDon't",
+  "10811\t89\tKeep one swatch selected.",
+  "10811\t757\tDon’t select two.",
+  "10843\t89\tThe selected one names the product in the cart.",
+  "10843\t757\tA variant picker is single choice. Use WizCheckbox for several.",
+  "10992\t1105\tRust",
+  "11032\t953\tSage",
+  "11062\t288\tOak",
+  "11062\t356\tAsh",
+  "11062\t424\tWalnut",
+  "11072\t1001\tPlum",
+  "11182\t113\tDo",
+  "11182\t781\tDon't",
+  "11210\t89\tOne size and type per row.",
+  "11210\t757\tDon’t mix sizes or content.",
+  "11242\t89\tThe row reads as one control.",
+  "11242\t757\tMixed tiles look like separate controls.",
+  "11426\t968\tBrass",
+  "11426\t1036\tBlack",
+  "11426\t1102\tNickel",
+  "11461\t288\tBrass",
+  "11461\t356\tBlack",
+  "11461\t424\tNickel",
+  "11581\t113\tDo",
+  "11581\t781\tDon't",
+  "11609\t89\tShow a picture when options look different.",
+  "11609\t757\tDon’t use text for visual options.",
+  "11641\t89\tFinishes and textures need the image.",
+  "11641\t757\tBuyers can’t compare finishes from names.",
+  "11812\t943\tSingle",
+  "11812\t1015\tPack of 6",
+  "11812\t1104\tPack of 12",
+  "11825\t275\tSingle",
+  "11825\t347\tPack of 6",
+  "11825\t436\tPack of 12",
+  "11848\t941\tIn stock",
+  "11848\t1022\tIn stock",
+  "11848\t1111\tSold out",
+  "11980\t113\tDo",
+  "11980\t781\tDon't",
+  "12008\t89\tShow options that can’t be bought as Unavailable.",
+  "12008\t757\tDon’t mark stock with a caption.",
+  "12040\t89\tBuyers see the full range and what’s missing.",
+  "12040\t757\tIt still looks selectable. Use State=Unavailable.",
+  "12259\t288\tSage",
+  "12259\t356\tPlum",
+  "12259\t424\tRust",
+  "12379\t113\tDo",
+  "12379\t781\tDon't",
+  "12407\t89\tKeep the colour name visible.",
+  "12407\t757\tDon’t rely on colour alone.",
+  "12439\t89\tLabel on, or the name shown above the row.",
+  "12439\t757\tSimilar shades and colour-blind buyers need the name.",
+  "12629\t64\tChangelog",
+  "12686\t81\tDate",
+  "12686\t261\tChange",
+  "12728\t261\tComponent fixes: Color Default edge 1 px border/default (was 2 px text/primary, looked selected); Focus and Unavailable states added (36 variants); Label boolean wired to the name and Caption; Image and Color swatches fixed width (sm 40, md 60, lg 80) with a centred, truncating name; Color lg rebuilt like the other sizes; tile radius bound to shape/radius/xs; Text padding spacing/3, /4, /6 and gap spacing/2; Default and Focus edge border/strong (3.37 : 1, was border/default 1.30 : 1); Size options reordered sm, md, lg; description updated.",
+  "12758\t81\t23 Nov, 2026",
+  "12833\t81\t23 Nov, 2026",
+  "12833\t261\tDocs v2 created."
+ ],
+ "renderOverflow": {
+  "Content=Image, State=Focus, Size=md": {
+   "dx": -4,
+   "dy": -4,
+   "w": 68,
+   "h": 90
+  },
+  "Content=Image, State=Focus, Size=sm": {
+   "dx": -4,
+   "dy": -4,
+   "w": 48,
+   "h": 70
+  },
+  "Content=Image, State=Focus, Size=lg": {
+   "dx": -4,
+   "dy": -4,
+   "w": 88,
+   "h": 110
+  },
+  "Content=Color, State=Focus, Size=sm": {
+   "dx": -4,
+   "dy": -4,
+   "w": 48,
+   "h": 70
+  },
+  "Content=Color, State=Focus, Size=md": {
+   "dx": -4,
+   "dy": -4,
+   "w": 68,
+   "h": 90
+  },
+  "Content=Color, State=Focus, Size=lg": {
+   "dx": -4,
+   "dy": -4,
+   "w": 88,
+   "h": 110
+  },
+  "Content=Text, State=Focus, Size=sm": {
+   "dx": -4,
+   "dy": -4,
+   "w": 116,
+   "h": 66
+  },
+  "Content=Text, State=Focus, Size=md": {
+   "dx": -4,
+   "dy": -4,
+   "w": 136,
+   "h": 70
+  },
+  "Content=Text, State=Focus, Size=lg": {
+   "dx": -4,
+   "dy": -4,
+   "w": 164,
+   "h": 74
+  }
+ }
+}

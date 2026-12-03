@@ -1,0 +1,65 @@
+[
+  {
+    "variant": "State=Default",
+    "nodeId": "54435:34740",
+    "file": "state-default.png",
+    "story": {
+      "title": "Atoms/WizWeekDay/Figma variants",
+      "name": "State=Default"
+    }
+  },
+  {
+    "variant": "State=Hover",
+    "nodeId": "54435:34742",
+    "file": "state-hover.png",
+    "story": {
+      "title": "Atoms/WizWeekDay/Figma variants",
+      "name": "State=Hover"
+    }
+  },
+  {
+    "variant": "State=Selected",
+    "nodeId": "54435:34745",
+    "file": "state-selected.png",
+    "story": {
+      "title": "Atoms/WizWeekDay/Figma variants",
+      "name": "State=Selected"
+    }
+  },
+  {
+    "variant": "State=Today",
+    "nodeId": "60030:1004",
+    "file": "state-today.png",
+    "story": {
+      "title": "Atoms/WizWeekDay/Figma variants",
+      "name": "State=Today"
+    }
+  },
+  {
+    "variant": "State=Focus",
+    "nodeId": "60030:1007",
+    "file": "state-focus.png",
+    "story": {
+      "title": "Atoms/WizWeekDay/Figma variants",
+      "name": "State=Focus"
+    }
+  },
+  {
+    "variant": "State=Disabled",
+    "nodeId": "60030:1011",
+    "file": "state-disabled.png",
+    "story": {
+      "title": "Atoms/WizWeekDay/Figma variants",
+      "name": "State=Disabled"
+    }
+  },
+  {
+    "variant": "State=Today selected",
+    "nodeId": "60519:42040",
+    "file": "state-today-selected.png",
+    "story": {
+      "title": "Atoms/WizWeekDay/Figma variants",
+      "name": "State=Today selected"
+    }
+  }
+]

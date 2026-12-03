@@ -1,0 +1,101 @@
+[
+  {
+    "variant": "State=Default",
+    "nodeId": "59261:606819",
+    "file": "state-default.png",
+    "story": {
+      "title": "Atoms/WizCalendarDay/Figma variants",
+      "name": "State=Default"
+    }
+  },
+  {
+    "variant": "State=Hover",
+    "nodeId": "59261:606821",
+    "file": "state-hover.png",
+    "story": {
+      "title": "Atoms/WizCalendarDay/Figma variants",
+      "name": "State=Hover"
+    }
+  },
+  {
+    "variant": "State=Focus",
+    "nodeId": "60122:3244",
+    "file": "state-focus.png",
+    "story": {
+      "title": "Atoms/WizCalendarDay/Figma variants",
+      "name": "State=Focus"
+    }
+  },
+  {
+    "variant": "State=Today",
+    "nodeId": "59261:606823",
+    "file": "state-today.png",
+    "story": {
+      "title": "Atoms/WizCalendarDay/Figma variants",
+      "name": "State=Today"
+    }
+  },
+  {
+    "variant": "State=Selected",
+    "nodeId": "60122:3239",
+    "file": "state-selected.png",
+    "story": {
+      "title": "Atoms/WizCalendarDay/Figma variants",
+      "name": "State=Selected"
+    }
+  },
+  {
+    "variant": "State=Today selected",
+    "nodeId": "60122:3241",
+    "file": "state-today-selected.png",
+    "story": {
+      "title": "Atoms/WizCalendarDay/Figma variants",
+      "name": "State=Today selected"
+    }
+  },
+  {
+    "variant": "State=Range start",
+    "nodeId": "59261:606825",
+    "file": "state-range-start.png",
+    "story": {
+      "title": "Atoms/WizCalendarDay/Figma variants",
+      "name": "State=Range start"
+    }
+  },
+  {
+    "variant": "State=In range",
+    "nodeId": "59261:606829",
+    "file": "state-in-range.png",
+    "story": {
+      "title": "Atoms/WizCalendarDay/Figma variants",
+      "name": "State=In range"
+    }
+  },
+  {
+    "variant": "State=Range end",
+    "nodeId": "59261:606827",
+    "file": "state-range-end.png",
+    "story": {
+      "title": "Atoms/WizCalendarDay/Figma variants",
+      "name": "State=Range end"
+    }
+  },
+  {
+    "variant": "State=Disabled",
+    "nodeId": "59261:606831",
+    "file": "state-disabled.png",
+    "story": {
+      "title": "Atoms/WizCalendarDay/Figma variants",
+      "name": "State=Disabled"
+    }
+  },
+  {
+    "variant": "State=Outside month",
+    "nodeId": "59261:606833",
+    "file": "state-outside-month.png",
+    "story": {
+      "title": "Atoms/WizCalendarDay/Figma variants",
+      "name": "State=Outside month"
+    }
+  }
+]
