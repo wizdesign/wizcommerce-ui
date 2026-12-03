@@ -34,7 +34,8 @@ export interface WizButtonProps extends Omit<
   /** Figma `Icon right` + `Right icon`: the icon after the label (menus, "next"). */
   iconRight?: IconName;
   /**
-   * Figma `Icon only`: a square showing `iconLeft`, label hidden. `aria-label` is required.
+   * Figma `Icon only`: a square showing `iconLeft` (plus if none is given), label hidden.
+   * `aria-label` is required.
    * Primary, secondary, tertiary, error (and wizpilot).
    */
   iconOnly?: boolean;

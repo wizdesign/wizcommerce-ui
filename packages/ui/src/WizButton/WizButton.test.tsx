@@ -29,6 +29,11 @@ describe("WizButton", () => {
     const button = screen.getByRole("button", { name: "Add product" });
     expect(button.querySelector("svg")).toHaveAttribute("aria-hidden", "true");
   });
+  it("shows Figma's default plus icon when icon-only has no icon", () => {
+    render(<WizButton variant="wizpilot" iconOnly aria-label="Add with WizPilot" />);
+    const button = screen.getByRole("button", { name: "Add with WizPilot" });
+    expect(button.querySelector('svg[data-icon="plus"]')).toBeInTheDocument();
+  });
   it("uses the fixed WizPilot labels", () => {
     render(<WizButton variant="wizpilot-ask" />);
     expect(screen.getByRole("button", { name: "Ask WizPilot" })).toBeInTheDocument();

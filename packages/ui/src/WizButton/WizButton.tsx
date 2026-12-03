@@ -332,6 +332,8 @@ export const WizButton = forwardRef<HTMLButtonElement, WizButtonProps>(function 
   const pilot = variant === "wizpilot-ask" || variant === "wizpilot-summarize";
   const text = FIXED_LABEL[variant] ?? label ?? "";
   const iconSize = ICON[size] ?? ICON.sm;
+  // Icon only always shows an icon: Figma's default "Left icon" (plus) when none is given.
+  const leftIcon = iconLeft ?? (iconOnly ? "plus" : undefined);
   const handleClick = (e: MouseEvent<HTMLButtonElement>) => {
     if (loading) {
       e.preventDefault();
@@ -361,7 +363,7 @@ export const WizButton = forwardRef<HTMLButtonElement, WizButtonProps>(function 
           </span>
         )
       ) : null}
-      {!pilot && iconLeft ? <WizIcon name={iconLeft} size={iconSize} /> : null}
+      {!pilot && leftIcon ? <WizIcon name={leftIcon} size={iconSize} /> : null}
       {iconOnly ? null : <span className="wiz-button-label">{text}</span>}
       {!pilot && !iconOnly && iconRight ? <WizIcon name={iconRight} size={iconSize} /> : null}
       {loading && !pilot ? <Spinner size={iconSize} /> : null}
