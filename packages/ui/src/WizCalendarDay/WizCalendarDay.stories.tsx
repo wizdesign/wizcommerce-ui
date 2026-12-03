@@ -1,9 +1,20 @@
 import type { Meta, StoryObj } from "@storybook/react";
 import { WizCalendarDay } from "./WizCalendarDay";
+import { choose, days, hidden, pick } from "../_story/controls";
 
 const meta: Meta<typeof WizCalendarDay> = {
   title: "Atoms/WizCalendarDay",
   component: WizCalendarDay,
+  argTypes: {
+    date: pick(days),
+    "aria-label": hidden,
+    range: choose({
+      "(none)": undefined,
+      "Range start": "start",
+      "In range": "middle",
+      "Range end": "end",
+    }),
+  },
   args: {
     date: "20",
     "aria-label": "Friday, 20 Nov, 2026",
@@ -12,11 +23,11 @@ const meta: Meta<typeof WizCalendarDay> = {
     outsideMonth: false,
     focused: false,
   },
-  argTypes: { range: { control: "radio", options: [undefined, "start", "middle", "end"] } },
+
   render: (args) => (
     <div role="grid" aria-label="November 2026">
       <div role="row">
-        <WizCalendarDay {...args} />
+        <WizCalendarDay {...args} aria-label={`${args.date} November 2026`} />
       </div>
     </div>
   ),

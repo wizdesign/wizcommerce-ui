@@ -1,15 +1,30 @@
 import type { Meta, StoryObj } from "@storybook/react";
 import { WizAvatar } from "./WizAvatar";
+import { choose } from "../_story/controls";
 
 const meta: Meta<typeof WizAvatar> = {
   title: "Atoms/WizAvatar",
   component: WizAvatar,
+  argTypes: {
+    name: choose({
+      "Tanya Thomas": "Tanya Thomas",
+      "Priya Sharma": "Priya Sharma",
+      "Marco Ruiz": "Marco Ruiz",
+      "(no name)": undefined,
+    }),
+    initials: choose({ "(from the name)": undefined, TT: "TT", PS: "PS", M: "M" }),
+    src: choose({
+      "(no photo)": undefined,
+      "Sample photo": "/figma-assets/avatar.png",
+      "Broken link (falls back)": "/missing-photo.png",
+    }),
+  },
   args: { name: "Tanya Thomas", size: "md" },
 };
 export default meta;
 
 export const Playground: StoryObj<typeof WizAvatar> = {};
-export const Photo: StoryObj<typeof WizAvatar> = { args: { src: "/figma-assets/avatar.png" } };
+export const Photo: StoryObj<typeof WizAvatar> = { args: { src: "Sample photo" } };
 export const NoName: StoryObj<typeof WizAvatar> = {
   name: "No name or photo",
   args: { name: undefined },

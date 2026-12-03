@@ -1,9 +1,11 @@
 import type { Meta, StoryObj } from "@storybook/react";
 import { WizNavIconButton } from "./WizNavIconButton";
+import { pick } from "../_story/controls";
 
 const meta: Meta<typeof WizNavIconButton> = {
   title: "Atoms/WizNavIconButton",
   component: WizNavIconButton,
+  argTypes: { "aria-label": pick(["Wishlist", "Search", "Cart", "Notifications"]) },
   args: { icon: "heart", "aria-label": "Wishlist", size: "md", active: false },
 };
 export default meta;

@@ -2,12 +2,18 @@ import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/react";
 import { WizCheckbox } from "../WizCheckbox";
 import { WizFilterDropdown } from "./WizFilterDropdown";
+import { choose, hidden, pick } from "../_story/controls";
 
 const meta: Meta<typeof WizFilterDropdown> = {
   title: "Atoms/WizFilterDropdown",
   component: WizFilterDropdown,
+  argTypes: {
+    label: pick(["Price", "Category", "Brand", "Under $50"]),
+    subtext: choose({ "(none)": undefined, Subtext: "Subtext", "Any price": "Any price" }),
+    menu: hidden,
+  },
   // menu is a slot for a whole menu; the WithMenu story shows it.
-  argTypes: { menu: { control: false } },
+
   args: {
     label: "Price",
     size: "md",

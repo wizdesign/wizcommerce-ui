@@ -1,10 +1,20 @@
 import type { Meta, StoryObj } from "@storybook/react";
 import { WizTooltip } from "../WizTooltip";
 import { WizActionChip } from "./WizActionChip";
+import { choose } from "../_story/controls";
 
 const meta: Meta<typeof WizActionChip> = {
   title: "Atoms/WizActionChip",
   component: WizActionChip,
+  argTypes: {
+    label: choose({
+      "(default for the action)": undefined,
+      "View similar": "View similar",
+      "Add note": "Add note",
+      "3 variants": "3 variants",
+      "12 variants": "12 variants",
+    }),
+  },
   args: { action: "view-similar", size: "sm", selected: false },
 };
 export default meta;

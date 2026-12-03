@@ -3,15 +3,23 @@ import { useTheme } from "@mui/material/styles";
 import { color } from "../theme";
 import { iconNames } from "../icons";
 import { WizButton } from "./WizButton";
+import { choose, pick } from "../_story/controls";
 
 const meta: Meta<typeof WizButton> = {
   title: "Atoms/WizButton",
   component: WizButton,
-  args: { label: "Place order", variant: "primary", size: "md", surface: "default" },
   argTypes: {
-    iconLeft: { control: "select", options: [undefined, ...iconNames] },
-    iconRight: { control: "select", options: [undefined, ...iconNames] },
+    label: pick(["Place order", "Save draft", "Cancel", "Delete order", "Button"]),
+    iconLeft: choose({
+      "(none)": undefined,
+      ...Object.fromEntries(iconNames.map((n) => [n, n])),
+    }),
+    iconRight: choose({
+      "(none)": undefined,
+      ...Object.fromEntries(iconNames.map((n) => [n, n])),
+    }),
   },
+  args: { label: "Place order", variant: "primary", size: "md", surface: "default" },
 };
 export default meta;
 

@@ -1,12 +1,21 @@
 import type { Meta, StoryObj } from "@storybook/react";
 import { WizKeyValueRow } from "../WizKeyValueRow";
 import { WizStatusIcon } from "./WizStatusIcon";
+import { choose } from "../_story/controls";
 
 const LABEL = { loading: "Syncing", success: "Synced", error: "Sync failed" } as const;
 
 const meta: Meta<typeof WizStatusIcon> = {
   title: "Atoms/WizStatusIcon",
   component: WizStatusIcon,
+  argTypes: {
+    label: choose({
+      "(none: a visible label is next to it)": undefined,
+      "Sync failed": "Sync failed",
+      Synced: "Synced",
+      Syncing: "Syncing",
+    }),
+  },
   args: { state: "success" },
 };
 export default meta;

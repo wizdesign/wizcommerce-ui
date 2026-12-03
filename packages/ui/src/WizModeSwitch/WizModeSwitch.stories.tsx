@@ -1,11 +1,21 @@
 import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/react";
 import { WizModeSwitch } from "./WizModeSwitch";
+import { pick } from "../_story/controls";
 
 const meta: Meta<typeof WizModeSwitch> = {
   title: "Atoms/WizModeSwitch",
   component: WizModeSwitch,
-  args: { checked: false, styleVariant: "filled" },
+  argTypes: {
+    orderLabel: pick(["Order Mode", "Order"]),
+    selectLabel: pick(["Select Mode", "Select"]),
+  },
+  args: {
+    checked: false,
+    styleVariant: "filled",
+    orderLabel: "Order Mode",
+    selectLabel: "Select Mode",
+  },
 };
 export default meta;
 

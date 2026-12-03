@@ -1,10 +1,15 @@
 import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/react";
 import { WizCategoryPill } from "./WizCategoryPill";
+import { pick } from "../_story/controls";
 
 const meta: Meta<typeof WizCategoryPill> = {
   title: "Atoms/WizCategoryPill",
   component: WizCategoryPill,
+  argTypes: {
+    label: pick(["Bath Vanity Light", "Pendants", "Chandeliers", "Flush mounts"]),
+    count: pick(["(30,269)", "(1,204)", "(18)"]),
+  },
   args: {
     label: "Bath Vanity Light",
     count: "(30,269)",

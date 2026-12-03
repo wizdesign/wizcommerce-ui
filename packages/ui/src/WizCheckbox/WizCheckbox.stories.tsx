@@ -1,11 +1,20 @@
 import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/react";
 import { WizCheckbox } from "./WizCheckbox";
+import { choose } from "../_story/controls";
 
 const meta: Meta<typeof WizCheckbox> = {
   title: "Atoms/WizCheckbox",
   component: WizCheckbox,
-  argTypes: { label: { control: "text" } },
+  argTypes: {
+    label: choose({
+      "In stock only": "In stock only",
+      "Free shipping": "Free shipping",
+      Label: "Label",
+      "(no label: needs aria-label)": undefined,
+    }),
+  },
+
   args: { label: "In stock only", color: "orange" },
 };
 export default meta;

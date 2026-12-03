@@ -1,14 +1,24 @@
 import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/react";
 import { WizVariantSwatch } from "./WizVariantSwatch";
+import { choose, pick } from "../_story/controls";
 
 const meta: Meta<typeof WizVariantSwatch> = {
   title: "Atoms/WizVariantSwatch",
   component: WizVariantSwatch,
+  argTypes: {
+    label: pick(["Champagne", "Matte black", "Bronze", "Variant name"]),
+    caption: pick(["In stock", "Label", "Ships in 2 weeks"]),
+    src: choose({ "Sample photo": "/figma-assets/swatch.jpg", "(no photo)": undefined }),
+    swatch: {
+      control: { type: "color", presetColors: ["#d8c3a5", "#2b2b2b", "#8c6239", "#8a2fc8"] },
+    },
+  },
   args: {
     content: "image",
     label: "Champagne",
-    src: "/figma-assets/swatch.jpg",
+    src: "Sample photo",
+    swatch: "#d8c3a5",
     size: "md",
     selected: false,
     unavailable: false,

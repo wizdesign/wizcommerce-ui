@@ -1,11 +1,17 @@
 import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/react";
 import { WizTreeNode } from "./WizTreeNode";
+import { choose, pick } from "../_story/controls";
 
 const meta: Meta<typeof WizTreeNode> = {
   title: "Atoms/WizTreeNode",
   component: WizTreeNode,
-  argTypes: { checked: { control: "radio", options: [false, true, "mixed"] } },
+  argTypes: {
+    label: pick(["Gifts", "Candles", "A very long category name that truncates"]),
+    count: pick(["(1)", "(12)", "(1,204)"]),
+    checked: choose({ Unchecked: false, Checked: true, "Mixed (some children)": "mixed" }),
+  },
+
   args: {
     label: "Gifts",
     count: "(1)",

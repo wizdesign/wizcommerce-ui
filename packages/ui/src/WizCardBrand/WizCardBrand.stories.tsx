@@ -1,10 +1,12 @@
 import type { Meta, StoryObj } from "@storybook/react";
 import { WizKeyValueRow } from "../WizKeyValueRow";
 import { WizCardBrand } from "./WizCardBrand";
+import { pick } from "../_story/controls";
 
 const meta: Meta<typeof WizCardBrand> = {
   title: "Atoms/WizCardBrand",
   component: WizCardBrand,
+  argTypes: { label: pick(["AMEX", "Discover", "Diners Club", "JCB"]) },
   args: { brand: "visa", label: "AMEX" },
 };
 export default meta;

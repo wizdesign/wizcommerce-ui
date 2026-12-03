@@ -1,10 +1,16 @@
 import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/react";
 import { WizWeekDay } from "./WizWeekDay";
+import { days, hidden, pick } from "../_story/controls";
 
 const meta: Meta<typeof WizWeekDay> = {
   title: "Atoms/WizWeekDay",
   component: WizWeekDay,
+  argTypes: {
+    weekday: pick(["SUN", "MON", "TUE", "WED", "THU", "FRI", "SAT"]),
+    date: pick(days),
+    "aria-label": hidden,
+  },
   args: {
     weekday: "SUN",
     date: "26",
@@ -14,7 +20,7 @@ const meta: Meta<typeof WizWeekDay> = {
   },
   render: (args) => (
     <div role="listbox" aria-label="Delivery day">
-      <WizWeekDay {...args} />
+      <WizWeekDay {...args} aria-label={`${args.weekday} ${args.date} November`} />
     </div>
   ),
 };

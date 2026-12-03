@@ -1,9 +1,18 @@
 import type { Meta, StoryObj } from "@storybook/react";
 import { WizBadge } from "./WizBadge";
+import { choose, pick } from "../_story/controls";
 
 const meta: Meta<typeof WizBadge> = {
   title: "Atoms/WizBadge",
   component: WizBadge,
+  argTypes: {
+    label: pick(["Delivered", "Pending", "Cancelled", "Partially paid", "Label"]),
+    infoTooltip: choose({
+      "(none)": undefined,
+      "$400 of $1,153.50 received": "$400 of $1,153.50 received",
+      "Awaiting carrier pickup": "Awaiting carrier pickup",
+    }),
+  },
   args: { label: "Delivered", type: "filled", color: "green", size: "sm" },
 };
 export default meta;

@@ -1,17 +1,20 @@
 import type { Meta, StoryObj } from "@storybook/react";
 import { WizRadio } from "./WizRadio";
+import { hidden, pick } from "../_story/controls";
 
 const meta: Meta<typeof WizRadio> = {
   title: "Atoms/WizRadio",
   component: WizRadio,
   argTypes: {
-    label: { control: "text" },
-    name: {
-      control: "text",
-      description: "HTML name: radios with the same name form one group.",
-      table: { type: { summary: "string" } },
-    },
+    label: pick([
+      "Ship to billing address",
+      "Standard (5–7 days)",
+      "Express (2 days)",
+      "Label",
+    ]),
+    name: hidden,
   },
+
   args: { label: "Ship to billing address", name: "demo" },
 };
 export default meta;

@@ -2,10 +2,20 @@ import type { Meta, StoryObj } from "@storybook/react";
 import { WizButton } from "../WizButton";
 import { WizBadge } from "../WizBadge";
 import { WizTooltip } from "./WizTooltip";
+import { pick } from "../_story/controls";
 
 const meta: Meta<typeof WizTooltip> = {
   title: "Atoms/WizTooltip",
   component: WizTooltip,
+  argTypes: {
+    text: pick([
+      "$400 of $1,153.50 received",
+      "Tax is calculated at checkout",
+      "This is a tooltip",
+      "A longer hint that wraps onto a second line once it reaches the tooltip's maximum width",
+    ]),
+    delay: pick([0, 200, 500, 1000]),
+  },
   args: { text: "$400 of $1,153.50 received", size: "sm", placement: "top", asLabel: false },
   parameters: { layout: "centered" },
   // As in the WizBadge doc: the badge with an info icon is the tooltip's focusable anchor.

@@ -1,10 +1,15 @@
 import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/react";
 import { WizTab } from "./WizTab";
+import { pick } from "../_story/controls";
 
 const meta: Meta<typeof WizTab> = {
   title: "Atoms/WizTab",
   component: WizTab,
+  argTypes: {
+    label: pick(["Quotes", "Orders", "Invoices", "Tab1"]),
+    count: pick(["1", "3", "12", "99+"]),
+  },
   args: { label: "Quotes", variant: "chip", selected: true, count: "3", showChevron: false },
   render: (args) => (
     <div role="tablist" aria-label="Orders">

@@ -1,7 +1,8 @@
 /**
  * Opens every component's Playground story and sets every option of every control (each
  * dropdown/radio value, both boolean values), failing if any combination shows Storybook's
- * error screen. Storybook must be running. Usage: pnpm check:playgrounds
+ * error screen, or if any control isn't a click control (dropdown, radio, slider, colour picker or
+ * switch). Storybook must be running. Usage: pnpm check:playgrounds
  */
 import { chromium } from "playwright";
 
@@ -23,10 +24,15 @@ const SWEEP = `async (storyId) => {
   // Every prop must come from the component's types (react-docgen), never guessed from the
   // story's sample values; a guessed prop shows a text box where a choice belongs.
   for (const [k, a] of Object.entries(ctx.argTypes)) {
-    if (a.control && !a.table?.type?.summary) errors.push(k + ": not read from the component's types (restart Storybook?)");
+    if (!a.control || a.control.disable || a.table?.disable) continue; // deliberately hidden
+    if (!a.table?.type?.summary) errors.push(k + ": not read from the component's types (restart Storybook?)");
     const part = '("[^"]*"|\\d+|true|false|boolean)';
     const literal = new RegExp("^" + part + "( \\| " + part + ")+$").test(a.table?.type?.summary ?? "");
     if (literal && !a.options) errors.push(k + ": has fixed values " + a.table.type.summary + " but no dropdown");
+    // Everything must be set by clicking: no free-text, number or code-editor boxes.
+    const type = a.control && !a.control.disable ? a.control.type : null;
+    if (type && !a.options && !["boolean", "range", "color", "select", "radio", "inline-radio", "check", "inline-check"].includes(type))
+      errors.push(k + ": is a " + type + " box; give it a dropdown, slider, colour picker or switch");
   }
   for (const [k, a] of Object.entries(ctx.argTypes)) {
     const opts = a.options ?? (a.control?.type === "boolean" ? [true, false] : null);

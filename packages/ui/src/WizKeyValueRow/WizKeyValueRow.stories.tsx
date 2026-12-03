@@ -1,10 +1,20 @@
 import type { Meta, StoryObj } from "@storybook/react";
 import { WizKeyValueRow } from "./WizKeyValueRow";
+import { pick } from "../_story/controls";
 
 const meta: Meta<typeof WizKeyValueRow> = {
   title: "Atoms/WizKeyValueRow",
   component: WizKeyValueRow,
-  argTypes: { label: { control: "text" }, value: { control: "text" } },
+  argTypes: {
+    label: pick(["Payment terms", "Ship to", "Order date", "Property name"]),
+    value: pick([
+      "Net 30",
+      "Hollis & Co., 418 Market Street, San Francisco, CA 94111",
+      "18 Nov 2026",
+      "Value",
+    ]),
+  },
+
   args: { label: "Payment terms", value: "Net 30" },
   render: (args) => (
     <dl style={{ margin: 0, width: 480 }}>

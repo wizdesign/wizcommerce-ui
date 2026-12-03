@@ -1,10 +1,15 @@
 import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/react";
 import { WizFilterTabItem } from "./WizFilterTabItem";
+import { pick, slider } from "../_story/controls";
 
 const meta: Meta<typeof WizFilterTabItem> = {
   title: "Atoms/WizFilterTabItem",
   component: WizFilterTabItem,
+  argTypes: {
+    label: pick(["Quick Filters", "Category", "Price", "A very long filter group name"]),
+    count: slider(0, 20),
+  },
   args: { label: "Quick Filters", count: 1, selected: false },
   render: (args) => (
     <div role="tablist" aria-orientation="vertical" style={{ width: 200 }}>

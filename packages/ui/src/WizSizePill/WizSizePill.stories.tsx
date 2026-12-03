@@ -1,17 +1,22 @@
 import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/react";
 import { WizSizePill } from "./WizSizePill";
+import { hidden, pick } from "../_story/controls";
+
+// Each size read in words, as the doc asks (labels like 8′ × 10′ read badly aloud).
+const SPOKEN: Record<string, string> = {
+  "8′ × 10′": "8 by 10 feet",
+  "5′ × 8′": "5 by 8 feet",
+  "9′ × 12′": "9 by 12 feet",
+  "23′ × 23′": "23 by 23 feet",
+};
 
 const meta: Meta<typeof WizSizePill> = {
   title: "Atoms/WizSizePill",
   component: WizSizePill,
-  argTypes: {
-    "aria-label": {
-      control: "text",
-      description: 'The size in words for screen readers, e.g. "8 by 10 feet".',
-      table: { type: { summary: "string" } },
-    },
-  },
+  argTypes: { label: pick(Object.keys(SPOKEN)), "aria-label": hidden },
+  render: (args) => <WizSizePill {...args} aria-label={SPOKEN[args.label]} />,
+
   args: {
     label: "8′ × 10′",
     "aria-label": "8 by 10 feet",
