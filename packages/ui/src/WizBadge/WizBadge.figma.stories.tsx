@@ -2085,7 +2085,7 @@ export const TypeFilledSizeSmColorGreenShapeSquaredIconPositionTrailing: StoryOb
       Shape: "Squared",
       "Icon Position": "Trailing",
     },
-    { w: 60, h: 24 },
+    { w: 44, h: 24 },
   ),
   name: "Type=Filled, Size=sm, Color=Green, Shape=Squared, Icon Position=Trailing",
 };
@@ -2102,7 +2102,7 @@ export const TypeFilledSizeSmColorGreenShapeSquaredIconPositionLeading: StoryObj
       Shape: "Squared",
       "Icon Position": "Leading",
     },
-    { w: 60, h: 24 },
+    { w: 44, h: 24 },
   ),
   name: "Type=Filled, Size=sm, Color=Green, Shape=Squared, Icon Position=Leading",
 };
@@ -2119,7 +2119,7 @@ export const TypeFilledSizeMdColorGreenShapeSquaredIconPositionTrailing: StoryOb
       Shape: "Squared",
       "Icon Position": "Trailing",
     },
-    { w: 64, h: 32 },
+    { w: 48, h: 32 },
   ),
   name: "Type=Filled, Size=md, Color=Green, Shape=Squared, Icon Position=Trailing",
 };
@@ -2136,7 +2136,7 @@ export const TypeFilledSizeMdColorGreenShapeSquaredIconPositionLeading: StoryObj
       Shape: "Squared",
       "Icon Position": "Leading",
     },
-    { w: 64, h: 32 },
+    { w: 48, h: 32 },
   ),
   name: "Type=Filled, Size=md, Color=Green, Shape=Squared, Icon Position=Leading",
 };
@@ -2153,7 +2153,7 @@ export const TypeFilledSizeSmColorRedShapeSquaredIconPositionTrailing: StoryObj 
       Shape: "Squared",
       "Icon Position": "Trailing",
     },
-    { w: 60, h: 24 },
+    { w: 44, h: 24 },
   ),
   name: "Type=Filled, Size=sm, Color=Red, Shape=Squared, Icon Position=Trailing",
 };
@@ -2170,7 +2170,7 @@ export const TypeFilledSizeSmColorRedShapeSquaredIconPositionLeading: StoryObj =
       Shape: "Squared",
       "Icon Position": "Leading",
     },
-    { w: 60, h: 24 },
+    { w: 44, h: 24 },
   ),
   name: "Type=Filled, Size=sm, Color=Red, Shape=Squared, Icon Position=Leading",
 };
@@ -2187,7 +2187,7 @@ export const TypeFilledSizeMdColorRedShapeSquaredIconPositionTrailing: StoryObj 
       Shape: "Squared",
       "Icon Position": "Trailing",
     },
-    { w: 64, h: 32 },
+    { w: 48, h: 32 },
   ),
   name: "Type=Filled, Size=md, Color=Red, Shape=Squared, Icon Position=Trailing",
 };
@@ -2204,7 +2204,7 @@ export const TypeFilledSizeMdColorRedShapeSquaredIconPositionLeading: StoryObj =
       Shape: "Squared",
       "Icon Position": "Leading",
     },
-    { w: 64, h: 32 },
+    { w: 48, h: 32 },
   ),
   name: "Type=Filled, Size=md, Color=Red, Shape=Squared, Icon Position=Leading",
 };
@@ -2221,7 +2221,7 @@ export const TypeFilledSizeSmColorYellowShapeSquaredIconPositionTrailing: StoryO
       Shape: "Squared",
       "Icon Position": "Trailing",
     },
-    { w: 60, h: 24 },
+    { w: 44, h: 24 },
   ),
   name: "Type=Filled, Size=sm, Color=Yellow, Shape=Squared, Icon Position=Trailing",
 };
@@ -2238,7 +2238,7 @@ export const TypeFilledSizeSmColorYellowShapeSquaredIconPositionLeading: StoryOb
       Shape: "Squared",
       "Icon Position": "Leading",
     },
-    { w: 60, h: 24 },
+    { w: 44, h: 24 },
   ),
   name: "Type=Filled, Size=sm, Color=Yellow, Shape=Squared, Icon Position=Leading",
 };
@@ -2255,7 +2255,7 @@ export const TypeFilledSizeMdColorYellowShapeSquaredIconPositionTrailing: StoryO
       Shape: "Squared",
       "Icon Position": "Trailing",
     },
-    { w: 64, h: 32 },
+    { w: 48, h: 32 },
   ),
   name: "Type=Filled, Size=md, Color=Yellow, Shape=Squared, Icon Position=Trailing",
 };
@@ -2272,7 +2272,7 @@ export const TypeFilledSizeMdColorYellowShapeSquaredIconPositionLeading: StoryOb
       Shape: "Squared",
       "Icon Position": "Leading",
     },
-    { w: 64, h: 32 },
+    { w: 48, h: 32 },
   ),
   name: "Type=Filled, Size=md, Color=Yellow, Shape=Squared, Icon Position=Leading",
 };
@@ -2289,7 +2289,7 @@ export const TypeFilledSizeSmColorPurpleShapeSquaredIconPositionTrailing: StoryO
       Shape: "Squared",
       "Icon Position": "Trailing",
     },
-    { w: 60, h: 24 },
+    { w: 44, h: 24 },
   ),
   name: "Type=Filled, Size=sm, Color=Purple, Shape=Squared, Icon Position=Trailing",
 };
@@ -2306,7 +2306,7 @@ export const TypeFilledSizeSmColorPurpleShapeSquaredIconPositionLeading: StoryOb
       Shape: "Squared",
       "Icon Position": "Leading",
     },
-    { w: 60, h: 24 },
+    { w: 44, h: 24 },
   ),
   name: "Type=Filled, Size=sm, Color=Purple, Shape=Squared, Icon Position=Leading",
 };
@@ -2323,7 +2323,7 @@ export const TypeFilledSizeMdColorPurpleShapeSquaredIconPositionTrailing: StoryO
       Shape: "Squared",
       "Icon Position": "Trailing",
     },
-    { w: 64, h: 32 },
+    { w: 48, h: 32 },
   ),
   name: "Type=Filled, Size=md, Color=Purple, Shape=Squared, Icon Position=Trailing",
 };
@@ -2340,7 +2340,7 @@ export const TypeFilledSizeMdColorPurpleShapeSquaredIconPositionLeading: StoryOb
       Shape: "Squared",
       "Icon Position": "Leading",
     },
-    { w: 64, h: 32 },
+    { w: 48, h: 32 },
   ),
   name: "Type=Filled, Size=md, Color=Purple, Shape=Squared, Icon Position=Leading",
 };
@@ -2357,7 +2357,7 @@ export const TypeFilledSizeSmColorBlueShapeSquaredIconPositionTrailing: StoryObj
       Shape: "Squared",
       "Icon Position": "Trailing",
     },
-    { w: 60, h: 24 },
+    { w: 44, h: 24 },
   ),
   name: "Type=Filled, Size=sm, Color=Blue, Shape=Squared, Icon Position=Trailing",
 };
@@ -2374,7 +2374,7 @@ export const TypeFilledSizeSmColorBlueShapeSquaredIconPositionLeading: StoryObj 
       Shape: "Squared",
       "Icon Position": "Leading",
     },
-    { w: 60, h: 24 },
+    { w: 44, h: 24 },
   ),
   name: "Type=Filled, Size=sm, Color=Blue, Shape=Squared, Icon Position=Leading",
 };
@@ -2391,7 +2391,7 @@ export const TypeFilledSizeMdColorBlueShapeSquaredIconPositionTrailing: StoryObj
       Shape: "Squared",
       "Icon Position": "Trailing",
     },
-    { w: 64, h: 32 },
+    { w: 48, h: 32 },
   ),
   name: "Type=Filled, Size=md, Color=Blue, Shape=Squared, Icon Position=Trailing",
 };
@@ -2408,7 +2408,7 @@ export const TypeFilledSizeMdColorBlueShapeSquaredIconPositionLeading: StoryObj 
       Shape: "Squared",
       "Icon Position": "Leading",
     },
-    { w: 64, h: 32 },
+    { w: 48, h: 32 },
   ),
   name: "Type=Filled, Size=md, Color=Blue, Shape=Squared, Icon Position=Leading",
 };
@@ -2425,7 +2425,7 @@ export const TypeFilledSizeSmColorOrangeShapeSquaredIconPositionTrailing: StoryO
       Shape: "Squared",
       "Icon Position": "Trailing",
     },
-    { w: 60, h: 24 },
+    { w: 44, h: 24 },
   ),
   name: "Type=Filled, Size=sm, Color=Orange, Shape=Squared, Icon Position=Trailing",
 };
@@ -2442,7 +2442,7 @@ export const TypeFilledSizeSmColorOrangeShapeSquaredIconPositionLeading: StoryOb
       Shape: "Squared",
       "Icon Position": "Leading",
     },
-    { w: 60, h: 24 },
+    { w: 44, h: 24 },
   ),
   name: "Type=Filled, Size=sm, Color=Orange, Shape=Squared, Icon Position=Leading",
 };
@@ -2459,7 +2459,7 @@ export const TypeFilledSizeMdColorOrangeShapeSquaredIconPositionTrailing: StoryO
       Shape: "Squared",
       "Icon Position": "Trailing",
     },
-    { w: 64, h: 32 },
+    { w: 48, h: 32 },
   ),
   name: "Type=Filled, Size=md, Color=Orange, Shape=Squared, Icon Position=Trailing",
 };
@@ -2476,7 +2476,7 @@ export const TypeFilledSizeMdColorOrangeShapeSquaredIconPositionLeading: StoryOb
       Shape: "Squared",
       "Icon Position": "Leading",
     },
-    { w: 64, h: 32 },
+    { w: 48, h: 32 },
   ),
   name: "Type=Filled, Size=md, Color=Orange, Shape=Squared, Icon Position=Leading",
 };
@@ -2493,7 +2493,7 @@ export const TypeFilledSizeSmColorNeutralInverseShapeSquaredIconPositionTrailing
       Shape: "Squared",
       "Icon Position": "Trailing",
     },
-    { w: 60, h: 24 },
+    { w: 44, h: 24 },
   ),
   name: "Type=Filled, Size=sm, Color=Neutral - Inverse, Shape=Squared, Icon Position=Trailing",
 };
@@ -2510,7 +2510,7 @@ export const TypeFilledSizeSmColorNeutralInverseShapeSquaredIconPositionLeading:
       Shape: "Squared",
       "Icon Position": "Leading",
     },
-    { w: 60, h: 24 },
+    { w: 44, h: 24 },
   ),
   name: "Type=Filled, Size=sm, Color=Neutral - Inverse, Shape=Squared, Icon Position=Leading",
 };
@@ -2527,7 +2527,7 @@ export const TypeFilledSizeMdColorNeutralInverseShapeSquaredIconPositionTrailing
       Shape: "Squared",
       "Icon Position": "Trailing",
     },
-    { w: 64, h: 32 },
+    { w: 48, h: 32 },
   ),
   name: "Type=Filled, Size=md, Color=Neutral - Inverse, Shape=Squared, Icon Position=Trailing",
 };
@@ -2544,7 +2544,7 @@ export const TypeFilledSizeMdColorNeutralInverseShapeSquaredIconPositionLeading:
       Shape: "Squared",
       "Icon Position": "Leading",
     },
-    { w: 64, h: 32 },
+    { w: 48, h: 32 },
   ),
   name: "Type=Filled, Size=md, Color=Neutral - Inverse, Shape=Squared, Icon Position=Leading",
 };

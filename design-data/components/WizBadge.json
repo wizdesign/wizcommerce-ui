@@ -12280,7 +12280,7 @@
    "tree": {
     "n": "Type=Filled, Size=sm, Color=Green, Shape=Squared, Icon Position=Trailing",
     "t": "COMPONENT",
-    "w": 60,
+    "w": 44,
     "h": 24,
     "layout": {
      "mode": "HORIZONTAL",
@@ -12338,11 +12338,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 40,
       "y": 6,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -12365,7 +12367,7 @@
    "tree": {
     "n": "Type=Filled, Size=sm, Color=Green, Shape=Squared, Icon Position=Leading",
     "t": "COMPONENT",
-    "w": 60,
+    "w": 44,
     "h": 24,
     "layout": {
      "mode": "HORIZONTAL",
@@ -12402,11 +12404,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 8,
       "y": 6,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -12418,7 +12422,7 @@
       "t": "TEXT",
       "w": 28,
       "h": 16,
-      "x": 24,
+      "x": 8,
       "y": 4,
       "sizing": "HUG/HUG",
       "maxW": 200,
@@ -12450,7 +12454,7 @@
    "tree": {
     "n": "Type=Filled, Size=md, Color=Green, Shape=Squared, Icon Position=Trailing",
     "t": "COMPONENT",
-    "w": 64,
+    "w": 48,
     "h": 32,
     "layout": {
      "mode": "HORIZONTAL",
@@ -12508,11 +12512,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 44,
       "y": 10,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -12535,7 +12541,7 @@
    "tree": {
     "n": "Type=Filled, Size=md, Color=Green, Shape=Squared, Icon Position=Leading",
     "t": "COMPONENT",
-    "w": 64,
+    "w": 48,
     "h": 32,
     "layout": {
      "mode": "HORIZONTAL",
@@ -12572,11 +12578,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 8,
       "y": 10,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -12588,7 +12596,7 @@
       "t": "TEXT",
       "w": 32,
       "h": 18,
-      "x": 24,
+      "x": 8,
       "y": 7,
       "sizing": "HUG/HUG",
       "maxW": 240,
@@ -12620,7 +12628,7 @@
    "tree": {
     "n": "Type=Filled, Size=sm, Color=Red, Shape=Squared, Icon Position=Trailing",
     "t": "COMPONENT",
-    "w": 60,
+    "w": 44,
     "h": 24,
     "layout": {
      "mode": "HORIZONTAL",
@@ -12678,11 +12686,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 40,
       "y": 6,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -12705,7 +12715,7 @@
    "tree": {
     "n": "Type=Filled, Size=sm, Color=Red, Shape=Squared, Icon Position=Leading",
     "t": "COMPONENT",
-    "w": 60,
+    "w": 44,
     "h": 24,
     "layout": {
      "mode": "HORIZONTAL",
@@ -12742,11 +12752,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 8,
       "y": 6,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -12758,7 +12770,7 @@
       "t": "TEXT",
       "w": 28,
       "h": 16,
-      "x": 24,
+      "x": 8,
       "y": 4,
       "sizing": "HUG/HUG",
       "maxW": 200,
@@ -12790,7 +12802,7 @@
    "tree": {
     "n": "Type=Filled, Size=md, Color=Red, Shape=Squared, Icon Position=Trailing",
     "t": "COMPONENT",
-    "w": 64,
+    "w": 48,
     "h": 32,
     "layout": {
      "mode": "HORIZONTAL",
@@ -12848,11 +12860,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 44,
       "y": 10,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -12875,7 +12889,7 @@
    "tree": {
     "n": "Type=Filled, Size=md, Color=Red, Shape=Squared, Icon Position=Leading",
     "t": "COMPONENT",
-    "w": 64,
+    "w": 48,
     "h": 32,
     "layout": {
      "mode": "HORIZONTAL",
@@ -12912,11 +12926,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 8,
       "y": 10,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -12928,7 +12944,7 @@
       "t": "TEXT",
       "w": 32,
       "h": 18,
-      "x": 24,
+      "x": 8,
       "y": 7,
       "sizing": "HUG/HUG",
       "maxW": 240,
@@ -12960,7 +12976,7 @@
    "tree": {
     "n": "Type=Filled, Size=sm, Color=Yellow, Shape=Squared, Icon Position=Trailing",
     "t": "COMPONENT",
-    "w": 60,
+    "w": 44,
     "h": 24,
     "layout": {
      "mode": "HORIZONTAL",
@@ -13018,11 +13034,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 40,
       "y": 6,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -13045,7 +13063,7 @@
    "tree": {
     "n": "Type=Filled, Size=sm, Color=Yellow, Shape=Squared, Icon Position=Leading",
     "t": "COMPONENT",
-    "w": 60,
+    "w": 44,
     "h": 24,
     "layout": {
      "mode": "HORIZONTAL",
@@ -13082,11 +13100,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 8,
       "y": 6,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -13098,7 +13118,7 @@
       "t": "TEXT",
       "w": 28,
       "h": 16,
-      "x": 24,
+      "x": 8,
       "y": 4,
       "sizing": "HUG/HUG",
       "maxW": 200,
@@ -13130,7 +13150,7 @@
    "tree": {
     "n": "Type=Filled, Size=md, Color=Yellow, Shape=Squared, Icon Position=Trailing",
     "t": "COMPONENT",
-    "w": 64,
+    "w": 48,
     "h": 32,
     "layout": {
      "mode": "HORIZONTAL",
@@ -13188,11 +13208,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 44,
       "y": 10,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -13215,7 +13237,7 @@
    "tree": {
     "n": "Type=Filled, Size=md, Color=Yellow, Shape=Squared, Icon Position=Leading",
     "t": "COMPONENT",
-    "w": 64,
+    "w": 48,
     "h": 32,
     "layout": {
      "mode": "HORIZONTAL",
@@ -13252,11 +13274,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 8,
       "y": 10,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -13268,7 +13292,7 @@
       "t": "TEXT",
       "w": 32,
       "h": 18,
-      "x": 24,
+      "x": 8,
       "y": 7,
       "sizing": "HUG/HUG",
       "maxW": 240,
@@ -13300,7 +13324,7 @@
    "tree": {
     "n": "Type=Filled, Size=sm, Color=Purple, Shape=Squared, Icon Position=Trailing",
     "t": "COMPONENT",
-    "w": 60,
+    "w": 44,
     "h": 24,
     "layout": {
      "mode": "HORIZONTAL",
@@ -13358,11 +13382,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 40,
       "y": 6,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -13385,7 +13411,7 @@
    "tree": {
     "n": "Type=Filled, Size=sm, Color=Purple, Shape=Squared, Icon Position=Leading",
     "t": "COMPONENT",
-    "w": 60,
+    "w": 44,
     "h": 24,
     "layout": {
      "mode": "HORIZONTAL",
@@ -13422,11 +13448,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 8,
       "y": 6,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -13438,7 +13466,7 @@
       "t": "TEXT",
       "w": 28,
       "h": 16,
-      "x": 24,
+      "x": 8,
       "y": 4,
       "sizing": "HUG/HUG",
       "maxW": 200,
@@ -13470,7 +13498,7 @@
    "tree": {
     "n": "Type=Filled, Size=md, Color=Purple, Shape=Squared, Icon Position=Trailing",
     "t": "COMPONENT",
-    "w": 64,
+    "w": 48,
     "h": 32,
     "layout": {
      "mode": "HORIZONTAL",
@@ -13528,11 +13556,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 44,
       "y": 10,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -13555,7 +13585,7 @@
    "tree": {
     "n": "Type=Filled, Size=md, Color=Purple, Shape=Squared, Icon Position=Leading",
     "t": "COMPONENT",
-    "w": 64,
+    "w": 48,
     "h": 32,
     "layout": {
      "mode": "HORIZONTAL",
@@ -13592,11 +13622,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 8,
       "y": 10,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -13608,7 +13640,7 @@
       "t": "TEXT",
       "w": 32,
       "h": 18,
-      "x": 24,
+      "x": 8,
       "y": 7,
       "sizing": "HUG/HUG",
       "maxW": 240,
@@ -13640,7 +13672,7 @@
    "tree": {
     "n": "Type=Filled, Size=sm, Color=Blue, Shape=Squared, Icon Position=Trailing",
     "t": "COMPONENT",
-    "w": 60,
+    "w": 44,
     "h": 24,
     "layout": {
      "mode": "HORIZONTAL",
@@ -13698,11 +13730,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 40,
       "y": 6,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -13725,7 +13759,7 @@
    "tree": {
     "n": "Type=Filled, Size=sm, Color=Blue, Shape=Squared, Icon Position=Leading",
     "t": "COMPONENT",
-    "w": 60,
+    "w": 44,
     "h": 24,
     "layout": {
      "mode": "HORIZONTAL",
@@ -13762,11 +13796,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 8,
       "y": 6,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -13778,7 +13814,7 @@
       "t": "TEXT",
       "w": 28,
       "h": 16,
-      "x": 24,
+      "x": 8,
       "y": 4,
       "sizing": "HUG/HUG",
       "maxW": 200,
@@ -13810,7 +13846,7 @@
    "tree": {
     "n": "Type=Filled, Size=md, Color=Blue, Shape=Squared, Icon Position=Trailing",
     "t": "COMPONENT",
-    "w": 64,
+    "w": 48,
     "h": 32,
     "layout": {
      "mode": "HORIZONTAL",
@@ -13868,11 +13904,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 44,
       "y": 10,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -13895,7 +13933,7 @@
    "tree": {
     "n": "Type=Filled, Size=md, Color=Blue, Shape=Squared, Icon Position=Leading",
     "t": "COMPONENT",
-    "w": 64,
+    "w": 48,
     "h": 32,
     "layout": {
      "mode": "HORIZONTAL",
@@ -13932,11 +13970,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 8,
       "y": 10,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -13948,7 +13988,7 @@
       "t": "TEXT",
       "w": 32,
       "h": 18,
-      "x": 24,
+      "x": 8,
       "y": 7,
       "sizing": "HUG/HUG",
       "maxW": 240,
@@ -13980,7 +14020,7 @@
    "tree": {
     "n": "Type=Filled, Size=sm, Color=Orange, Shape=Squared, Icon Position=Trailing",
     "t": "COMPONENT",
-    "w": 60,
+    "w": 44,
     "h": 24,
     "layout": {
      "mode": "HORIZONTAL",
@@ -14038,11 +14078,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 40,
       "y": 6,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -14065,7 +14107,7 @@
    "tree": {
     "n": "Type=Filled, Size=sm, Color=Orange, Shape=Squared, Icon Position=Leading",
     "t": "COMPONENT",
-    "w": 60,
+    "w": 44,
     "h": 24,
     "layout": {
      "mode": "HORIZONTAL",
@@ -14102,11 +14144,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 8,
       "y": 6,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -14118,7 +14162,7 @@
       "t": "TEXT",
       "w": 28,
       "h": 16,
-      "x": 24,
+      "x": 8,
       "y": 4,
       "sizing": "HUG/HUG",
       "maxW": 200,
@@ -14150,7 +14194,7 @@
    "tree": {
     "n": "Type=Filled, Size=md, Color=Orange, Shape=Squared, Icon Position=Trailing",
     "t": "COMPONENT",
-    "w": 64,
+    "w": 48,
     "h": 32,
     "layout": {
      "mode": "HORIZONTAL",
@@ -14208,11 +14252,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 44,
       "y": 10,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -14235,7 +14281,7 @@
    "tree": {
     "n": "Type=Filled, Size=md, Color=Orange, Shape=Squared, Icon Position=Leading",
     "t": "COMPONENT",
-    "w": 64,
+    "w": 48,
     "h": 32,
     "layout": {
      "mode": "HORIZONTAL",
@@ -14272,11 +14318,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 8,
       "y": 10,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -14288,7 +14336,7 @@
       "t": "TEXT",
       "w": 32,
       "h": 18,
-      "x": 24,
+      "x": 8,
       "y": 7,
       "sizing": "HUG/HUG",
       "maxW": 240,
@@ -14320,7 +14368,7 @@
    "tree": {
     "n": "Type=Filled, Size=sm, Color=Neutral - Inverse, Shape=Squared, Icon Position=Trailing",
     "t": "COMPONENT",
-    "w": 60,
+    "w": 44,
     "h": 24,
     "layout": {
      "mode": "HORIZONTAL",
@@ -14378,11 +14426,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 40,
       "y": 6,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -14405,7 +14455,7 @@
    "tree": {
     "n": "Type=Filled, Size=sm, Color=Neutral - Inverse, Shape=Squared, Icon Position=Leading",
     "t": "COMPONENT",
-    "w": 60,
+    "w": 44,
     "h": 24,
     "layout": {
      "mode": "HORIZONTAL",
@@ -14442,11 +14492,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 8,
       "y": 6,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -14458,7 +14510,7 @@
       "t": "TEXT",
       "w": 28,
       "h": 16,
-      "x": 24,
+      "x": 8,
       "y": 4,
       "sizing": "HUG/HUG",
       "maxW": 200,
@@ -14490,7 +14542,7 @@
    "tree": {
     "n": "Type=Filled, Size=md, Color=Neutral - Inverse, Shape=Squared, Icon Position=Trailing",
     "t": "COMPONENT",
-    "w": 64,
+    "w": 48,
     "h": 32,
     "layout": {
      "mode": "HORIZONTAL",
@@ -14548,11 +14600,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 44,
       "y": 10,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -14575,7 +14629,7 @@
    "tree": {
     "n": "Type=Filled, Size=md, Color=Neutral - Inverse, Shape=Squared, Icon Position=Leading",
     "t": "COMPONENT",
-    "w": 64,
+    "w": 48,
     "h": 32,
     "layout": {
      "mode": "HORIZONTAL",
@@ -14612,11 +14666,13 @@
      {
       "n": "info-icon",
       "t": "INSTANCE",
+      "hidden": true,
       "w": 12,
       "h": 12,
       "x": 8,
       "y": 10,
       "props": {
+       "visible": "Info Icon",
        "mainComponent": "Icon"
       },
       "sizing": "FIXED/FIXED",
@@ -14628,7 +14684,7 @@
       "t": "TEXT",
       "w": 32,
       "h": 18,
-      "x": 24,
+      "x": 8,
       "y": 7,
       "sizing": "HUG/HUG",
       "maxW": 240,

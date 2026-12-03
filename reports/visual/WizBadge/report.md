@@ -1,6 +1,6 @@
 # WizBadge: Figma vs Storybook
 
-31/148 variants match (pixelmatch threshold 0.1, anti-aliasing ignored, max 0.1% differing pixels).
+43/148 variants match (pixelmatch threshold 0.1, anti-aliasing ignored, max 0.1% differing pixels).
 
 | Variant | Result | Differing pixels | Figma size | Story size |
 |---|---|---|---|---|
@@ -124,31 +124,31 @@
 | Type=Inline, Size=md, Color=Orange, Shape=Rounded, Icon Position=Leading | ❌ differs | 18 (0.581%) | 86×36 | 86×36 |
 | Type=Inline, Size=md, Color=Neutral, Shape=Rounded, Icon Position=Trailing | ✅ match | 0 (0%) | 86×36 | 86×36 |
 | Type=Inline, Size=md, Color=Neutral, Shape=Rounded, Icon Position=Leading | ❌ differs | 18 (0.581%) | 86×36 | 86×36 |
-| Type=Filled, Size=sm, Color=Green, Shape=Squared, Icon Position=Trailing | ❌ differs | 19 (0.33%) | 120×48 | 120×48 |
-| Type=Filled, Size=sm, Color=Green, Shape=Squared, Icon Position=Leading | ❌ differs | 19 (0.33%) | 120×48 | 120×48 |
-| Type=Filled, Size=md, Color=Green, Shape=Squared, Icon Position=Trailing | ❌ differs | 234 (2.856%) | 128×64 | 128×64 |
-| Type=Filled, Size=md, Color=Green, Shape=Squared, Icon Position=Leading | ❌ differs | 133 (1.624%) | 128×64 | 128×64 |
-| Type=Filled, Size=sm, Color=Red, Shape=Squared, Icon Position=Trailing | ❌ differs | 19 (0.33%) | 120×48 | 120×48 |
-| Type=Filled, Size=sm, Color=Red, Shape=Squared, Icon Position=Leading | ❌ differs | 19 (0.33%) | 120×48 | 120×48 |
-| Type=Filled, Size=md, Color=Red, Shape=Squared, Icon Position=Trailing | ❌ differs | 115 (1.404%) | 128×64 | 128×64 |
-| Type=Filled, Size=md, Color=Red, Shape=Squared, Icon Position=Leading | ❌ differs | 14 (0.171%) | 128×64 | 128×64 |
-| Type=Filled, Size=sm, Color=Yellow, Shape=Squared, Icon Position=Trailing | ❌ differs | 118 (2.049%) | 120×48 | 120×48 |
-| Type=Filled, Size=sm, Color=Yellow, Shape=Squared, Icon Position=Leading | ❌ differs | 118 (2.049%) | 120×48 | 120×48 |
-| Type=Filled, Size=md, Color=Yellow, Shape=Squared, Icon Position=Trailing | ❌ differs | 152 (1.855%) | 128×64 | 128×64 |
-| Type=Filled, Size=md, Color=Yellow, Shape=Squared, Icon Position=Leading | ❌ differs | 115 (1.404%) | 128×64 | 128×64 |
-| Type=Filled, Size=sm, Color=Purple, Shape=Squared, Icon Position=Trailing | ❌ differs | 19 (0.33%) | 120×48 | 120×48 |
-| Type=Filled, Size=sm, Color=Purple, Shape=Squared, Icon Position=Leading | ❌ differs | 19 (0.33%) | 120×48 | 120×48 |
-| Type=Filled, Size=md, Color=Purple, Shape=Squared, Icon Position=Trailing | ❌ differs | 115 (1.404%) | 128×64 | 128×64 |
-| Type=Filled, Size=md, Color=Purple, Shape=Squared, Icon Position=Leading | ❌ differs | 14 (0.171%) | 128×64 | 128×64 |
-| Type=Filled, Size=sm, Color=Blue, Shape=Squared, Icon Position=Trailing | ❌ differs | 19 (0.33%) | 120×48 | 120×48 |
-| Type=Filled, Size=sm, Color=Blue, Shape=Squared, Icon Position=Leading | ❌ differs | 19 (0.33%) | 120×48 | 120×48 |
-| Type=Filled, Size=md, Color=Blue, Shape=Squared, Icon Position=Trailing | ❌ differs | 114 (1.392%) | 128×64 | 128×64 |
-| Type=Filled, Size=md, Color=Blue, Shape=Squared, Icon Position=Leading | ❌ differs | 13 (0.159%) | 128×64 | 128×64 |
-| Type=Filled, Size=sm, Color=Orange, Shape=Squared, Icon Position=Trailing | ❌ differs | 19 (0.33%) | 120×48 | 120×48 |
-| Type=Filled, Size=sm, Color=Orange, Shape=Squared, Icon Position=Leading | ❌ differs | 19 (0.33%) | 120×48 | 120×48 |
-| Type=Filled, Size=md, Color=Orange, Shape=Squared, Icon Position=Trailing | ❌ differs | 114 (1.392%) | 128×64 | 128×64 |
-| Type=Filled, Size=md, Color=Orange, Shape=Squared, Icon Position=Leading | ❌ differs | 13 (0.159%) | 128×64 | 128×64 |
-| Type=Filled, Size=sm, Color=Neutral - Inverse, Shape=Squared, Icon Position=Trailing | ❌ differs | 20 (0.347%) | 120×48 | 120×48 |
-| Type=Filled, Size=sm, Color=Neutral - Inverse, Shape=Squared, Icon Position=Leading | ❌ differs | 20 (0.347%) | 120×48 | 120×48 |
-| Type=Filled, Size=md, Color=Neutral - Inverse, Shape=Squared, Icon Position=Trailing | ❌ differs | 235 (2.869%) | 128×64 | 128×64 |
-| Type=Filled, Size=md, Color=Neutral - Inverse, Shape=Squared, Icon Position=Leading | ❌ differs | 134 (1.636%) | 128×64 | 128×64 |
+| Type=Filled, Size=sm, Color=Green, Shape=Squared, Icon Position=Trailing | ❌ differs | 6 (0.142%) | 88×48 | 88×48 |
+| Type=Filled, Size=sm, Color=Green, Shape=Squared, Icon Position=Leading | ❌ differs | 6 (0.142%) | 88×48 | 88×48 |
+| Type=Filled, Size=md, Color=Green, Shape=Squared, Icon Position=Trailing | ❌ differs | 120 (1.953%) | 96×64 | 96×64 |
+| Type=Filled, Size=md, Color=Green, Shape=Squared, Icon Position=Leading | ❌ differs | 120 (1.953%) | 96×64 | 96×64 |
+| Type=Filled, Size=sm, Color=Red, Shape=Squared, Icon Position=Trailing | ❌ differs | 6 (0.142%) | 88×48 | 88×48 |
+| Type=Filled, Size=sm, Color=Red, Shape=Squared, Icon Position=Leading | ❌ differs | 6 (0.142%) | 88×48 | 88×48 |
+| Type=Filled, Size=md, Color=Red, Shape=Squared, Icon Position=Trailing | ✅ match | 1 (0.016%) | 96×64 | 96×64 |
+| Type=Filled, Size=md, Color=Red, Shape=Squared, Icon Position=Leading | ✅ match | 1 (0.016%) | 96×64 | 96×64 |
+| Type=Filled, Size=sm, Color=Yellow, Shape=Squared, Icon Position=Trailing | ✅ match | 3 (0.071%) | 88×48 | 88×48 |
+| Type=Filled, Size=sm, Color=Yellow, Shape=Squared, Icon Position=Leading | ✅ match | 3 (0.071%) | 88×48 | 88×48 |
+| Type=Filled, Size=md, Color=Yellow, Shape=Squared, Icon Position=Trailing | ✅ match | 0 (0%) | 96×64 | 96×64 |
+| Type=Filled, Size=md, Color=Yellow, Shape=Squared, Icon Position=Leading | ✅ match | 0 (0%) | 96×64 | 96×64 |
+| Type=Filled, Size=sm, Color=Purple, Shape=Squared, Icon Position=Trailing | ❌ differs | 6 (0.142%) | 88×48 | 88×48 |
+| Type=Filled, Size=sm, Color=Purple, Shape=Squared, Icon Position=Leading | ❌ differs | 6 (0.142%) | 88×48 | 88×48 |
+| Type=Filled, Size=md, Color=Purple, Shape=Squared, Icon Position=Trailing | ✅ match | 1 (0.016%) | 96×64 | 96×64 |
+| Type=Filled, Size=md, Color=Purple, Shape=Squared, Icon Position=Leading | ✅ match | 1 (0.016%) | 96×64 | 96×64 |
+| Type=Filled, Size=sm, Color=Blue, Shape=Squared, Icon Position=Trailing | ❌ differs | 6 (0.142%) | 88×48 | 88×48 |
+| Type=Filled, Size=sm, Color=Blue, Shape=Squared, Icon Position=Leading | ❌ differs | 6 (0.142%) | 88×48 | 88×48 |
+| Type=Filled, Size=md, Color=Blue, Shape=Squared, Icon Position=Trailing | ✅ match | 0 (0%) | 96×64 | 96×64 |
+| Type=Filled, Size=md, Color=Blue, Shape=Squared, Icon Position=Leading | ✅ match | 0 (0%) | 96×64 | 96×64 |
+| Type=Filled, Size=sm, Color=Orange, Shape=Squared, Icon Position=Trailing | ❌ differs | 6 (0.142%) | 88×48 | 88×48 |
+| Type=Filled, Size=sm, Color=Orange, Shape=Squared, Icon Position=Leading | ❌ differs | 6 (0.142%) | 88×48 | 88×48 |
+| Type=Filled, Size=md, Color=Orange, Shape=Squared, Icon Position=Trailing | ✅ match | 0 (0%) | 96×64 | 96×64 |
+| Type=Filled, Size=md, Color=Orange, Shape=Squared, Icon Position=Leading | ✅ match | 0 (0%) | 96×64 | 96×64 |
+| Type=Filled, Size=sm, Color=Neutral - Inverse, Shape=Squared, Icon Position=Trailing | ❌ differs | 7 (0.166%) | 88×48 | 88×48 |
+| Type=Filled, Size=sm, Color=Neutral - Inverse, Shape=Squared, Icon Position=Leading | ❌ differs | 7 (0.166%) | 88×48 | 88×48 |
+| Type=Filled, Size=md, Color=Neutral - Inverse, Shape=Squared, Icon Position=Trailing | ❌ differs | 121 (1.969%) | 96×64 | 96×64 |
+| Type=Filled, Size=md, Color=Neutral - Inverse, Shape=Squared, Icon Position=Leading | ❌ differs | 121 (1.969%) | 96×64 | 96×64 |

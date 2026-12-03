@@ -1082,253 +1082,253 @@
   {
     "variant": "Type=Filled, Size=sm, Color=Green, Shape=Squared, Icon Position=Trailing",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-sm-color-green-shape-squared-icon-position-trailing",
-    "figmaSize": "120×48",
-    "storySize": "120×48",
+    "figmaSize": "88×48",
+    "storySize": "88×48",
     "status": "diff",
-    "diffPixels": 19,
-    "diffPercent": 0.33
+    "diffPixels": 6,
+    "diffPercent": 0.142
   },
   {
     "variant": "Type=Filled, Size=sm, Color=Green, Shape=Squared, Icon Position=Leading",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-sm-color-green-shape-squared-icon-position-leading",
-    "figmaSize": "120×48",
-    "storySize": "120×48",
+    "figmaSize": "88×48",
+    "storySize": "88×48",
     "status": "diff",
-    "diffPixels": 19,
-    "diffPercent": 0.33
+    "diffPixels": 6,
+    "diffPercent": 0.142
   },
   {
     "variant": "Type=Filled, Size=md, Color=Green, Shape=Squared, Icon Position=Trailing",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-md-color-green-shape-squared-icon-position-trailing",
-    "figmaSize": "128×64",
-    "storySize": "128×64",
+    "figmaSize": "96×64",
+    "storySize": "96×64",
     "status": "diff",
-    "diffPixels": 234,
-    "diffPercent": 2.856
+    "diffPixels": 120,
+    "diffPercent": 1.953
   },
   {
     "variant": "Type=Filled, Size=md, Color=Green, Shape=Squared, Icon Position=Leading",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-md-color-green-shape-squared-icon-position-leading",
-    "figmaSize": "128×64",
-    "storySize": "128×64",
+    "figmaSize": "96×64",
+    "storySize": "96×64",
     "status": "diff",
-    "diffPixels": 133,
-    "diffPercent": 1.624
+    "diffPixels": 120,
+    "diffPercent": 1.953
   },
   {
     "variant": "Type=Filled, Size=sm, Color=Red, Shape=Squared, Icon Position=Trailing",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-sm-color-red-shape-squared-icon-position-trailing",
-    "figmaSize": "120×48",
-    "storySize": "120×48",
+    "figmaSize": "88×48",
+    "storySize": "88×48",
     "status": "diff",
-    "diffPixels": 19,
-    "diffPercent": 0.33
+    "diffPixels": 6,
+    "diffPercent": 0.142
   },
   {
     "variant": "Type=Filled, Size=sm, Color=Red, Shape=Squared, Icon Position=Leading",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-sm-color-red-shape-squared-icon-position-leading",
-    "figmaSize": "120×48",
-    "storySize": "120×48",
+    "figmaSize": "88×48",
+    "storySize": "88×48",
     "status": "diff",
-    "diffPixels": 19,
-    "diffPercent": 0.33
+    "diffPixels": 6,
+    "diffPercent": 0.142
   },
   {
     "variant": "Type=Filled, Size=md, Color=Red, Shape=Squared, Icon Position=Trailing",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-md-color-red-shape-squared-icon-position-trailing",
-    "figmaSize": "128×64",
-    "storySize": "128×64",
-    "status": "diff",
-    "diffPixels": 115,
-    "diffPercent": 1.404
+    "figmaSize": "96×64",
+    "storySize": "96×64",
+    "status": "match",
+    "diffPixels": 1,
+    "diffPercent": 0.016
   },
   {
     "variant": "Type=Filled, Size=md, Color=Red, Shape=Squared, Icon Position=Leading",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-md-color-red-shape-squared-icon-position-leading",
-    "figmaSize": "128×64",
-    "storySize": "128×64",
-    "status": "diff",
-    "diffPixels": 14,
-    "diffPercent": 0.171
+    "figmaSize": "96×64",
+    "storySize": "96×64",
+    "status": "match",
+    "diffPixels": 1,
+    "diffPercent": 0.016
   },
   {
     "variant": "Type=Filled, Size=sm, Color=Yellow, Shape=Squared, Icon Position=Trailing",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-sm-color-yellow-shape-squared-icon-position-trailing",
-    "figmaSize": "120×48",
-    "storySize": "120×48",
-    "status": "diff",
-    "diffPixels": 118,
-    "diffPercent": 2.049
+    "figmaSize": "88×48",
+    "storySize": "88×48",
+    "status": "match",
+    "diffPixels": 3,
+    "diffPercent": 0.071
   },
   {
     "variant": "Type=Filled, Size=sm, Color=Yellow, Shape=Squared, Icon Position=Leading",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-sm-color-yellow-shape-squared-icon-position-leading",
-    "figmaSize": "120×48",
-    "storySize": "120×48",
-    "status": "diff",
-    "diffPixels": 118,
-    "diffPercent": 2.049
+    "figmaSize": "88×48",
+    "storySize": "88×48",
+    "status": "match",
+    "diffPixels": 3,
+    "diffPercent": 0.071
   },
   {
     "variant": "Type=Filled, Size=md, Color=Yellow, Shape=Squared, Icon Position=Trailing",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-md-color-yellow-shape-squared-icon-position-trailing",
-    "figmaSize": "128×64",
-    "storySize": "128×64",
-    "status": "diff",
-    "diffPixels": 152,
-    "diffPercent": 1.855
+    "figmaSize": "96×64",
+    "storySize": "96×64",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
   },
   {
     "variant": "Type=Filled, Size=md, Color=Yellow, Shape=Squared, Icon Position=Leading",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-md-color-yellow-shape-squared-icon-position-leading",
-    "figmaSize": "128×64",
-    "storySize": "128×64",
-    "status": "diff",
-    "diffPixels": 115,
-    "diffPercent": 1.404
+    "figmaSize": "96×64",
+    "storySize": "96×64",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
   },
   {
     "variant": "Type=Filled, Size=sm, Color=Purple, Shape=Squared, Icon Position=Trailing",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-sm-color-purple-shape-squared-icon-position-trailing",
-    "figmaSize": "120×48",
-    "storySize": "120×48",
+    "figmaSize": "88×48",
+    "storySize": "88×48",
     "status": "diff",
-    "diffPixels": 19,
-    "diffPercent": 0.33
+    "diffPixels": 6,
+    "diffPercent": 0.142
   },
   {
     "variant": "Type=Filled, Size=sm, Color=Purple, Shape=Squared, Icon Position=Leading",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-sm-color-purple-shape-squared-icon-position-leading",
-    "figmaSize": "120×48",
-    "storySize": "120×48",
+    "figmaSize": "88×48",
+    "storySize": "88×48",
     "status": "diff",
-    "diffPixels": 19,
-    "diffPercent": 0.33
+    "diffPixels": 6,
+    "diffPercent": 0.142
   },
   {
     "variant": "Type=Filled, Size=md, Color=Purple, Shape=Squared, Icon Position=Trailing",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-md-color-purple-shape-squared-icon-position-trailing",
-    "figmaSize": "128×64",
-    "storySize": "128×64",
-    "status": "diff",
-    "diffPixels": 115,
-    "diffPercent": 1.404
+    "figmaSize": "96×64",
+    "storySize": "96×64",
+    "status": "match",
+    "diffPixels": 1,
+    "diffPercent": 0.016
   },
   {
     "variant": "Type=Filled, Size=md, Color=Purple, Shape=Squared, Icon Position=Leading",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-md-color-purple-shape-squared-icon-position-leading",
-    "figmaSize": "128×64",
-    "storySize": "128×64",
-    "status": "diff",
-    "diffPixels": 14,
-    "diffPercent": 0.171
+    "figmaSize": "96×64",
+    "storySize": "96×64",
+    "status": "match",
+    "diffPixels": 1,
+    "diffPercent": 0.016
   },
   {
     "variant": "Type=Filled, Size=sm, Color=Blue, Shape=Squared, Icon Position=Trailing",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-sm-color-blue-shape-squared-icon-position-trailing",
-    "figmaSize": "120×48",
-    "storySize": "120×48",
+    "figmaSize": "88×48",
+    "storySize": "88×48",
     "status": "diff",
-    "diffPixels": 19,
-    "diffPercent": 0.33
+    "diffPixels": 6,
+    "diffPercent": 0.142
   },
   {
     "variant": "Type=Filled, Size=sm, Color=Blue, Shape=Squared, Icon Position=Leading",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-sm-color-blue-shape-squared-icon-position-leading",
-    "figmaSize": "120×48",
-    "storySize": "120×48",
+    "figmaSize": "88×48",
+    "storySize": "88×48",
     "status": "diff",
-    "diffPixels": 19,
-    "diffPercent": 0.33
+    "diffPixels": 6,
+    "diffPercent": 0.142
   },
   {
     "variant": "Type=Filled, Size=md, Color=Blue, Shape=Squared, Icon Position=Trailing",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-md-color-blue-shape-squared-icon-position-trailing",
-    "figmaSize": "128×64",
-    "storySize": "128×64",
-    "status": "diff",
-    "diffPixels": 114,
-    "diffPercent": 1.392
+    "figmaSize": "96×64",
+    "storySize": "96×64",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
   },
   {
     "variant": "Type=Filled, Size=md, Color=Blue, Shape=Squared, Icon Position=Leading",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-md-color-blue-shape-squared-icon-position-leading",
-    "figmaSize": "128×64",
-    "storySize": "128×64",
-    "status": "diff",
-    "diffPixels": 13,
-    "diffPercent": 0.159
+    "figmaSize": "96×64",
+    "storySize": "96×64",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
   },
   {
     "variant": "Type=Filled, Size=sm, Color=Orange, Shape=Squared, Icon Position=Trailing",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-sm-color-orange-shape-squared-icon-position-trailing",
-    "figmaSize": "120×48",
-    "storySize": "120×48",
+    "figmaSize": "88×48",
+    "storySize": "88×48",
     "status": "diff",
-    "diffPixels": 19,
-    "diffPercent": 0.33
+    "diffPixels": 6,
+    "diffPercent": 0.142
   },
   {
     "variant": "Type=Filled, Size=sm, Color=Orange, Shape=Squared, Icon Position=Leading",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-sm-color-orange-shape-squared-icon-position-leading",
-    "figmaSize": "120×48",
-    "storySize": "120×48",
+    "figmaSize": "88×48",
+    "storySize": "88×48",
     "status": "diff",
-    "diffPixels": 19,
-    "diffPercent": 0.33
+    "diffPixels": 6,
+    "diffPercent": 0.142
   },
   {
     "variant": "Type=Filled, Size=md, Color=Orange, Shape=Squared, Icon Position=Trailing",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-md-color-orange-shape-squared-icon-position-trailing",
-    "figmaSize": "128×64",
-    "storySize": "128×64",
-    "status": "diff",
-    "diffPixels": 114,
-    "diffPercent": 1.392
+    "figmaSize": "96×64",
+    "storySize": "96×64",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
   },
   {
     "variant": "Type=Filled, Size=md, Color=Orange, Shape=Squared, Icon Position=Leading",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-md-color-orange-shape-squared-icon-position-leading",
-    "figmaSize": "128×64",
-    "storySize": "128×64",
-    "status": "diff",
-    "diffPixels": 13,
-    "diffPercent": 0.159
+    "figmaSize": "96×64",
+    "storySize": "96×64",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
   },
   {
     "variant": "Type=Filled, Size=sm, Color=Neutral - Inverse, Shape=Squared, Icon Position=Trailing",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-sm-color-neutral-inverse-shape-squared-icon-position-trailing",
-    "figmaSize": "120×48",
-    "storySize": "120×48",
+    "figmaSize": "88×48",
+    "storySize": "88×48",
     "status": "diff",
-    "diffPixels": 20,
-    "diffPercent": 0.347
+    "diffPixels": 7,
+    "diffPercent": 0.166
   },
   {
     "variant": "Type=Filled, Size=sm, Color=Neutral - Inverse, Shape=Squared, Icon Position=Leading",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-sm-color-neutral-inverse-shape-squared-icon-position-leading",
-    "figmaSize": "120×48",
-    "storySize": "120×48",
+    "figmaSize": "88×48",
+    "storySize": "88×48",
     "status": "diff",
-    "diffPixels": 20,
-    "diffPercent": 0.347
+    "diffPixels": 7,
+    "diffPercent": 0.166
   },
   {
     "variant": "Type=Filled, Size=md, Color=Neutral - Inverse, Shape=Squared, Icon Position=Trailing",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-md-color-neutral-inverse-shape-squared-icon-position-trailing",
-    "figmaSize": "128×64",
-    "storySize": "128×64",
+    "figmaSize": "96×64",
+    "storySize": "96×64",
     "status": "diff",
-    "diffPixels": 235,
-    "diffPercent": 2.869
+    "diffPixels": 121,
+    "diffPercent": 1.969
   },
   {
     "variant": "Type=Filled, Size=md, Color=Neutral - Inverse, Shape=Squared, Icon Position=Leading",
     "storyId": "atoms-wizbadge-figma-variants--type-filled-size-md-color-neutral-inverse-shape-squared-icon-position-leading",
-    "figmaSize": "128×64",
-    "storySize": "128×64",
+    "figmaSize": "96×64",
+    "storySize": "96×64",
     "status": "diff",
-    "diffPixels": 134,
-    "diffPercent": 1.636
+    "diffPixels": 121,
+    "diffPercent": 1.969
   }
 ]

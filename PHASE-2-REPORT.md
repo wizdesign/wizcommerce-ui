@@ -98,10 +98,9 @@ The icon-only tooltip story will switch to WizButton once WizButton is built.
 
 ### Figma issues in batch 2 (flagged, not changed)
 
-1. **WizBadge, Squared:** on every colour except Neutral, the info icon isn't connected to the
-   Info Icon property, so it always shows. I tried to fix this in Figma but the edit was blocked:
-   your earlier approval covered the batch 1 fixes only. **Approve it and I'll connect them.**
-   Until then the stories reproduce what Figma shows.
+1. **WizBadge, Squared (fixed in Figma at Toshib's request):** the info icon on 28 Squared
+   variants wasn't connected to the Info Icon property, so it always showed. It now follows the
+   property and is hidden by default, like the Rounded variants.
 2. **WizBadge doc vs component:**
    - The doc says Info Icon is on by default; the component has it off.
    - The doc's spec table gives Filled with indicator a Semibold label; the component uses Medium
