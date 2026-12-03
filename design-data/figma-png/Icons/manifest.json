@@ -1,0 +1,2362 @@
+[
+  {
+    "variant": "x",
+    "nodeId": "462:31",
+    "file": "x.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "x",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "write",
+    "nodeId": "58927:6987",
+    "file": "write.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "write",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "world-www 1",
+    "nodeId": "59689:89973",
+    "file": "world-www.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "world-www",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "WizPilot",
+    "nodeId": "56901:469939",
+    "file": "wiz-pilot.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "wiz-pilot",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "WizMobileCart",
+    "nodeId": "55557:175403",
+    "file": "wiz-mobile-cart.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "wiz-mobile-cart",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "WizLogo/WizPilot Mark",
+    "nodeId": "59850:2157",
+    "file": "wiz-logo-wiz-pilot-mark.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "wiz-logo-wiz-pilot-mark",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "WizLogo/Slack",
+    "nodeId": "59850:344",
+    "file": "wiz-logo-slack.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "wiz-logo-slack",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "WizLogo/iMessage",
+    "nodeId": "59850:349",
+    "file": "wiz-logo-i-message.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "wiz-logo-i-message",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "WizLogo/Email",
+    "nodeId": "59850:353",
+    "file": "wiz-logo-email.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "wiz-logo-email",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "website-manager",
+    "nodeId": "56639:14678",
+    "file": "website-manager.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "website-manager",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "wave",
+    "nodeId": "54688:86657",
+    "file": "wave.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "wave",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "wand 1",
+    "nodeId": "59714:76713",
+    "file": "wand.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "wand",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "visits",
+    "nodeId": "626:18009",
+    "file": "visits.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "visits",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "view-similar",
+    "nodeId": "743:3759",
+    "file": "view-similar.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "view-similar",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "video",
+    "nodeId": "53099:20807",
+    "file": "video.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "video",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "variants",
+    "nodeId": "917:1217",
+    "file": "variants.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "variants",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "users-group",
+    "nodeId": "57530:288533",
+    "file": "users-group.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "users-group",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "users",
+    "nodeId": "57507:30384",
+    "file": "users.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "users",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "user-dollar",
+    "nodeId": "57530:288519",
+    "file": "user-dollar.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "user-dollar",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "user-cog 1",
+    "nodeId": "59689:88888",
+    "file": "user-cog.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "user-cog",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "user-check",
+    "nodeId": "54941:13",
+    "file": "user-check.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "user-check",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "user",
+    "nodeId": "462:20",
+    "file": "user.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "user",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "upload",
+    "nodeId": "52700:17036",
+    "file": "upload.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "upload",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "undo",
+    "nodeId": "2321:17351",
+    "file": "undo.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "undo",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "underline",
+    "nodeId": "57430:225449",
+    "file": "underline.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "underline",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "UI",
+    "nodeId": "53898:3093",
+    "file": "ui.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "ui",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "truck",
+    "nodeId": "912:6618",
+    "file": "truck.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "truck",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "trash",
+    "nodeId": "462:30",
+    "file": "trash.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "trash",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "transform",
+    "nodeId": "53741:626",
+    "file": "transform.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "transform",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "toggle-left 1",
+    "nodeId": "57512:265658",
+    "file": "toggle-left.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "toggle-left",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "thumb-up",
+    "nodeId": "59850:2153",
+    "file": "thumb-up.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "thumb-up",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "thumb-down",
+    "nodeId": "59850:2155",
+    "file": "thumb-down.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "thumb-down",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "theme",
+    "nodeId": "2317:17226",
+    "file": "theme.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "theme",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "text 2",
+    "nodeId": "57507:244190",
+    "file": "text-2.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "text-2",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "text",
+    "nodeId": "52561:1634",
+    "file": "text.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "text",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "tasks",
+    "nodeId": "626:18006",
+    "file": "tasks.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "tasks",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "tag",
+    "nodeId": "56002:383172",
+    "file": "tag.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "tag",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "tablet",
+    "nodeId": "52817:559",
+    "file": "tablet.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "tablet",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "tabler-icon-clock-hour-4",
+    "nodeId": "59872:2532",
+    "file": "tabler-icon-clock-hour-4.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "tabler-icon-clock-hour-4",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "table",
+    "nodeId": "57430:225463",
+    "file": "table.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "table",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "structure",
+    "nodeId": "53912:3089",
+    "file": "structure.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "structure",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "star",
+    "nodeId": "59850:342",
+    "file": "star.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "star",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "square-x",
+    "nodeId": "54503:108283",
+    "file": "square-x.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "square-x",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "speakerphone",
+    "nodeId": "54941:19",
+    "file": "speakerphone.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "speakerphone",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "sparkle",
+    "nodeId": "1230:8490",
+    "file": "sparkle.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "sparkle",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "spacing",
+    "nodeId": "53640:606",
+    "file": "spacing.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "spacing",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "sort-lines",
+    "nodeId": "692:6",
+    "file": "sort-lines.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "sort-lines",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "Signature",
+    "nodeId": "54066:410474",
+    "file": "signature.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "signature",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "sidebar-open",
+    "nodeId": "633:2916",
+    "file": "sidebar-open.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "sidebar-open",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "sidebar-close",
+    "nodeId": "633:2917",
+    "file": "sidebar-close.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "sidebar-close",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "shopping-cart-plus 1",
+    "nodeId": "58984:357007",
+    "file": "shopping-cart-plus.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "shopping-cart-plus",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "shopping-cart-discount",
+    "nodeId": "57530:287954",
+    "file": "shopping-cart-discount.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "shopping-cart-discount",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "shield-exclamation",
+    "nodeId": "57530:287655",
+    "file": "shield-exclamation.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "shield-exclamation",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "shield-check",
+    "nodeId": "54941:31",
+    "file": "shield-check.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "shield-check",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "settings",
+    "nodeId": "462:28",
+    "file": "settings.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "settings",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "send",
+    "nodeId": "54025:187755",
+    "file": "send.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "send",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "selector",
+    "nodeId": "1675:3986",
+    "file": "selector.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "selector",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "select",
+    "nodeId": "57509:250203",
+    "file": "select.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "select",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "search",
+    "nodeId": "462:27",
+    "file": "search.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "search",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "Scan Barcode",
+    "nodeId": "55047:257430",
+    "file": "scan-barcode.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "scan-barcode",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "Saved bookmark",
+    "nodeId": "54760:92513",
+    "file": "saved-bookmark.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "saved-bookmark",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "sales",
+    "nodeId": "625:17999",
+    "file": "sales.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "sales",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "ruler-measure 1",
+    "nodeId": "59270:43",
+    "file": "ruler-measure.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "ruler-measure",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "rocket",
+    "nodeId": "57376:8013",
+    "file": "rocket.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "rocket",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "retry",
+    "nodeId": "54763:92579",
+    "file": "retry.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "retry",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "report",
+    "nodeId": "626:18005",
+    "file": "report.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "report",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "replace",
+    "nodeId": "53649:603",
+    "file": "replace.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "replace",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "rename",
+    "nodeId": "56425:28702",
+    "file": "rename.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "rename",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "Refresh",
+    "nodeId": "56880:434984",
+    "file": "refresh.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "refresh",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "redo",
+    "nodeId": "2321:17350",
+    "file": "redo.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "redo",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "receipt-refund",
+    "nodeId": "57530:287684",
+    "file": "receipt-refund.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "receipt-refund",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "prompt-library",
+    "nodeId": "59795:584218",
+    "file": "prompt-library.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "prompt-library",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "product tools",
+    "nodeId": "625:18004",
+    "file": "product-tools.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "product-tools",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "product listing",
+    "nodeId": "626:18010",
+    "file": "product-listing.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "product-listing",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "popup",
+    "nodeId": "57256:5983",
+    "file": "popup.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "popup",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "plus",
+    "nodeId": "462:24",
+    "file": "plus.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "plus",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "plugins",
+    "nodeId": "56639:170268",
+    "file": "plugins.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "plugins",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "play",
+    "nodeId": "55647:31358",
+    "file": "play.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "play",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "pin",
+    "nodeId": "53342:524285",
+    "file": "pin.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "pin",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "phone-outgoing",
+    "nodeId": "54941:7",
+    "file": "phone-outgoing.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "phone-outgoing",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "phone",
+    "nodeId": "57512:266023",
+    "file": "phone.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "phone",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "percentage",
+    "nodeId": "53923:1722",
+    "file": "percentage.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "percentage",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "pause",
+    "nodeId": "59795:584213",
+    "file": "pause.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "pause",
+      "tone": "secondary"
+    }
+  },
+  {
+    "variant": "padding-top",
+    "nodeId": "53032:32860",
+    "file": "padding-top.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "padding-top",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "padding-right",
+    "nodeId": "53032:32859",
+    "file": "padding-right.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "padding-right",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "padding-left",
+    "nodeId": "53032:32858",
+    "file": "padding-left.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "padding-left",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "padding-bottom",
+    "nodeId": "53032:32861",
+    "file": "padding-bottom.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "padding-bottom",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "package",
+    "nodeId": "57530:287252",
+    "file": "package.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "package",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "overview",
+    "nodeId": "56639:14679",
+    "file": "overview.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "overview",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "Open",
+    "nodeId": "54762:92520",
+    "file": "open.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "open",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "number",
+    "nodeId": "57512:265641",
+    "file": "number.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "number",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "notifications",
+    "nodeId": "626:18035",
+    "file": "notifications.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "notifications",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "note-add",
+    "nodeId": "912:5249",
+    "file": "note-add.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "note-add",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "multi select",
+    "nodeId": "57512:265595",
+    "file": "multi-select.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "multi-select",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "motion",
+    "nodeId": "53640:51777",
+    "file": "motion.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "motion",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "more-actions",
+    "nodeId": "55791:150626",
+    "file": "more-actions.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "more-actions",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "mobile",
+    "nodeId": "52817:560",
+    "file": "mobile.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "mobile",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "mirror",
+    "nodeId": "57368:218115",
+    "file": "mirror.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "mirror",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "section",
+    "nodeId": "60697:2438",
+    "file": "section.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "section",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "minus",
+    "nodeId": "735:5",
+    "file": "minus.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "minus",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "Mic",
+    "nodeId": "54687:7758",
+    "file": "mic.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "mic",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "message 2",
+    "nodeId": "58970:57",
+    "file": "message-2.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "message-2",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "message",
+    "nodeId": "57437:1112",
+    "file": "message.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "message",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "media",
+    "nodeId": "56639:170266",
+    "file": "media.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "media",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "map-pin",
+    "nodeId": "57530:287810",
+    "file": "map-pin.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "map-pin",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "map 2",
+    "nodeId": "57512:265829",
+    "file": "map-2.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "map-2",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "manage-columns",
+    "nodeId": "1679:12789",
+    "file": "manage-columns.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "manage-columns",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "manage",
+    "nodeId": "626:18007",
+    "file": "manage.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "manage",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "mail-off 1",
+    "nodeId": "57677:207983",
+    "file": "mail-off.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "mail-off",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "long text",
+    "nodeId": "57512:265581",
+    "file": "long-text.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "long-text",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "logout",
+    "nodeId": "407:284",
+    "file": "logout.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "logout",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "logo",
+    "nodeId": "55010:219",
+    "file": "logo.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "logo",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "logic-or 1",
+    "nodeId": "59713:76686",
+    "file": "logic-or.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "logic-or",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "logic-and 1",
+    "nodeId": "59713:76693",
+    "file": "logic-and.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "logic-and",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "lock-open",
+    "nodeId": "52661:8479",
+    "file": "lock-open.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "lock-open",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "lock",
+    "nodeId": "2334:18354",
+    "file": "lock.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "lock",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "list-view",
+    "nodeId": "692:4",
+    "file": "list-view.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "list-view",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "list 1",
+    "nodeId": "58969:141378",
+    "file": "list.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "list",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "link-off",
+    "nodeId": "53769:54549",
+    "file": "link-off.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "link-off",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "link",
+    "nodeId": "53769:602",
+    "file": "link.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "link",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "leads",
+    "nodeId": "625:18001",
+    "file": "leads.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "leads",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "layout-dashboard",
+    "nodeId": "462:21",
+    "file": "layout-dashboard.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "layout-dashboard",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "layout",
+    "nodeId": "54172:3824",
+    "file": "layout.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "layout",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "layers",
+    "nodeId": "2317:17228",
+    "file": "layers.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "layers",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "italic",
+    "nodeId": "57430:154443",
+    "file": "italic.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "italic",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "integrations",
+    "nodeId": "625:18002",
+    "file": "integrations.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "integrations",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "info-circle",
+    "nodeId": "872:4657",
+    "file": "info-circle.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "info-circle",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "image-suggestion",
+    "nodeId": "1178:7156",
+    "file": "image-suggestion.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "image-suggestion",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "image download",
+    "nodeId": "52472:28916",
+    "file": "image-download.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "image-download",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "image",
+    "nodeId": "52561:1635",
+    "file": "image.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "image",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "icons",
+    "nodeId": "57530:293543",
+    "file": "icons.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "icons",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "iconography",
+    "nodeId": "55010:220",
+    "file": "iconography.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "iconography",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "html",
+    "nodeId": "57512:265776",
+    "file": "html.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "html",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "home",
+    "nodeId": "462:18",
+    "file": "home.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "home",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "history",
+    "nodeId": "54689:14661",
+    "file": "history.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "history",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "help",
+    "nodeId": "1907:1041",
+    "file": "help.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "help",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "heart",
+    "nodeId": "749:710",
+    "file": "heart.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "heart",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "heading-text",
+    "nodeId": "52561:1633",
+    "file": "heading-text.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "heading-text",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "heading",
+    "nodeId": "53898:3092",
+    "file": "heading.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "heading",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "header",
+    "nodeId": "2341:18735",
+    "file": "header.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "header",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "hamburger",
+    "nodeId": "626:18008",
+    "file": "hamburger.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "hamburger",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "guest",
+    "nodeId": "56449:158223",
+    "file": "guest.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "guest",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "grid-view",
+    "nodeId": "692:2",
+    "file": "grid-view.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "grid-view",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "grid-dots 1",
+    "nodeId": "58969:141377",
+    "file": "grid-dots.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "grid-dots",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "Graph",
+    "nodeId": "2335:23665",
+    "file": "graph.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "graph",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "git-fork 1",
+    "nodeId": "58185:167209",
+    "file": "git-fork.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "git-fork",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "Frame",
+    "nodeId": "58409:3541",
+    "file": "frame.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "frame",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "Forward",
+    "nodeId": "54025:187757",
+    "file": "forward.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "forward",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "Forking",
+    "nodeId": "52980:93233",
+    "file": "forking.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "forking",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "footer",
+    "nodeId": "2341:18734",
+    "file": "footer.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "footer",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "folders",
+    "nodeId": "57530:288023",
+    "file": "folders.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "folders",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "flag",
+    "nodeId": "57512:265807",
+    "file": "flag.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "flag",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "filter",
+    "nodeId": "462:29",
+    "file": "filter.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "filter",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "files",
+    "nodeId": "625:18003",
+    "file": "files.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "files",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "file-type-csv",
+    "nodeId": "57512:271322",
+    "file": "file-type-csv.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "file-type-csv",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "file-invoice",
+    "nodeId": "57530:287594",
+    "file": "file-invoice.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "file-invoice",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "file-download",
+    "nodeId": "837:3135",
+    "file": "file-download.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "file-download",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "file-2",
+    "nodeId": "462:25",
+    "file": "file-2.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "file-2",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "eye-off",
+    "nodeId": "462:19",
+    "file": "eye-off.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "eye-off",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "eye",
+    "nodeId": "462:22",
+    "file": "eye.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "eye",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "External Link",
+    "nodeId": "56810:63454",
+    "file": "external-link.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "external-link",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "excel-export",
+    "nodeId": "1679:12788",
+    "file": "excel-export.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "excel-export",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "email",
+    "nodeId": "57512:266059",
+    "file": "email.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "email",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "edit",
+    "nodeId": "1168:4659",
+    "file": "edit.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "edit",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "drag",
+    "nodeId": "2331:17971",
+    "file": "drag.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "drag",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "download",
+    "nodeId": "462:17",
+    "file": "download.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "download",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "dots-vertical",
+    "nodeId": "462:15",
+    "file": "dots-vertical.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "dots-vertical",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "dots-horizontal",
+    "nodeId": "2322:17754",
+    "file": "dots-horizontal.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "dots-horizontal",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "door-exit 1",
+    "nodeId": "57673:39378",
+    "file": "door-exit.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "door-exit",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "document",
+    "nodeId": "53100:521",
+    "file": "document.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "document",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "discount",
+    "nodeId": "407:644",
+    "file": "discount.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "discount",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "disable",
+    "nodeId": "57264:5963",
+    "file": "disable.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "disable",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "device-mobile",
+    "nodeId": "462:26",
+    "file": "device-mobile.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "device-mobile",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "desktop",
+    "nodeId": "52817:561",
+    "file": "desktop.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "desktop",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "deals",
+    "nodeId": "625:18000",
+    "file": "deals.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "deals",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "database",
+    "nodeId": "53741:629",
+    "file": "database.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "database",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "dashboard",
+    "nodeId": "626:18011",
+    "file": "dashboard.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "dashboard",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "cureency-dollar",
+    "nodeId": "760:3511",
+    "file": "cureency-dollar.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "cureency-dollar",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "crown",
+    "nodeId": "57302:53201",
+    "file": "crown.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "crown",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "credit-card",
+    "nodeId": "57512:265739",
+    "file": "credit-card.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "credit-card",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "corner-radius",
+    "nodeId": "54172:3825",
+    "file": "corner-radius.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "corner-radius",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "copy",
+    "nodeId": "871:4641",
+    "file": "copy.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "copy",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "content",
+    "nodeId": "53741:627",
+    "file": "content.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "content",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "components",
+    "nodeId": "57530:288096",
+    "file": "components.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "components",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "comment",
+    "nodeId": "53938:49962",
+    "file": "comment.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "comment",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "colours",
+    "nodeId": "55010:221",
+    "file": "colours.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "colours",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "color-picker",
+    "nodeId": "57430:225459",
+    "file": "color-picker.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "color-picker",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "collapse",
+    "nodeId": "59615:173249",
+    "file": "collapse.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "collapse",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "coins",
+    "nodeId": "55022:256756",
+    "file": "coins.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "coins",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "code",
+    "nodeId": "57430:226715",
+    "file": "code.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "code",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "cloud-upload",
+    "nodeId": "57302:231891",
+    "file": "cloud-upload.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "cloud-upload",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "cloud-download",
+    "nodeId": "57302:231815",
+    "file": "cloud-download.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "cloud-download",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "circle-dot",
+    "nodeId": "57512:265622",
+    "file": "circle-dot.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "circle-dot",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "chevron-up",
+    "nodeId": "54850:251447",
+    "file": "chevron-up.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "chevron-up",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "chevron-right",
+    "nodeId": "639:2943",
+    "file": "chevron-right.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "chevron-right",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "chevron-left",
+    "nodeId": "462:13",
+    "file": "chevron-left.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "chevron-left",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "chevron-down",
+    "nodeId": "462:12",
+    "file": "chevron-down.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "chevron-down",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "check",
+    "nodeId": "462:23",
+    "file": "check.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "check",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "Chart",
+    "nodeId": "54748:89479",
+    "file": "chart.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "chart",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "category",
+    "nodeId": "57512:266039",
+    "file": "category.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "category",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "cash-banknote",
+    "nodeId": "54941:26",
+    "file": "cash-banknote.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "cash-banknote",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "cart",
+    "nodeId": "1061:10046",
+    "file": "cart.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "cart",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "calendar-week 1",
+    "nodeId": "57512:265674",
+    "file": "calendar-week.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "calendar-week",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "calendar-event",
+    "nodeId": "462:11",
+    "file": "calendar-event.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "calendar-event",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "calendar-clock",
+    "nodeId": "57512:265707",
+    "file": "calendar-clock.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "calendar-clock",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "button",
+    "nodeId": "52743:36",
+    "file": "button.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "button",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "box",
+    "nodeId": "55519:149857",
+    "file": "box.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "box",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "Books",
+    "nodeId": "54749:89499",
+    "file": "books.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "books",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "Bookmark",
+    "nodeId": "54760:92425",
+    "file": "bookmark.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "bookmark",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "book",
+    "nodeId": "58971:2756",
+    "file": "book.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "book",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "Bolt",
+    "nodeId": "56336:161817",
+    "file": "bolt.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "bolt",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "bold",
+    "nodeId": "54066:410473",
+    "file": "bold.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "bold",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "body-text",
+    "nodeId": "53898:3091",
+    "file": "body-text.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "body-text",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "binary-tree-2",
+    "nodeId": "57302:227747",
+    "file": "binary-tree-2.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "binary-tree-2",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "bell",
+    "nodeId": "462:16",
+    "file": "bell.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "bell",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "Attachment",
+    "nodeId": "54744:31",
+    "file": "attachment.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "attachment",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "arrows-join",
+    "nodeId": "57530:288051",
+    "file": "arrows-join.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "arrows-join",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "arrow-up-right",
+    "nodeId": "58637:12175",
+    "file": "arrow-up-right.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "arrow-up-right",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "arrow-up",
+    "nodeId": "1675:3985",
+    "file": "arrow-up.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "arrow-up",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "arrow-left",
+    "nodeId": "869:3894",
+    "file": "arrow-left.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "arrow-left",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "arrow-horizontal",
+    "nodeId": "54172:3826",
+    "file": "arrow-horizontal.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "arrow-horizontal",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "arrow-down",
+    "nodeId": "1675:8729",
+    "file": "arrow-down.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "arrow-down",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "arrow-diagonal",
+    "nodeId": "54172:66328",
+    "file": "arrow-diagonal.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "arrow-diagonal",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "arrow back",
+    "nodeId": "2804:14451",
+    "file": "arrow-back.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "arrow-back",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "archive",
+    "nodeId": "57302:233980",
+    "file": "archive.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "archive",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "app store",
+    "nodeId": "626:18026",
+    "file": "app-store.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "app-store",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "analytics",
+    "nodeId": "56639:170267",
+    "file": "analytics.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "analytics",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "alignment",
+    "nodeId": "57430:225460",
+    "file": "alignment.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "alignment",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "alert-triangle",
+    "nodeId": "462:14",
+    "file": "alert-triangle.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "alert-triangle",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "alert-circle",
+    "nodeId": "462:9",
+    "file": "alert-circle.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "alert-circle",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "agent",
+    "nodeId": "57784:3896",
+    "file": "agent.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "agent",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "adjustments-horizontal",
+    "nodeId": "462:10",
+    "file": "adjustments-horizontal.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "adjustments-horizontal",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "address-book",
+    "nodeId": "57530:287851",
+    "file": "address-book.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "address-book",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "add-user",
+    "nodeId": "56449:136028",
+    "file": "add-user.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "add-user",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "actions",
+    "nodeId": "53912:3090",
+    "file": "actions.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "actions",
+      "tone": "primary"
+    }
+  },
+  {
+    "variant": "stop",
+    "nodeId": "60738:47399",
+    "file": "stop.png",
+    "storyId": "foundations-icons--one",
+    "args": {
+      "name": "stop",
+      "tone": "secondary"
+    }
+  }
+]

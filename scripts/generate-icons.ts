@@ -1,0 +1,219 @@
+/**
+ * Generates one React component per Figma icon from design-data/figma-icons.json
+ * (Figma frame "Icons", node 458:2, read by scripts/figma/extract-icons.js).
+ *
+ * Output: packages/ui/src/icons/generated/*.tsx + index.ts with the IconName union and a
+ * name → component registry used by `<WizIcon name="…" />` and every `icon?: IconName` prop.
+ *
+ * Monochrome icons draw with `currentColor`, so they take the colour of the text around them.
+ * Brand marks (WizPilot, WizLogo/*, WizMobileCart) keep their own colours.
+ */
+import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { fileURLToPath } from "node:url";
+import { dirname, resolve } from "node:path";
+import { kebab } from "./figma/naming";
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
+const SRC = resolve(root, "design-data/figma-icons.json");
+const OUT = resolve(root, "packages/ui/src/icons/generated");
+
+interface Paint {
+  color?: string;
+  opacity?: number;
+  v?: string | null;
+  grad?: string;
+  unsupported?: string;
+}
+interface El {
+  type: string;
+  name: string;
+  tf: string;
+  opacity: number;
+  fills: Paint[];
+  strokes: Paint[];
+  sw?: number;
+  cap?: string;
+  join?: string;
+  align?: string;
+  dash?: number[];
+  miter?: number;
+  paths?: { d: string; rule: string }[];
+  w?: number;
+  h?: number;
+  rx?: number;
+  fillGeo?: { d: string; rule: string }[];
+}
+interface Icon {
+  name: string;
+  id: string;
+  w: number;
+  h: number;
+  desc?: string;
+  els: El[];
+  defs: string[];
+}
+
+const { icons } = JSON.parse(readFileSync(SRC, "utf8")) as { icons: Icon[] };
+const notes: string[] = [];
+
+const isBrand = (n: string) => /^(WizPilot|WizLogo\/|WizMobileCart)/.test(n);
+
+const pascal = (k: string) =>
+  k
+    .split("-")
+    .map((p) => (p ? p[0]!.toUpperCase() + p.slice(1) : ""))
+    .join("");
+
+const r = (n: number) => Math.round(n * 1000) / 1000;
+const CAP: Record<string, string> = { ROUND: "round", SQUARE: "square", NONE: "butt" };
+const JOIN: Record<string, string> = { ROUND: "round", MITER: "miter", BEVEL: "bevel" };
+
+function paintAttr(
+  p: Paint | undefined,
+  kind: "fill" | "stroke",
+  brand: boolean,
+  gradPrefix: string,
+) {
+  if (!p) return { [kind]: "none" };
+  if (p.grad) return { [kind]: `url(#${gradPrefix}${p.grad})` };
+  if (p.unsupported) {
+    notes.push(`unsupported paint ${p.unsupported}`);
+    return { [kind]: "currentColor" };
+  }
+  // Variable-bound near-black, or any colour in a monochrome icon → currentColor.
+  const mono =
+    !brand || (p.v && /(text|icon)\/primary|gray\/950/.test(p.v)) || p.color === "#0a0a0a";
+  const out: Record<string, string> = { [kind]: mono ? "currentColor" : p.color! };
+  if (p.opacity !== undefined && p.opacity < 1) out[`${kind}Opacity`] = String(r(p.opacity));
+  return out;
+}
+
+/** Rounds path coordinates to 3 decimals: same shape, a fraction of the file size. */
+const tidy = (d: string) => d.replace(/-?\d+\.\d+(e-?\d+)?/g, (n) => String(r(Number(n))));
+
+const attrs = (o: Record<string, string | number | undefined>) =>
+  Object.entries(o)
+    .filter(([, v]) => v !== undefined && v !== "")
+    .map(([k, v]) => `${k}="${v}"`)
+    .join(" ");
+
+const IDENTITY = "matrix(1 0 0 1 0 0)";
+
+function render(icon: Icon, brand: boolean): { body: string; defs: string } {
+  const out: string[] = [];
+  const gradPrefix = `wiz-${kebab(icon.name)}-`;
+  for (const el of icon.els) {
+    if (el.fills.length > 1 || el.strokes.length > 1)
+      notes.push(
+        `${icon.name}: layer "${el.name}" has several paints; only the top one is used`,
+      );
+    const fill = el.fills[el.fills.length - 1];
+    const stroke = el.strokes[el.strokes.length - 1];
+    if (!fill && !stroke) continue; // invisible bounding boxes
+    const common: Record<string, string | number | undefined> = {
+      transform: el.tf === IDENTITY ? undefined : el.tf,
+      opacity: el.opacity < 1 ? r(el.opacity) : undefined,
+      ...paintAttr(fill, "fill", brand, gradPrefix),
+    };
+    if (stroke) {
+      if (el.align && el.align !== "CENTER")
+        notes.push(`${icon.name}: layer "${el.name}" has ${el.align} stroke; drawn centred`);
+      Object.assign(common, paintAttr(stroke, "stroke", brand, gradPrefix), {
+        strokeWidth: r(el.sw ?? 1),
+        strokeLinecap: CAP[el.cap ?? "NONE"] ?? "round",
+        strokeLinejoin: JOIN[el.join ?? "MITER"] ?? "round",
+        strokeDasharray: el.dash?.length ? el.dash.join(" ") : undefined,
+      });
+    }
+    if (el.type === "VECTOR") {
+      for (const p of el.paths ?? [])
+        out.push(
+          `<path ${attrs({ d: tidy(p.d), fillRule: p.rule === "EVENODD" ? "evenodd" : undefined, ...common })} />`,
+        );
+    } else if (el.type === "RECTANGLE") {
+      out.push(
+        `<rect ${attrs({ width: r(el.w!), height: r(el.h!), rx: el.rx ? r(el.rx) : undefined, ...common })} />`,
+      );
+    } else if (el.fillGeo) {
+      // Text and other shapes: Figma's outlined geometry is already in the layer's space.
+      for (const p of el.fillGeo)
+        out.push(
+          `<path ${attrs({ d: tidy(p.d), fillRule: p.rule === "EVENODD" ? "evenodd" : undefined, ...common })} />`,
+        );
+    } else notes.push(`${icon.name}: layer type ${el.type} skipped`);
+  }
+  const defs = icon.defs
+    .map((d) =>
+      d
+        .replace(/id="/g, `id="${gradPrefix}`)
+        .replace(/gradientUnits=/g, "gradientUnits=")
+        .replace(/stop-color=/g, "stopColor=")
+        .replace(/stop-opacity=/g, "stopOpacity="),
+    )
+    .join("");
+  return { body: out.join("\n      "), defs };
+}
+
+rmSync(OUT, { recursive: true, force: true });
+mkdirSync(OUT, { recursive: true });
+
+const names = new Map<string, string>();
+const entries: { key: string; comp: string; figma: string; id: string }[] = [];
+for (const icon of icons) {
+  const key = kebab(icon.name);
+  if (names.has(key))
+    throw new Error(`Icon name clash: "${icon.name}" and "${names.get(key)}" → ${key}`);
+  names.set(key, icon.name);
+  const comp = `${pascal(key)}Icon`;
+  const brand = isBrand(icon.name);
+  const { body, defs } = render(icon, brand);
+  const vb = `0 0 ${r(Math.round(icon.w * 100) / 100)} ${r(Math.round(icon.h * 100) / 100)}`;
+  const file = `// AUTO-GENERATED by scripts/generate-icons.ts from Figma "${icon.name}" (${icon.id}). Do not edit.
+import { createIcon } from "../createIcon";
+
+export const ${comp} = createIcon("${key}", "${vb}", (
+  <>
+      ${defs ? `<defs>${defs}</defs>\n      ` : ""}${body}
+  </>
+));
+`;
+  writeFileSync(resolve(OUT, `${comp}.tsx`), file);
+  entries.push({ key, comp, figma: icon.name, id: icon.id });
+}
+
+entries.sort((a, b) => a.key.localeCompare(b.key));
+const index = `// AUTO-GENERATED by scripts/generate-icons.ts. Do not edit.
+import type { WizIconComponent } from "../createIcon";
+${entries.map((e) => `import { ${e.comp} } from "./${e.comp}";`).join("\n")}
+
+export {
+${entries.map((e) => `  ${e.comp},`).join("\n")}
+};
+
+/** Every icon in the Figma Iconography page, by its code name. */
+export type IconName =
+${entries.map((e) => `  | "${e.key}"`).join("\n")};
+
+export const iconNames: readonly IconName[] = [
+${entries.map((e) => `  "${e.key}",`).join("\n")}
+];
+
+/** Code name → Figma layer name, for tracing an icon back to the file. */
+export const iconFigmaNames: Record<IconName, string> = {
+${entries.map((e) => `  "${e.key}": ${JSON.stringify(`${e.figma} (${e.id})`)},`).join("\n")}
+};
+
+export const iconRegistry: Record<IconName, WizIconComponent> = {
+${entries.map((e) => `  "${e.key}": ${e.comp},`).join("\n")}
+};
+`;
+writeFileSync(resolve(OUT, "index.ts"), index);
+
+console.log(`icons: ${entries.length} components written to packages/ui/src/icons/generated`);
+const renamed = entries.filter((e) => e.figma !== e.key).map((e) => `${e.figma} → ${e.key}`);
+console.log(`names normalised to kebab-case: ${renamed.length}`);
+const uniq = [...new Set(notes)];
+if (uniq.length) {
+  console.log("\nNotes:");
+  for (const n of uniq) console.log("  - " + n);
+}

@@ -1,0 +1,7 @@
+node_modules
+dist
+storybook-static
+reports/visual/*/actual
+reports/visual/*/diff
+.DS_Store
+*.log

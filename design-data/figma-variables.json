@@ -1,0 +1,5516 @@
+{
+ "extractedAt": "2026-12-03T12:06:40.609Z",
+ "fileKey": "mYoU1DbajxHWwC58oSpPsS",
+ "collections": [
+  {
+   "name": "Primitives",
+   "modes": [
+    "Value"
+   ],
+   "variables": [
+    {
+     "id": "VariableID:115:3",
+     "name": "color/orange/50",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#fcf2ee"
+     }
+    },
+    {
+     "id": "VariableID:54503:112319",
+     "name": "color/orange/100",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#f1e1cd"
+     }
+    },
+    {
+     "id": "VariableID:115:4",
+     "name": "color/orange/200",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#f9c597"
+     }
+    },
+    {
+     "id": "VariableID:115:5",
+     "name": "color/orange/300",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#fb905b"
+     }
+    },
+    {
+     "id": "VariableID:115:6",
+     "name": "color/orange/400",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#ff7e3d"
+     }
+    },
+    {
+     "id": "VariableID:115:7",
+     "name": "color/orange/500",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#fd691f"
+     }
+    },
+    {
+     "id": "VariableID:115:8",
+     "name": "color/orange/600",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#b94100"
+     }
+    },
+    {
+     "id": "VariableID:115:9",
+     "name": "color/orange/700",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#922700"
+     }
+    },
+    {
+     "id": "VariableID:115:10",
+     "name": "color/orange/800",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#6a1000"
+     }
+    },
+    {
+     "id": "VariableID:115:11",
+     "name": "color/orange/900",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#410400"
+     }
+    },
+    {
+     "id": "VariableID:115:12",
+     "name": "color/orange/950",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#2a0200"
+     }
+    },
+    {
+     "id": "VariableID:115:13",
+     "name": "color/purple/100",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#f8eaff"
+     }
+    },
+    {
+     "id": "VariableID:115:14",
+     "name": "color/purple/200",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#efd0ff"
+     }
+    },
+    {
+     "id": "VariableID:115:15",
+     "name": "color/purple/300",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#e6b6ff"
+     }
+    },
+    {
+     "id": "VariableID:115:16",
+     "name": "color/purple/400",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#db98ff"
+     }
+    },
+    {
+     "id": "VariableID:115:17",
+     "name": "color/purple/500",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#d384ff"
+     }
+    },
+    {
+     "id": "VariableID:115:18",
+     "name": "color/purple/600",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#8a2fc8"
+     }
+    },
+    {
+     "id": "VariableID:115:19",
+     "name": "color/purple/700",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#6a19a6"
+     }
+    },
+    {
+     "id": "VariableID:115:20",
+     "name": "color/purple/800",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#5c1190"
+     }
+    },
+    {
+     "id": "VariableID:115:21",
+     "name": "color/purple/900",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#3d0864"
+     }
+    },
+    {
+     "id": "VariableID:115:22",
+     "name": "color/purple/950",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#320055"
+     }
+    },
+    {
+     "id": "VariableID:115:23",
+     "name": "color/green/100",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#b9e3d2"
+     }
+    },
+    {
+     "id": "VariableID:115:24",
+     "name": "color/green/200",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#95d2b9"
+     }
+    },
+    {
+     "id": "VariableID:115:25",
+     "name": "color/green/300",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#6ec9a4"
+     }
+    },
+    {
+     "id": "VariableID:115:26",
+     "name": "color/green/400",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#63be93"
+     }
+    },
+    {
+     "id": "VariableID:115:27",
+     "name": "color/green/500",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#3cbe89"
+     }
+    },
+    {
+     "id": "VariableID:115:28",
+     "name": "color/green/600",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#0db873"
+     }
+    },
+    {
+     "id": "VariableID:115:29",
+     "name": "color/green/700",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#49a479"
+     }
+    },
+    {
+     "id": "VariableID:115:30",
+     "name": "color/green/800",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#146a47"
+     }
+    },
+    {
+     "id": "VariableID:115:31",
+     "name": "color/green/900",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#1a4331"
+     }
+    },
+    {
+     "id": "VariableID:115:32",
+     "name": "color/green/950",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#123024"
+     }
+    },
+    {
+     "id": "VariableID:115:33",
+     "name": "color/teal/100",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#eff6f7"
+     }
+    },
+    {
+     "id": "VariableID:115:34",
+     "name": "color/teal/200",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#d9eef2"
+     }
+    },
+    {
+     "id": "VariableID:115:35",
+     "name": "color/teal/300",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#bce7ee"
+     }
+    },
+    {
+     "id": "VariableID:115:36",
+     "name": "color/teal/400",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#a6dde5"
+     }
+    },
+    {
+     "id": "VariableID:115:37",
+     "name": "color/teal/500",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#7bcedc"
+     }
+    },
+    {
+     "id": "VariableID:115:38",
+     "name": "color/teal/600",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#4bbed1"
+     }
+    },
+    {
+     "id": "VariableID:115:39",
+     "name": "color/teal/700",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#2fa0b3"
+     }
+    },
+    {
+     "id": "VariableID:115:40",
+     "name": "color/teal/800",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#267582"
+     }
+    },
+    {
+     "id": "VariableID:115:41",
+     "name": "color/teal/900",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#1d4950"
+     }
+    },
+    {
+     "id": "VariableID:115:42",
+     "name": "color/teal/950",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#112022"
+     }
+    },
+    {
+     "id": "VariableID:115:43",
+     "name": "deprecated/color/neutral/100",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "Deprecated warm neutral. Use the gray ramp through semantic tokens (text/*, background/*, border/*). Removed after one release once usage is zero.",
+     "values": {
+      "Value": "#f9f6f3"
+     }
+    },
+    {
+     "id": "VariableID:115:44",
+     "name": "deprecated/color/neutral/200",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "Deprecated warm neutral. Use the gray ramp through semantic tokens (text/*, background/*, border/*). Removed after one release once usage is zero.",
+     "values": {
+      "Value": "#e7e2dc"
+     }
+    },
+    {
+     "id": "VariableID:115:45",
+     "name": "deprecated/color/neutral/300",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "Deprecated warm neutral. Use the gray ramp through semantic tokens (text/*, background/*, border/*). Removed after one release once usage is zero.",
+     "values": {
+      "Value": "#c7c2bc"
+     }
+    },
+    {
+     "id": "VariableID:115:46",
+     "name": "deprecated/color/neutral/400",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "Deprecated warm neutral. Use the gray ramp through semantic tokens (text/*, background/*, border/*). Removed after one release once usage is zero.",
+     "values": {
+      "Value": "#a8a39c"
+     }
+    },
+    {
+     "id": "VariableID:115:47",
+     "name": "deprecated/color/neutral/500",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "Deprecated warm neutral. Use the gray ramp through semantic tokens (text/*, background/*, border/*). Removed after one release once usage is zero.",
+     "values": {
+      "Value": "#8a857f"
+     }
+    },
+    {
+     "id": "VariableID:115:48",
+     "name": "deprecated/color/neutral/600",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "Deprecated warm neutral. Use the gray ramp through semantic tokens (text/*, background/*, border/*). Removed after one release once usage is zero.",
+     "values": {
+      "Value": "#6d6862"
+     }
+    },
+    {
+     "id": "VariableID:115:49",
+     "name": "deprecated/color/neutral/700",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "Deprecated warm neutral. Use the gray ramp through semantic tokens (text/*, background/*, border/*). Removed after one release once usage is zero.",
+     "values": {
+      "Value": "#524e49"
+     }
+    },
+    {
+     "id": "VariableID:115:50",
+     "name": "deprecated/color/neutral/800",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "Deprecated warm neutral. Use the gray ramp through semantic tokens (text/*, background/*, border/*). Removed after one release once usage is zero.",
+     "values": {
+      "Value": "#36332f"
+     }
+    },
+    {
+     "id": "VariableID:115:51",
+     "name": "deprecated/color/neutral/900",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "Deprecated warm neutral. Use the gray ramp through semantic tokens (text/*, background/*, border/*). Removed after one release once usage is zero.",
+     "values": {
+      "Value": "#100e0b"
+     }
+    },
+    {
+     "id": "VariableID:115:52",
+     "name": "deprecated/color/neutral/950",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "Deprecated warm neutral. Use the gray ramp through semantic tokens (text/*, background/*, border/*). Removed after one release once usage is zero.",
+     "values": {
+      "Value": "#080706"
+     }
+    },
+    {
+     "id": "VariableID:115:53",
+     "name": "color/base/white",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#ffffff"
+     }
+    },
+    {
+     "id": "VariableID:115:54",
+     "name": "color/base/black",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#080706"
+     }
+    },
+    {
+     "id": "VariableID:387:101",
+     "name": "color/red/100",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "WizCommerce primitive — red/100 (#FFEAEA)",
+     "values": {
+      "Value": "#ffeaea"
+     }
+    },
+    {
+     "id": "VariableID:387:102",
+     "name": "color/red/200",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "WizCommerce primitive — red/200 (#FFCCCC)",
+     "values": {
+      "Value": "#ffcccc"
+     }
+    },
+    {
+     "id": "VariableID:387:103",
+     "name": "color/red/300",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "WizCommerce primitive — red/300 (#FF9999)",
+     "values": {
+      "Value": "#ff9999"
+     }
+    },
+    {
+     "id": "VariableID:387:104",
+     "name": "color/red/400",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "WizCommerce primitive — red/400 (#FF6B6B)",
+     "values": {
+      "Value": "#ff6b6b"
+     }
+    },
+    {
+     "id": "VariableID:387:105",
+     "name": "color/red/500",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "WizCommerce primitive — red/500 (#F03D3D)",
+     "values": {
+      "Value": "#f03d3d"
+     }
+    },
+    {
+     "id": "VariableID:387:106",
+     "name": "color/red/600",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "WizCommerce primitive — red/600 (#D32020)",
+     "values": {
+      "Value": "#d32020"
+     }
+    },
+    {
+     "id": "VariableID:387:107",
+     "name": "color/red/700",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "WizCommerce primitive — red/700 (#A81414)",
+     "values": {
+      "Value": "#a81414"
+     }
+    },
+    {
+     "id": "VariableID:387:108",
+     "name": "color/red/800",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "WizCommerce primitive — red/800 (#7C0A0A)",
+     "values": {
+      "Value": "#7c0a0a"
+     }
+    },
+    {
+     "id": "VariableID:387:109",
+     "name": "color/red/900",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "WizCommerce primitive — red/900 (#500404)",
+     "values": {
+      "Value": "#500404"
+     }
+    },
+    {
+     "id": "VariableID:387:110",
+     "name": "color/red/950",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "WizCommerce primitive — red/950 (#2E0101)",
+     "values": {
+      "Value": "#2e0101"
+     }
+    },
+    {
+     "id": "VariableID:387:111",
+     "name": "color/amber/100",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "WizCommerce primitive — amber/100 (#FFF8E6)",
+     "values": {
+      "Value": "#fff8e6"
+     }
+    },
+    {
+     "id": "VariableID:387:112",
+     "name": "color/amber/200",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "WizCommerce primitive — amber/200 (#FEEFC0)",
+     "values": {
+      "Value": "#feefc0"
+     }
+    },
+    {
+     "id": "VariableID:387:113",
+     "name": "color/amber/300",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "WizCommerce primitive — amber/300 (#FDE38A)",
+     "values": {
+      "Value": "#fde38a"
+     }
+    },
+    {
+     "id": "VariableID:387:114",
+     "name": "color/amber/400",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "WizCommerce primitive — amber/400 (#FBD155)",
+     "values": {
+      "Value": "#fbd155"
+     }
+    },
+    {
+     "id": "VariableID:387:115",
+     "name": "color/amber/500",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "WizCommerce primitive — amber/500 (#F5BA20)",
+     "values": {
+      "Value": "#f5ba20"
+     }
+    },
+    {
+     "id": "VariableID:387:116",
+     "name": "color/amber/600",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "WizCommerce primitive — amber/600 (#D49800)",
+     "values": {
+      "Value": "#d49800"
+     }
+    },
+    {
+     "id": "VariableID:387:117",
+     "name": "color/amber/700",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "WizCommerce primitive — amber/700 (#A67600)",
+     "values": {
+      "Value": "#a67600"
+     }
+    },
+    {
+     "id": "VariableID:387:118",
+     "name": "color/amber/800",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "WizCommerce primitive — amber/800 (#7A5500)",
+     "values": {
+      "Value": "#7a5500"
+     }
+    },
+    {
+     "id": "VariableID:387:119",
+     "name": "color/amber/900",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "WizCommerce primitive — amber/900 (#4D3500)",
+     "values": {
+      "Value": "#4d3500"
+     }
+    },
+    {
+     "id": "VariableID:387:120",
+     "name": "color/amber/950",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "WizCommerce primitive — amber/950 (#2E1F00)",
+     "values": {
+      "Value": "#2e1f00"
+     }
+    },
+    {
+     "id": "VariableID:2264:2",
+     "name": "color/gray/50",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#fafaf9"
+     }
+    },
+    {
+     "id": "VariableID:2264:3",
+     "name": "color/gray/100",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#f5f5f4"
+     }
+    },
+    {
+     "id": "VariableID:2264:4",
+     "name": "color/gray/200",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#f0f0ef"
+     }
+    },
+    {
+     "id": "VariableID:2264:5",
+     "name": "color/gray/300",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#ebebe9"
+     }
+    },
+    {
+     "id": "VariableID:2264:6",
+     "name": "color/gray/400",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#e2e2e0"
+     }
+    },
+    {
+     "id": "VariableID:2264:7",
+     "name": "color/gray/500",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#b4b4b2"
+     }
+    },
+    {
+     "id": "VariableID:2264:8",
+     "name": "color/gray/600",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#8c8c8a"
+     }
+    },
+    {
+     "id": "VariableID:2290:2",
+     "name": "color/gray/800",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#535251"
+     }
+    },
+    {
+     "id": "VariableID:2264:9",
+     "name": "color/gray/700",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#6f6f6d"
+     }
+    },
+    {
+     "id": "VariableID:2290:3",
+     "name": "color/gray/900",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#333333"
+     }
+    },
+    {
+     "id": "VariableID:2264:10",
+     "name": "color/gray/950",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#0a0a0a"
+     }
+    },
+    {
+     "id": "VariableID:2264:11",
+     "name": "deprecated/color/gray/legacy-950",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "Deprecated — use color/gray/950. Kept for one direct binding; removed after one release once usage is zero.",
+     "values": {
+      "Value": "#040404"
+     }
+    },
+    {
+     "id": "VariableID:52715:2",
+     "name": "color/blue/100",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#e8eefd"
+     }
+    },
+    {
+     "id": "VariableID:52715:3",
+     "name": "color/blue/200",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#c7d7fa"
+     }
+    },
+    {
+     "id": "VariableID:52715:4",
+     "name": "color/blue/300",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#98b6f5"
+     }
+    },
+    {
+     "id": "VariableID:52715:5",
+     "name": "color/blue/400",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#5c8bf0"
+     }
+    },
+    {
+     "id": "VariableID:52715:6",
+     "name": "color/blue/500",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#2563eb"
+     }
+    },
+    {
+     "id": "VariableID:52715:7",
+     "name": "color/blue/600",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#1450d2"
+     }
+    },
+    {
+     "id": "VariableID:52715:8",
+     "name": "color/blue/700",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#1042ad"
+     }
+    },
+    {
+     "id": "VariableID:52715:9",
+     "name": "color/blue/800",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#0c3283"
+     }
+    },
+    {
+     "id": "VariableID:52715:10",
+     "name": "color/blue/900",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#082054"
+     }
+    },
+    {
+     "id": "VariableID:52715:11",
+     "name": "color/blue/950",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#051538"
+     }
+    },
+    {
+     "id": "VariableID:60498:2",
+     "name": "color/gray/910",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#2b2a29"
+     }
+    },
+    {
+     "id": "VariableID:60498:3",
+     "name": "color/gray/920",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#222221"
+     }
+    },
+    {
+     "id": "VariableID:60498:4",
+     "name": "color/gray/930",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#1a1918"
+     }
+    },
+    {
+     "id": "VariableID:60498:5",
+     "name": "color/gray/940",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "",
+     "values": {
+      "Value": "#121111"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Semantic",
+   "modes": [
+    "Light",
+    "Dark (beta)"
+   ],
+   "variables": [
+    {
+     "id": "VariableID:115:56",
+     "name": "palette/primary/main",
+     "type": "COLOR",
+     "scopes": [
+      "ALL_FILLS",
+      "STROKE_COLOR"
+     ],
+     "description": "Brand orange. Fills for primary buttons, active tabs and indicators, key highlights. Put text and icons on it with primary/on.",
+     "values": {
+      "Light": {
+       "alias": "color/orange/500"
+      },
+      "Dark (beta)": {
+       "alias": "color/orange/500"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:57",
+     "name": "palette/primary/light",
+     "type": "COLOR",
+     "scopes": [
+      "ALL_FILLS",
+      "STROKE_COLOR"
+     ],
+     "description": "Lighter brand orange. Hover tint and decorative accents on primary elements. Not for text.",
+     "values": {
+      "Light": {
+       "alias": "color/orange/400"
+      },
+      "Dark (beta)": {
+       "alias": "color/orange/400"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:58",
+     "name": "palette/primary/dark",
+     "type": "COLOR",
+     "scopes": [
+      "ALL_FILLS",
+      "STROKE_COLOR"
+     ],
+     "description": "Darker brand orange. Pressed state for primary fills, and orange text or links on light surfaces.",
+     "values": {
+      "Light": {
+       "alias": "color/orange/600"
+      },
+      "Dark (beta)": {
+       "alias": "color/orange/600"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:59",
+     "name": "palette/primary/bg",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "Faint orange surface. Selected rows, primary-tinted banners, highlighted cards.",
+     "values": {
+      "Light": {
+       "alias": "color/orange/50"
+      },
+      "Dark (beta)": {
+       "alias": "color/orange/950"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:60",
+     "name": "palette/primary/on",
+     "type": "COLOR",
+     "scopes": [
+      "SHAPE_FILL",
+      "TEXT_FILL",
+      "STROKE_COLOR"
+     ],
+     "description": "Text and icons on primary/main surfaces (primary buttons, orange chips). Dark, for contrast on orange.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/950"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/950"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:61",
+     "name": "palette/secondary/main",
+     "type": "COLOR",
+     "scopes": [
+      "ALL_FILLS",
+      "STROKE_COLOR"
+     ],
+     "description": "Purple accent for AI (WizPilot) features and secondary highlights. Not a second primary button colour.",
+     "values": {
+      "Light": {
+       "alias": "color/purple/600"
+      },
+      "Dark (beta)": {
+       "alias": "color/purple/500"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:62",
+     "name": "palette/secondary/light",
+     "type": "COLOR",
+     "scopes": [
+      "ALL_FILLS",
+      "STROKE_COLOR"
+     ],
+     "description": "Lighter purple. Hover tint and decorative accents on secondary elements.",
+     "values": {
+      "Light": {
+       "alias": "color/purple/500"
+      },
+      "Dark (beta)": {
+       "alias": "color/purple/500"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:63",
+     "name": "palette/secondary/dark",
+     "type": "COLOR",
+     "scopes": [
+      "ALL_FILLS",
+      "STROKE_COLOR"
+     ],
+     "description": "Darker purple. Pressed state, and purple text on light surfaces.",
+     "values": {
+      "Light": {
+       "alias": "color/purple/700"
+      },
+      "Dark (beta)": {
+       "alias": "color/purple/700"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:64",
+     "name": "palette/secondary/bg",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "Faint purple surface. AI panels, secondary chips and tags.",
+     "values": {
+      "Light": {
+       "alias": "color/purple/100"
+      },
+      "Dark (beta)": {
+       "alias": "color/purple/950"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:66",
+     "name": "palette/success/main",
+     "type": "COLOR",
+     "scopes": [
+      "ALL_FILLS",
+      "STROKE_COLOR"
+     ],
+     "description": "Positive status: completed, paid, in stock, confirmed. Fills for success badges and icons. Text on it uses success/on.",
+     "values": {
+      "Light": {
+       "alias": "color/green/700"
+      },
+      "Dark (beta)": {
+       "alias": "color/green/700"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:67",
+     "name": "palette/success/light",
+     "type": "COLOR",
+     "scopes": [
+      "ALL_FILLS",
+      "STROKE_COLOR"
+     ],
+     "description": "Lighter green for success accents and hover states.",
+     "values": {
+      "Light": {
+       "alias": "color/green/400"
+      },
+      "Dark (beta)": {
+       "alias": "color/green/400"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:68",
+     "name": "palette/success/dark",
+     "type": "COLOR",
+     "scopes": [
+      "ALL_FILLS",
+      "STROKE_COLOR"
+     ],
+     "description": "Darker green. Success text on light surfaces, pressed states.",
+     "values": {
+      "Light": {
+       "alias": "color/green/900"
+      },
+      "Dark (beta)": {
+       "alias": "color/green/900"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:69",
+     "name": "palette/success/bg",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "Faint green surface for success banners, alerts and badges.",
+     "values": {
+      "Light": {
+       "alias": "color/green/100"
+      },
+      "Dark (beta)": {
+       "alias": "color/green/950"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:70",
+     "name": "palette/success/on",
+     "type": "COLOR",
+     "scopes": [
+      "SHAPE_FILL",
+      "TEXT_FILL",
+      "STROKE_COLOR"
+     ],
+     "description": "Text and icons on success/main fills.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/950"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/950"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:71",
+     "name": "palette/error/main",
+     "type": "COLOR",
+     "scopes": [
+      "ALL_FILLS",
+      "STROKE_COLOR"
+     ],
+     "description": "Errors and destructive actions: validation, failed states, delete buttons. Text on it uses error/on.",
+     "values": {
+      "Light": {
+       "alias": "color/red/600"
+      },
+      "Dark (beta)": {
+       "alias": "color/red/500"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:72",
+     "name": "palette/error/light",
+     "type": "COLOR",
+     "scopes": [
+      "ALL_FILLS",
+      "STROKE_COLOR"
+     ],
+     "description": "Lighter red for error accents and hover on destructive elements.",
+     "values": {
+      "Light": {
+       "alias": "color/red/300"
+      },
+      "Dark (beta)": {
+       "alias": "color/red/300"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:73",
+     "name": "palette/error/dark",
+     "type": "COLOR",
+     "scopes": [
+      "ALL_FILLS",
+      "STROKE_COLOR"
+     ],
+     "description": "Darker red. Error text on light surfaces, pressed destructive buttons.",
+     "values": {
+      "Light": {
+       "alias": "color/red/700"
+      },
+      "Dark (beta)": {
+       "alias": "color/red/700"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:74",
+     "name": "palette/error/bg",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "Faint red surface for error banners, alerts and invalid fields.",
+     "values": {
+      "Light": {
+       "alias": "color/red/100"
+      },
+      "Dark (beta)": {
+       "alias": "color/red/950"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:75",
+     "name": "palette/error/on",
+     "type": "COLOR",
+     "scopes": [
+      "SHAPE_FILL",
+      "TEXT_FILL",
+      "STROKE_COLOR"
+     ],
+     "description": "Text and icons on error/main fills (destructive buttons, error badges).",
+     "values": {
+      "Light": {
+       "alias": "color/base/white"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/950"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:76",
+     "name": "palette/warning/main",
+     "type": "COLOR",
+     "scopes": [
+      "ALL_FILLS",
+      "STROKE_COLOR"
+     ],
+     "description": "Caution status: pending, low stock, needs attention. Fills for warning badges and icons. Never for text; put text on it with warning/on.",
+     "values": {
+      "Light": {
+       "alias": "color/amber/500"
+      },
+      "Dark (beta)": {
+       "alias": "color/amber/500"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:77",
+     "name": "palette/warning/light",
+     "type": "COLOR",
+     "scopes": [
+      "ALL_FILLS",
+      "STROKE_COLOR"
+     ],
+     "description": "Lighter amber for warning accents and hover states.",
+     "values": {
+      "Light": {
+       "alias": "color/amber/300"
+      },
+      "Dark (beta)": {
+       "alias": "color/amber/300"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:78",
+     "name": "palette/warning/dark",
+     "type": "COLOR",
+     "scopes": [
+      "ALL_FILLS",
+      "STROKE_COLOR"
+     ],
+     "description": "Darker amber. Warning text on light surfaces, pressed states.",
+     "values": {
+      "Light": {
+       "alias": "color/amber/600"
+      },
+      "Dark (beta)": {
+       "alias": "color/amber/600"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:79",
+     "name": "palette/warning/bg",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "Faint amber surface for warning banners, alerts and badges.",
+     "values": {
+      "Light": {
+       "alias": "color/amber/100"
+      },
+      "Dark (beta)": {
+       "alias": "color/amber/950"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:80",
+     "name": "palette/warning/on",
+     "type": "COLOR",
+     "scopes": [
+      "SHAPE_FILL",
+      "TEXT_FILL",
+      "STROKE_COLOR"
+     ],
+     "description": "Text and icons on warning/main fills.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/950"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/950"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:81",
+     "name": "palette/info/main",
+     "type": "COLOR",
+     "scopes": [
+      "ALL_FILLS",
+      "STROKE_COLOR"
+     ],
+     "description": "Informational status: tips, notices, in-progress states. Fills for info badges and icons.",
+     "values": {
+      "Light": {
+       "alias": "color/teal/600"
+      },
+      "Dark (beta)": {
+       "alias": "color/teal/600"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:82",
+     "name": "palette/info/light",
+     "type": "COLOR",
+     "scopes": [
+      "ALL_FILLS",
+      "STROKE_COLOR"
+     ],
+     "description": "Lighter teal for info accents and hover states.",
+     "values": {
+      "Light": {
+       "alias": "color/teal/400"
+      },
+      "Dark (beta)": {
+       "alias": "color/teal/400"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:83",
+     "name": "palette/info/dark",
+     "type": "COLOR",
+     "scopes": [
+      "ALL_FILLS",
+      "STROKE_COLOR"
+     ],
+     "description": "Darker teal. Info text on light surfaces, pressed states.",
+     "values": {
+      "Light": {
+       "alias": "color/teal/800"
+      },
+      "Dark (beta)": {
+       "alias": "color/teal/800"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:84",
+     "name": "palette/info/bg",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "Faint teal surface for info banners, alerts and badges.",
+     "values": {
+      "Light": {
+       "alias": "color/teal/100"
+      },
+      "Dark (beta)": {
+       "alias": "color/teal/950"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:86",
+     "name": "palette/text/primary",
+     "type": "COLOR",
+     "scopes": [
+      "TEXT_FILL"
+     ],
+     "description": "Default text: headings, body copy, table values, input values.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/950"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/50"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:87",
+     "name": "palette/text/secondary",
+     "type": "COLOR",
+     "scopes": [
+      "TEXT_FILL"
+     ],
+     "description": "Supporting text: labels, descriptions, metadata, table headers. 7.8:1 on white.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/800"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/500"
+      }
+     }
+    },
+    {
+     "id": "VariableID:2248:4",
+     "name": "palette/text/tertiary",
+     "type": "COLOR",
+     "scopes": [
+      "TEXT_FILL"
+     ],
+     "description": "Lowest-emphasis readable text: timestamps, hints, helper text. Meets 4.5:1 on white, canvas and muted.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/700"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/600"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:88",
+     "name": "palette/text/disabled",
+     "type": "COLOR",
+     "scopes": [
+      "TEXT_FILL"
+     ],
+     "description": "Text on disabled controls only. Intentionally low contrast (WCAG exempts inactive UI) but distinct from background/disabled. Never for readable content.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/500"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/800"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:89",
+     "name": "palette/text/placeholder",
+     "type": "COLOR",
+     "scopes": [
+      "TEXT_FILL"
+     ],
+     "description": "Placeholder text in empty inputs and search fields. Meets 4.5:1 on white, canvas and muted.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/700"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/600"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:90",
+     "name": "palette/text/inverse",
+     "type": "COLOR",
+     "scopes": [
+      "TEXT_FILL"
+     ],
+     "description": "Text on dark surfaces: background/bold, tooltips, dark nav, filled status badges. Dark (beta): flips to near-black, because bold surfaces flip to light. On photos or fixed dark backdrops use text/on-media.",
+     "values": {
+      "Light": {
+       "alias": "color/base/white"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/950"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:91",
+     "name": "palette/background/canvas",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "App canvas: page background and the area around cards and panels.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/50"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/950"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:92",
+     "name": "palette/background/surface",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "Default surface: cards, panels, tables, modals, inputs, menus.",
+     "values": {
+      "Light": {
+       "alias": "color/base/white"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/930"
+      }
+     }
+    },
+    {
+     "id": "VariableID:2248:2",
+     "name": "palette/background/muted",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "Subtle surface: grouped content, table headers, read-only fields, secondary panels.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/100"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/930"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:94",
+     "name": "palette/background/overlay",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "Solid near-black fill. Legacy, under review in M2. For modal backdrops use overlay/scrim.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/950"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/950"
+      }
+     }
+    },
+    {
+     "id": "VariableID:2248:3",
+     "name": "palette/border/hairline",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "description": "Lightest divider: row separators, section dividers, inner table lines. Also allowed as the fill of 1px divider shapes.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/300"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/910"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:96",
+     "name": "palette/border/default",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "description": "Standard container border: cards, panels, menus, non-interactive outlines. Also allowed as the fill of 1px divider shapes.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/400"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/900"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:97",
+     "name": "palette/border/strong",
+     "type": "COLOR",
+     "scopes": [
+      "STROKE_COLOR"
+     ],
+     "description": "Border for interactive controls at rest: inputs, selects, checkboxes, clickable cards. Meets 3:1 on white, canvas and muted.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/600"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/700"
+      }
+     }
+    },
+    {
+     "id": "VariableID:2517:9498",
+     "name": "palette/border/bold",
+     "type": "COLOR",
+     "scopes": [
+      "STROKE_COLOR"
+     ],
+     "description": "High-emphasis dark border: dark outlined buttons, emphasised selected cards.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/900"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/300"
+      }
+     }
+    },
+    {
+     "id": "VariableID:115:98",
+     "name": "palette/border/focus",
+     "type": "COLOR",
+     "scopes": [
+      "STROKE_COLOR"
+     ],
+     "description": "Keyboard focus ring and focused input border. Use on every focusable control.",
+     "values": {
+      "Light": {
+       "alias": "color/blue/600"
+      },
+      "Dark (beta)": {
+       "alias": "color/blue/600"
+      }
+     }
+    },
+    {
+     "id": "VariableID:127:3",
+     "name": "palette/overlay/scrim",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "Backdrop behind modals, drawers and side sheets. Alias of overlay/40.",
+     "values": {
+      "Light": {
+       "alias": "palette/overlay/40"
+      },
+      "Dark (beta)": {
+       "alias": "palette/overlay/40"
+      }
+     }
+    },
+    {
+     "id": "VariableID:127:4",
+     "name": "palette/background/tooltip",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "Tooltip and dark popover background. Text on it uses text/inverse.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/900"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/200"
+      }
+     }
+    },
+    {
+     "id": "VariableID:2279:2",
+     "name": "palette/background/hover",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "Hover state for neutral surfaces: list and table rows, menu items, ghost buttons.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/200"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/920"
+      }
+     }
+    },
+    {
+     "id": "VariableID:2331:17919",
+     "name": "palette/background/selected",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "Selected state for neutral surfaces: active list item, selected row, chosen option.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/300"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/910"
+      }
+     }
+    },
+    {
+     "id": "VariableID:2518:10228",
+     "name": "palette/background/disabled",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "Fill for disabled controls (inputs, neutral buttons, switch tracks). Pair with text/disabled and border/disabled.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/400"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/900"
+      }
+     }
+    },
+    {
+     "id": "VariableID:60676:6085",
+     "name": "palette/icon/brand",
+     "type": "COLOR",
+     "scopes": [
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "description": "Informational icons. Meets 3:1 on white.",
+     "values": {
+      "Light": {
+       "alias": "color/orange/600"
+      },
+      "Dark (beta)": {
+       "alias": "color/orange/600"
+      }
+     }
+    },
+    {
+     "id": "VariableID:630:2",
+     "name": "palette/icon/primary",
+     "type": "COLOR",
+     "scopes": [
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "description": "Default icon colour. Pairs with text/primary.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/950"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/50"
+      }
+     }
+    },
+    {
+     "id": "VariableID:630:3",
+     "name": "palette/icon/secondary",
+     "type": "COLOR",
+     "scopes": [
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "description": "Supporting icons. Pairs with text/secondary.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/800"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/500"
+      }
+     }
+    },
+    {
+     "id": "VariableID:630:4",
+     "name": "palette/icon/disabled",
+     "type": "COLOR",
+     "scopes": [
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "description": "Icons on disabled controls.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/500"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/800"
+      }
+     }
+    },
+    {
+     "id": "VariableID:630:5",
+     "name": "palette/icon/inverse",
+     "type": "COLOR",
+     "scopes": [
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "description": "Icons on dark surfaces (background/bold, tooltips). Dark (beta): flips to near-black, like text/inverse.",
+     "values": {
+      "Light": {
+       "alias": "color/base/white"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/950"
+      }
+     }
+    },
+    {
+     "id": "VariableID:630:6",
+     "name": "palette/icon/error",
+     "type": "COLOR",
+     "scopes": [
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "description": "Error and destructive icons. Follows error/main.",
+     "values": {
+      "Light": {
+       "alias": "palette/error/main"
+      },
+      "Dark (beta)": {
+       "alias": "palette/error/main"
+      }
+     }
+    },
+    {
+     "id": "VariableID:630:7",
+     "name": "palette/icon/warning",
+     "type": "COLOR",
+     "scopes": [
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "description": "Warning icons. Darker amber so icons meet 3:1 on white.",
+     "values": {
+      "Light": {
+       "alias": "color/amber/700"
+      },
+      "Dark (beta)": {
+       "alias": "color/amber/500"
+      }
+     }
+    },
+    {
+     "id": "VariableID:630:8",
+     "name": "palette/icon/success",
+     "type": "COLOR",
+     "scopes": [
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "description": "Success icons. Follows success/main.",
+     "values": {
+      "Light": {
+       "alias": "palette/success/main"
+      },
+      "Dark (beta)": {
+       "alias": "palette/success/main"
+      }
+     }
+    },
+    {
+     "id": "VariableID:853:5",
+     "name": "palette/border/disabled",
+     "type": "COLOR",
+     "scopes": [
+      "STROKE_COLOR"
+     ],
+     "description": "Border for disabled controls.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/400"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/900"
+      }
+     }
+    },
+    {
+     "id": "VariableID:1144:2",
+     "name": "palette/overlay/20",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "Dark overlay at 20%: light dimming, image hover.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/950",
+       "opacity": 20
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/950",
+       "opacity": 20
+      }
+     }
+    },
+    {
+     "id": "VariableID:1144:3",
+     "name": "palette/overlay/40",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "Dark overlay at 40%: standard dimming (same strength as scrim).",
+     "values": {
+      "Light": {
+       "alias": "color/gray/950",
+       "opacity": 40
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/950",
+       "opacity": 40
+      }
+     }
+    },
+    {
+     "id": "VariableID:1144:4",
+     "name": "palette/overlay/60",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "Dark overlay at 60%: strong dimming, text over images.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/950",
+       "opacity": 60.000003814697266
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/950",
+       "opacity": 60.000003814697266
+      }
+     }
+    },
+    {
+     "id": "VariableID:1144:5",
+     "name": "palette/overlay/80",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "Dark overlay at 80%: heavy dimming, media viewers.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/950",
+       "opacity": 80
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/950",
+       "opacity": 80
+      }
+     }
+    },
+    {
+     "id": "VariableID:1144:6",
+     "name": "palette/border/white",
+     "type": "COLOR",
+     "scopes": [
+      "STROKE_COLOR"
+     ],
+     "description": "White border for elements on dark or image backgrounds (avatar stacks, chips on photos). Stays white in every mode.",
+     "values": {
+      "Light": {
+       "alias": "color/base/white"
+      },
+      "Dark (beta)": {
+       "alias": "color/base/white"
+      }
+     }
+    },
+    {
+     "id": "VariableID:1266:2",
+     "name": "palette/background/bold",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "High-emphasis dark surface: black buttons, dark nav bar, dark chips. Text on it uses text/inverse. Dark (beta): flips to near-white, with text/inverse (near-black) on it.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/950"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/50"
+      }
+     }
+    },
+    {
+     "id": "VariableID:1266:3",
+     "name": "palette/background/bold-hover",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "Hover state for background/bold.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/900"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/300"
+      }
+     }
+    },
+    {
+     "id": "VariableID:1266:4",
+     "name": "palette/background/bold-pressed",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "Pressed state for background/bold.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/800"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/400"
+      }
+     }
+    },
+    {
+     "id": "VariableID:1266:5",
+     "name": "palette/background/bold-disabled",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "Disabled state for background/bold. Text on it uses text/disabled.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/400"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/910"
+      }
+     }
+    },
+    {
+     "id": "VariableID:52718:29",
+     "name": "palette/background/boundary-selection",
+     "type": "COLOR",
+     "scopes": [
+      "FRAME_FILL",
+      "SHAPE_FILL"
+     ],
+     "description": "Blue fill for selection boundaries: selected cells, drag or marquee selection. Pairs with border/boundary-selection.",
+     "values": {
+      "Light": {
+       "alias": "color/blue/500"
+      },
+      "Dark (beta)": {
+       "alias": "color/blue/400"
+      }
+     }
+    },
+    {
+     "id": "VariableID:52715:12",
+     "name": "palette/border/selected",
+     "type": "COLOR",
+     "scopes": [
+      "STROKE_COLOR"
+     ],
+     "description": "Border for selected neutral items: chosen card, selected option tile. Darker than border/strong so the selection reads.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/700"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/500"
+      }
+     }
+    },
+    {
+     "id": "VariableID:52718:28",
+     "name": "palette/border/boundary-selection",
+     "type": "COLOR",
+     "scopes": [
+      "STROKE_COLOR"
+     ],
+     "description": "Blue border for selection boundaries. Pairs with background/boundary-selection.",
+     "values": {
+      "Light": {
+       "alias": "color/blue/500"
+      },
+      "Dark (beta)": {
+       "alias": "color/blue/400"
+      }
+     }
+    },
+    {
+     "id": "VariableID:60218:356184",
+     "name": "palette/primary/text",
+     "type": "COLOR",
+     "scopes": [
+      "TEXT_FILL"
+     ],
+     "description": "Orange text on light surfaces: emphasised labels, counts, inline highlights. Use instead of primary/main for text (5.5:1 on white).",
+     "values": {
+      "Light": {
+       "alias": "color/orange/600"
+      },
+      "Dark (beta)": {
+       "alias": "color/orange/400"
+      }
+     }
+    },
+    {
+     "id": "VariableID:60218:356185",
+     "name": "palette/error/text",
+     "type": "COLOR",
+     "scopes": [
+      "TEXT_FILL"
+     ],
+     "description": "Error text on light surfaces and on error/bg: validation messages, failed states (7.6:1 on white).",
+     "values": {
+      "Light": {
+       "alias": "color/red/700"
+      },
+      "Dark (beta)": {
+       "alias": "color/red/400"
+      }
+     }
+    },
+    {
+     "id": "VariableID:60218:356186",
+     "name": "palette/success/text",
+     "type": "COLOR",
+     "scopes": [
+      "TEXT_FILL"
+     ],
+     "description": "Success text on light surfaces and on success/bg: paid, confirmed, in stock (6.6:1 on white).",
+     "values": {
+      "Light": {
+       "alias": "color/green/800"
+      },
+      "Dark (beta)": {
+       "alias": "color/green/400"
+      }
+     }
+    },
+    {
+     "id": "VariableID:60218:356187",
+     "name": "palette/warning/text",
+     "type": "COLOR",
+     "scopes": [
+      "TEXT_FILL"
+     ],
+     "description": "Warning text on light surfaces and on warning/bg: pending, low stock (6.7:1 on white).",
+     "values": {
+      "Light": {
+       "alias": "color/amber/800"
+      },
+      "Dark (beta)": {
+       "alias": "color/amber/400"
+      }
+     }
+    },
+    {
+     "id": "VariableID:60218:356188",
+     "name": "palette/info/text",
+     "type": "COLOR",
+     "scopes": [
+      "TEXT_FILL"
+     ],
+     "description": "Informational text on light surfaces and on info/bg: tips, notices (5.3:1 on white).",
+     "values": {
+      "Light": {
+       "alias": "color/teal/800"
+      },
+      "Dark (beta)": {
+       "alias": "color/teal/500"
+      }
+     }
+    },
+    {
+     "id": "VariableID:60218:356189",
+     "name": "palette/info/on",
+     "type": "COLOR",
+     "scopes": [
+      "SHAPE_FILL",
+      "TEXT_FILL",
+      "STROKE_COLOR"
+     ],
+     "description": "Text and icons on info/main fills.",
+     "values": {
+      "Light": {
+       "alias": "color/gray/950"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/950"
+      }
+     }
+    },
+    {
+     "id": "VariableID:60218:356190",
+     "name": "palette/secondary/on",
+     "type": "COLOR",
+     "scopes": [
+      "SHAPE_FILL",
+      "TEXT_FILL",
+      "STROKE_COLOR"
+     ],
+     "description": "Text and icons on secondary/main (purple) fills.",
+     "values": {
+      "Light": {
+       "alias": "color/base/white"
+      },
+      "Dark (beta)": {
+       "alias": "color/gray/950"
+      }
+     }
+    },
+    {
+     "id": "VariableID:60218:356191",
+     "name": "palette/icon/info",
+     "type": "COLOR",
+     "scopes": [
+      "SHAPE_FILL",
+      "STROKE_COLOR"
+     ],
+     "description": "Informational icons. Meets 3:1 on white.",
+     "values": {
+      "Light": {
+       "alias": "color/teal/700"
+      },
+      "Dark (beta)": {
+       "alias": "color/teal/500"
+      }
+     }
+    },
+    {
+     "id": "VariableID:60218:356192",
+     "name": "palette/link/default",
+     "type": "COLOR",
+     "scopes": [
+      "TEXT_FILL"
+     ],
+     "description": "Inline links and text buttons at rest.",
+     "values": {
+      "Light": {
+       "alias": "color/orange/600"
+      },
+      "Dark (beta)": {
+       "alias": "color/orange/400"
+      }
+     }
+    },
+    {
+     "id": "VariableID:60218:356193",
+     "name": "palette/link/hover",
+     "type": "COLOR",
+     "scopes": [
+      "TEXT_FILL"
+     ],
+     "description": "Inline links and text buttons on hover or press.",
+     "values": {
+      "Light": {
+       "alias": "color/orange/700"
+      },
+      "Dark (beta)": {
+       "alias": "color/orange/300"
+      }
+     }
+    },
+    {
+     "id": "VariableID:60218:356194",
+     "name": "palette/focus/ring",
+     "type": "COLOR",
+     "scopes": [
+      "STROKE_COLOR"
+     ],
+     "description": "Keyboard focus ring around any focusable control. Follows border/focus.",
+     "values": {
+      "Light": {
+       "alias": "palette/border/focus"
+      },
+      "Dark (beta)": {
+       "alias": "palette/border/focus"
+      }
+     }
+    },
+    {
+     "id": "VariableID:60393:736976",
+     "name": "palette/inverse/hover",
+     "type": "COLOR",
+     "scopes": [
+      "ALL_FILLS",
+      "STROKE_COLOR"
+     ],
+     "description": "Stays white in every mode (for media and dark backdrops).",
+     "values": {
+      "Light": "#ffffff1a",
+      "Dark (beta)": "#ffffff1a"
+     }
+    },
+    {
+     "id": "VariableID:60393:736977",
+     "name": "palette/inverse/pressed",
+     "type": "COLOR",
+     "scopes": [
+      "ALL_FILLS",
+      "STROKE_COLOR"
+     ],
+     "description": "Stays white in every mode (for media and dark backdrops).",
+     "values": {
+      "Light": "#ffffff29",
+      "Dark (beta)": "#ffffff29"
+     }
+    },
+    {
+     "id": "VariableID:60393:736978",
+     "name": "palette/inverse/border-disabled",
+     "type": "COLOR",
+     "scopes": [
+      "ALL_FILLS",
+      "STROKE_COLOR"
+     ],
+     "description": "Stays white in every mode (for media and dark backdrops).",
+     "values": {
+      "Light": "#ffffff4d",
+      "Dark (beta)": "#ffffff4d"
+     }
+    },
+    {
+     "id": "VariableID:60393:736979",
+     "name": "palette/inverse/text-disabled",
+     "type": "COLOR",
+     "scopes": [
+      "ALL_FILLS",
+      "STROKE_COLOR"
+     ],
+     "description": "Stays white in every mode (for media and dark backdrops).",
+     "values": {
+      "Light": "#ffffff66",
+      "Dark (beta)": "#ffffff66"
+     }
+    },
+    {
+     "id": "VariableID:60498:6",
+     "name": "palette/text/on-media",
+     "type": "COLOR",
+     "scopes": [
+      "TEXT_FILL"
+     ],
+     "description": "Text on photos, video and fixed dark backdrops (e.g. the WizButton White/Outline variant). White in every mode. For text on bold surfaces use text/inverse, which flips in Dark.",
+     "values": {
+      "Light": {
+       "alias": "color/base/white"
+      },
+      "Dark (beta)": {
+       "alias": "color/base/white"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "name": "Typography",
+   "modes": [
+    "Desktop",
+    "Mobile",
+    "Tablet"
+   ],
+   "variables": [
+    {
+     "id": "VariableID:128:3",
+     "name": "typography/family/heading",
+     "type": "STRING",
+     "scopes": [
+      "FONT_FAMILY"
+     ],
+     "description": "Display/heading typeface. Will be updated to LTF Recife when license is procured.",
+     "values": {
+      "Desktop": "RecifeText",
+      "Mobile": "RecifeText",
+      "Tablet": "RecifeText"
+     }
+    },
+    {
+     "id": "VariableID:128:4",
+     "name": "typography/family/body",
+     "type": "STRING",
+     "scopes": [
+      "FONT_FAMILY"
+     ],
+     "description": "Body and UI typeface. Primary typeface across WizOrder and Kai Assistant.",
+     "values": {
+      "Desktop": "General Sans",
+      "Mobile": "General Sans",
+      "Tablet": "General Sans"
+     }
+    },
+    {
+     "id": "VariableID:128:5",
+     "name": "typography/family/ui",
+     "type": "STRING",
+     "scopes": [
+      "FONT_FAMILY"
+     ],
+     "description": "System UI elements — buttons, labels, navigation, data tables.",
+     "values": {
+      "Desktop": "General Sans",
+      "Mobile": "General Sans",
+      "Tablet": "General Sans"
+     }
+    },
+    {
+     "id": "VariableID:583:139",
+     "name": "typography/weight/book",
+     "type": "STRING",
+     "scopes": [
+      "FONT_STYLE"
+     ],
+     "description": "font-weight: 300. Use for large display text, decorative contexts.",
+     "values": {
+      "Desktop": "Book",
+      "Mobile": "Book",
+      "Tablet": "Book"
+     }
+    },
+    {
+     "id": "VariableID:128:6",
+     "name": "typography/weight/light",
+     "type": "STRING",
+     "scopes": [
+      "FONT_STYLE"
+     ],
+     "description": "font-weight: 300. Use for large display text, decorative contexts.",
+     "values": {
+      "Desktop": "Light",
+      "Mobile": "Light",
+      "Tablet": "Light"
+     }
+    },
+    {
+     "id": "VariableID:128:7",
+     "name": "typography/weight/regular",
+     "type": "STRING",
+     "scopes": [
+      "FONT_STYLE"
+     ],
+     "description": "font-weight: 400. Default body weight.",
+     "values": {
+      "Desktop": "Regular",
+      "Mobile": "Regular",
+      "Tablet": "Regular"
+     }
+    },
+    {
+     "id": "VariableID:128:8",
+     "name": "typography/weight/medium",
+     "type": "STRING",
+     "scopes": [
+      "FONT_STYLE"
+     ],
+     "description": "font-weight: 500. Emphasis, subheadings, interactive labels.",
+     "values": {
+      "Desktop": "Medium",
+      "Mobile": "Medium",
+      "Tablet": "Medium"
+     }
+    },
+    {
+     "id": "VariableID:128:9",
+     "name": "typography/weight/semibold",
+     "type": "STRING",
+     "scopes": [
+      "FONT_STYLE"
+     ],
+     "description": "font-weight: 600. Strong emphasis, headings, active states.",
+     "values": {
+      "Desktop": "Semi Bold",
+      "Mobile": "Semi Bold",
+      "Tablet": "Semi Bold"
+     }
+    },
+    {
+     "id": "VariableID:128:10",
+     "name": "typography/size/display-xl",
+     "type": "FLOAT",
+     "scopes": [
+      "FONT_SIZE"
+     ],
+     "description": "Hero / page-level display. 64px desktop → 40px mobile.",
+     "values": {
+      "Desktop": 64,
+      "Mobile": 40,
+      "Tablet": 64
+     }
+    },
+    {
+     "id": "VariableID:128:11",
+     "name": "typography/size/display-lg",
+     "type": "FLOAT",
+     "scopes": [
+      "FONT_SIZE"
+     ],
+     "description": "Section-level display. 48px desktop → 32px mobile.",
+     "values": {
+      "Desktop": 48,
+      "Mobile": 32,
+      "Tablet": 48
+     }
+    },
+    {
+     "id": "VariableID:128:12",
+     "name": "typography/size/display-md",
+     "type": "FLOAT",
+     "scopes": [
+      "FONT_SIZE"
+     ],
+     "description": "Panel/card header display. 40px desktop → 28px mobile.",
+     "values": {
+      "Desktop": 40,
+      "Mobile": 28,
+      "Tablet": 40
+     }
+    },
+    {
+     "id": "VariableID:128:13",
+     "name": "typography/size/display-sm",
+     "type": "FLOAT",
+     "scopes": [
+      "FONT_SIZE"
+     ],
+     "description": "Sub-section display. 32px desktop → 24px mobile.",
+     "values": {
+      "Desktop": 32,
+      "Mobile": 24,
+      "Tablet": 32
+     }
+    },
+    {
+     "id": "VariableID:2341:19572",
+     "name": "typography/size/display-xs",
+     "type": "FLOAT",
+     "scopes": [
+      "FONT_SIZE"
+     ],
+     "description": "Sub-section display. 32px desktop → 24px mobile.",
+     "values": {
+      "Desktop": 24,
+      "Mobile": 20,
+      "Tablet": 24
+     }
+    },
+    {
+     "id": "VariableID:421:2",
+     "name": "typography/size/text-3xl",
+     "type": "FLOAT",
+     "scopes": [
+      "FONT_SIZE"
+     ],
+     "description": "Large UI heading in body typeface (General Sans). 32px desktop → 28px mobile. Distinct from display/sm which will use Recife. Use for section labels, modal titles, card headers in component contexts.",
+     "values": {
+      "Desktop": 32,
+      "Mobile": 28,
+      "Tablet": 32
+     }
+    },
+    {
+     "id": "VariableID:128:14",
+     "name": "typography/size/text-2xl",
+     "type": "FLOAT",
+     "scopes": [
+      "FONT_SIZE"
+     ],
+     "description": "Large body / intro paragraphs. 24px → 20px mobile.",
+     "values": {
+      "Desktop": 24,
+      "Mobile": 20,
+      "Tablet": 24
+     }
+    },
+    {
+     "id": "VariableID:128:15",
+     "name": "typography/size/text-xl",
+     "type": "FLOAT",
+     "scopes": [
+      "FONT_SIZE"
+     ],
+     "description": "Sub-body / callouts. 20px → 18px mobile.",
+     "values": {
+      "Desktop": 20,
+      "Mobile": 18,
+      "Tablet": 20
+     }
+    },
+    {
+     "id": "VariableID:128:16",
+     "name": "typography/size/text-lg",
+     "type": "FLOAT",
+     "scopes": [
+      "FONT_SIZE"
+     ],
+     "description": "Large body text. 18px → 16px mobile.",
+     "values": {
+      "Desktop": 18,
+      "Mobile": 16,
+      "Tablet": 18
+     }
+    },
+    {
+     "id": "VariableID:128:17",
+     "name": "typography/size/text-md",
+     "type": "FLOAT",
+     "scopes": [
+      "FONT_SIZE"
+     ],
+     "description": "Default body. 16px → 14px mobile. Primary reading size.",
+     "values": {
+      "Desktop": 16,
+      "Mobile": 16,
+      "Tablet": 16
+     }
+    },
+    {
+     "id": "VariableID:128:18",
+     "name": "typography/size/text-sm",
+     "type": "FLOAT",
+     "scopes": [
+      "FONT_SIZE"
+     ],
+     "description": "Secondary / supporting text. Stays 14px — minimum readable size.",
+     "values": {
+      "Desktop": 14,
+      "Mobile": 14,
+      "Tablet": 14
+     }
+    },
+    {
+     "id": "VariableID:128:19",
+     "name": "typography/size/text-xs",
+     "type": "FLOAT",
+     "scopes": [
+      "FONT_SIZE"
+     ],
+     "description": "Captions, labels, timestamps. Stays 12px — minimum for B2B dense UI.",
+     "values": {
+      "Desktop": 12,
+      "Mobile": 12,
+      "Tablet": 12
+     }
+    },
+    {
+     "id": "VariableID:128:20",
+     "name": "typography/leading/display-xl",
+     "type": "FLOAT",
+     "scopes": [
+      "LINE_HEIGHT"
+     ],
+     "description": "Line height as percentage of font size. Desktop: 110% | Mobile: 120%. Maps to CSS line-height and MUI typography lineHeight.",
+     "values": {
+      "Desktop": 70,
+      "Mobile": 48,
+      "Tablet": 70
+     }
+    },
+    {
+     "id": "VariableID:128:21",
+     "name": "typography/leading/display-lg",
+     "type": "FLOAT",
+     "scopes": [
+      "LINE_HEIGHT"
+     ],
+     "description": "Line height as percentage of font size. Desktop: 120% | Mobile: 125%. Maps to CSS line-height and MUI typography lineHeight.",
+     "values": {
+      "Desktop": 60,
+      "Mobile": 40,
+      "Tablet": 60
+     }
+    },
+    {
+     "id": "VariableID:128:22",
+     "name": "typography/leading/display-md",
+     "type": "FLOAT",
+     "scopes": [
+      "LINE_HEIGHT"
+     ],
+     "description": "Line height as percentage of font size. Desktop: 120% | Mobile: 130%. Maps to CSS line-height and MUI typography lineHeight.",
+     "values": {
+      "Desktop": 48,
+      "Mobile": 36,
+      "Tablet": 48
+     }
+    },
+    {
+     "id": "VariableID:128:23",
+     "name": "typography/leading/display-sm",
+     "type": "FLOAT",
+     "scopes": [
+      "LINE_HEIGHT"
+     ],
+     "description": "Line height as percentage of font size. Desktop: 120% | Mobile: 140%. Maps to CSS line-height and MUI typography lineHeight.",
+     "values": {
+      "Desktop": 40,
+      "Mobile": 32,
+      "Tablet": 40
+     }
+    },
+    {
+     "id": "VariableID:2341:19570",
+     "name": "typography/leading/display-xs",
+     "type": "FLOAT",
+     "scopes": [
+      "LINE_HEIGHT"
+     ],
+     "description": "Line height as percentage of font size. Desktop: 120% | Mobile: 140%. Maps to CSS line-height and MUI typography lineHeight.",
+     "values": {
+      "Desktop": 36,
+      "Mobile": 28,
+      "Tablet": 36
+     }
+    },
+    {
+     "id": "VariableID:421:3",
+     "name": "typography/leading/text-3xl",
+     "type": "FLOAT",
+     "scopes": [
+      "LINE_HEIGHT"
+     ],
+     "description": "Line height for text-3xl. Desktop: 48px (150% of 32px). Mobile: 40px (143% of 28px, nearest 4px grid). Consistent with body-scale leading convention.",
+     "values": {
+      "Desktop": 48,
+      "Mobile": 40,
+      "Tablet": 48
+     }
+    },
+    {
+     "id": "VariableID:128:24",
+     "name": "typography/leading/text-2xl",
+     "type": "FLOAT",
+     "scopes": [
+      "LINE_HEIGHT"
+     ],
+     "description": "Line height as percentage of font size. Desktop: 160% | Mobile: 160%. Maps to CSS line-height and MUI typography lineHeight.",
+     "values": {
+      "Desktop": 40,
+      "Mobile": 32,
+      "Tablet": 40
+     }
+    },
+    {
+     "id": "VariableID:128:25",
+     "name": "typography/leading/text-xl",
+     "type": "FLOAT",
+     "scopes": [
+      "LINE_HEIGHT"
+     ],
+     "description": "Line height as percentage of font size. Desktop: 180% | Mobile: 160%. Maps to CSS line-height and MUI typography lineHeight.",
+     "values": {
+      "Desktop": 36,
+      "Mobile": 28,
+      "Tablet": 36
+     }
+    },
+    {
+     "id": "VariableID:128:26",
+     "name": "typography/leading/text-lg",
+     "type": "FLOAT",
+     "scopes": [
+      "LINE_HEIGHT"
+     ],
+     "description": "Line height as percentage of font size. Desktop: 160% | Mobile: 160%. Maps to CSS line-height and MUI typography lineHeight.",
+     "values": {
+      "Desktop": 28,
+      "Mobile": 24,
+      "Tablet": 28
+     }
+    },
+    {
+     "id": "VariableID:128:27",
+     "name": "typography/leading/text-md",
+     "type": "FLOAT",
+     "scopes": [
+      "LINE_HEIGHT"
+     ],
+     "description": "Line height as percentage of font size. Desktop: 150% | Mobile: 150%. Maps to CSS line-height and MUI typography lineHeight.",
+     "values": {
+      "Desktop": 24,
+      "Mobile": 20,
+      "Tablet": 24
+     }
+    },
+    {
+     "id": "VariableID:128:28",
+     "name": "typography/leading/text-sm",
+     "type": "FLOAT",
+     "scopes": [
+      "LINE_HEIGHT"
+     ],
+     "description": "Line height as percentage of font size. Desktop: 150% | Mobile: 150%. Maps to CSS line-height and MUI typography lineHeight.",
+     "values": {
+      "Desktop": 20,
+      "Mobile": 20,
+      "Tablet": 20
+     }
+    },
+    {
+     "id": "VariableID:128:29",
+     "name": "typography/leading/text-xs",
+     "type": "FLOAT",
+     "scopes": [
+      "LINE_HEIGHT"
+     ],
+     "description": "Line height as percentage of font size. Desktop: 150% | Mobile: 150%. Maps to CSS line-height and MUI typography lineHeight.",
+     "values": {
+      "Desktop": 18,
+      "Mobile": 18,
+      "Tablet": 18
+     }
+    },
+    {
+     "id": "VariableID:128:30",
+     "name": "typography/tracking/display-xl",
+     "type": "FLOAT",
+     "scopes": [
+      "LETTER_SPACING"
+     ],
+     "description": "-1.5% of font size. At 64px = -0.96px. Tightens optical spacing at large scale. Same value on mobile (40px = -0.6px — still optically correct).",
+     "values": {
+      "Desktop": -1.5,
+      "Mobile": -1.5,
+      "Tablet": -1.5
+     }
+    },
+    {
+     "id": "VariableID:128:31",
+     "name": "typography/tracking/display-lg",
+     "type": "FLOAT",
+     "scopes": [
+      "LETTER_SPACING"
+     ],
+     "description": "-1.0% of font size. At 48px = -0.48px.",
+     "values": {
+      "Desktop": -1,
+      "Mobile": -1,
+      "Tablet": -1
+     }
+    },
+    {
+     "id": "VariableID:128:32",
+     "name": "typography/tracking/display-md",
+     "type": "FLOAT",
+     "scopes": [
+      "LETTER_SPACING"
+     ],
+     "description": "-0.75% of font size. At 40px = -0.3px. Subtle tightening.",
+     "values": {
+      "Desktop": -0.75,
+      "Mobile": -0.75,
+      "Tablet": -0.75
+     }
+    },
+    {
+     "id": "VariableID:128:33",
+     "name": "typography/tracking/display-sm",
+     "type": "FLOAT",
+     "scopes": [
+      "LETTER_SPACING"
+     ],
+     "description": "-0.5% of font size. At 32px = -0.16px. Near-neutral with light pull.",
+     "values": {
+      "Desktop": -0.5,
+      "Mobile": -0.5,
+      "Tablet": -0.5
+     }
+    },
+    {
+     "id": "VariableID:2341:19571",
+     "name": "typography/tracking/display-xs",
+     "type": "FLOAT",
+     "scopes": [
+      "LETTER_SPACING"
+     ],
+     "description": "-0.5% of font size. At 32px = -0.16px. Near-neutral with light pull.",
+     "values": {
+      "Desktop": -0.5,
+      "Mobile": -0.5,
+      "Tablet": -0.5
+     }
+    },
+    {
+     "id": "VariableID:421:4",
+     "name": "typography/tracking/text-3xl",
+     "type": "FLOAT",
+     "scopes": [
+      "LETTER_SPACING"
+     ],
+     "description": "-0.25px letter-spacing. Matches text-2xl convention. At 32px body size, subtle negative tracking improves optical rhythm without display-scale tightening. Same value on mobile.",
+     "values": {
+      "Desktop": -0.25,
+      "Mobile": -0.25,
+      "Tablet": -0.25
+     }
+    },
+    {
+     "id": "VariableID:128:34",
+     "name": "typography/tracking/text-2xl",
+     "type": "FLOAT",
+     "scopes": [
+      "LETTER_SPACING"
+     ],
+     "description": "-0.25% of font size. Very subtle tightening at large body sizes.",
+     "values": {
+      "Desktop": -0.25,
+      "Mobile": -0.25,
+      "Tablet": -0.25
+     }
+    },
+    {
+     "id": "VariableID:128:35",
+     "name": "typography/tracking/text-xl",
+     "type": "FLOAT",
+     "scopes": [
+      "LETTER_SPACING"
+     ],
+     "description": "Neutral tracking. 20px body reads cleanly at 0%.",
+     "values": {
+      "Desktop": 0,
+      "Mobile": 0,
+      "Tablet": 0
+     }
+    },
+    {
+     "id": "VariableID:128:36",
+     "name": "typography/tracking/text-lg",
+     "type": "FLOAT",
+     "scopes": [
+      "LETTER_SPACING"
+     ],
+     "description": "Neutral tracking. 18px body standard.",
+     "values": {
+      "Desktop": 0,
+      "Mobile": 0,
+      "Tablet": 0
+     }
+    },
+    {
+     "id": "VariableID:128:37",
+     "name": "typography/tracking/text-md",
+     "type": "FLOAT",
+     "scopes": [
+      "LETTER_SPACING"
+     ],
+     "description": "Neutral tracking. Default body size.",
+     "values": {
+      "Desktop": 0,
+      "Mobile": 0,
+      "Tablet": 0
+     }
+    },
+    {
+     "id": "VariableID:128:38",
+     "name": "typography/tracking/text-sm",
+     "type": "FLOAT",
+     "scopes": [
+      "LETTER_SPACING"
+     ],
+     "description": "Neutral tracking. 14px secondary text.",
+     "values": {
+      "Desktop": 0,
+      "Mobile": 0,
+      "Tablet": 0
+     }
+    },
+    {
+     "id": "VariableID:128:39",
+     "name": "typography/tracking/text-xs",
+     "type": "FLOAT",
+     "scopes": [
+      "LETTER_SPACING"
+     ],
+     "description": "+0.25% of font size. Slight open tracking at 12px improves legibility of small type. At 12px = 0.03px.",
+     "values": {
+      "Desktop": 0.25,
+      "Mobile": 0.25,
+      "Tablet": 0.25
+     }
+    },
+    {
+     "id": "VariableID:421:5",
+     "name": "typography/size/text-2xs",
+     "type": "FLOAT",
+     "scopes": [
+      "FONT_SIZE"
+     ],
+     "description": "Micro UI text. 10px — minimum size floor, stays 10px on mobile. Use for tags, keyboard shortcuts, badge labels, data density contexts. Never use for body text or anything requiring legibility at arm's length.",
+     "values": {
+      "Desktop": 10,
+      "Mobile": 10,
+      "Tablet": 10
+     }
+    },
+    {
+     "id": "VariableID:421:6",
+     "name": "typography/leading/text-2xs",
+     "type": "FLOAT",
+     "scopes": [
+      "LINE_HEIGHT"
+     ],
+     "description": "Line height for text-2xs. 16px (160% of 10px, rounded to nearest 4px grid — 15px would not snap). Stays 16px on mobile. Ensures the 10px text has enough vertical breathing room to remain readable.",
+     "values": {
+      "Desktop": 16,
+      "Mobile": 16,
+      "Tablet": 16
+     }
+    },
+    {
+     "id": "VariableID:421:7",
+     "name": "typography/tracking/text-2xs",
+     "type": "FLOAT",
+     "scopes": [
+      "LETTER_SPACING"
+     ],
+     "description": "+0.5px letter-spacing. Extrapolates the +0.25px step from text-xs downward. At 10px, positive tracking is essential — character shapes are too similar at tight spacing. Same value on mobile.",
+     "values": {
+      "Desktop": 0.5,
+      "Mobile": 0.5,
+      "Tablet": 0.5
+     }
+    },
+    {
+     "id": "VariableID:60492:2",
+     "name": "typography/family/mono",
+     "type": "STRING",
+     "scopes": [
+      "FONT_FAMILY"
+     ],
+     "description": "Monospace family for code, token names, IDs and field keys (order numbers, UUIDs, SKUs). Product and docs. Engineering loads JetBrains Mono Regular and Medium.",
+     "values": {
+      "Desktop": "JetBrains Mono",
+      "Mobile": "JetBrains Mono",
+      "Tablet": "JetBrains Mono"
+     }
+    },
+    {
+     "id": "VariableID:60492:3",
+     "name": "typography/tracking/mono",
+     "type": "FLOAT",
+     "scopes": [
+      "LETTER_SPACING"
+     ],
+     "description": "Letter spacing for the Mono styles. Monospaced glyphs are already evenly spaced, so it stays 0 at every size (text-xs tracking is +0.25, tuned for General Sans).",
+     "values": {
+      "Desktop": 0,
+      "Mobile": 0,
+      "Tablet": 0
+     }
+    }
+   ]
+  },
+  {
+   "name": "Layout",
+   "modes": [
+    "Desktop",
+    "Tablet",
+    "Mobile"
+   ],
+   "variables": [
+    {
+     "id": "VariableID:2895:12366",
+     "name": "spacing/0",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "4px — Tight internal padding (chip, badge, tag). MUI spacing(0.5)",
+     "values": {
+      "Desktop": 0,
+      "Tablet": 0,
+      "Mobile": 0
+     }
+    },
+    {
+     "id": "VariableID:199:4",
+     "name": "spacing/1",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "4px — Tight internal padding (chip, badge, tag). MUI spacing(0.5)",
+     "values": {
+      "Desktop": 4,
+      "Tablet": 4,
+      "Mobile": 4
+     }
+    },
+    {
+     "id": "VariableID:199:5",
+     "name": "spacing/2",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "8px — Base unit. MUI spacing(1)",
+     "values": {
+      "Desktop": 8,
+      "Tablet": 8,
+      "Mobile": 8
+     }
+    },
+    {
+     "id": "VariableID:199:6",
+     "name": "spacing/3",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "12px — Compact gap between related elements. MUI spacing(1.5)",
+     "values": {
+      "Desktop": 12,
+      "Tablet": 12,
+      "Mobile": 12
+     }
+    },
+    {
+     "id": "VariableID:199:7",
+     "name": "spacing/4",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "16px — Default inner padding (card, input, list item). MUI spacing(2)",
+     "values": {
+      "Desktop": 16,
+      "Tablet": 16,
+      "Mobile": 16
+     }
+    },
+    {
+     "id": "VariableID:199:8",
+     "name": "spacing/5",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "20px — Medium gap. MUI spacing(2.5)",
+     "values": {
+      "Desktop": 20,
+      "Tablet": 20,
+      "Mobile": 20
+     }
+    },
+    {
+     "id": "VariableID:199:9",
+     "name": "spacing/6",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "24px D / 20px M — Section gap within a card. MUI spacing(3)",
+     "values": {
+      "Desktop": 24,
+      "Tablet": 24,
+      "Mobile": 20
+     }
+    },
+    {
+     "id": "VariableID:199:10",
+     "name": "spacing/7",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "32px D / 28px T / 24px M — Component group separation. MUI spacing(4)",
+     "values": {
+      "Desktop": 32,
+      "Tablet": 28,
+      "Mobile": 24
+     }
+    },
+    {
+     "id": "VariableID:199:11",
+     "name": "spacing/8",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "40px D / 32px T / 28px M — Large section gap. MUI spacing(5)",
+     "values": {
+      "Desktop": 40,
+      "Tablet": 32,
+      "Mobile": 28
+     }
+    },
+    {
+     "id": "VariableID:199:12",
+     "name": "spacing/9",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "48px D / 40px T / 32px M — Page section spacing. MUI spacing(6)",
+     "values": {
+      "Desktop": 48,
+      "Tablet": 40,
+      "Mobile": 32
+     }
+    },
+    {
+     "id": "VariableID:199:13",
+     "name": "spacing/10",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "64px D / 48px T / 40px M — Hero / large layout gap. MUI spacing(8)",
+     "values": {
+      "Desktop": 64,
+      "Tablet": 48,
+      "Mobile": 40
+     }
+    },
+    {
+     "id": "VariableID:2895:12367",
+     "name": "spacing/component/none",
+     "type": "FLOAT",
+     "scopes": [
+      "GAP"
+     ],
+     "description": "Extra-small internal gap (icon+label, chip padding)",
+     "values": {
+      "Desktop": {
+       "alias": "spacing/0"
+      },
+      "Tablet": {
+       "alias": "spacing/0"
+      },
+      "Mobile": {
+       "alias": "spacing/0"
+      }
+     }
+    },
+    {
+     "id": "VariableID:199:14",
+     "name": "spacing/component/xs",
+     "type": "FLOAT",
+     "scopes": [
+      "GAP"
+     ],
+     "description": "Extra-small internal gap (icon+label, chip padding)",
+     "values": {
+      "Desktop": {
+       "alias": "spacing/1"
+      },
+      "Tablet": {
+       "alias": "spacing/1"
+      },
+      "Mobile": {
+       "alias": "spacing/1"
+      }
+     }
+    },
+    {
+     "id": "VariableID:199:15",
+     "name": "spacing/component/sm",
+     "type": "FLOAT",
+     "scopes": [
+      "GAP"
+     ],
+     "description": "Small internal gap (button padding-x, input icon margin)",
+     "values": {
+      "Desktop": {
+       "alias": "spacing/2"
+      },
+      "Tablet": {
+       "alias": "spacing/2"
+      },
+      "Mobile": {
+       "alias": "spacing/2"
+      }
+     }
+    },
+    {
+     "id": "VariableID:52369:1578",
+     "name": "spacing/component/md",
+     "type": "FLOAT",
+     "scopes": [
+      "GAP"
+     ],
+     "description": "Large component padding (dialog, modal body)",
+     "values": {
+      "Desktop": {
+       "alias": "spacing/3"
+      },
+      "Tablet": {
+       "alias": "spacing/3"
+      },
+      "Mobile": {
+       "alias": "spacing/3"
+      }
+     }
+    },
+    {
+     "id": "VariableID:199:16",
+     "name": "spacing/component/lg",
+     "type": "FLOAT",
+     "scopes": [
+      "GAP"
+     ],
+     "description": "Default component padding (card, list-item, panel)",
+     "values": {
+      "Desktop": {
+       "alias": "spacing/4"
+      },
+      "Tablet": {
+       "alias": "spacing/4"
+      },
+      "Mobile": {
+       "alias": "spacing/4"
+      }
+     }
+    },
+    {
+     "id": "VariableID:2895:12368",
+     "name": "spacing/layout/none",
+     "type": "FLOAT",
+     "scopes": [
+      "GAP"
+     ],
+     "description": "Tight layout gap between sibling components",
+     "values": {
+      "Desktop": {
+       "alias": "spacing/0"
+      },
+      "Tablet": {
+       "alias": "spacing/0"
+      },
+      "Mobile": {
+       "alias": "spacing/0"
+      }
+     }
+    },
+    {
+     "id": "VariableID:199:17",
+     "name": "spacing/component/xl",
+     "type": "FLOAT",
+     "scopes": [
+      "GAP"
+     ],
+     "description": "Large component padding (dialog, modal body)",
+     "values": {
+      "Desktop": {
+       "alias": "spacing/6"
+      },
+      "Tablet": {
+       "alias": "spacing/6"
+      },
+      "Mobile": {
+       "alias": "spacing/6"
+      }
+     }
+    },
+    {
+     "id": "VariableID:199:18",
+     "name": "spacing/layout/xs",
+     "type": "FLOAT",
+     "scopes": [
+      "GAP"
+     ],
+     "description": "Tight layout gap between sibling components",
+     "values": {
+      "Desktop": {
+       "alias": "spacing/4"
+      },
+      "Tablet": {
+       "alias": "spacing/4"
+      },
+      "Mobile": {
+       "alias": "spacing/4"
+      }
+     }
+    },
+    {
+     "id": "VariableID:199:19",
+     "name": "spacing/layout/sm",
+     "type": "FLOAT",
+     "scopes": [
+      "GAP"
+     ],
+     "description": "Small layout gap (form rows, stacked fields)",
+     "values": {
+      "Desktop": {
+       "alias": "spacing/6"
+      },
+      "Tablet": {
+       "alias": "spacing/6"
+      },
+      "Mobile": {
+       "alias": "spacing/6"
+      }
+     }
+    },
+    {
+     "id": "VariableID:199:20",
+     "name": "spacing/layout/md",
+     "type": "FLOAT",
+     "scopes": [
+      "GAP"
+     ],
+     "description": "Default layout section gap",
+     "values": {
+      "Desktop": {
+       "alias": "spacing/7"
+      },
+      "Tablet": {
+       "alias": "spacing/7"
+      },
+      "Mobile": {
+       "alias": "spacing/7"
+      }
+     }
+    },
+    {
+     "id": "VariableID:199:21",
+     "name": "spacing/layout/lg",
+     "type": "FLOAT",
+     "scopes": [
+      "GAP"
+     ],
+     "description": "Large page-level section gap",
+     "values": {
+      "Desktop": {
+       "alias": "spacing/9"
+      },
+      "Tablet": {
+       "alias": "spacing/9"
+      },
+      "Mobile": {
+       "alias": "spacing/9"
+      }
+     }
+    },
+    {
+     "id": "VariableID:199:22",
+     "name": "spacing/layout/xl",
+     "type": "FLOAT",
+     "scopes": [
+      "GAP"
+     ],
+     "description": "Hero / max layout gap",
+     "values": {
+      "Desktop": {
+       "alias": "spacing/10"
+      },
+      "Tablet": {
+       "alias": "spacing/10"
+      },
+      "Mobile": {
+       "alias": "spacing/10"
+      }
+     }
+    },
+    {
+     "id": "VariableID:199:23",
+     "name": "spacing/page/margin",
+     "type": "FLOAT",
+     "scopes": [
+      "GAP"
+     ],
+     "description": "Outer horizontal page margin",
+     "values": {
+      "Desktop": {
+       "alias": "spacing/8"
+      },
+      "Tablet": {
+       "alias": "spacing/7"
+      },
+      "Mobile": {
+       "alias": "spacing/6"
+      }
+     }
+    },
+    {
+     "id": "VariableID:199:24",
+     "name": "shape/radius/none",
+     "type": "FLOAT",
+     "scopes": [
+      "CORNER_RADIUS"
+     ],
+     "description": "0px — Sharp corners (table cells, dividers)",
+     "values": {
+      "Desktop": 0,
+      "Tablet": 0,
+      "Mobile": 0
+     }
+    },
+    {
+     "id": "VariableID:199:25",
+     "name": "shape/radius/xs",
+     "type": "FLOAT",
+     "scopes": [
+      "CORNER_RADIUS"
+     ],
+     "description": "2px — Minimal rounding. Tags, status badges",
+     "values": {
+      "Desktop": 2,
+      "Tablet": 2,
+      "Mobile": 2
+     }
+    },
+    {
+     "id": "VariableID:199:26",
+     "name": "shape/radius/sm",
+     "type": "FLOAT",
+     "scopes": [
+      "CORNER_RADIUS"
+     ],
+     "description": "4px — Inputs, selects, compact buttons",
+     "values": {
+      "Desktop": 4,
+      "Tablet": 4,
+      "Mobile": 4
+     }
+    },
+    {
+     "id": "VariableID:199:27",
+     "name": "shape/radius/md",
+     "type": "FLOAT",
+     "scopes": [
+      "CORNER_RADIUS"
+     ],
+     "description": "8px — Default. Buttons, cards, panels. MUI default",
+     "values": {
+      "Desktop": 8,
+      "Tablet": 8,
+      "Mobile": 8
+     }
+    },
+    {
+     "id": "VariableID:199:28",
+     "name": "shape/radius/lg",
+     "type": "FLOAT",
+     "scopes": [
+      "CORNER_RADIUS"
+     ],
+     "description": "12px — Modals, drawers, large cards",
+     "values": {
+      "Desktop": 12,
+      "Tablet": 12,
+      "Mobile": 12
+     }
+    },
+    {
+     "id": "VariableID:199:29",
+     "name": "shape/radius/xl",
+     "type": "FLOAT",
+     "scopes": [
+      "CORNER_RADIUS"
+     ],
+     "description": "16px — Bottom sheets, featured content",
+     "values": {
+      "Desktop": 16,
+      "Tablet": 16,
+      "Mobile": 16
+     }
+    },
+    {
+     "id": "VariableID:199:30",
+     "name": "shape/radius/2xl",
+     "type": "FLOAT",
+     "scopes": [
+      "CORNER_RADIUS"
+     ],
+     "description": "24px — Large floating surfaces",
+     "values": {
+      "Desktop": 24,
+      "Tablet": 24,
+      "Mobile": 24
+     }
+    },
+    {
+     "id": "VariableID:199:31",
+     "name": "shape/radius/full",
+     "type": "FLOAT",
+     "scopes": [
+      "CORNER_RADIUS"
+     ],
+     "description": "9999px — Full pill. Toggle chips, avatar, FAB",
+     "values": {
+      "Desktop": 999,
+      "Tablet": 999,
+      "Mobile": 999
+     }
+    },
+    {
+     "id": "VariableID:199:32",
+     "name": "grid/columns",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "Column count per breakpoint",
+     "values": {
+      "Desktop": 12,
+      "Tablet": 12,
+      "Mobile": 4
+     }
+    },
+    {
+     "id": "VariableID:199:33",
+     "name": "grid/gutter",
+     "type": "FLOAT",
+     "scopes": [
+      "WIDTH_HEIGHT",
+      "GAP"
+     ],
+     "description": "Gutter (px) between columns",
+     "values": {
+      "Desktop": 24,
+      "Tablet": 20,
+      "Mobile": 16
+     }
+    },
+    {
+     "id": "VariableID:199:34",
+     "name": "grid/margin",
+     "type": "FLOAT",
+     "scopes": [
+      "WIDTH_HEIGHT",
+      "GAP"
+     ],
+     "description": "Outer page margin (px) left + right",
+     "values": {
+      "Desktop": 48,
+      "Tablet": 32,
+      "Mobile": 16
+     }
+    },
+    {
+     "id": "VariableID:199:35",
+     "name": "grid/maxWidth",
+     "type": "FLOAT",
+     "scopes": [
+      "WIDTH_HEIGHT",
+      "GAP"
+     ],
+     "description": "Max content width (px)",
+     "values": {
+      "Desktop": 1280,
+      "Tablet": 1024,
+      "Mobile": 390
+     }
+    },
+    {
+     "id": "VariableID:279:2",
+     "name": "deprecated/elevation/0",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "Deprecated — use the elevation/0 effect style. Removed after one release once usage is zero.",
+     "values": {
+      "Desktop": 0,
+      "Tablet": 0,
+      "Mobile": 0
+     }
+    },
+    {
+     "id": "VariableID:279:3",
+     "name": "deprecated/elevation/1",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "Deprecated — use the elevation/1 effect style. Removed after one release once usage is zero.",
+     "values": {
+      "Desktop": 1,
+      "Tablet": 1,
+      "Mobile": 1
+     }
+    },
+    {
+     "id": "VariableID:279:4",
+     "name": "deprecated/elevation/2",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "Deprecated — use the elevation/2 effect style. Removed after one release once usage is zero.",
+     "values": {
+      "Desktop": 2,
+      "Tablet": 2,
+      "Mobile": 2
+     }
+    },
+    {
+     "id": "VariableID:279:5",
+     "name": "deprecated/elevation/3",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "Deprecated — use the elevation/3 effect style. Removed after one release once usage is zero.",
+     "values": {
+      "Desktop": 3,
+      "Tablet": 3,
+      "Mobile": 3
+     }
+    },
+    {
+     "id": "VariableID:279:6",
+     "name": "deprecated/elevation/4",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "Deprecated — use the elevation/4 effect style. Removed after one release once usage is zero.",
+     "values": {
+      "Desktop": 4,
+      "Tablet": 4,
+      "Mobile": 4
+     }
+    },
+    {
+     "id": "VariableID:279:7",
+     "name": "deprecated/elevation/5",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "Deprecated — use the elevation/5 effect style. Removed after one release once usage is zero.",
+     "values": {
+      "Desktop": 5,
+      "Tablet": 5,
+      "Mobile": 5
+     }
+    },
+    {
+     "id": "VariableID:317:2",
+     "name": "deprecated/motion/duration/instant",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "Deprecated — use Motion › duration/instant (STRING). Removed after one release once usage is zero.",
+     "values": {
+      "Desktop": 100,
+      "Tablet": 100,
+      "Mobile": 100
+     }
+    },
+    {
+     "id": "VariableID:317:3",
+     "name": "deprecated/motion/duration/fast",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "Deprecated — use Motion › duration/fast (STRING). Removed after one release once usage is zero.",
+     "values": {
+      "Desktop": 150,
+      "Tablet": 150,
+      "Mobile": 150
+     }
+    },
+    {
+     "id": "VariableID:317:4",
+     "name": "deprecated/motion/duration/normal",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "Deprecated — use Motion › duration/normal (STRING). Removed after one release once usage is zero.",
+     "values": {
+      "Desktop": 250,
+      "Tablet": 250,
+      "Mobile": 250
+     }
+    },
+    {
+     "id": "VariableID:317:5",
+     "name": "deprecated/motion/duration/slow",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "Deprecated — use Motion › duration/slow (STRING). Removed after one release once usage is zero.",
+     "values": {
+      "Desktop": 350,
+      "Tablet": 350,
+      "Mobile": 350
+     }
+    },
+    {
+     "id": "VariableID:317:6",
+     "name": "deprecated/motion/duration/slower",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "Deprecated — use Motion › duration/slower (STRING). Removed after one release once usage is zero.",
+     "values": {
+      "Desktop": 500,
+      "Tablet": 500,
+      "Mobile": 500
+     }
+    },
+    {
+     "id": "VariableID:317:7",
+     "name": "deprecated/motion/duration/slowest",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "Deprecated — use Motion › duration/slowest (STRING). Removed after one release once usage is zero.",
+     "values": {
+      "Desktop": 700,
+      "Tablet": 700,
+      "Mobile": 700
+     }
+    },
+    {
+     "id": "VariableID:317:8",
+     "name": "deprecated/motion/easing/standard",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "Deprecated — use Motion › easing/standard (STRING). Removed after one release once usage is zero.",
+     "values": {
+      "Desktop": 0.4000000059604645,
+      "Tablet": 0.4000000059604645,
+      "Mobile": 0.4000000059604645
+     }
+    },
+    {
+     "id": "VariableID:317:9",
+     "name": "deprecated/motion/easing/enter",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "Deprecated — use Motion › easing/enter (STRING). Removed after one release once usage is zero.",
+     "values": {
+      "Desktop": 0,
+      "Tablet": 0,
+      "Mobile": 0
+     }
+    },
+    {
+     "id": "VariableID:317:10",
+     "name": "deprecated/motion/easing/exit",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "Deprecated — use Motion › easing/exit (STRING). Removed after one release once usage is zero.",
+     "values": {
+      "Desktop": 0.4000000059604645,
+      "Tablet": 0.4000000059604645,
+      "Mobile": 0.4000000059604645
+     }
+    },
+    {
+     "id": "VariableID:317:11",
+     "name": "deprecated/motion/easing/spring",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "Deprecated — use Motion › easing/spring (STRING). Removed after one release once usage is zero.",
+     "values": {
+      "Desktop": 0.20000000298023224,
+      "Tablet": 0.20000000298023224,
+      "Mobile": 0.20000000298023224
+     }
+    },
+    {
+     "id": "VariableID:317:12",
+     "name": "deprecated/motion/easing/linear",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "Deprecated — use Motion › easing/linear (STRING). Removed after one release once usage is zero.",
+     "values": {
+      "Desktop": 0,
+      "Tablet": 0,
+      "Mobile": 0
+     }
+    },
+    {
+     "id": "VariableID:317:13",
+     "name": "deprecated/motion/delay/none",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "Deprecated — use Motion › delay/none (STRING). Removed after one release once usage is zero.",
+     "values": {
+      "Desktop": 0,
+      "Tablet": 0,
+      "Mobile": 0
+     }
+    },
+    {
+     "id": "VariableID:317:14",
+     "name": "deprecated/motion/delay/short",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "Deprecated — use Motion › delay/short (STRING). Removed after one release once usage is zero.",
+     "values": {
+      "Desktop": 50,
+      "Tablet": 50,
+      "Mobile": 50
+     }
+    },
+    {
+     "id": "VariableID:317:15",
+     "name": "deprecated/motion/delay/medium",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "Deprecated — use Motion › delay/medium (STRING). Removed after one release once usage is zero.",
+     "values": {
+      "Desktop": 100,
+      "Tablet": 100,
+      "Mobile": 100
+     }
+    },
+    {
+     "id": "VariableID:317:16",
+     "name": "deprecated/motion/delay/long",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "Deprecated — use Motion › delay/long (STRING). Removed after one release once usage is zero.",
+     "values": {
+      "Desktop": 200,
+      "Tablet": 200,
+      "Mobile": 200
+     }
+    }
+   ]
+  },
+  {
+   "name": "Motion",
+   "modes": [
+    "Value"
+   ],
+   "variables": [
+    {
+     "id": "VariableID:59990:3",
+     "name": "duration/instant",
+     "type": "STRING",
+     "scopes": [],
+     "description": "Instant feedback: checkbox tick, switch thumb, hover colour.",
+     "values": {
+      "Value": "100ms"
+     }
+    },
+    {
+     "id": "VariableID:59990:4",
+     "name": "duration/fast",
+     "type": "STRING",
+     "scopes": [],
+     "description": "Small state changes: button press, tooltip, chip select.",
+     "values": {
+      "Value": "150ms"
+     }
+    },
+    {
+     "id": "VariableID:59990:5",
+     "name": "duration/normal",
+     "type": "STRING",
+     "scopes": [],
+     "description": "Default for most UI transitions: tabs, accordions, dropdowns.",
+     "values": {
+      "Value": "250ms"
+     }
+    },
+    {
+     "id": "VariableID:59990:6",
+     "name": "duration/slow",
+     "type": "STRING",
+     "scopes": [],
+     "description": "Larger surfaces: side sheets, drawers, modals entering.",
+     "values": {
+      "Value": "350ms"
+     }
+    },
+    {
+     "id": "VariableID:59990:7",
+     "name": "duration/slower",
+     "type": "STRING",
+     "scopes": [],
+     "description": "Page-level or multi-step transitions.",
+     "values": {
+      "Value": "500ms"
+     }
+    },
+    {
+     "id": "VariableID:59990:8",
+     "name": "duration/slowest",
+     "type": "STRING",
+     "scopes": [],
+     "description": "Rare. Onboarding or celebratory moments only.",
+     "values": {
+      "Value": "700ms"
+     }
+    },
+    {
+     "id": "VariableID:59990:9",
+     "name": "easing/standard",
+     "type": "STRING",
+     "scopes": [],
+     "description": "Most UI transitions (tabs, accordions, button states). MD3 standard.",
+     "values": {
+      "Value": "cubic-bezier(0.4, 0, 0.2, 1)"
+     }
+    },
+    {
+     "id": "VariableID:59990:10",
+     "name": "easing/enter",
+     "type": "STRING",
+     "scopes": [],
+     "description": "Elements entering: modals, drawers, dropdowns opening. Decelerate.",
+     "values": {
+      "Value": "cubic-bezier(0, 0, 0.2, 1)"
+     }
+    },
+    {
+     "id": "VariableID:59990:11",
+     "name": "easing/exit",
+     "type": "STRING",
+     "scopes": [],
+     "description": "Elements leaving: modal dismiss, toast hide, dropdown close. Accelerate.",
+     "values": {
+      "Value": "cubic-bezier(0.4, 0, 1, 1)"
+     }
+    },
+    {
+     "id": "VariableID:59990:12",
+     "name": "easing/spring",
+     "type": "STRING",
+     "scopes": [],
+     "description": "Slight overshoot. Use sparingly: toggle snap, chip add, chat message pop.",
+     "values": {
+      "Value": "cubic-bezier(0.2, 0.8, 0.2, 1)"
+     }
+    },
+    {
+     "id": "VariableID:59990:13",
+     "name": "easing/linear",
+     "type": "STRING",
+     "scopes": [],
+     "description": "Constant speed. Progress bars, spinners, shimmer only.",
+     "values": {
+      "Value": "linear"
+     }
+    },
+    {
+     "id": "VariableID:59990:14",
+     "name": "delay/none",
+     "type": "STRING",
+     "scopes": [],
+     "description": "No delay.",
+     "values": {
+      "Value": "0ms"
+     }
+    },
+    {
+     "id": "VariableID:59990:15",
+     "name": "delay/short",
+     "type": "STRING",
+     "scopes": [],
+     "description": "Stagger between list items.",
+     "values": {
+      "Value": "50ms"
+     }
+    },
+    {
+     "id": "VariableID:59990:16",
+     "name": "delay/medium",
+     "type": "STRING",
+     "scopes": [],
+     "description": "Delay before secondary content appears.",
+     "values": {
+      "Value": "100ms"
+     }
+    },
+    {
+     "id": "VariableID:59990:17",
+     "name": "delay/long",
+     "type": "STRING",
+     "scopes": [],
+     "description": "Delay before tooltips or non-urgent hints.",
+     "values": {
+      "Value": "200ms"
+     }
+    }
+   ]
+  }
+ ],
+ "textStyles": [
+  {
+   "id": "S:4e88d23c1b9f7a8bc3a76e02019e8559644a8087,",
+   "name": "Display/XL/Book",
+   "description": "",
+   "fontName": {
+    "family": "RecifeText",
+    "style": "Book"
+   },
+   "fontSize": 64,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 70
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": -1.5
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/display-xl",
+    "fontSize": "typography/size/display-xl",
+    "fontStyle": "typography/weight/book",
+    "fontFamily": "typography/family/heading",
+    "lineHeight": "typography/leading/display-xl"
+   }
+  },
+  {
+   "id": "S:314d222a1634a689a6f853ce688f144fae4ffeb5,",
+   "name": "Display/XL/Regular",
+   "description": "",
+   "fontName": {
+    "family": "RecifeText",
+    "style": "Regular"
+   },
+   "fontSize": 64,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 70
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": -1.5
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/display-xl",
+    "fontSize": "typography/size/display-xl",
+    "fontStyle": "typography/weight/regular",
+    "fontFamily": "typography/family/heading",
+    "lineHeight": "typography/leading/display-xl"
+   }
+  },
+  {
+   "id": "S:003bc32fdbf94d154696b5293bb4481ea11942c3,",
+   "name": "Display/XL/Medium",
+   "description": "",
+   "fontName": {
+    "family": "RecifeText",
+    "style": "Regular"
+   },
+   "fontSize": 64,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 70
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": -1.5
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/display-xl",
+    "fontSize": "typography/size/display-xl",
+    "fontStyle": "typography/weight/medium",
+    "fontFamily": "typography/family/heading",
+    "lineHeight": "typography/leading/display-xl"
+   }
+  },
+  {
+   "id": "S:59325206f58831ee447f82800e64d551c9ca2864,",
+   "name": "Display/LG/Regular",
+   "description": "",
+   "fontName": {
+    "family": "RecifeText",
+    "style": "Regular"
+   },
+   "fontSize": 48,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 60
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": -1
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/display-lg",
+    "fontSize": "typography/size/display-lg",
+    "fontStyle": "typography/weight/light",
+    "fontFamily": "typography/family/heading",
+    "lineHeight": "typography/leading/display-lg"
+   }
+  },
+  {
+   "id": "S:b791b870fd64feba8bc62115d7afee313a0d57b0,",
+   "name": "Display/LG/Medium",
+   "description": "",
+   "fontName": {
+    "family": "RecifeText",
+    "style": "Regular"
+   },
+   "fontSize": 48,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 60
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": -1
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/display-lg",
+    "fontSize": "typography/size/display-lg",
+    "fontStyle": "typography/weight/regular",
+    "fontFamily": "typography/family/heading",
+    "lineHeight": "typography/leading/display-lg"
+   }
+  },
+  {
+   "id": "S:6e58c8ff1afd434a495307f34fdce0e59ee4e519,",
+   "name": "Display/LG/Semibold",
+   "description": "",
+   "fontName": {
+    "family": "RecifeText",
+    "style": "SemiBold"
+   },
+   "fontSize": 48,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 60
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": -1
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/display-lg",
+    "fontSize": "typography/size/display-lg",
+    "fontStyle": "typography/weight/semibold",
+    "fontFamily": "typography/family/heading",
+    "lineHeight": "typography/leading/display-lg"
+   }
+  },
+  {
+   "id": "S:09a06f265c4f08a7ed16e28e242734fa0ade775f,",
+   "name": "Display/MD/Regular",
+   "description": "",
+   "fontName": {
+    "family": "RecifeText",
+    "style": "Regular"
+   },
+   "fontSize": 40,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 48
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": -0.75
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/display-md",
+    "fontSize": "typography/size/display-md",
+    "fontStyle": "typography/weight/light",
+    "fontFamily": "typography/family/heading",
+    "lineHeight": "typography/leading/display-md"
+   }
+  },
+  {
+   "id": "S:a85cac85bd14cfa0ae341be2abde70f34fcd19f0,",
+   "name": "Display/MD/Medium",
+   "description": "",
+   "fontName": {
+    "family": "RecifeText",
+    "style": "Regular"
+   },
+   "fontSize": 40,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 48
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": -0.75
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/display-md",
+    "fontSize": "typography/size/display-md",
+    "fontStyle": "typography/weight/regular",
+    "fontFamily": "typography/family/heading",
+    "lineHeight": "typography/leading/display-md"
+   }
+  },
+  {
+   "id": "S:d50338a53e6510b2095f4ef650829682ad97ef55,",
+   "name": "Display/MD/Semibold",
+   "description": "",
+   "fontName": {
+    "family": "RecifeText",
+    "style": "Regular"
+   },
+   "fontSize": 40,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 48
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": -0.75
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/display-md",
+    "fontSize": "typography/size/display-md",
+    "fontStyle": "typography/weight/medium",
+    "fontFamily": "typography/family/heading",
+    "lineHeight": "typography/leading/display-md"
+   }
+  },
+  {
+   "id": "S:67b0e69fa5dd0aca4e8c9241321d04b161d47c57,",
+   "name": "Display/SM/Regular",
+   "description": "",
+   "fontName": {
+    "family": "RecifeText",
+    "style": "Regular"
+   },
+   "fontSize": 32,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 40
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": -0.5
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/display-sm",
+    "fontSize": "typography/size/display-sm",
+    "fontStyle": "typography/weight/light",
+    "fontFamily": "typography/family/heading",
+    "lineHeight": "typography/leading/display-sm"
+   }
+  },
+  {
+   "id": "S:de9584fd89035094a8c84635243c5ec159ff01a2,",
+   "name": "Display/SM/Medium",
+   "description": "",
+   "fontName": {
+    "family": "RecifeText",
+    "style": "Regular"
+   },
+   "fontSize": 32,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 40
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": -0.5
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/display-sm",
+    "fontSize": "typography/size/display-sm",
+    "fontStyle": "typography/weight/regular",
+    "fontFamily": "typography/family/heading",
+    "lineHeight": "typography/leading/display-sm"
+   }
+  },
+  {
+   "id": "S:60943074d38c6302d59bac0a41923138233809f7,",
+   "name": "Display/SM/Semibold",
+   "description": "",
+   "fontName": {
+    "family": "RecifeText",
+    "style": "Regular"
+   },
+   "fontSize": 32,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 40
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": -0.5
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/display-sm",
+    "fontSize": "typography/size/display-sm",
+    "fontStyle": "typography/weight/medium",
+    "fontFamily": "typography/family/heading",
+    "lineHeight": "typography/leading/display-sm"
+   }
+  },
+  {
+   "id": "S:f28f521259128f5622ae5d50046e1fa323b8a2b7,",
+   "name": "Display/XS/Book",
+   "description": "",
+   "fontName": {
+    "family": "RecifeText",
+    "style": "Book"
+   },
+   "fontSize": 24,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 36
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": -0.5
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/display-xs",
+    "fontSize": "typography/size/display-xs",
+    "fontStyle": "typography/weight/book",
+    "fontFamily": "typography/family/heading",
+    "lineHeight": "typography/leading/display-xs"
+   }
+  },
+  {
+   "id": "S:3982715ecbd716bef28663515d30b93e63df0b02,",
+   "name": "Display/XS/Regular",
+   "description": "",
+   "fontName": {
+    "family": "RecifeText",
+    "style": "Regular"
+   },
+   "fontSize": 24,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 36
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": -0.5
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/display-xs",
+    "fontSize": "typography/size/display-xs",
+    "fontStyle": "typography/weight/regular",
+    "fontFamily": "typography/family/heading",
+    "lineHeight": "typography/leading/display-xs"
+   }
+  },
+  {
+   "id": "S:8c7cb34fcbfe55c8781fb7cc1cf637223e04d5ac,",
+   "name": "Display/XS/Medium",
+   "description": "",
+   "fontName": {
+    "family": "RecifeText",
+    "style": "Regular"
+   },
+   "fontSize": 24,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 36
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": -0.5
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/display-xs",
+    "fontSize": "typography/size/display-xs",
+    "fontStyle": "typography/weight/medium",
+    "fontFamily": "typography/family/heading",
+    "lineHeight": "typography/leading/display-xs"
+   }
+  },
+  {
+   "id": "S:a3232df23e78f0347fe64253abfb665552b331c5,",
+   "name": "Text/3XL/Regular",
+   "description": "WizCommerce — Text/3XL/Regular. 32px General Sans Regular. Leading: 48px. Tracking: -0.25px.",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Regular"
+   },
+   "fontSize": 32,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 48
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": -0.25
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-3xl",
+    "fontSize": "typography/size/text-3xl",
+    "fontStyle": "typography/weight/regular",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-3xl"
+   }
+  },
+  {
+   "id": "S:43ebbc1a8ad9544677c77db9df6e0efa038c731f,",
+   "name": "Text/3XL/Medium",
+   "description": "WizCommerce — Text/3XL/Regular. 32px General Sans Regular. Leading: 48px. Tracking: -0.25px.",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Medium"
+   },
+   "fontSize": 32,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 48
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": -0.25
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-3xl",
+    "fontSize": "typography/size/text-3xl",
+    "fontStyle": "typography/weight/medium",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-3xl"
+   }
+  },
+  {
+   "id": "S:cb9590aea6de2a9b12764e93254b9c6a3acfe9e7,",
+   "name": "Text/3XL/Semibold",
+   "description": "WizCommerce — Text/3XL/Regular. 32px General Sans Regular. Leading: 48px. Tracking: -0.25px.",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Semibold"
+   },
+   "fontSize": 32,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 48
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": -0.25
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-3xl",
+    "fontSize": "typography/size/text-3xl",
+    "fontStyle": "typography/weight/semibold",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-3xl"
+   }
+  },
+  {
+   "id": "S:3de2f4a3a0423b65298ecec0a4f3076f3d53f03d,",
+   "name": "Text/2XL/Regular",
+   "description": "",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Regular"
+   },
+   "fontSize": 24,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 40
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": -0.25
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-2xl",
+    "fontSize": "typography/size/text-2xl",
+    "fontStyle": "typography/weight/regular",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-2xl"
+   }
+  },
+  {
+   "id": "S:94cadc298210b4eabda35ec66152a1b5c515c9fe,",
+   "name": "Text/2XL/Medium",
+   "description": "",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Medium"
+   },
+   "fontSize": 24,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 40
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": -0.25
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-2xl",
+    "fontSize": "typography/size/text-2xl",
+    "fontStyle": "typography/weight/medium",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-2xl"
+   }
+  },
+  {
+   "id": "S:55c9cec1abd54ca069842f4f8004473a7eeb962a,",
+   "name": "Text/2XL/Semibold",
+   "description": "",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Semibold"
+   },
+   "fontSize": 24,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 40
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": -0.25
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-2xl",
+    "fontSize": "typography/size/text-2xl",
+    "fontStyle": "typography/weight/semibold",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-2xl"
+   }
+  },
+  {
+   "id": "S:44997849364ff7bbca4008404c05982bf92da928,",
+   "name": "Text/XL/Regular",
+   "description": "",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Regular"
+   },
+   "fontSize": 20,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 36
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-xl",
+    "fontSize": "typography/size/text-xl",
+    "fontStyle": "typography/weight/regular",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-xl"
+   }
+  },
+  {
+   "id": "S:cd33452f29639c7d7dc5fde8b5bb9634c9b97f58,",
+   "name": "Text/XL/Medium",
+   "description": "",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Medium"
+   },
+   "fontSize": 20,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 36
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-xl",
+    "fontSize": "typography/size/text-xl",
+    "fontStyle": "typography/weight/medium",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-xl"
+   }
+  },
+  {
+   "id": "S:f824e957107d0fcffb5c29712344e58401d4467e,",
+   "name": "Text/XL/Semibold",
+   "description": "",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Semibold"
+   },
+   "fontSize": 20,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 36
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-xl",
+    "fontSize": "typography/size/text-xl",
+    "fontStyle": "typography/weight/semibold",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-xl"
+   }
+  },
+  {
+   "id": "S:59b57b9e1f259e40dd706cada1f96010cb39abbb,",
+   "name": "Text/LG/Regular",
+   "description": "",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Regular"
+   },
+   "fontSize": 18,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 28
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-lg",
+    "fontSize": "typography/size/text-lg",
+    "fontStyle": "typography/weight/regular",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-lg"
+   }
+  },
+  {
+   "id": "S:c5406933a20ed191aa2064d149111d899e5bcab8,",
+   "name": "Text/LG/Medium",
+   "description": "",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Medium"
+   },
+   "fontSize": 18,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 28
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-lg",
+    "fontSize": "typography/size/text-lg",
+    "fontStyle": "typography/weight/medium",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-lg"
+   }
+  },
+  {
+   "id": "S:03bf98f025252c99fe7669d15de13617653c963e,",
+   "name": "Text/LG/Semibold",
+   "description": "",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Semibold"
+   },
+   "fontSize": 18,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 28
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-lg",
+    "fontSize": "typography/size/text-lg",
+    "fontStyle": "typography/weight/semibold",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-lg"
+   }
+  },
+  {
+   "id": "S:04704ad6bb3321f962575e2097d5a377c489fe4f,",
+   "name": "Text/MD/Regular",
+   "description": "",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Regular"
+   },
+   "fontSize": 16,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 24
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-md",
+    "fontSize": "typography/size/text-md",
+    "fontStyle": "typography/weight/regular",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-md"
+   }
+  },
+  {
+   "id": "S:b002f481786eae836b2411c15c3858a3b168ae50,",
+   "name": "Text/MD/Medium",
+   "description": "",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Medium"
+   },
+   "fontSize": 16,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 24
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-md",
+    "fontSize": "typography/size/text-md",
+    "fontStyle": "typography/weight/medium",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-md"
+   }
+  },
+  {
+   "id": "S:c012ec6f7fcc1b665107eeb02e5b6f14002168d6,",
+   "name": "Text/MD/Semibold",
+   "description": "",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Semibold"
+   },
+   "fontSize": 16,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 24
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-md",
+    "fontSize": "typography/size/text-md",
+    "fontStyle": "typography/weight/semibold",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-md"
+   }
+  },
+  {
+   "id": "S:073a6c5551861f4d801228bc9b9b0048c1a11ff9,",
+   "name": "Text/SM/Regular",
+   "description": "",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Regular"
+   },
+   "fontSize": 14,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 20
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-sm",
+    "fontSize": "typography/size/text-sm",
+    "fontStyle": "typography/weight/regular",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-sm"
+   }
+  },
+  {
+   "id": "S:dd979137c25b698b1103348059a935c4ba2f0752,",
+   "name": "Text/SM/Medium",
+   "description": "",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Medium"
+   },
+   "fontSize": 14,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 20
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-sm",
+    "fontSize": "typography/size/text-sm",
+    "fontStyle": "typography/weight/medium",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-sm"
+   }
+  },
+  {
+   "id": "S:375af8594477cff30ec193ee0545b682bb568a43,",
+   "name": "Text/SM/Semibold",
+   "description": "",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Semibold"
+   },
+   "fontSize": 14,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 20
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-sm",
+    "fontSize": "typography/size/text-sm",
+    "fontStyle": "typography/weight/semibold",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-sm"
+   }
+  },
+  {
+   "id": "S:e575abd898adbb81d42bb8679ef039dc200c73d3,",
+   "name": "Text/XS/Regular",
+   "description": "",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Regular"
+   },
+   "fontSize": 12,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 18
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0.25
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-xs",
+    "fontSize": "typography/size/text-xs",
+    "fontStyle": "typography/weight/regular",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-xs"
+   }
+  },
+  {
+   "id": "S:49317c88900b2ea14d8e919d44f9a0bed62347bb,",
+   "name": "Text/XS/Medium",
+   "description": "",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Medium"
+   },
+   "fontSize": 12,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 18
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0.25
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-xs",
+    "fontSize": "typography/size/text-xs",
+    "fontStyle": "typography/weight/medium",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-xs"
+   }
+  },
+  {
+   "id": "S:030b320580a4ec8f6cd68051eb09dae81b613240,",
+   "name": "Text/XS/Semibold",
+   "description": "",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Semibold"
+   },
+   "fontSize": 12,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 18
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0.25
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-xs",
+    "fontSize": "typography/size/text-xs",
+    "fontStyle": "typography/weight/semibold",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-xs"
+   }
+  },
+  {
+   "id": "S:da40c884cf471c015d49c2d55baf0aa8b29aac6c,",
+   "name": "Text/2XS/Regular",
+   "description": "WizCommerce — Text/2XS/Light. 10px General Sans Light. Leading: 16px. Tracking: 0.5px.",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Regular"
+   },
+   "fontSize": 10,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 16
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0.5
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-2xs",
+    "fontSize": "typography/size/text-2xs",
+    "fontStyle": "typography/weight/regular",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-2xs"
+   }
+  },
+  {
+   "id": "S:f18907f02b59e07a1d4359409a06b19d280c80aa,",
+   "name": "Text/2XS/Medium",
+   "description": "WizCommerce — Text/2XS/Light. 10px General Sans Light. Leading: 16px. Tracking: 0.5px.",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Medium"
+   },
+   "fontSize": 10,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 16
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0.5
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-2xs",
+    "fontSize": "typography/size/text-2xs",
+    "fontStyle": "typography/weight/medium",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-2xs"
+   }
+  },
+  {
+   "id": "S:217947f395e0c0ff8dbc7738020c30ec143e122e,",
+   "name": "Text/2XS/Semibold",
+   "description": "WizCommerce — Text/2XS/Light. 10px General Sans Light. Leading: 16px. Tracking: 0.5px.",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Medium"
+   },
+   "fontSize": 10,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 16
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0.5
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-2xs",
+    "fontSize": "typography/size/text-2xs",
+    "fontStyle": "typography/weight/medium",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-2xs"
+   }
+  },
+  {
+   "id": "S:93e904dc586a4acf3644bbfeb99b19926cb295e4,",
+   "name": "Text/2XS/Semibold",
+   "description": "",
+   "fontName": {
+    "family": "General Sans",
+    "style": "Semibold"
+   },
+   "fontSize": 10,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 16
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0.5
+   },
+   "textCase": "UPPER",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/text-2xs",
+    "fontSize": "typography/size/text-2xs",
+    "fontStyle": "typography/weight/semibold",
+    "fontFamily": "typography/family/body",
+    "lineHeight": "typography/leading/text-2xs"
+   }
+  },
+  {
+   "id": "S:ec21765c3f9a49d4cde74235c7946ac4cb71acab,",
+   "name": "Mono/SM/Regular",
+   "description": "WizCommerce — Mono/SM/Regular. 14px JetBrains Mono Regular. Leading: 20px. Tracking: 0px. Use for code, token names, IDs and field keys.",
+   "fontName": {
+    "family": "JetBrains Mono",
+    "style": "Regular",
+    "variationSettings": {
+     "wght": 400
+    }
+   },
+   "fontSize": 14,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 20
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/mono",
+    "fontSize": "typography/size/text-sm",
+    "fontStyle": "typography/weight/regular",
+    "fontFamily": "typography/family/mono",
+    "lineHeight": "typography/leading/text-sm"
+   }
+  },
+  {
+   "id": "S:2dbe14b84fcd9762c4e8196052b499b3121de92b,",
+   "name": "Mono/SM/Medium",
+   "description": "WizCommerce — Mono/SM/Medium. 14px JetBrains Mono Medium. Leading: 20px. Tracking: 0px. Use for code, token names, IDs and field keys. Medium for emphasis, e.g. token names.",
+   "fontName": {
+    "family": "JetBrains Mono",
+    "style": "Medium",
+    "variationSettings": {
+     "wght": 500
+    }
+   },
+   "fontSize": 14,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 20
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/mono",
+    "fontSize": "typography/size/text-sm",
+    "fontStyle": "typography/weight/medium",
+    "fontFamily": "typography/family/mono",
+    "lineHeight": "typography/leading/text-sm"
+   }
+  },
+  {
+   "id": "S:9bf97b31b901f0f557261c6ddf89004b4304ee52,",
+   "name": "Mono/XS/Regular",
+   "description": "WizCommerce — Mono/XS/Regular. 12px JetBrains Mono Regular. Leading: 18px. Tracking: 0px. Use for code, token names, IDs and field keys.",
+   "fontName": {
+    "family": "JetBrains Mono",
+    "style": "Regular",
+    "variationSettings": {
+     "wght": 400
+    }
+   },
+   "fontSize": 12,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 18
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/mono",
+    "fontSize": "typography/size/text-xs",
+    "fontStyle": "typography/weight/regular",
+    "fontFamily": "typography/family/mono",
+    "lineHeight": "typography/leading/text-xs"
+   }
+  },
+  {
+   "id": "S:cdfc0d0473c4c08235f1a32cf3dec2698671b123,",
+   "name": "Mono/XS/Medium",
+   "description": "WizCommerce — Mono/XS/Medium. 12px JetBrains Mono Medium. Leading: 18px. Tracking: 0px. Use for code, token names, IDs and field keys. Medium for emphasis, e.g. token names.",
+   "fontName": {
+    "family": "JetBrains Mono",
+    "style": "Medium",
+    "variationSettings": {
+     "wght": 500
+    }
+   },
+   "fontSize": 12,
+   "lineHeight": {
+    "unit": "PIXELS",
+    "value": 18
+   },
+   "letterSpacing": {
+    "unit": "PIXELS",
+    "value": 0
+   },
+   "textCase": "ORIGINAL",
+   "textDecoration": "NONE",
+   "bound": {
+    "letterSpacing": "typography/tracking/mono",
+    "fontSize": "typography/size/text-xs",
+    "fontStyle": "typography/weight/medium",
+    "fontFamily": "typography/family/mono",
+    "lineHeight": "typography/leading/text-xs"
+   }
+  }
+ ],
+ "effectStyles": [
+  {
+   "id": "S:3ab4897c7c193ba3dc2519954cc4bdab2361c04a,",
+   "name": "elevation/1",
+   "description": "",
+   "effects": [
+    {
+     "type": "DROP_SHADOW",
+     "color": "#00000014",
+     "offset": {
+      "x": 0,
+      "y": 1
+     },
+     "radius": 2,
+     "spread": 0,
+     "visible": true,
+     "bound": {}
+    }
+   ]
+  },
+  {
+   "id": "S:3a5061f04733d6b4a25ae778e4e494d61a4d64f2,",
+   "name": "elevation/2",
+   "description": "",
+   "effects": [
+    {
+     "type": "DROP_SHADOW",
+     "color": "#0000001a",
+     "offset": {
+      "x": 0,
+      "y": 2
+     },
+     "radius": 8,
+     "spread": 0,
+     "visible": true,
+     "bound": {}
+    }
+   ]
+  },
+  {
+   "id": "S:4001bc85cfbcbfdde2d662deb4296adeaa7e6929,",
+   "name": "elevation/3",
+   "description": "",
+   "effects": [
+    {
+     "type": "DROP_SHADOW",
+     "color": "#0000001f",
+     "offset": {
+      "x": 0,
+      "y": 4
+     },
+     "radius": 16,
+     "spread": 0,
+     "visible": true,
+     "bound": {}
+    }
+   ]
+  },
+  {
+   "id": "S:78f99be357aab532a89189b866042dae4912ca24,",
+   "name": "elevation/4",
+   "description": "",
+   "effects": [
+    {
+     "type": "DROP_SHADOW",
+     "color": "#00000029",
+     "offset": {
+      "x": 0,
+      "y": 8
+     },
+     "radius": 24,
+     "spread": 0,
+     "visible": true,
+     "bound": {}
+    }
+   ]
+  },
+  {
+   "id": "S:04272b33f159fffdc30752aec6e5c46b6a02a96f,",
+   "name": "elevation/5",
+   "description": "",
+   "effects": [
+    {
+     "type": "DROP_SHADOW",
+     "color": "#00000033",
+     "offset": {
+      "x": 0,
+      "y": 16
+     },
+     "radius": 40,
+     "spread": 0,
+     "visible": true,
+     "bound": {}
+    }
+   ]
+  },
+  {
+   "id": "S:448f96d007786a2bdd0591092aeeda86a224b9d8,",
+   "name": "elevation/ai-glow",
+   "description": "Soft purple glow for AI inputs (WizChatBar). secondary/main #8A2FC8 at 10%, y 6, blur 24.",
+   "effects": [
+    {
+     "type": "DROP_SHADOW",
+     "color": "#8a2fc81a",
+     "offset": {
+      "x": 0,
+      "y": 6
+     },
+     "radius": 24,
+     "spread": 0,
+     "visible": true,
+     "bound": {}
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,8 @@
+node_modules
+dist
+storybook-static
+design-data
+pnpm-lock.yaml
+packages/ui/src/theme/tokens.ts
+packages/ui/src/icons/generated
+reports

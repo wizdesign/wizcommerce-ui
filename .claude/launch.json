@@ -1,0 +1,19 @@
+{
+  "version": "0.0.1",
+  "configurations": [
+    {
+      "name": "storybook",
+      "runtimeExecutable": "/Users/toshibkanojia/.local/bin/pnpm",
+      "runtimeArgs": ["storybook"],
+      "port": 6006,
+      "url": "http://127.0.0.1:6006"
+    },
+    {
+      "name": "playground",
+      "runtimeExecutable": "/Users/toshibkanojia/.local/bin/pnpm",
+      "runtimeArgs": ["dev"],
+      "port": 5173,
+      "url": "http://127.0.0.1:5173"
+    }
+  ]
+}

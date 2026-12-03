@@ -1,0 +1,2126 @@
+[
+  {
+    "variant": "x",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "write",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "world-www 1",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 1,
+    "diffPercent": 0.043
+  },
+  {
+    "variant": "WizPilot",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "32×36",
+    "storySize": "32×36",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "WizMobileCart",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "192×192",
+    "storySize": "96×96",
+    "status": "size",
+    "diffPixels": 0,
+    "diffPercent": 100
+  },
+  {
+    "variant": "WizLogo/WizPilot Mark",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "56×56",
+    "storySize": "56×56",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "WizLogo/Slack",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "WizLogo/iMessage",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 1,
+    "diffPercent": 0.043
+  },
+  {
+    "variant": "WizLogo/Email",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 1,
+    "diffPercent": 0.043
+  },
+  {
+    "variant": "website-manager",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 1,
+    "diffPercent": 0.043
+  },
+  {
+    "variant": "wave",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "wand 1",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "visits",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "view-similar",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "video",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "variants",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "users-group",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "users",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "user-dollar",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "user-cog 1",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "user-check",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "user",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "upload",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "undo",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "underline",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "UI",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "truck",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "trash",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "transform",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "toggle-left 1",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "thumb-up",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "thumb-down",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "theme",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "text 2",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "text",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "tasks",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "52×48",
+    "storySize": "52×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "tag",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "tablet",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "tabler-icon-clock-hour-4",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "table",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "structure",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "star",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "square-x",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "speakerphone",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "sparkle",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "spacing",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "sort-lines",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Signature",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "sidebar-open",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "sidebar-close",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "shopping-cart-plus 1",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "shopping-cart-discount",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "shield-exclamation",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "shield-check",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "settings",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "send",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "selector",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "select",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "search",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Scan Barcode",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Saved bookmark",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "sales",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "ruler-measure 1",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "rocket",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "retry",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "report",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "replace",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "rename",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Refresh",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "redo",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "receipt-refund",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "prompt-library",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "product tools",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "product listing",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "popup",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "plus",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "plugins",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "40×40",
+    "storySize": "40×40",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "play",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "pin",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "phone-outgoing",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "phone",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "percentage",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "pause",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "padding-top",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "padding-right",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "padding-left",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "padding-bottom",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "package",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 1,
+    "diffPercent": 0.043
+  },
+  {
+    "variant": "overview",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Open",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "number",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "notifications",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "note-add",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "multi select",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "motion",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "more-actions",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "mobile",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "mirror",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "section",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "minus",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Mic",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "message 2",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "message",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "media",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "map-pin",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "map 2",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "manage-columns",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "manage",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "mail-off 1",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "long text",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "logout",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "logo",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "logic-or 1",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "logic-and 1",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "lock-open",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "lock",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "list-view",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "list 1",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "link-off",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "link",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "leads",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "layout-dashboard",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "layout",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "layers",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "italic",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "integrations",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "info-circle",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "image-suggestion",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "image download",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "image",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "icons",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "iconography",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "html",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "home",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "history",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "help",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "heart",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "heading-text",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "heading",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "header",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "hamburger",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "guest",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "grid-view",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "grid-dots 1",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Graph",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "git-fork 1",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Frame",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Forward",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Forking",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "footer",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "folders",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "flag",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "filter",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "files",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "file-type-csv",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "file-invoice",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "file-download",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 1,
+    "diffPercent": 0.043
+  },
+  {
+    "variant": "file-2",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "eye-off",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "eye",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "External Link",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "excel-export",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "email",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "edit",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "drag",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "download",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "dots-vertical",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "dots-horizontal",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "door-exit 1",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "document",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "discount",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "disable",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 2,
+    "diffPercent": 0.087
+  },
+  {
+    "variant": "device-mobile",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "desktop",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "deals",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "database",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 1,
+    "diffPercent": 0.043
+  },
+  {
+    "variant": "dashboard",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "cureency-dollar",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "crown",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "credit-card",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "corner-radius",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "copy",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "content",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "components",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "comment",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "colours",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 2,
+    "diffPercent": 0.087
+  },
+  {
+    "variant": "color-picker",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "collapse",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "coins",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "code",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "cloud-upload",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "cloud-download",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "circle-dot",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "chevron-up",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "chevron-right",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "chevron-left",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "chevron-down",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "check",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Chart",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "category",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "cash-banknote",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "cart",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "calendar-week 1",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "calendar-event",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "calendar-clock",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "button",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "box",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 1,
+    "diffPercent": 0.043
+  },
+  {
+    "variant": "Books",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 2,
+    "diffPercent": 0.087
+  },
+  {
+    "variant": "Bookmark",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "book",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Bolt",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "bold",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "body-text",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "binary-tree-2",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "bell",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "Attachment",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "arrows-join",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "arrow-up-right",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "arrow-up",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "arrow-left",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "arrow-horizontal",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "arrow-down",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "arrow-diagonal",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "arrow back",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "archive",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "app store",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "analytics",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "alignment",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "alert-triangle",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "alert-circle",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "agent",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "adjustments-horizontal",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "address-book",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "add-user",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "actions",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  },
+  {
+    "variant": "stop",
+    "storyId": "foundations-icons--one",
+    "figmaSize": "48×48",
+    "storySize": "48×48",
+    "status": "match",
+    "diffPixels": 0,
+    "diffPercent": 0
+  }
+]
