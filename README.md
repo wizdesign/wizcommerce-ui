@@ -12,7 +12,7 @@ pnpm storybook      # http://127.0.0.1:6006
 pnpm dev            # playground app, http://127.0.0.1:5173
 ```
 
-Needs Node 22 or later. Run `corepack enable` once, so the pnpm version pinned in `package.json`
+Use Node 22 or later. Run `corepack enable` once, so the pnpm version pinned in `package.json`
 is the one that runs.
 
 ## Commands
