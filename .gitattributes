@@ -1,0 +1,9 @@
+# Normalise line endings, so checkouts on Windows don't show every file as changed.
+* text=auto eol=lf
+
+# Generated or snapshot files: GitHub collapses them in pull request diffs.
+pnpm-lock.yaml linguist-generated=true
+design-data/** linguist-generated=true
+packages/ui/src/theme/tokens.ts linguist-generated=true
+packages/ui/src/icons/generated/** linguist-generated=true
+packages/ui/src/**/*.generated.ts linguist-generated=true

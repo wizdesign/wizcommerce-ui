@@ -3,14 +3,14 @@
   "configurations": [
     {
       "name": "storybook",
-      "runtimeExecutable": "/Users/toshibkanojia/.local/bin/pnpm",
+      "runtimeExecutable": "pnpm",
       "runtimeArgs": ["storybook"],
       "port": 6006,
       "url": "http://127.0.0.1:6006"
     },
     {
       "name": "playground",
-      "runtimeExecutable": "/Users/toshibkanojia/.local/bin/pnpm",
+      "runtimeExecutable": "pnpm",
       "runtimeArgs": ["dev"],
       "port": 5173,
       "url": "http://127.0.0.1:5173"
