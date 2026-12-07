@@ -38,4 +38,25 @@ export default tseslint.config(
     files: ["scripts/**", "**/*.stories.tsx", "**/*.test.tsx", ".storybook/**", "apps/**"],
     rules: { "no-restricted-syntax": "off" },
   },
+  {
+    // The icons barrel imports all 236 icons, so a component that takes one icon from it ships
+    // every icon. Components import single icons from their own file instead.
+    files: ["packages/ui/src/Wiz*/**/*.tsx"],
+    ignores: ["**/*.stories.tsx", "**/*.test.tsx", "**/*.figma.tsx"],
+    rules: {
+      "no-restricted-imports": [
+        "error",
+        {
+          paths: [
+            {
+              name: "../icons",
+              allowImportNames: ["WizIcon", "WizPilotIcon", "IconName", "WizIconProps"],
+              message:
+                'Import single icons from their own file, e.g. "../icons/generated/CheckIcon".',
+            },
+          ],
+        },
+      ],
+    },
+  },
 );

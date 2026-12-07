@@ -1,7 +1,7 @@
 import { forwardRef, useEffect, useImperativeHandle, useRef, type CSSProperties } from "react";
 import { styled } from "@mui/material/styles";
 import { color as c, corner, hiddenInput, omitProps, textStyle } from "../theme";
-import { CheckIcon } from "../icons";
+import { CheckIcon } from "../icons/generated/CheckIcon";
 import type { WizCheckboxProps } from "./WizCheckbox.types";
 
 const Root = styled("label", { shouldForwardProp: omitProps("tone", "invalid") })<{
