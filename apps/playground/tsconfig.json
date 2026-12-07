@@ -1,5 +1,13 @@
 {
   "extends": "../../tsconfig.base.json",
-  "compilerOptions": { "types": ["vite/client"] },
+  "compilerOptions": {
+    "types": ["vite/client"],
+    // Typecheck against the library's source, so `pnpm typecheck` works before `pnpm build`.
+    // Vite still resolves the built package, as an app would.
+    "paths": {
+      "@wizcommerce/ui": ["../../packages/ui/src/index.ts"],
+      "@wizcommerce/ui/*": ["../../packages/ui/src/*/index.ts"]
+    }
+  },
   "include": ["src"]
 }
