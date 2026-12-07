@@ -16,8 +16,8 @@
  * differs. Stories present in only one build are listed as added or removed. Stories tagged
  * "skip-visual" (animated or random content) are left out.
  *
- * Output: reports/storybook-diff/results.json, and a diff PNG per changed story
- * (or both screenshots when the sizes differ). Exit code 1 when any story changed.
+ * Output: reports/storybook-diff/results.json, and for each changed story its base and head
+ * screenshots plus a diff PNG (no diff when the sizes differ). Exit code 1 when any story changed.
  *
  * Usage: pnpm compare-stories <base-dir> <head-dir> [--filter text] [--concurrency 4]
  */
@@ -108,15 +108,29 @@ async function shot(page: Page, host: string, id: string): Promise<Buffer> {
       { timeout: 15_000 },
     )
     .catch(() => {});
-  await page.evaluate(async () => {
-    // A font file is only requested once layout needs it, and fonts.ready resolves at once if
-    // nothing is loading yet. Force layout first, then wait for fonts and two frames.
-    document.body.getBoundingClientRect();
-    await document.fonts.ready;
-    await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
-    await document.fonts.ready;
-  });
-  return page.screenshot({ fullPage: true, animations: "disabled" });
+  const settle = () =>
+    page.evaluate(async () => {
+      // A font file is only requested once layout needs it, and fonts.ready resolves at once if
+      // nothing is loading yet. Force layout first, then wait for fonts and two frames.
+      document.body.getBoundingClientRect();
+      await document.fonts.ready;
+      await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
+      await document.fonts.ready;
+    });
+  // Some styling lands after the first paint: the pseudo-states addon applies hover/pressed
+  // classes in a timeout after render. Take screenshots until two in a row match, as
+  // Playwright's own screenshot assertions do.
+  await settle();
+  let last = await page.screenshot({ fullPage: true, animations: "disabled" });
+  for (let attempt = 0; attempt < 5; attempt++) {
+    await page.waitForTimeout(100);
+    await settle();
+    const current = await page.screenshot({ fullPage: true, animations: "disabled" });
+    if (current.equals(last)) return current;
+    last = current;
+  }
+  console.warn(`  ${id} on ${host} never settled; using the last screenshot`);
+  return last;
 }
 
 interface Result {
@@ -173,6 +187,8 @@ async function worker() {
       const n = pixelmatch(A.data, B.data, diff.data, A.width, A.height, { threshold: 0 });
       if (n > 0) {
         results.push({ id, status: "changed", diffPixels: n });
+        writeFileSync(join(OUT_DIR, `${id}-base.png`), a);
+        writeFileSync(join(OUT_DIR, `${id}-head.png`), b);
         writeFileSync(join(OUT_DIR, `${id}-diff.png`), PNG.sync.write(diff));
       }
     }
