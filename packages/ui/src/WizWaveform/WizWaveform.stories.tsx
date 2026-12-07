@@ -28,6 +28,8 @@ export const Playground: StoryObj<typeof WizWaveform> = {};
 
 /** A new level every 100 ms, as while recording. */
 export const Recording: StoryObj<typeof WizWaveform> = {
+  // Random levels on a timer never render the same twice, so pnpm compare-stories skips it.
+  tags: ["skip-visual"],
   render: function Recording(args) {
     const [levels, setLevels] = useState<number[]>([]);
     useEffect(() => {
