@@ -583,6 +583,52 @@ export const spacing = {
 } as const;
 export type SpaceToken = "component/none" | "component/xs" | "component/sm" | "component/md" | "component/lg" | "layout/none" | "component/xl" | "layout/xs" | "layout/sm" | "layout/md" | "layout/lg" | "layout/xl" | "page/margin";
 
+/**
+ * spacing/0…10 by density, indexed by step: baseSpacing.desktop[7] is spacing/7. Only for MUI's
+ * theme.spacing(); components use `spacing` above.
+ */
+export const baseSpacing = {
+  "desktop": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    32,
+    40,
+    48,
+    64
+  ],
+  "tablet": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    24,
+    28,
+    32,
+    40,
+    48
+  ],
+  "mobile": [
+    0,
+    4,
+    8,
+    12,
+    16,
+    20,
+    20,
+    24,
+    28,
+    32,
+    40
+  ]
+} as const;
+
 /** shape/radius/* (Figma collection "Layout"). */
 export const radius = {
   "desktop": {
