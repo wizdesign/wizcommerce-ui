@@ -49,6 +49,18 @@ import { WizThemeProvider, WizIcon } from "@wizcommerce/ui";
 </WizThemeProvider>;
 ```
 
+Apps only ship the components they import. `@wizcommerce/ui/WizButton` (any component folder,
+plus `theme` and `icons`) imports a single component; the root import works too. Every file is
+marked `"use client"` for Next.js. Components whose icon props take a name (`iconLeft="plus"`)
+still include every icon, because the name is looked up at runtime.
+
+Stock MUI inside the provider follows the tokens:
+
+- `theme.spacing(n)` is Figma's `spacing/n`, so `sx={{ p: 4 }}` is 16 px (MUI's default would be 32).
+- `h1`–`h6`, `body1`, `body2`, `button`, `caption` and `overline` use Figma text styles, and
+  every Figma text style is also a variant: `<Typography variant="Text/SM/Medium">`.
+- `CssBaseline` sets page text to `body1` (Text/SM/Regular, 14/20).
+
 Inside components, styles come only from tokens through the helpers:
 `space(theme, density, "component/sm")`, `corner(theme, "md")`,
 `textStyle(theme, "Text/SM/Medium", density)`, `focusRing(theme)`, `shadow(theme, "2")`,
