@@ -1,5 +1,5 @@
 import "../packages/ui/fonts.css";
-import type { Decorator, Preview } from "@storybook/react";
+import type { Decorator, Preview } from "@storybook/react-vite";
 import { WizThemeProvider, type ColorMode, type Density } from "../packages/ui/src/theme";
 
 const withWizTheme: Decorator = (Story, context) => {

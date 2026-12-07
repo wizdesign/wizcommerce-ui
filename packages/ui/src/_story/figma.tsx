@@ -1,6 +1,6 @@
 // Story helpers for the generated "Figma variants" stories. Not part of the public API.
 import type { ReactElement, ReactNode } from "react";
-import type { StoryObj } from "@storybook/react";
+import type { StoryObj } from "@storybook/react-vite";
 import type { Density } from "../theme";
 
 /** Variant + text/boolean property values of one Figma variant, keyed by Figma property name. */

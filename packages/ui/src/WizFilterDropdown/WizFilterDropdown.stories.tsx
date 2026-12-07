@@ -1,5 +1,5 @@
 import { useState } from "react";
-import type { Meta, StoryObj } from "@storybook/react";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { WizCheckbox } from "../WizCheckbox";
 import { WizFilterDropdown } from "./WizFilterDropdown";
 import { choose, hidden, pick } from "../_story/controls";

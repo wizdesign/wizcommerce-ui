@@ -1,4 +1,4 @@
-import type { Meta, StoryObj } from "@storybook/react";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { WizUsageMeter } from "./WizUsageMeter";
 import { choose, hidden, slider } from "../_story/controls";
 

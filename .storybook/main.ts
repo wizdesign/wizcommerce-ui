@@ -2,11 +2,7 @@ import type { StorybookConfig } from "@storybook/react-vite";
 
 const config: StorybookConfig = {
   stories: ["../packages/ui/src/**/*.stories.@(ts|tsx)"],
-  addons: [
-    "@storybook/addon-essentials",
-    "@storybook/addon-a11y",
-    "storybook-addon-pseudo-states",
-  ],
+  addons: ["@storybook/addon-a11y", "storybook-addon-pseudo-states"],
   // Sample photos from Figma (e.g. the avatar sample) for stories only; never shipped.
   staticDirs: [{ from: "../design-data/assets", to: "/figma-assets" }],
   framework: { name: "@storybook/react-vite", options: {} },

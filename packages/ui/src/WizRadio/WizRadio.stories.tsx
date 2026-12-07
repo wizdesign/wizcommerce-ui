@@ -1,4 +1,4 @@
-import type { Meta, StoryObj } from "@storybook/react";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { WizRadio } from "./WizRadio";
 import { hidden, pick } from "../_story/controls";
 

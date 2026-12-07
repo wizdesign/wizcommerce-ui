@@ -12,8 +12,8 @@ pnpm storybook      # http://127.0.0.1:6006
 pnpm dev            # playground app, http://127.0.0.1:5173
 ```
 
-Use Node 22 or later. Run `corepack enable` once, so the pnpm version pinned in `package.json`
-is the one that runs.
+Use Node 24 (`nvm use` reads `.nvmrc`; anything from 22.18 works). Run `corepack enable` once,
+so the pnpm version pinned in `package.json` is the one that runs.
 
 ## Commands
 
@@ -42,6 +42,8 @@ docs/history/      build reports from earlier phases
 ```
 
 ## Using it in an app
+
+Peer dependencies: React 19, MUI 9 (`@mui/material`) and Emotion 11.
 
 ```tsx
 import { WizThemeProvider, WizIcon } from "@wizcommerce/ui";
