@@ -17,6 +17,10 @@ jobs:
     name: Lint, typecheck, test, build
     runs-on: ubuntu-latest
     timeout-minutes: 15
+    env:
+      # Bundling the type declarations for every component entry peaks just above 2 GB, and
+      # Node's default heap on a GitHub runner is about 2 GB.
+      NODE_OPTIONS: --max-old-space-size=4096
     steps:
       - uses: actions/checkout@v5
 
