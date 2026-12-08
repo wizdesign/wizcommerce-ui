@@ -32,8 +32,9 @@ How to refresh the Figma snapshots: [scripts/figma/README.md](scripts/figma/READ
 
 Every pull request that touches packages, Storybook, design data or dependencies runs the
 **Visual regression** check. It builds Storybook from the pull request's base branch and from the
-pull request, screenshots every story in both on the same runner, and fails if any story differs
-by a single pixel.
+pull request, screenshots every story in both on the same runner, and fails if a single pixel
+visibly differs. Colour differences under about 1%, the rendering noise of a GPU-less runner, are
+ignored.
 
 - **The run's summary** lists the changed stories. The **storybook-diff** artifact holds each
   one's base, head and diff images.

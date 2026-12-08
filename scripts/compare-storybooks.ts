@@ -11,10 +11,11 @@
  *   pnpm compare-stories ../wizcommerce-ui-base/storybook-static storybook-static
  *
  * Both builds are served to Playwright from disk (no server needed). Each story is rendered at
- * 1200 × 900, deviceScaleFactor 1, reduced motion, after fonts load, and screenshotted full page.
- * A story counts as changed when any pixel differs (pixelmatch threshold 0) or the page size
- * differs. Stories present in only one build are listed as added or removed. Stories tagged
- * "skip-visual" (animated or random content) are left out.
+ * 1200 × 900, deviceScaleFactor 1, reduced motion, after fonts load and images decode, and
+ * screenshotted full page. A story counts as changed when any pixel differs by more than about 1%
+ * of the colour range (pixelmatch threshold 0.01; see PIXEL_THRESHOLD) or the page size differs.
+ * Stories present in only one build are listed as added or removed. Stories tagged "skip-visual"
+ * (animated or random content) are left out.
  *
  * Output: reports/storybook-diff/results.json, and for each changed story its base and head
  * screenshots plus a diff PNG (no diff when the sizes differ). Exit code 1 when any story changed,
@@ -40,6 +41,11 @@ import { PNG } from "pngjs";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const OUT_DIR = resolve(root, "reports/storybook-diff");
+// How far apart two pixels' colours may be and still count as the same (pixelmatch's YIQ
+// threshold, 0–1). On GitHub's GPU-less runners Chromium sometimes scales a large photo down a
+// shade differently between two renders of the same page: up to 2 of 255 per channel, invisible.
+// 0.01 ignores differences of that size; anything you could see on screen still counts.
+const PIXEL_THRESHOLD = 0.01;
 
 const args = process.argv.slice(2);
 const VALUE_OPTIONS = ["--filter", "--concurrency"];
@@ -125,9 +131,10 @@ async function shot(page: Page, host: string, id: string): Promise<Buffer> {
   const settle = () =>
     page.evaluate(async () => {
       // A font file is only requested once layout needs it, and fonts.ready resolves at once if
-      // nothing is loading yet. Force layout first, then wait for fonts and two frames.
+      // nothing is loading yet. Force layout first, then wait for fonts, images and two frames.
       document.body.getBoundingClientRect();
       await document.fonts.ready;
+      await Promise.all(Array.from(document.images, (img) => img.decode().catch(() => {})));
       await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
       await document.fonts.ready;
     });
@@ -198,7 +205,9 @@ async function worker() {
       writeFileSync(join(OUT_DIR, `${id}-head.png`), b);
     } else {
       const diff = new PNG({ width: A.width, height: A.height });
-      const n = pixelmatch(A.data, B.data, diff.data, A.width, A.height, { threshold: 0 });
+      const n = pixelmatch(A.data, B.data, diff.data, A.width, A.height, {
+        threshold: PIXEL_THRESHOLD,
+      });
       if (n > 0) {
         results.push({ id, status: "changed", diffPixels: n });
         writeFileSync(join(OUT_DIR, `${id}-base.png`), a);
