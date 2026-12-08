@@ -1,4 +1,6 @@
 import { render, screen } from "@testing-library/react";
+import CardHeader from "@mui/material/CardHeader";
+import DialogTitle from "@mui/material/DialogTitle";
 import Typography from "@mui/material/Typography";
 import { ThemeProvider } from "@mui/material/styles";
 import { wizSpace } from "./helpers";
@@ -73,6 +75,39 @@ describe("createWizTheme: stock MUI follows the design tokens", () => {
     expect(screen.getByText("SKU-1042").tagName).toBe("P");
     expect(screen.getByText("Catalogue").tagName).toBe("DIV");
     expect(screen.getByText("Section").tagName).toBe("H2");
+  });
+
+  it("keeps DialogTitle and CardHeader titles above the body text", () => {
+    render(
+      <ThemeProvider theme={theme}>
+        <DialogTitle>Delete 3 products?</DialogTitle>
+        <CardHeader title="Spring collection" subheader="Updated 2 hours ago" />
+      </ThemeProvider>,
+    );
+    const size = (style: Parameters<typeof textStyleCss>[0]) => {
+      const s = textStyleCss(style);
+      return { fontSize: s.fontSize, lineHeight: s.lineHeight, fontWeight: s.fontWeight };
+    };
+    expect(screen.getByText("Delete 3 products?")).toHaveStyle(size("Text/LG/Semibold"));
+
+    // CardHeader styles its title and subheader from the root (`.root .MuiCardHeader-title`),
+    // which out-specifies Typography's own class in a browser. jsdom's getComputedStyle ignores
+    // specificity, so check the emitted rules instead.
+    const rules = Array.from(document.styleSheets).flatMap((sheet) =>
+      Array.from(sheet.cssRules),
+    ) as CSSStyleRule[];
+    const ruleFor = (className: string) => {
+      const rule = rules.find((r) => r.selectorText?.endsWith(` .${className}`));
+      if (!rule) throw new Error(`No descendant rule for .${className}`);
+      const value = (property: string) => rule.style.getPropertyValue(property);
+      return {
+        fontSize: value("font-size"),
+        lineHeight: value("line-height"),
+        fontWeight: Number(value("font-weight")),
+      };
+    };
+    expect(ruleFor("MuiCardHeader-title")).toEqual(size("Text/MD/Semibold"));
+    expect(ruleFor("MuiCardHeader-subheader")).toEqual(size("Text/SM/Regular"));
   });
 });
 
