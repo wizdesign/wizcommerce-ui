@@ -584,8 +584,8 @@ export const spacing = {
 export type SpaceToken = "component/none" | "component/xs" | "component/sm" | "component/md" | "component/lg" | "layout/none" | "component/xl" | "layout/xs" | "layout/sm" | "layout/md" | "layout/lg" | "layout/xl" | "page/margin";
 
 /**
- * spacing/0…10 by density, indexed by step: baseSpacing.desktop[7] is spacing/7. Only for MUI's
- * theme.spacing(); components use `spacing` above.
+ * spacing/0…10 by density, indexed by step: baseSpacing.desktop[7] is spacing/7. For apps, through
+ * wizSpace(n) and theme.wiz.baseSpacing; components use `spacing` above.
  */
 export const baseSpacing = {
   "desktop": [

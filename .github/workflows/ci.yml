@@ -34,6 +34,17 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
 
+      # The generated tokens and icons must match the Figma snapshot committed in design-data/.
+      - name: Generated files match design-data
+        run: |
+          pnpm tokens
+          pnpm icons
+          if [ -n "$(git status --porcelain)" ]; then
+            git status --short
+            echo "::error::Generated files differ from design-data. Run pnpm tokens and pnpm icons, then commit the result."
+            exit 1
+          fi
+
       - name: Format
         run: pnpm format:check
 

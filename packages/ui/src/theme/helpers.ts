@@ -1,5 +1,6 @@
 import type { CSSObject, Theme } from "@mui/material/styles";
 import { createWizTheme, type WizTokens } from "./theme";
+import { baseSpacing } from "./tokens";
 import type {
   DelayToken,
   Density,
@@ -13,6 +14,10 @@ import type {
 } from "./tokens";
 
 const px = (n: number) => `${n}px`;
+
+// The only part of Node's `process` this file reads. App bundlers (Vite, Next.js, webpack) replace
+// `process.env.NODE_ENV` at build time, as they do for MUI and React.
+declare const process: { env: { NODE_ENV?: string } };
 
 let fallback: WizTokens | undefined;
 /**
@@ -36,6 +41,24 @@ export function space(theme: Theme, density: Density, token: SpaceToken): string
 /** Same as `space` but the raw number, for arithmetic (e.g. subtracting a border). */
 export function spaceValue(theme: Theme, density: Density, token: SpaceToken): number {
   return wizTokens(theme).spacing[density][token];
+}
+
+/**
+ * Figma's `spacing/n` step in px (desktop), for app code: `sx={{ p: wizSpace(4) }}` is
+ * spacing/4 = 16 px. `theme.spacing()` stays MUI's 8 px unit, so `p: 2` is still 16 px.
+ * A step Figma doesn't have warns in development and falls back to n × 4 px.
+ */
+export function wizSpace(step: number): string {
+  const value = baseSpacing.desktop[step];
+  if (value === undefined) {
+    if (process.env.NODE_ENV !== "production") {
+      console.warn(
+        `spacing/${step} isn't a Figma step (0–${baseSpacing.desktop.length - 1}); using ${step * 4}px`,
+      );
+    }
+    return px(step * 4);
+  }
+  return px(value);
 }
 
 /** A corner radius token, e.g. `corner(theme, "md")` → "8px". */
