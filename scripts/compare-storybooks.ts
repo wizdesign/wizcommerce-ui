@@ -12,7 +12,9 @@
  *
  * Both builds are served to Playwright from disk (no server needed). Each story is rendered at
  * 1200 × 900, deviceScaleFactor 1, reduced motion, after fonts load and images decode, and
- * screenshotted full page. A story counts as changed when any pixel differs by more than about 1%
+ * screenshotted full page. Pages switch stories in place rather than reloading; a story that
+ * differs is rendered again on freshly loaded pages before it counts (see show() and worker()).
+ * A story counts as changed when any pixel differs by more than about 1%
  * of the colour range (pixelmatch threshold 0.01; see PIXEL_THRESHOLD) or the page size differs.
  * Stories present in only one build are listed as added or removed. Stories tagged "skip-visual"
  * (animated or random content) are left out.
@@ -99,6 +101,9 @@ function storyIds(dir: string): string[] {
     .map((e) => e.id);
 }
 
+// Every page asks for the same bundles, so each file is read from disk once.
+const files = new Map<string, Buffer>();
+
 /** Serves a build directory at http://<host>/ inside the browser context. */
 async function serve(context: BrowserContext, host: string, dir: string) {
   await context.route(`http://${host}/**`, (route) => {
@@ -107,18 +112,93 @@ async function serve(context: BrowserContext, host: string, dir: string) {
     const file = join(dir, path);
     if (!file.startsWith(dir) || !existsSync(file))
       return route.fulfill({ status: 404, body: "" });
+    let body = files.get(file);
+    if (!body) files.set(file, (body = readFileSync(file)));
     return route.fulfill({
       status: 200,
-      body: readFileSync(file),
+      body,
       headers: { "content-type": MIME[extname(file)] ?? "application/octet-stream" },
     });
   });
 }
 
-async function shot(page: Page, host: string, id: string): Promise<Buffer> {
-  await page.goto(`http://${host}/iframe.html?id=${encodeURIComponent(id)}&viewMode=story`, {
-    waitUntil: "load",
-  });
+// Each page loads Storybook once and then switches stories through Storybook's own channel, as
+// the Storybook UI does. Reloading iframe.html for every story spent most of the run parsing the
+// same bundles again. A page reloads every RELOAD_EVERY stories, so nothing earlier stories
+// leave behind can pile up. Base and head pages see the same stories in the same order.
+const RELOAD_EVERY = 200;
+const shownSinceLoad = new WeakMap<Page, number>();
+
+// Globals set in the iframe URL, in both of Storybook's notations. a11y.manual turns off the
+// accessibility addon's automatic axe run after every story: it costs time and changes nothing
+// on screen.
+const URL_GLOBALS = "a11y.manual:!true";
+const URL_GLOBALS_VALUE = { a11y: { manual: true } };
+
+interface StorybookChannel {
+  on(event: string, handler: (payload: unknown) => void): void;
+  off(event: string, handler: (payload: unknown) => void): void;
+  emit(event: string, payload: unknown): void;
+}
+
+interface StorybookPreview {
+  storyStoreValue?: {
+    userGlobals?: {
+      initialGlobals?: Record<string, unknown>;
+      update(globals: Record<string, unknown>): void;
+    };
+  };
+}
+
+/**
+ * Renders a story in the page: switches in place when it can, otherwise (or when `fresh` is set)
+ * loads iframe.html.
+ */
+async function show(page: Page, host: string, id: string, fresh: boolean) {
+  const shown = shownSinceLoad.get(page) ?? 0;
+  if (!fresh && shown > 0 && shown < RELOAD_EVERY) {
+    const switched = await page.evaluate(
+      ({ storyId, urlGlobals }) =>
+        new Promise<boolean>((resolve) => {
+          const { __STORYBOOK_ADDONS_CHANNEL__: channel, __STORYBOOK_PREVIEW__: preview } =
+            window as {
+              __STORYBOOK_ADDONS_CHANNEL__?: StorybookChannel;
+              __STORYBOOK_PREVIEW__?: StorybookPreview;
+            };
+          const userGlobals = preview?.storyStoreValue?.userGlobals;
+          if (!channel || !userGlobals?.initialGlobals) return resolve(false);
+          // Globals outlive a story. The pseudo-states addon keeps a story's hover or focus state
+          // in one, and applies it to every later story that doesn't set its own. Start each story
+          // from the globals a fresh page load has.
+          userGlobals.update({ ...userGlobals.initialGlobals, ...urlGlobals });
+          const handlers: [string, (payload: unknown) => void][] = [];
+          const finish = (ok: boolean) => {
+            clearTimeout(timer);
+            for (const [event, handler] of handlers) channel.off(event, handler);
+            resolve(ok);
+          };
+          const timer = setTimeout(() => finish(false), 15_000);
+          for (const event of ["storyRendered", "storyErrored", "storyThrewException"]) {
+            const handler = (payload: unknown) => {
+              if (event === "storyRendered" && payload !== storyId) return;
+              finish(true);
+            };
+            channel.on(event, handler);
+            handlers.push([event, handler]);
+          }
+          channel.emit("setCurrentStory", { storyId, viewMode: "story" });
+        }),
+      { storyId: id, urlGlobals: URL_GLOBALS_VALUE },
+    );
+    if (switched) {
+      shownSinceLoad.set(page, shown + 1);
+      return;
+    }
+  }
+  await page.goto(
+    `http://${host}/iframe.html?id=${encodeURIComponent(id)}&viewMode=story&globals=${URL_GLOBALS}`,
+    { waitUntil: "load" },
+  );
   await page
     .waitForFunction(
       () =>
@@ -128,6 +208,11 @@ async function shot(page: Page, host: string, id: string): Promise<Buffer> {
       { timeout: 15_000 },
     )
     .catch(() => {});
+  shownSinceLoad.set(page, 1);
+}
+
+async function shot(page: Page, host: string, id: string, fresh = false): Promise<Buffer> {
+  await show(page, host, id, fresh);
   const settle = () =>
     page.evaluate(async () => {
       // A font file is only requested once layout needs it, and fonts.ready resolves at once if
@@ -161,6 +246,22 @@ interface Result {
   size?: string;
 }
 
+/** Compares a base and a head screenshot. Returns nothing when they match. */
+function compare(id: string, a: Buffer, b: Buffer): { result: Result; diff?: PNG } | undefined {
+  const A = PNG.sync.read(a);
+  const B = PNG.sync.read(b);
+  if (A.width !== B.width || A.height !== B.height) {
+    return {
+      result: { id, status: "size", size: `${A.width}×${A.height} → ${B.width}×${B.height}` },
+    };
+  }
+  const diff = new PNG({ width: A.width, height: A.height });
+  const n = pixelmatch(A.data, B.data, diff.data, A.width, A.height, {
+    threshold: PIXEL_THRESHOLD,
+  });
+  return n > 0 ? { result: { id, status: "changed", diffPixels: n }, diff } : undefined;
+}
+
 const baseIds = storyIds(baseDir);
 const headIds = storyIds(headDir);
 const headSet = new Set(headIds);
@@ -178,48 +279,54 @@ const context = await browser.newContext({
   deviceScaleFactor: 1,
   reducedMotion: "reduce",
 });
+// tsx compiles named functions with an __name() helper, and functions passed to page.evaluate
+// run in the page, where that helper doesn't exist.
+await context.addInitScript({ content: "globalThis.__name = (fn) => fn;" });
 await serve(context, "base.local", baseDir);
 await serve(context, "head.local", headDir);
 
 const results: Result[] = [];
 let next = 0;
 let done = 0;
+let rechecked = 0;
 async function worker() {
   const basePage = await context.newPage();
   const headPage = await context.newPage();
   while (next < shared.length) {
     const id = shared[next++]!;
-    const [a, b] = await Promise.all([
+    let [a, b] = await Promise.all([
       shot(basePage, "base.local", id),
       shot(headPage, "head.local", id),
     ]);
-    const A = PNG.sync.read(a);
-    const B = PNG.sync.read(b);
-    if (A.width !== B.width || A.height !== B.height) {
-      results.push({
-        id,
-        status: "size",
-        size: `${A.width}×${A.height} → ${B.width}×${B.height}`,
-      });
+    let found = compare(id, a, b);
+    // A story switched in place occasionally anti-aliases a rounded focus ring a little
+    // differently from a freshly loaded one. So every difference is checked again on freshly
+    // loaded pages, the way each story used to be rendered, and only what still differs counts.
+    if (found) {
+      rechecked++;
+      [a, b] = await Promise.all([
+        shot(basePage, "base.local", id, true),
+        shot(headPage, "head.local", id, true),
+      ]);
+      found = compare(id, a, b);
+    }
+    if (found) {
+      results.push(found.result);
       writeFileSync(join(OUT_DIR, `${id}-base.png`), a);
       writeFileSync(join(OUT_DIR, `${id}-head.png`), b);
-    } else {
-      const diff = new PNG({ width: A.width, height: A.height });
-      const n = pixelmatch(A.data, B.data, diff.data, A.width, A.height, {
-        threshold: PIXEL_THRESHOLD,
-      });
-      if (n > 0) {
-        results.push({ id, status: "changed", diffPixels: n });
-        writeFileSync(join(OUT_DIR, `${id}-base.png`), a);
-        writeFileSync(join(OUT_DIR, `${id}-head.png`), b);
-        writeFileSync(join(OUT_DIR, `${id}-diff.png`), PNG.sync.write(diff));
-      }
+      if (found.diff)
+        writeFileSync(join(OUT_DIR, `${id}-diff.png`), PNG.sync.write(found.diff));
     }
     if (++done % 100 === 0) console.log(`  ${done}/${shared.length}`);
   }
 }
 await Promise.all(Array.from({ length: Math.max(1, concurrency) }, worker));
 await browser.close();
+if (rechecked > results.length) {
+  console.log(
+    `  ${rechecked - results.length} difference(s) gone on freshly loaded pages; not counted`,
+  );
+}
 
 results.sort((x, y) => x.id.localeCompare(y.id));
 writeFileSync(
