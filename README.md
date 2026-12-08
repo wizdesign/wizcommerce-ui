@@ -22,10 +22,32 @@ so the pnpm version pinned in `package.json` is the one that runs.
 | `pnpm tokens`                                                | Regenerates `packages/ui/src/theme/tokens.ts` from `design-data/figma-variables.json` |
 | `pnpm icons`                                                 | Regenerates the 236 icon components from `design-data/figma-icons.json`               |
 | `pnpm visual [Component]`                                    | Pixel-diffs Storybook stories against Figma PNG exports (Storybook must be running)   |
+| `pnpm compare-stories <base> <head>`                         | Pixel-diffs every story in two Storybook builds (see "Visual regression" below)       |
 | `pnpm build`                                                 | Builds the library (ESM + CJS + types) and the playground                             |
 | `pnpm typecheck` / `pnpm lint` / `pnpm test` / `pnpm format` | TypeScript strict, ESLint, Vitest, Prettier (width 96)                                |
 
 How to refresh the Figma snapshots: [scripts/figma/README.md](scripts/figma/README.md).
+
+## Visual regression
+
+Every pull request that touches packages, Storybook, design data or dependencies runs the
+**Visual regression** check. It builds Storybook from the pull request's base branch and from the
+pull request, screenshots every story in both on the same runner, and fails if any story differs
+by a single pixel.
+
+- **The run's summary** lists the changed stories. The **storybook-diff** artifact holds each
+  one's base, head and diff images.
+- **If every change is intended,** a reviewer adds the `visual-change-approved` label. The check
+  runs again and passes. The label stays on the pull request, so remove it if a later push needs
+  another look.
+- **Stories that never render the same twice** (random or animated content) opt out with
+  `tags: ["skip-visual"]`.
+- **To run it locally,** build both Storybooks (`pnpm build-storybook`; build the base from a
+  `git worktree` of the base branch), then `pnpm compare-stories <base-dir> storybook-static`.
+  Results land in `reports/storybook-diff/`.
+
+This check is for changes nobody meant to make. How closely the components match Figma is
+`pnpm visual`'s job, run locally.
 
 ## Layout
 

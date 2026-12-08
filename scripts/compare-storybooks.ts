@@ -17,11 +17,21 @@
  * "skip-visual" (animated or random content) are left out.
  *
  * Output: reports/storybook-diff/results.json, and for each changed story its base and head
- * screenshots plus a diff PNG (no diff when the sizes differ). Exit code 1 when any story changed.
+ * screenshots plus a diff PNG (no diff when the sizes differ). Exit code 1 when any story changed,
+ * unless --allow-changes is given (CI passes it when a reviewer has approved the changes). On
+ * GitHub Actions the results are also written to the job summary.
  *
  * Usage: pnpm compare-stories <base-dir> <head-dir> [--filter text] [--concurrency 4]
+ *        [--allow-changes]
  */
-import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import {
+  appendFileSync,
+  existsSync,
+  mkdirSync,
+  readFileSync,
+  rmSync,
+  writeFileSync,
+} from "node:fs";
 import { dirname, extname, join, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { chromium, type BrowserContext, type Page } from "playwright";
@@ -32,15 +42,18 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const OUT_DIR = resolve(root, "reports/storybook-diff");
 
 const args = process.argv.slice(2);
+const VALUE_OPTIONS = ["--filter", "--concurrency"];
 const option = (name: string) => {
   const i = args.indexOf(name);
   return i >= 0 ? args[i + 1] : undefined;
 };
-const positional = args.filter((a, i) => !a.startsWith("--") && !args[i - 1]?.startsWith("--"));
+const positional = args.filter(
+  (a, i) => !a.startsWith("--") && !VALUE_OPTIONS.includes(args[i - 1] ?? ""),
+);
 const [baseArg, headArg] = positional;
 if (!baseArg || !headArg) {
   console.error(
-    "Usage: pnpm compare-stories <base-dir> <head-dir> [--filter text] [--concurrency 4]",
+    "Usage: pnpm compare-stories <base-dir> <head-dir> [--filter text] [--concurrency 4] [--allow-changes]",
   );
   process.exit(2);
 }
@@ -48,6 +61,7 @@ const baseDir = resolve(baseArg);
 const headDir = resolve(headArg);
 const filter = option("--filter");
 const concurrency = Number(option("--concurrency") ?? 4);
+const allowChanges = args.includes("--allow-changes");
 
 const MIME: Record<string, string> = {
   ".html": "text/html",
@@ -216,4 +230,31 @@ if (results.length > 40) console.log(`  … and ${results.length - 40} more`);
 for (const id of removed) console.log(`  removed  ${id}`);
 for (const id of added) console.log(`  added    ${id}`);
 if (results.length) console.log(`diff images: ${OUT_DIR}`);
-process.exit(results.length ? 1 : 0);
+
+if (process.env.GITHUB_STEP_SUMMARY) {
+  const lines = [
+    "## Storybook visual comparison",
+    "",
+    `**${results.length} of ${shared.length} stories changed**; ${added.length} added, ${removed.length} removed.`,
+  ];
+  if (results.length) {
+    lines.push("", "| Story | Change |", "| --- | --- |");
+    for (const r of results.slice(0, 50)) {
+      lines.push(
+        `| \`${r.id}\` | ${r.status === "size" ? `size ${r.size}` : `${r.diffPixels} px`} |`,
+      );
+    }
+    if (results.length > 50) lines.push(`| … and ${results.length - 50} more | |`);
+    lines.push(
+      "",
+      "Base, head and diff images for each changed story are in this run's **storybook-diff** artifact.",
+    );
+    if (allowChanges) lines.push("", "These changes are approved for this pull request.");
+  }
+  if (added.length) lines.push("", `Added: ${added.map((id) => `\`${id}\``).join(", ")}`);
+  if (removed.length) lines.push("", `Removed: ${removed.map((id) => `\`${id}\``).join(", ")}`);
+  appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join("\n") + "\n");
+}
+
+if (results.length && allowChanges) console.log("changes allowed (--allow-changes)");
+process.exit(results.length && !allowChanges ? 1 : 0);
