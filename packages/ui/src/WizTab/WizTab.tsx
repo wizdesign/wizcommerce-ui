@@ -136,7 +136,7 @@ const Root = styled("button", { shouldForwardProp: omitProps("kind", "on") })<{
         : {}),
     },
     "& .badge": {
-      ...textStyle(theme, "Text/2XS/Semibold (2)"),
+      ...textStyle(theme, "Text/2XS/Caps"),
       display: "inline-flex",
       alignItems: "center",
       justifyContent: "center",

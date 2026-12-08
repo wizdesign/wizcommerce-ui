@@ -1,5 +1,5 @@
 import type { CSSProperties } from "react";
-import { createTheme, type Theme } from "@mui/material/styles";
+import { createTheme, type CSSObject, type Theme } from "@mui/material/styles";
 import {
   baseSpacing,
   elevation,
@@ -99,9 +99,22 @@ const MUI_VARIANTS = {
   body2: "Text/SM/Regular",
   button: "Text/SM/Medium",
   caption: "Text/XS/Regular",
-  // The uppercase 2XS style. Becomes "Text/2XS/Caps" once Figma's rename is exported.
-  overline: "Text/2XS/Semibold (2)",
+  overline: "Text/2XS/Caps",
 } as const satisfies Record<string, TextStyleName>;
+
+/**
+ * Stock MUI components whose default variant is too small next to body1 (16/24) under this
+ * mapping: DialogTitle uses h6 (12/18) and CardHeader's title h5 (14/20), under a 16/24
+ * subheader. These are restyled by role instead.
+ */
+const MUI_COMPONENT_TEXT = {
+  dialogTitle: "Text/LG/Semibold",
+  cardTitle: "Text/MD/Semibold",
+  cardSubheader: "Text/SM/Regular",
+} as const satisfies Record<string, TextStyleName>;
+
+/** textStyleCss() as a style object for `styleOverrides`. */
+const overrideCss = (style: TextStyleName) => textStyleCss(style) as CSSObject;
 
 const figmaTypography = Object.fromEntries(
   (Object.keys(textStyles) as TextStyleName[]).map((name) => [name, textStyleCss(name)]),
@@ -246,6 +259,15 @@ export function createWizTheme(mode: ColorMode = "light"): Theme {
     components: {
       MuiButtonBase: { defaultProps: { disableRipple: true } },
       MuiTypography: { defaultProps: { variantMapping: figmaVariantMapping } },
+      MuiDialogTitle: {
+        styleOverrides: { root: overrideCss(MUI_COMPONENT_TEXT.dialogTitle) },
+      },
+      MuiCardHeader: {
+        styleOverrides: {
+          title: overrideCss(MUI_COMPONENT_TEXT.cardTitle),
+          subheader: overrideCss(MUI_COMPONENT_TEXT.cardSubheader),
+        },
+      },
     },
   });
 }
