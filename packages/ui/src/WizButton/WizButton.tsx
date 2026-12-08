@@ -1,3 +1,5 @@
+"use client";
+
 import { forwardRef, type MouseEvent } from "react";
 import { keyframes, styled } from "@mui/material/styles";
 import type { CSSObject, Theme } from "@mui/material/styles";

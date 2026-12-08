@@ -1,3 +1,5 @@
+"use client";
+
 import { forwardRef, useState } from "react";
 import { styled } from "@mui/material/styles";
 import { color as c, corner, insideStroke, omitProps, textStyle } from "../theme";

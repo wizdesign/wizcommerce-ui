@@ -60,5 +60,10 @@ jobs:
       - name: Build library and playground
         run: pnpm build
 
+      # Server components must be able to import tokens and createWizTheme: "use client" goes
+      # only on the built files that hold component code.
+      - name: '"use client" only on component code'
+        run: pnpm check:use-client
+
       - name: Build Storybook
         run: pnpm build-storybook --quiet

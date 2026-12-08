@@ -1,3 +1,5 @@
+"use client";
+
 import { forwardRef, type KeyboardEvent } from "react";
 import { styled } from "@mui/material/styles";
 import { color as c, corner, focusRing, omitProps, space, textStyle } from "../theme";
