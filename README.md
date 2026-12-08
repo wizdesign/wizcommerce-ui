@@ -79,6 +79,10 @@ Stock MUI inside the provider follows the tokens:
   `<Typography variant="Text/SM/Medium">`.
 
 - **Page text:** `CssBaseline` sets it to `body1`, 16/24. Use `variant="body2"` for 14 px text.
+- **Dialog and card titles:** MUI's `DialogTitle` (h6 by default) uses Text/LG/Semibold, and
+  `CardHeader` uses Text/MD/Semibold for the title and Text/SM/Regular for the subheader, so
+  titles stay larger than the 16 px body text. Storybook's "Foundations/MUI components" shows
+  stock MUI with the theme.
 - Values are desktop for now; tablet and mobile follow.
 
 Inside components, styles come only from tokens through the helpers:
