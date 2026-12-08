@@ -80,7 +80,7 @@ Stock MUI inside the provider follows the tokens:
   | `body1` / `body2`         | Text/MD/Regular, Text/SM/Regular | 16/24, 14/20        |
   | `button`                  | Text/SM/Medium                   | 14/20               |
   | `caption`                 | Text/XS/Regular                  | 12/18               |
-  | `overline`                | Text/2XS caps                    | 10/16               |
+  | `overline`                | Text/2XS/Caps                    | 10/16               |
 
   Recife is for display and navigation only, through the `Display/*` variants. Every Figma text
   style is a variant under its own name and renders a block element: `<p>` for `Text/*` and
@@ -88,6 +88,10 @@ Stock MUI inside the provider follows the tokens:
   `<Typography variant="Text/SM/Medium">`.
 
 - **Page text:** `CssBaseline` sets it to `body1`, 16/24. Use `variant="body2"` for 14 px text.
+- **Dialog and card titles:** MUI's `DialogTitle` (h6 by default) uses Text/LG/Semibold, and
+  `CardHeader` uses Text/MD/Semibold for the title and Text/SM/Regular for the subheader, so
+  titles stay larger than the 16 px body text. Storybook's "Foundations/MUI components" shows
+  stock MUI with the theme.
 - Values are desktop for now; tablet and mobile follow.
 
 Inside components, styles come only from tokens through the helpers:
