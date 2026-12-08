@@ -71,7 +71,7 @@ Stock MUI inside the provider follows the tokens:
   | `body1` / `body2`         | Text/MD/Regular, Text/SM/Regular | 16/24, 14/20        |
   | `button`                  | Text/SM/Medium                   | 14/20               |
   | `caption`                 | Text/XS/Regular                  | 12/18               |
-  | `overline`                | Text/2XS caps                    | 10/16               |
+  | `overline`                | Text/2XS/Caps                    | 10/16               |
 
   Recife is for display and navigation only, through the `Display/*` variants. Every Figma text
   style is a variant under its own name and renders a block element: `<p>` for `Text/*` and

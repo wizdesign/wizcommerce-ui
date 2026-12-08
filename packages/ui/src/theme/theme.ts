@@ -99,8 +99,7 @@ const MUI_VARIANTS = {
   body2: "Text/SM/Regular",
   button: "Text/SM/Medium",
   caption: "Text/XS/Regular",
-  // The uppercase 2XS style. Becomes "Text/2XS/Caps" once Figma's rename is exported.
-  overline: "Text/2XS/Semibold (2)",
+  overline: "Text/2XS/Caps",
 } as const satisfies Record<string, TextStyleName>;
 
 const figmaTypography = Object.fromEntries(
