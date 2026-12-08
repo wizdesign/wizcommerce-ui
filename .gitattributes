@@ -7,3 +7,7 @@ design-data/** linguist-generated=true
 packages/ui/src/theme/tokens.ts linguist-generated=true
 packages/ui/src/icons/generated/** linguist-generated=true
 packages/ui/src/**/*.generated.ts linguist-generated=true
+
+# Font files and licence PDFs are binary.
+*.woff2 binary
+*.pdf binary

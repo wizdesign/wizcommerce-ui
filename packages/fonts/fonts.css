@@ -1,0 +1,80 @@
+/*
+  @wizdesign/fonts: the design system's three typefaces, served from the app's own origin.
+  Import once in the app: import "@wizdesign/fonts/fonts.css".
+
+  Every face loads the file shipped in ./files, exactly as the foundry delivered it. No local()
+  (a copy installed on the machine may be a different version) and no CDN. Licences and the
+  rules that come with them: LICENSES.md. RecifeText is a paid licence capped by monthly page
+  views and limited to WizCommerce's own domains.
+
+  descent-override on General Sans: browsers round a font's ascent and descent to whole pixels
+  before placing the baseline in the line box; Figma doesn't. With General Sans's own descent
+  (24%), 12 px text on an 18 px line (Text/XS) and 20 px on 28 (Mobile Text/XL) sat 1 px higher
+  than in Figma. At 20.5% every General Sans text style lands on Figma's baseline. It only moves
+  the text inside its line; line heights and box sizes stay exactly as the tokens say.
+*/
+
+/* General Sans (body text). ITF Free Font License. */
+@font-face {
+  font-family: "General Sans";
+  src: url("./files/GeneralSans-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+  descent-override: 20.5%;
+}
+@font-face {
+  font-family: "General Sans";
+  src: url("./files/GeneralSans-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+  descent-override: 20.5%;
+}
+@font-face {
+  font-family: "General Sans";
+  src: url("./files/GeneralSans-Semibold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+  descent-override: 20.5%;
+}
+
+/* Recife Text (headings). Luzi Type Web Licence, order 75090: Book, Regular and Medium only. */
+@font-face {
+  font-family: "RecifeText";
+  src: url("./files/RecifeTextWeb-Book.woff2") format("woff2");
+  font-weight: 350;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "RecifeText";
+  src: url("./files/RecifeTextWeb-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "RecifeText";
+  src: url("./files/RecifeTextWeb-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* JetBrains Mono (code and numbers). SIL Open Font License 1.1. */
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("./files/JetBrainsMono-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  src: url("./files/JetBrainsMono-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
