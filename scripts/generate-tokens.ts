@@ -237,6 +237,8 @@ const textStyles: Record<
 > = {};
 const seen = new Map<string, number>();
 for (const s of snap.textStyles) {
+  // Deprecated styles stay in Figma for old files but never become Typography variants.
+  if (s.name.startsWith("Deprecated/")) continue;
   const n = (seen.get(s.name) ?? 0) + 1;
   seen.set(s.name, n);
   const key = n === 1 ? s.name : `${s.name} (${n})`;
@@ -351,8 +353,8 @@ export const spacing = ${j(spacing)} as const;
 export type SpaceToken = ${union(Object.keys(spacing.desktop))};
 
 /**
- * spacing/0…10 by density, indexed by step: baseSpacing.desktop[7] is spacing/7. Only for MUI's
- * theme.spacing(); components use \`spacing\` above.
+ * spacing/0…10 by density, indexed by step: baseSpacing.desktop[7] is spacing/7. For apps, through
+ * wizSpace(n) and theme.wiz.baseSpacing; components use \`spacing\` above.
  */
 export const baseSpacing = ${j(baseScale)} as const;
 

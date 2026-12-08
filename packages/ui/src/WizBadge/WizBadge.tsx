@@ -67,7 +67,7 @@ const TEXT: Record<Type, Record<Size, TextStyleName>> = {
   filled: { sm: "Text/2XS/Medium", md: "Text/XS/Medium" },
   "filled-indicator": { sm: "Text/2XS/Medium", md: "Text/XS/Medium" },
   outlined: { sm: "Text/2XS/Medium", md: "Text/XS/Medium" },
-  inline: { sm: "Text/2XS/Semibold", md: "Text/XS/Semibold" },
+  inline: { sm: "Text/2XS/Medium", md: "Text/XS/Semibold" },
 };
 
 const Root = styled("span", {
