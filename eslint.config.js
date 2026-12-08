@@ -47,9 +47,10 @@ export default tseslint.config(
       "no-restricted-imports": [
         "error",
         {
-          paths: [
+          patterns: [
             {
-              name: "../icons",
+              // "../icons", "../icons/index", "../icons/index.ts", from any folder depth.
+              regex: "^(\\.\\./)+icons(/index(\\.[jt]sx?)?)?$",
               allowImportNames: ["WizIcon", "WizPilotIcon", "IconName", "WizIconProps"],
               message:
                 'Import single icons from their own file, e.g. "../icons/generated/CheckIcon".',
