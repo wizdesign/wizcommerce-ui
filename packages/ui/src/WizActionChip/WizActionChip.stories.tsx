@@ -1,4 +1,4 @@
-import type { Meta, StoryObj } from "@storybook/react";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { WizTooltip } from "../WizTooltip";
 import { WizActionChip } from "./WizActionChip";
 import { choose } from "../_story/controls";

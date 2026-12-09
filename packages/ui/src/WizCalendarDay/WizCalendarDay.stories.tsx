@@ -1,4 +1,4 @@
-import type { Meta, StoryObj } from "@storybook/react";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { WizCalendarDay } from "./WizCalendarDay";
 import { choose, days, hidden, pick } from "../_story/controls";
 

@@ -1,4 +1,4 @@
-import type { Meta, StoryObj } from "@storybook/react";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { WizBadge } from "./WizBadge";
 import { choose, pick } from "../_story/controls";
 

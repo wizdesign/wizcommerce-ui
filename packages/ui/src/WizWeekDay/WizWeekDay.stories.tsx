@@ -1,5 +1,5 @@
 import { useState } from "react";
-import type { Meta, StoryObj } from "@storybook/react";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { WizWeekDay } from "./WizWeekDay";
 import { days, hidden, pick } from "../_story/controls";
 

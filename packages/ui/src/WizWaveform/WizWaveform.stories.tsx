@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import type { Meta, StoryObj } from "@storybook/react";
+import type { Meta, StoryObj } from "@storybook/react-vite";
 import { WizWaveform } from "./WizWaveform";
 import { choose } from "../_story/controls";
 
@@ -28,6 +28,8 @@ export const Playground: StoryObj<typeof WizWaveform> = {};
 
 /** A new level every 100 ms, as while recording. */
 export const Recording: StoryObj<typeof WizWaveform> = {
+  // Random levels on a timer never render the same twice, so pnpm compare-stories skips it.
+  tags: ["skip-visual"],
   render: function Recording(args) {
     const [levels, setLevels] = useState<number[]>([]);
     useEffect(() => {

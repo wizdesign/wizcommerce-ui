@@ -12,7 +12,7 @@ export interface WizTooltipProps {
    */
   size?: WizTooltipSize;
   /** The anchor. It must be focusable (a button, link or input) and forward a ref. */
-  children: ReactElement;
+  children: ReactElement<{ "aria-label"?: string }>;
   /**
    * The tooltip is the anchor's accessible name (icon-only buttons). Don't also set an
    * aria-label with the same words. Default false: the tooltip describes the anchor.
