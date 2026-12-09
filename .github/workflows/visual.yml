@@ -1,0 +1,117 @@
+name: Visual regression
+
+# Screenshots every Storybook story twice on the same runner, once from the pull request's base
+# branch and once from the pull request, and fails if any story looks different, was removed or
+# shows Storybook's error screen. Each changed story's base, head and diff images are uploaded as
+# the storybook-diff artifact. When every change and removal is intended, a reviewer adds the
+# visual-change-approved label: that re-runs this check, and it passes. A story that shows an
+# error fails even with the label.
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, labeled, unlabeled]
+    # Only changes that can affect how a story renders.
+    paths:
+      - "packages/**"
+      - ".storybook/**"
+      - "design-data/**"
+      - "package.json"
+      - "pnpm-lock.yaml"
+      - "pnpm-workspace.yaml"
+      - ".nvmrc"
+      - "scripts/compare-storybooks.ts"
+      - ".github/workflows/visual.yml"
+
+concurrency:
+  # A new push cancels the comparison in progress. Adding or removing any other label gets its
+  # own group, so it doesn't cancel anything (its job is skipped below).
+  group: >-
+    visual-${{ github.event.pull_request.number }}-${{
+    (contains(fromJSON('["labeled","unlabeled"]'), github.event.action) &&
+    github.event.label.name != 'visual-change-approved') && github.run_id || 'run' }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  compare:
+    name: Compare stories with the base branch
+    if: >-
+      ${{ !contains(fromJSON('["labeled","unlabeled"]'), github.event.action) ||
+      github.event.label.name == 'visual-change-approved' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      BASE_SHA: ${{ github.event.pull_request.base.sha }}
+    steps:
+      - uses: actions/checkout@v5
+
+      # pnpm version comes from "packageManager" in package.json.
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      # The base build depends only on the base commit, so later pushes and re-runs reuse it.
+      - name: Restore the base branch's Storybook
+        id: base-cache
+        uses: actions/cache/restore@v5
+        with:
+          path: storybook-base
+          key: storybook-base-${{ env.BASE_SHA }}
+
+      - name: Build the base branch's Storybook
+        if: steps.base-cache.outputs.cache-hit != 'true'
+        run: |
+          git fetch --no-tags --depth=1 origin "$BASE_SHA"
+          git worktree add "$RUNNER_TEMP/base" "$BASE_SHA"
+          cd "$RUNNER_TEMP/base"
+          pnpm install --frozen-lockfile
+          pnpm build-storybook --quiet
+          mv storybook-static "$GITHUB_WORKSPACE/storybook-base"
+
+      # Saved straight away, so a failing comparison doesn't throw the base build away.
+      - name: Save the base branch's Storybook
+        if: steps.base-cache.outputs.cache-hit != 'true'
+        uses: actions/cache/save@v5
+        with:
+          path: storybook-base
+          key: storybook-base-${{ env.BASE_SHA }}
+
+      - name: Build this pull request's Storybook
+        run: pnpm build-storybook --quiet
+
+      - name: Install Chromium
+        run: pnpm exec playwright install --with-deps --only-shell chromium
+
+      - name: Compare every story
+        id: compare
+        run: pnpm compare-stories storybook-base storybook-static $APPROVAL
+        env:
+          APPROVAL: >-
+            ${{ contains(github.event.pull_request.labels.*.name, 'visual-change-approved') &&
+            '--allow-changes' || '' }}
+
+      - name: Explain how to approve
+        if: failure() && steps.compare.outcome == 'failure'
+        run: |
+          {
+            echo ""
+            echo "If every change and removal is intended, add the **visual-change-approved** label"
+            echo "to the pull request: the check runs again and passes. The label stays, so later"
+            echo "pushes pass too; remove it if a later change needs checking. A story that shows an"
+            echo "error fails even with the label: fix the story."
+          } >> "$GITHUB_STEP_SUMMARY"
+
+      - name: Upload diff images
+        if: always() && hashFiles('reports/storybook-diff/*.png') != ''
+        uses: actions/upload-artifact@v6
+        with:
+          name: storybook-diff
+          path: reports/storybook-diff/
+          retention-days: 14
