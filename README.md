@@ -34,7 +34,8 @@ packages/ui/src/
   theme/     tokens.ts (generated) · theme.ts · density.tsx · helpers.ts · WizThemeProvider.tsx
   icons/     generated/ (236 icon components + IconName) · createIcon.tsx · WizIcon.tsx
   WizX/      one folder per component (from Phase 2)
-apps/playground/   a sample app that imports only @wizcommerce/ui
+packages/fonts/    @wizdesign/fonts: the self-hosted web fonts and their licences (private)
+apps/playground/   a sample app that imports only @wizcommerce/ui and @wizdesign/fonts
 design-data/       read-only snapshots of Figma (variables, icon geometry, PNG exports)
 scripts/           generate-tokens.ts · generate-icons.ts · visual-diff.ts · figma/
 reports/visual/    visual-diff reports per component (report.md is committed; images and JSON are not)
@@ -46,7 +47,12 @@ docs/history/      build reports from earlier phases
 Peer dependencies: React 19, MUI 9 (`@mui/material`) and Emotion 11. Apps on React 18 or MUI 5 need
 to upgrade before adopting this library; MUI's migration guides cover v5 → v9.
 
+Fonts come from `@wizdesign/fonts`. It holds licensed files, so read
+[packages/fonts/LICENSES.md](packages/fonts/LICENSES.md) before using it in a product: Recife
+Text has a monthly page-view limit and may only load on WizCommerce's own domains.
+
 ```tsx
+import "@wizdesign/fonts/fonts.css"; // once, at the app's entry point
 import { WizThemeProvider, WizIcon } from "@wizcommerce/ui";
 
 <WizThemeProvider mode="light" density="desktop">

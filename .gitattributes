@@ -9,3 +9,7 @@ design-data/assets/** linguist-generated=true
 design-data/figma-icons.json linguist-generated=true
 packages/ui/src/icons/generated/** linguist-generated=true
 packages/ui/src/**/*.generated.ts linguist-generated=true
+
+# Font files and licence PDFs are binary.
+*.woff2 binary
+*.pdf binary
