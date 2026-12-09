@@ -1,7 +1,40 @@
-node_modules
-dist
-storybook-static
-reports/visual/*/actual
-reports/visual/*/diff
-.DS_Store
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+storybook-static/
+*.tsbuildinfo
+.vite/
+coverage/
+
+# Generated test and visual-diff output (report.md stays committed as the Figma fidelity record)
+test-results/
+playwright-report/
+reports/visual/*/actual/
+reports/visual/*/diff/
+reports/visual/*/report.json
+reports/visual/last-run.txt
+reports/storybook-diff/
+
+# Secrets: a registry or Figma token must never be committed
+.env
+.env.*
+!.env.example
+*.pem
+
+# Logs
 *.log
+npm-debug.log*
+pnpm-debug.log*
+
+# Editors and OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.swp
+
+# Claude Code: personal settings stay local; the shared launch.json is committed
+.claude/settings.local.json

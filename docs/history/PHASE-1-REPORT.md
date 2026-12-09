@@ -22,7 +22,7 @@
   Typography, Spacing & radius, Elevation & motion, plus a searchable icon page.
 - **Visual-diff script.** It screenshots each story at 2× and compares it pixel by pixel with
   Figma's 2× export. First real run, on the icons: **235 of 236 match Figma.**
-  Report: [reports/visual/Icons/report.md](reports/visual/Icons/report.md).
+  Report: [reports/visual/Icons/report.md](../../reports/visual/Icons/report.md).
 - TypeScript strict with 0 errors; lint, tests (10) and formatting all pass; the library builds.
 
 ## Things in Figma to look at (flagged, not changed)

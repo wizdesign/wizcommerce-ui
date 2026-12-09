@@ -12,7 +12,8 @@ pnpm storybook      # http://127.0.0.1:6006
 pnpm dev            # playground app, http://127.0.0.1:5173
 ```
 
-pnpm lives in `~/.local/bin` on this machine (installed with corepack).
+Use Node 22 or later. Run `corepack enable` once, so the pnpm version pinned in `package.json`
+is the one that runs.
 
 ## Commands
 
@@ -36,7 +37,8 @@ packages/ui/src/
 apps/playground/   a sample app that imports only @wizcommerce/ui
 design-data/       read-only snapshots of Figma (variables, icon geometry, PNG exports)
 scripts/           generate-tokens.ts · generate-icons.ts · visual-diff.ts · figma/
-reports/visual/    visual-diff reports per component
+reports/visual/    visual-diff reports per component (report.md is committed; images and JSON are not)
+docs/history/      build reports from earlier phases
 ```
 
 ## Using it in an app
