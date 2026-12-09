@@ -1,0 +1,64 @@
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: Lint, typecheck, test, build
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      # Bundling the type declarations for every component entry peaks just above 2 GB, and
+      # Node's default heap on a GitHub runner is about 2 GB.
+      NODE_OPTIONS: --max-old-space-size=4096
+    steps:
+      - uses: actions/checkout@v5
+
+      # pnpm version comes from "packageManager" in package.json.
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      # The generated tokens and icons must match the Figma snapshot committed in design-data/.
+      - name: Generated files match design-data
+        run: |
+          pnpm tokens
+          pnpm icons
+          if [ -n "$(git status --porcelain)" ]; then
+            git status --short
+            echo "::error::Generated files differ from design-data. Run pnpm tokens and pnpm icons, then commit the result."
+            exit 1
+          fi
+
+      - name: Format
+        run: pnpm format:check
+
+      - name: Lint
+        run: pnpm lint
+
+      - name: Typecheck
+        run: pnpm typecheck
+
+      - name: Test
+        run: pnpm test
+
+      - name: Build library and playground
+        run: pnpm build
+
+      - name: Build Storybook
+        run: pnpm build-storybook --quiet

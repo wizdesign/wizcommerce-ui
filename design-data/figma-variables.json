@@ -1,5 +1,5 @@
 {
- "extractedAt": "2026-12-03T12:06:40.609Z",
+ "extractedAt": "2026-12-08T14:35:33.036Z",
  "fileKey": "mYoU1DbajxHWwC58oSpPsS",
  "collections": [
   {
@@ -1545,7 +1545,7 @@
        "alias": "color/gray/800"
       },
       "Dark (beta)": {
-       "alias": "color/gray/500"
+       "alias": "color/gray/200"
       }
      }
     },
@@ -1562,7 +1562,7 @@
        "alias": "color/gray/700"
       },
       "Dark (beta)": {
-       "alias": "color/gray/600"
+       "alias": "color/gray/300"
       }
      }
     },
@@ -1579,7 +1579,7 @@
        "alias": "color/gray/500"
       },
       "Dark (beta)": {
-       "alias": "color/gray/800"
+       "alias": "color/gray/500"
       }
      }
     },
@@ -1596,7 +1596,7 @@
        "alias": "color/gray/700"
       },
       "Dark (beta)": {
-       "alias": "color/gray/600"
+       "alias": "color/gray/400"
       }
      }
     },
@@ -1757,7 +1757,7 @@
        "alias": "color/gray/900"
       },
       "Dark (beta)": {
-       "alias": "color/gray/300"
+       "alias": "color/gray/400"
       }
      }
     },
@@ -2450,7 +2450,7 @@
       "ALL_FILLS",
       "STROKE_COLOR"
      ],
-     "description": "Stays white in every mode (for media and dark backdrops).",
+     "description": " Stays white in every mode (for media and dark backdrops).",
      "values": {
       "Light": "#ffffff1a",
       "Dark (beta)": "#ffffff1a"
@@ -2464,7 +2464,7 @@
       "ALL_FILLS",
       "STROKE_COLOR"
      ],
-     "description": "Stays white in every mode (for media and dark backdrops).",
+     "description": " Stays white in every mode (for media and dark backdrops).",
      "values": {
       "Light": "#ffffff29",
       "Dark (beta)": "#ffffff29"
@@ -2478,7 +2478,7 @@
       "ALL_FILLS",
       "STROKE_COLOR"
      ],
-     "description": "Stays white in every mode (for media and dark backdrops).",
+     "description": " Stays white in every mode (for media and dark backdrops).",
      "values": {
       "Light": "#ffffff4d",
       "Dark (beta)": "#ffffff4d"
@@ -2492,7 +2492,7 @@
       "ALL_FILLS",
       "STROKE_COLOR"
      ],
-     "description": "Stays white in every mode (for media and dark backdrops).",
+     "description": " Stays white in every mode (for media and dark backdrops).",
      "values": {
       "Light": "#ffffff66",
       "Dark (beta)": "#ffffff66"
@@ -2554,20 +2554,6 @@
      }
     },
     {
-     "id": "VariableID:128:5",
-     "name": "typography/family/ui",
-     "type": "STRING",
-     "scopes": [
-      "FONT_FAMILY"
-     ],
-     "description": "System UI elements — buttons, labels, navigation, data tables.",
-     "values": {
-      "Desktop": "General Sans",
-      "Mobile": "General Sans",
-      "Tablet": "General Sans"
-     }
-    },
-    {
      "id": "VariableID:583:139",
      "name": "typography/weight/book",
      "type": "STRING",
@@ -2579,6 +2565,20 @@
       "Desktop": "Book",
       "Mobile": "Book",
       "Tablet": "Book"
+     }
+    },
+    {
+     "id": "VariableID:128:5",
+     "name": "typography/family/ui",
+     "type": "STRING",
+     "scopes": [
+      "FONT_FAMILY"
+     ],
+     "description": "System UI elements — buttons, labels, navigation, data tables.",
+     "values": {
+      "Desktop": "General Sans",
+      "Mobile": "General Sans",
+      "Tablet": "General Sans"
      }
     },
     {
@@ -3148,7 +3148,7 @@
      "scopes": [
       "FONT_SIZE"
      ],
-     "description": "Micro UI text. 10px — minimum size floor, stays 10px on mobile. Use for tags, keyboard shortcuts, badge labels, data density contexts. Never use for body text or anything requiring legibility at arm's length.",
+     "description": "Micro UI text. 10px — minimum size floor, stays 10px on mobile. Use for tags, keyboard shortcuts, badge labels, data density contexts. Never use for body text or anything requiring legibility at arm&#39;s length.",
      "values": {
       "Desktop": 10,
       "Mobile": 10,
@@ -5171,7 +5171,7 @@
   {
    "id": "S:da40c884cf471c015d49c2d55baf0aa8b29aac6c,",
    "name": "Text/2XS/Regular",
-   "description": "WizCommerce — Text/2XS/Light. 10px General Sans Light. Leading: 16px. Tracking: 0.5px.",
+   "description": "WizCommerce — Text/2XS/Regular. 10px General Sans Regular. Leading: 16px. Tracking: 0.5px.",
    "fontName": {
     "family": "General Sans",
     "style": "Regular"
@@ -5198,7 +5198,7 @@
   {
    "id": "S:f18907f02b59e07a1d4359409a06b19d280c80aa,",
    "name": "Text/2XS/Medium",
-   "description": "WizCommerce — Text/2XS/Light. 10px General Sans Light. Leading: 16px. Tracking: 0.5px.",
+   "description": "WizCommerce — Text/2XS/Medium. 10px General Sans Medium. Leading: 16px. Tracking: 0.5px.",
    "fontName": {
     "family": "General Sans",
     "style": "Medium"
@@ -5225,7 +5225,7 @@
   {
    "id": "S:217947f395e0c0ff8dbc7738020c30ec143e122e,",
    "name": "Text/2XS/Semibold",
-   "description": "WizCommerce — Text/2XS/Light. 10px General Sans Light. Leading: 16px. Tracking: 0.5px.",
+   "description": "WizCommerce — Text/2XS/Semibold. Renders General Sans Medium (500), the same as Text/2XS/Medium, despite the name. 10px. Leading: 16px. Tracking: 0.5px. For new work, use Text/2XS/Medium, or Text/2XS/Caps for uppercase labels.",
    "fontName": {
     "family": "General Sans",
     "style": "Medium"
@@ -5251,8 +5251,8 @@
   },
   {
    "id": "S:93e904dc586a4acf3644bbfeb99b19926cb295e4,",
-   "name": "Text/2XS/Semibold",
-   "description": "",
+   "name": "Text/2XS/Caps",
+   "description": "WizCommerce — Text/2XS/Caps. 10px General Sans Semibold, uppercase. Leading: 16px. Tracking: 0.5px. Eyebrow labels, tab labels and section kickers. MUI: overline.",
    "fontName": {
     "family": "General Sans",
     "style": "Semibold"

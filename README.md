@@ -49,6 +49,42 @@ import { WizThemeProvider, WizIcon } from "@wizcommerce/ui";
 </WizThemeProvider>;
 ```
 
+Apps only ship the components they import. `@wizcommerce/ui/WizButton` (any component folder,
+plus `theme` and `icons`) imports a single component; the root import works too. Single-component
+imports are ES modules only: `require()` (for example Jest in CommonJS mode) gets the root
+`@wizcommerce/ui`, which is one CommonJS bundle. Every file is marked `"use client"` for Next.js.
+Components whose icon props take a name (`iconLeft="plus"`) still include every icon, because
+the name is looked up at runtime.
+
+Stock MUI inside the provider follows the tokens:
+
+- **Spacing:** `theme.spacing()` stays MUI's 8 px unit, so `sx={{ p: 2 }}` is 16 px and MUI's own
+  components keep their spacing. For Figma's `spacing/n`, use `wizSpace(n)`:
+  `sx={{ p: wizSpace(4) }}` is spacing/4, 16 px. The scale is also on `theme.wiz.baseSpacing`.
+- **Typography:** MUI's variants map onto Figma text styles by role, all in General Sans:
+
+  | Variant                   | Figma style                      | Size/leading        |
+  | ------------------------- | -------------------------------- | ------------------- |
+  | `h1` / `h2` / `h3`        | Text/2XL, XL, LG/Semibold        | 24/40, 20/36, 18/28 |
+  | `h4` / `h5` / `h6`        | Text/MD, SM, XS/Semibold         | 16/24, 14/20, 12/18 |
+  | `subtitle1` / `subtitle2` | Text/SM/Semibold, Text/XS/Medium | 14/20, 12/18        |
+  | `body1` / `body2`         | Text/MD/Regular, Text/SM/Regular | 16/24, 14/20        |
+  | `button`                  | Text/SM/Medium                   | 14/20               |
+  | `caption`                 | Text/XS/Regular                  | 12/18               |
+  | `overline`                | Text/2XS/Caps                    | 10/16               |
+
+  Recife is for display and navigation only, through the `Display/*` variants. Every Figma text
+  style is a variant under its own name and renders a block element: `<p>` for `Text/*` and
+  `Mono/*`, `<div>` for `Display/*` (set `component="h1"` and so on for headings), e.g.
+  `<Typography variant="Text/SM/Medium">`.
+
+- **Page text:** `CssBaseline` sets it to `body1`, 16/24. Use `variant="body2"` for 14 px text.
+- **Dialog and card titles:** MUI's `DialogTitle` (h6 by default) uses Text/LG/Semibold, and
+  `CardHeader` uses Text/MD/Semibold for the title and Text/SM/Regular for the subheader, so
+  titles stay larger than the 16 px body text. Storybook's "Foundations/MUI components" shows
+  stock MUI with the theme.
+- Values are desktop for now; tablet and mobile follow.
+
 Inside components, styles come only from tokens through the helpers:
 `space(theme, density, "component/sm")`, `corner(theme, "md")`,
 `textStyle(theme, "Text/SM/Medium", density)`, `focusRing(theme)`, `shadow(theme, "2")`,

@@ -1,7 +1,8 @@
 import { forwardRef, type KeyboardEvent } from "react";
 import { styled } from "@mui/material/styles";
 import { color as c, corner, focusRing, omitProps, space, textStyle } from "../theme";
-import { MinusIcon, PlusIcon } from "../icons";
+import { MinusIcon } from "../icons/generated/MinusIcon";
+import { PlusIcon } from "../icons/generated/PlusIcon";
 import { WizCheckbox } from "../WizCheckbox";
 import type { WizTreeNodeProps } from "./WizTreeNode.types";
 

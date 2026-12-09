@@ -1,7 +1,8 @@
 import { forwardRef } from "react";
 import { keyframes, styled } from "@mui/material/styles";
 import { color, corner, omitProps, wizTokens } from "../theme";
-import { CheckIcon, XIcon } from "../icons";
+import { CheckIcon } from "../icons/generated/CheckIcon";
+import { XIcon } from "../icons/generated/XIcon";
 import type { WizStatusIconProps } from "./WizStatusIcon.types";
 
 type State = NonNullable<WizStatusIconProps["state"]>;

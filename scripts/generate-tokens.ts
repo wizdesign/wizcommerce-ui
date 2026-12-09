@@ -147,6 +147,7 @@ const emptyD = <T>(): Record<D, Record<string, T>> => ({ desktop: {}, tablet: {}
 const spacing = emptyD<number>();
 const radiusByD = emptyD<number>();
 const grid = emptyD<number>();
+const baseSpacing = emptyD<number>();
 for (const v of live(layoutC)) {
   for (const mode of layoutC.modes) {
     const d = densityKey[mode];
@@ -155,10 +156,27 @@ for (const v of live(layoutC)) {
     if (/^spacing\/(component|layout|page)\//.test(v.name)) spacing[d][v.name.slice(8)] = val;
     else if (v.name.startsWith("shape/radius/")) radiusByD[d][v.name.slice(13)] = val;
     else if (v.name.startsWith("grid/")) grid[d][v.name.slice(5)] = val;
-    // spacing/0…10 is the raw scale: components never use it directly (brief §5), so it is
-    // only reachable through the component/layout/page aliases resolved above.
+    // spacing/0…10 is the raw scale. Components never use it directly (brief §5): they use the
+    // component/layout/page aliases above. It is emitted only for MUI's theme.spacing(n), so
+    // `sx={{ p: 4 }}` in an app means Figma's spacing/4.
+    else if (/^spacing\/\d+$/.test(v.name)) baseSpacing[d][v.name.slice(8)] = val;
   }
 }
+const scale = (d: D) =>
+  Object.entries(baseSpacing[d])
+    .sort(([a], [b]) => Number(a) - Number(b))
+    .map(([step, px], i) => {
+      if (Number(step) !== i)
+        throw new Error(`spacing/${i} is missing from the Layout collection`);
+      return px;
+    });
+const baseScale = {
+  desktop: scale("desktop"),
+  tablet: scale("tablet"),
+  mobile: scale("mobile"),
+};
+if (baseScale.desktop.length === 0)
+  throw new Error("spacing/0…10 is missing from the snapshot");
 for (const k of Object.keys(radiusByD.desktop)) {
   if (
     radiusByD.desktop[k] !== radiusByD.mobile[k] ||
@@ -219,6 +237,8 @@ const textStyles: Record<
 > = {};
 const seen = new Map<string, number>();
 for (const s of snap.textStyles) {
+  // Deprecated styles stay in Figma for old files but never become Typography variants.
+  if (s.name.startsWith("Deprecated/")) continue;
   const n = (seen.get(s.name) ?? 0) + 1;
   seen.set(s.name, n);
   const key = n === 1 ? s.name : `${s.name} (${n})`;
@@ -331,6 +351,12 @@ export const paletteAliases = ${j(paletteAliases)} as const;
 /** spacing/component/*, spacing/layout/*, spacing/page/* (Figma collection "Layout"). */
 export const spacing = ${j(spacing)} as const;
 export type SpaceToken = ${union(Object.keys(spacing.desktop))};
+
+/**
+ * spacing/0…10 by density, indexed by step: baseSpacing.desktop[7] is spacing/7. For apps, through
+ * wizSpace(n) and theme.wiz.baseSpacing; components use \`spacing\` above.
+ */
+export const baseSpacing = ${j(baseScale)} as const;
 
 /** shape/radius/* (Figma collection "Layout"). */
 export const radius = ${j(radiusByD)} as const;
