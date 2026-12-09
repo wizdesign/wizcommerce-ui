@@ -17,9 +17,30 @@ const config: StorybookConfig = {
       propFilter: (prop) => !prop.parent || !/node_modules/.test(prop.parent.fileName),
     },
   },
-  viteFinal: async (config) => ({
-    ...config,
-    esbuild: { ...(config.esbuild || {}), jsx: "automatic" },
-  }),
+  viteFinal: async (config) => {
+    const rolldownOptions = config.build?.rolldownOptions ?? {};
+    const { onwarn } = rolldownOptions;
+    return {
+      ...config,
+      esbuild: { ...(config.esbuild || {}), jsx: "automatic" },
+      build: {
+        ...config.build,
+        rolldownOptions: {
+          ...rolldownOptions,
+          // Storybook only runs in the browser, so the "use client" lines in our components and
+          // in MUI mean nothing here. Rolldown warns about each one, over 100 in all, which
+          // buries real warnings. Every other warning still prints.
+          onwarn(warning, defaultHandler) {
+            const isUseClient =
+              warning.code === "MODULE_LEVEL_DIRECTIVE" &&
+              warning.message.includes('"use client"');
+            if (isUseClient) return;
+            if (onwarn) onwarn(warning, defaultHandler);
+            else defaultHandler(warning);
+          },
+        },
+      },
+    };
+  },
 };
 export default config;
