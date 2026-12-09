@@ -1,8 +1,8 @@
 import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { styled, useTheme } from "@mui/material/styles";
-import { color, corner, space, textStyle, type PaletteToken } from "../theme";
-import { iconFigmaNames, iconNames, iconRegistry, type IconName } from "./generated";
+import { color, corner, space, textStyle, type PaletteToken } from ".";
+import { iconFigmaNames, iconNames, iconRegistry, type IconName } from "@wizdesign/icons";
 
 const meta: Meta = { title: "Foundations/Icons", parameters: { layout: "padded" } };
 export default meta;

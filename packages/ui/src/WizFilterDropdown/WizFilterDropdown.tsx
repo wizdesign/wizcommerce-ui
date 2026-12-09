@@ -14,7 +14,7 @@ import {
   textStyle,
 } from "../theme";
 import type { SpaceToken, TextStyleName } from "../theme";
-import { WizIcon } from "../icons";
+import { WizIcon } from "@wizdesign/icons";
 import type { WizFilterDropdownProps } from "./WizFilterDropdown.types";
 
 type Size = "sm" | "md" | "lg";

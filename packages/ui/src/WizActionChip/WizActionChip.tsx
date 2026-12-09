@@ -12,7 +12,7 @@ import {
   space,
   textStyle,
 } from "../theme";
-import { WizIcon, type IconName } from "../icons";
+import { WizIcon, type IconName } from "@wizdesign/icons";
 import type { WizActionChipAction, WizActionChipProps } from "./WizActionChip.types";
 
 const ACTION: Record<WizActionChipAction, { icon: IconName; label: string }> = {

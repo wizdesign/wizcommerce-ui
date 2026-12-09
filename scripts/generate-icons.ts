@@ -2,7 +2,7 @@
  * Generates one React component per Figma icon from design-data/figma-icons.json
  * (Figma frame "Icons", node 458:2, read by scripts/figma/extract-icons.js).
  *
- * Output: packages/ui/src/icons/generated/*.tsx + index.ts with the IconName union and a
+ * Output: packages/icons/src/generated/*.tsx + index.ts with the IconName union and a
  * name → component registry used by `<WizIcon name="…" />` and every `icon?: IconName` prop.
  *
  * Monochrome icons draw with `currentColor`, so they take the colour of the text around them.
@@ -15,7 +15,7 @@ import { kebab } from "./figma/naming";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const SRC = resolve(root, "design-data/figma-icons.json");
-const OUT = resolve(root, "packages/ui/src/icons/generated");
+const OUT = resolve(root, "packages/icons/src/generated");
 
 interface Paint {
   color?: string;
@@ -213,7 +213,7 @@ ${entries.map((e) => `  "${e.key}": ${e.comp},`).join("\n")}
 `;
 writeFileSync(resolve(OUT, "index.ts"), index);
 
-console.log(`icons: ${entries.length} components written to packages/ui/src/icons/generated`);
+console.log(`icons: ${entries.length} components written to packages/icons/src/generated`);
 const renamed = entries.filter((e) => e.figma !== e.key).map((e) => `${e.figma} → ${e.key}`);
 console.log(`names normalised to kebab-case: ${renamed.length}`);
 const uniq = [...new Set(notes)];

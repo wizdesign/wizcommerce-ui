@@ -11,8 +11,8 @@ export default tseslint.config(
       "storybook-static/**",
       "design-data/**",
       "reports/**",
-      "packages/ui/src/theme/tokens.ts",
-      "packages/ui/src/icons/generated/**",
+      "packages/tokens/src/tokens.ts",
+      "packages/icons/src/generated/**",
       "scripts/figma/extract-*.js",
     ],
   },
@@ -39,8 +39,8 @@ export default tseslint.config(
     rules: { "no-restricted-syntax": "off" },
   },
   {
-    // The icons barrel imports all 236 icons, so a component that takes one icon from it ships
-    // every icon. Components import single icons from their own file instead.
+    // The @wizdesign/icons root imports all 236 icons, so a component that takes one icon from it
+    // ships every icon. Components import single icons from their own entry instead.
     files: ["packages/ui/src/Wiz*/**/*.tsx"],
     ignores: ["**/*.stories.tsx", "**/*.test.tsx", "**/*.figma.tsx"],
     rules: {
@@ -49,11 +49,10 @@ export default tseslint.config(
         {
           patterns: [
             {
-              // "../icons", "../icons/index", "../icons/index.ts", from any folder depth.
-              regex: "^(\\.\\./)+icons(/index(\\.[jt]sx?)?)?$",
+              regex: "^@wizdesign/icons$",
               allowImportNames: ["WizIcon", "WizPilotIcon", "IconName", "WizIconProps"],
               message:
-                'Import single icons from their own file, e.g. "../icons/generated/CheckIcon".',
+                'Import single icons from their own entry, e.g. "@wizdesign/icons/CheckIcon".',
             },
           ],
         },

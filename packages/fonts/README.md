@@ -1,6 +1,6 @@
 # @wizdesign/fonts
 
-The WizCommerce design system's typefaces as self-hosted web fonts. `@wizcommerce/ui`'s tokens
+The WizCommerce design system's typefaces as self-hosted web fonts. `@wizdesign/tokens`
 name these families, so import this package once in every app that uses the components.
 
 **Licensed, internal use only.** Read [LICENSES.md](LICENSES.md) before using it in a product:

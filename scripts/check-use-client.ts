@@ -4,9 +4,11 @@
  * references; every other dist file runs with React's server build, which has no context or
  * state hooks.
  *
- * - The theme and icons entries load, and everything they export apart from components and hooks
- *   is real code, so server components can read tokens and call createWizTheme.
- * - The root entry exports the same values.
+ * - @wizdesign/tokens and @wizdesign/icons have no client references at all: server components
+ *   can read tokens and render icons.
+ * - @wizdesign/ui's theme entry exports real code apart from components and hooks, so server
+ *   components can call createWizTheme and the style helpers.
+ * - @wizdesign/ui's root entry exports the same values as the theme, tokens and icons.
  * - Each component folder's component is a client reference.
  *
  * Run it after `pnpm build`. Usage: pnpm check:use-client
@@ -16,25 +18,30 @@ import { register } from "node:module";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 
-const dist = path.resolve(import.meta.dirname, "../packages/ui/dist");
-const distUrl = `${pathToFileURL(dist).href}/`;
+const packages = path.resolve(import.meta.dirname, "../packages");
+const distOf = (name: string) => path.join(packages, name, "dist");
+const urlOf = (dir: string) => `${pathToFileURL(dir).href}/`;
+const dist = distOf("ui");
+const distUrl = urlOf(dist);
+const dists = ["ui", "icons", "tokens"].map((name) => urlOf(distOf(name)));
 
 // Module hooks run in their own thread, so they go in as source. A "use client" file becomes one
 // stub per export, marked the way React marks client references.
 const HOOKS = String.raw`
-let dist;
+let dists;
+const inDist = (url) => dists.some((dist) => url?.startsWith(dist));
 export function initialize(data) {
-  dist = data.dist;
+  dists = data.dists;
 }
 export async function resolve(specifier, context, next) {
-  if (context.parentURL?.startsWith(dist) && specifier === "react") {
+  if (inDist(context.parentURL) && specifier === "react") {
     return next(specifier, { ...context, conditions: [...context.conditions, "react-server"] });
   }
   return next(specifier, context);
 }
 export async function load(url, context, next) {
   const loaded = await next(url, context);
-  if (!url.startsWith(dist)) return loaded;
+  if (!inDist(url)) return loaded;
   const code = new TextDecoder().decode(loaded.source);
   if (!code.startsWith('"use client"')) return loaded;
   const exported = code.match(/^export \{([^}]*)\};$/m)?.[1] ?? "";
@@ -49,10 +56,10 @@ export async function load(url, context, next) {
     .join("\n");
   return { format: "module", source, shortCircuit: true };
 }`;
-register(`data:text/javascript,${encodeURIComponent(HOOKS)}`, { data: { dist: distUrl } });
+register(`data:text/javascript,${encodeURIComponent(HOOKS)}`, { data: { dists } });
 
 type Module = Record<string, unknown>;
-const load = (entry: string) => import(distUrl + entry) as Promise<Module>;
+const load = (entry: string, base = distUrl) => import(base + entry) as Promise<Module>;
 const isReference = (value: unknown) =>
   typeof value === "function" &&
   (value as { $$typeof?: symbol }).$$typeof === Symbol.for("react.client.reference");
@@ -61,16 +68,23 @@ const isComponentOrHook = (name: string) => /^(?:[A-Z]|use[A-Z])/.test(name);
 const problems: string[] = [];
 const root = await load("index.js");
 
-for (const entry of ["theme", "icons"]) {
-  const mod = await load(`${entry}/index.js`);
-  for (const [name, value] of Object.entries(mod)) {
-    if (isReference(value) && !isComponentOrHook(name)) {
-      problems.push(
-        `${entry}: ${name} is a client reference, so server components can't use it`,
-      );
+for (const name of ["tokens", "icons"]) {
+  const mod = await load("index.js", urlOf(distOf(name)));
+  for (const [exported, value] of Object.entries(mod)) {
+    if (isReference(value)) {
+      problems.push(`@wizdesign/${name}: ${exported} is a client reference`);
     }
-    if (root[name] !== value) problems.push(`root: ${name} differs from ${entry}'s`);
+    if (root[exported] !== value)
+      problems.push(`root: ${exported} differs from @wizdesign/${name}'s`);
   }
+}
+
+const theme = await load("theme/index.js");
+for (const [name, value] of Object.entries(theme)) {
+  if (isReference(value) && !isComponentOrHook(name)) {
+    problems.push(`theme: ${name} is a client reference, so server components can't use it`);
+  }
+  if (root[name] !== value) problems.push(`root: ${name} differs from theme's`);
 }
 
 const createWizTheme = root.createWizTheme as (mode: string) => {
@@ -91,14 +105,22 @@ for (const folder of readdirSync(dist).filter((name) => name.startsWith("Wiz")))
     problems.push(`root: ${folder} differs from ${folder}/index.js`);
 }
 
-const marked = readdirSync(dist, { recursive: true, encoding: "utf8" })
-  .filter((file) => /\.c?js$/.test(file))
-  .filter((file) => readFileSync(path.join(dist, file), "utf8").startsWith('"use client"'))
-  .sort();
-console.log(`"use client" is on ${marked.length} files: ${marked.join(", ")}`);
+const markedIn = (dir: string) =>
+  readdirSync(dir, { recursive: true, encoding: "utf8" })
+    .filter((file) => /\.c?js$/.test(file))
+    .filter((file) => readFileSync(path.join(dir, file), "utf8").startsWith('"use client"'))
+    .sort();
+const marked = markedIn(dist);
+console.log(`"use client" is on ${marked.length} @wizdesign/ui files: ${marked.join(", ")}`);
+for (const name of ["tokens", "icons"]) {
+  const files = markedIn(distOf(name));
+  if (files.length) problems.push(`@wizdesign/${name}: "use client" on ${files.join(", ")}`);
+}
 
 if (problems.length > 0) {
   console.error(problems.join("\n"));
   process.exit(1);
 }
-console.log("Server components can import tokens, createWizTheme and the theme helpers.");
+console.log(
+  "Server components can import tokens, icons, createWizTheme and the theme helpers.",
+);

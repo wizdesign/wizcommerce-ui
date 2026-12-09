@@ -1,4 +1,5 @@
 import type { StorybookConfig } from "@storybook/react-vite";
+import { defaultClientConditions } from "vite";
 
 const config: StorybookConfig = {
   stories: ["../packages/ui/src/**/*.stories.@(ts|tsx)"],
@@ -23,6 +24,15 @@ const config: StorybookConfig = {
     return {
       ...config,
       esbuild: { ...(config.esbuild || {}), jsx: "automatic" },
+      resolve: {
+        ...config.resolve,
+        // @wizdesign/tokens and @wizdesign/icons load from their source, so Storybook needs no
+        // build of them first.
+        conditions: [
+          "@wizdesign/source",
+          ...(config.resolve?.conditions ?? defaultClientConditions),
+        ],
+      },
       build: {
         ...config.build,
         rolldownOptions: {

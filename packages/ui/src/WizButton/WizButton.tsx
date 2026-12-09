@@ -14,7 +14,7 @@ import {
   wizTokens,
 } from "../theme";
 import type { PaletteToken, TextStyleName } from "../theme";
-import { WizIcon, WizPilotIcon } from "../icons";
+import { WizIcon, WizPilotIcon } from "@wizdesign/icons";
 import type { WizButtonProps, WizButtonVariant } from "./WizButton.types";
 
 type Size = NonNullable<WizButtonProps["size"]>;

@@ -4,7 +4,7 @@
   "include": [
     "./*.ts",
     "./figma/*.ts",
-    "../packages/ui/tsup.config.ts",
+    "../packages/*/tsup.config.ts",
     "../packages/ui/build/*.ts"
   ]
 }

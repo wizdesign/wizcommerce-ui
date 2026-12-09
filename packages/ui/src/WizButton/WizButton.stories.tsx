@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { useTheme } from "@mui/material/styles";
 import { color } from "../theme";
-import { iconNames } from "../icons";
+import { iconNames } from "@wizdesign/icons";
 import { WizButton } from "./WizButton";
 import { choose, pick } from "../_story/controls";
 

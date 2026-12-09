@@ -2,6 +2,7 @@
 * @Toshib-Kanojia @immoski
 
 # Theme and tokens: design-system API every app leans on. Later lines win, so everyone is listed.
+/packages/tokens/ @Toshib-Kanojia @immoski @siddharth-m12
 /packages/ui/src/theme/ @Toshib-Kanojia @immoski @siddharth-m12
 /design-data/ @Toshib-Kanojia @immoski @siddharth-m12
 /scripts/generate-tokens.ts @Toshib-Kanojia @immoski @siddharth-m12

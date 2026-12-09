@@ -1,5 +1,5 @@
 {
-  "name": "@wizcommerce/ui",
+  "name": "@wizdesign/ui",
   "version": "0.1.0",
   "description": "WizCommerce React component library, built from the WizCommerce Design System Figma file.",
   "type": "module",
@@ -11,11 +11,14 @@
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
+      "@wizdesign/source": "./src/index.ts",
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js",
       "require": "./dist/index.cjs"
     },
+    "./package.json": "./package.json",
     "./*": {
+      "@wizdesign/source": "./src/*/index.ts",
       "types": "./dist/*/index.d.ts",
       "import": "./dist/*/index.js"
     }
@@ -25,6 +28,10 @@
   ],
   "scripts": {
     "build": "node -e \"require('fs').rmSync('dist',{recursive:true,force:true})\" && tsup"
+  },
+  "dependencies": {
+    "@wizdesign/icons": "workspace:*",
+    "@wizdesign/tokens": "workspace:*"
   },
   "peerDependencies": {
     "@emotion/react": "^11.14.0",
@@ -40,5 +47,13 @@
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "tsup": "^9.0.0"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/wizdesign/wizcommerce-ui.git",
+    "directory": "packages/ui"
+  },
+  "publishConfig": {
+    "registry": "https://npm.pkg.github.com"
   }
 }

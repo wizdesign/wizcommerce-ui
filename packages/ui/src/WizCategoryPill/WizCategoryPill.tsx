@@ -12,7 +12,7 @@ import {
   strokeLayer,
   textStyle,
 } from "../theme";
-import { XIcon } from "../icons/generated/XIcon";
+import { XIcon } from "@wizdesign/icons/XIcon";
 import type { WizCategoryPillProps } from "./WizCategoryPill.types";
 
 const Pill = styled("span", { shouldForwardProp: omitProps("shape", "tone", "on") })<{

@@ -1,11 +1,16 @@
 /**
- * Generates packages/ui/src/theme/tokens.ts from the Figma variable snapshot.
+ * Generates @wizdesign/tokens from the Figma variable snapshot:
+ *
+ *   - packages/tokens/src/tokens.ts: the values the theme and components use.
+ *   - packages/tokens/tokens.css: the same values as --wc-* CSS variables, named after Figma's
+ *     code syntax, for apps that don't use the MUI theme.
+ *   - packages/tokens/tokens.json: the same values as JSON, for other platforms and tools.
  *
  *   1. Refresh the snapshot: run scripts/figma/extract-variables.js in Figma (read-only), then
  *      `tsx scripts/figma/save-result.ts <result.txt> design-data/figma-variables.json`.
  *   2. `pnpm tokens`
  *
- * Never edit tokens.ts by hand. This script never invents, renames or changes a token: it only
+ * Never edit these files by hand. This script never invents, renames or changes a token: it only
  * resolves aliases to final values and reshapes them for the theme. It fails loudly when the
  * snapshot is missing something the theme relies on.
  */
@@ -15,7 +20,10 @@ import { dirname, resolve } from "node:path";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const SNAPSHOT = resolve(root, "design-data/figma-variables.json");
-const OUT = resolve(root, "packages/ui/src/theme/tokens.ts");
+const PKG = resolve(root, "packages/tokens");
+const OUT_TS = resolve(PKG, "src/tokens.ts");
+const OUT_CSS = resolve(PKG, "tokens.css");
+const OUT_JSON = resolve(PKG, "tokens.json");
 
 type Alias = { alias: string; opacity?: number };
 type Raw = string | number | boolean | Alias;
@@ -24,6 +32,8 @@ interface Variable {
   name: string;
   type: "COLOR" | "FLOAT" | "STRING" | "BOOLEAN";
   description?: string;
+  /** Figma's code syntax. WEB is the CSS variable designers see in Dev Mode. */
+  codeSyntax?: { WEB?: string };
   values: Record<string, Raw>;
 }
 interface Collection {
@@ -323,14 +333,133 @@ for (const k of Object.keys(palette.light))
 for (const needed of ["border/focus", "focus/ring", "background/surface", "text/primary"])
   if (!(needed in palette.light)) throw new Error(`palette/${needed} missing`);
 
+const familyCss = Object.fromEntries(
+  Object.entries(fontFamily).map(([k, v]) => [k, FALLBACK[v] ?? `"${v}", sans-serif`]),
+);
+const fontWeight = Object.fromEntries(
+  Object.entries(fontWeightName).map(([k, style]) => {
+    const n = WEIGHT[style];
+    if (n === undefined) throw new Error(`typography/weight/${k}: unknown font style ${style}`);
+    return [k, n];
+  }),
+);
+
+// ---------------------------------------------------------------------------------------------
+// CSS variables, named after Figma's code syntax
+// ---------------------------------------------------------------------------------------------
+const kebab = (s: string) => s.replace(/([a-z0-9])([A-Z])/g, "$1-$2").toLowerCase();
+const TYPE_PREFIX: Record<string, string> = {
+  family: "font-family",
+  weight: "font-weight",
+  size: "font-size",
+  leading: "line-height",
+  tracking: "letter-spacing",
+};
+/** The name the --wc-* convention gives a token. Used where Figma has no code syntax. */
+function conventionName(figmaName: string): string {
+  const parts = figmaName.split("/").map(kebab);
+  const [head, ...rest] = parts;
+  const name = (...p: string[]) => `--wc-${p.join("-")}`;
+  if (head === "palette") return name("color", ...rest);
+  if (head === "spacing") return name("space", ...rest);
+  if (head === "shape" && rest[0] === "radius") return name("radius", ...rest.slice(1));
+  if (head === "grid") return name("grid", ...rest);
+  if (head === "typography" && rest[0]! in TYPE_PREFIX)
+    return name(TYPE_PREFIX[rest[0]!]!, ...rest.slice(1));
+  if (head === "duration" || head === "easing" || head === "delay")
+    return name("motion", ...parts);
+  if (head === "elevation") return name("elevation", ...rest);
+  throw new Error(`No CSS variable convention for ${figmaName}`);
+}
+
+const figmaCssName = new Map<string, string>();
+for (const c of snap.collections)
+  for (const v of c.variables) {
+    const web = v.codeSyntax?.WEB?.trim();
+    if (!web) continue;
+    const m = /^var\((--[a-zA-Z0-9-]+)\)$/.exec(web) ?? /^(--[a-zA-Z0-9-]+)$/.exec(web);
+    if (m) figmaCssName.set(v.name, m[1]!);
+    else warnings.push(`${v.name}: code syntax "${web}" isn't a CSS variable, so it's ignored`);
+  }
+
+// Every token that becomes a CSS variable, by Figma name: its value by colour mode, by density, or
+// one value for all.
+type CssValue = string | number;
+const byMode: Record<string, Record<"light" | "dark", CssValue>> = {};
+const byDensity: Record<string, Record<D, CssValue>> = {};
+const constant: Record<string, CssValue> = {};
+const pxBy = (values: Record<D, Record<string, number>>, key: string, unit = "px") =>
+  ({
+    desktop: `${values.desktop[key]}${unit}`,
+    tablet: `${values.tablet[key]}${unit}`,
+    mobile: `${values.mobile[key]}${unit}`,
+  }) as Record<D, CssValue>;
+for (const k of Object.keys(palette.light))
+  byMode[`palette/${k}`] = { light: palette.light[k]!, dark: palette.dark[k]! };
+baseScale.desktop.forEach((_, i) => {
+  byDensity[`spacing/${i}`] = {
+    desktop: `${baseScale.desktop[i]}px`,
+    tablet: `${baseScale.tablet[i]}px`,
+    mobile: `${baseScale.mobile[i]}px`,
+  };
+});
+for (const k of Object.keys(spacing.desktop)) byDensity[`spacing/${k}`] = pxBy(spacing, k);
+for (const k of Object.keys(radiusByD.desktop))
+  byDensity[`shape/radius/${k}`] = pxBy(radiusByD, k);
+for (const k of Object.keys(grid.desktop))
+  byDensity[`grid/${k}`] = pxBy(grid, k, k === "columns" ? "" : "px");
+for (const k of Object.keys(typeScale.desktop))
+  byDensity[`typography/${k}`] = pxBy(typeScale, k);
+for (const [k, v] of Object.entries(familyCss)) constant[`typography/family/${k}`] = v;
+for (const [k, v] of Object.entries(fontWeight)) constant[`typography/weight/${k}`] = v;
+for (const [group, values] of Object.entries(motion))
+  for (const [k, v] of Object.entries(values)) constant[`${group}/${k}`] = v;
+for (const [k, v] of Object.entries(elevation)) constant[`elevation/${k}`] = v.css;
+
+// Figma's name wins, so code matches what Dev Mode shows. Where two tokens claim the same name,
+// the one whose name follows the convention keeps it and the other falls back to the convention.
+const tokenNames = [
+  ...Object.keys(byMode),
+  ...Object.keys(byDensity),
+  ...Object.keys(constant),
+];
+const proposed = new Map(tokenNames.map((n) => [n, figmaCssName.get(n) ?? conventionName(n)]));
+const claims = new Map<string, string[]>();
+for (const [n, css] of proposed) claims.set(css, [...(claims.get(css) ?? []), n]);
+const cssVariables: Record<string, string> = {};
+for (const n of tokenNames) {
+  const convention = conventionName(n);
+  const figma = figmaCssName.get(n);
+  let css = proposed.get(n)!;
+  if (claims.get(css)!.length > 1 && css !== convention) {
+    const others = claims.get(css)!.filter((o) => o !== n);
+    warnings.push(
+      `${n}: Figma's code syntax ${css} is also ${others.join(", ")}'s, so code uses ${convention}`,
+    );
+    css = convention;
+  } else if (figma && figma !== convention) {
+    warnings.push(
+      `${n}: Figma's code syntax is ${figma}, not ${convention}; code follows Figma`,
+    );
+  } else if (!figma && !n.startsWith("elevation/")) {
+    warnings.push(`${n} has no code syntax in Figma; its CSS variable is ${convention}`);
+  }
+  cssVariables[n] = css;
+}
+const dupes = Object.entries(
+  Object.values(cssVariables).reduce<Record<string, number>>(
+    (acc, css) => ({ ...acc, [css]: (acc[css] ?? 0) + 1 }),
+    {},
+  ),
+).filter(([, count]) => count > 1);
+if (dupes.length)
+  throw new Error(`CSS variables used twice: ${dupes.map(([c]) => c).join(", ")}`);
+
 // ---------------------------------------------------------------------------------------------
 // Emit
 // ---------------------------------------------------------------------------------------------
 const j = (x: unknown) => JSON.stringify(x, null, 2);
 const union = (keys: string[]) => keys.map((k) => JSON.stringify(k)).join(" | ");
-const familyCss = Object.fromEntries(
-  Object.entries(fontFamily).map(([k, v]) => [k, FALLBACK[v] ?? `"${v}", sans-serif`]),
-);
 
 const out = `/* eslint-disable */
 // AUTO-GENERATED by scripts/generate-tokens.ts — do not edit by hand.
@@ -384,13 +513,63 @@ export const motion = ${j(motion)} as const;
 export type DurationToken = ${union(Object.keys(motion.duration))};
 export type EasingToken = ${union(Object.keys(motion.easing))};
 export type DelayToken = ${union(Object.keys(motion.delay))};
+
+/** The CSS variable in tokens.css for each token, by Figma name. Named after Figma's code syntax. */
+export const cssVariables = ${j(cssVariables)} as const;
 `;
 
-writeFileSync(OUT, out);
+const block = (selector: string, entries: [string, CssValue][]) =>
+  `${selector} {\n${entries.map(([n, v]) => `  ${cssVariables[n]}: ${v};`).join("\n")}\n}\n`;
+const css = `/* AUTO-GENERATED by scripts/generate-tokens.ts — do not edit by hand.
+ * Source: Figma file ${snap.fileKey}, variables read ${snap.extractedAt}.
+ *
+ * Light mode and desktop density are the defaults. To switch part of a page, set
+ * data-wc-color-mode="dark" (Figma's dark mode is in beta) or data-wc-density="tablet" or
+ * "mobile" on an element: everything inside it follows.
+ */
+
+${block(
+  ':root,\n[data-wc-color-mode="light"]',
+  Object.entries(byMode).map(([n, v]) => [n, v.light]),
+)}
+${block(
+  '[data-wc-color-mode="dark"]',
+  Object.entries(byMode).map(([n, v]) => [n, v.dark]),
+)}
+${(["desktop", "tablet", "mobile"] as const)
+  .map((d) =>
+    block(
+      d === "desktop" ? `:root,\n[data-wc-density="desktop"]` : `[data-wc-density="${d}"]`,
+      Object.entries(byDensity).map(([n, v]) => [n, v[d]]),
+    ),
+  )
+  .join("\n")}
+${block(":root", Object.entries(constant))}`;
+
+const json = {
+  figmaSource: { fileKey: snap.fileKey, extractedAt: snap.extractedAt },
+  palette,
+  paletteAliases,
+  spacing,
+  baseSpacing: baseScale,
+  radius: radiusByD,
+  grid,
+  typeScale,
+  fontFamily: familyCss,
+  textStyles,
+  elevation,
+  motion,
+  cssVariables,
+};
+
+writeFileSync(OUT_TS, out);
+writeFileSync(OUT_CSS, css);
+writeFileSync(OUT_JSON, j(json) + "\n");
 console.log(
-  `tokens.ts: ${Object.keys(palette.light).length} colours × 2 modes, ${Object.keys(spacing.desktop).length} spacing, ` +
+  `tokens: ${Object.keys(palette.light).length} colours × 2 modes, ${Object.keys(spacing.desktop).length} spacing, ` +
     `${Object.keys(radiusByD.desktop).length} radii, ${Object.keys(textStyles).length} text styles, ` +
-    `${Object.keys(elevation).length} elevations, ${Object.values(motion).reduce((n, g) => n + Object.keys(g).length, 0)} motion`,
+    `${Object.keys(elevation).length} elevations, ${Object.values(motion).reduce((n, g) => n + Object.keys(g).length, 0)} motion; ` +
+    `${Object.keys(cssVariables).length} CSS variables`,
 );
 if (warnings.length) {
   console.log("\nFigma notes (flagged, not fixed):");
