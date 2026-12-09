@@ -1,3 +1,5 @@
+"use client";
+
 import { forwardRef, useEffect, useImperativeHandle, useRef, type CSSProperties } from "react";
 import { styled } from "@mui/material/styles";
 import { color as c, corner, hiddenInput, omitProps, textStyle } from "../theme";

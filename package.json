@@ -19,7 +19,8 @@
     "dev": "pnpm --filter playground dev",
     "variant-stories": "tsx scripts/generate-variant-stories.ts",
     "assets": "tsx scripts/generate-assets.ts",
-    "check:playgrounds": "tsx scripts/check-playgrounds.ts"
+    "check:playgrounds": "tsx scripts/check-playgrounds.ts",
+    "check:use-client": "tsx scripts/check-use-client.ts"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

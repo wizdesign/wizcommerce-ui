@@ -1,3 +1,5 @@
+"use client";
+
 import { forwardRef, type CSSProperties } from "react";
 import { styled } from "@mui/material/styles";
 import { color as c, corner, ease, hiddenInput, omitProps } from "../theme";

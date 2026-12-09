@@ -89,9 +89,14 @@ import { WizThemeProvider, WizIcon } from "@wizcommerce/ui";
 Apps only ship the components they import. `@wizcommerce/ui/WizButton` (any component folder,
 plus `theme` and `icons`) imports a single component; the root import works too. Single-component
 imports are ES modules only: `require()` (for example Jest in CommonJS mode) gets the root
-`@wizcommerce/ui`, which is one CommonJS bundle. Every file is marked `"use client"` for Next.js.
-Components whose icon props take a name (`iconLeft="plus"`) still include every icon, because
-the name is looked up at runtime.
+`@wizcommerce/ui`, which is one CommonJS bundle. Components whose icon props take a name
+(`iconLeft="plus"`) still include every icon, because the name is looked up at runtime.
+
+For Next.js, only the files with component code are marked `"use client"`: the components,
+`WizThemeProvider`, `DensityProvider` and `useDensity`. Tokens, `createWizTheme`, the theme
+helpers and the icons are not, so server components can read a token, build a theme or render an
+icon as well as render components. The CommonJS bundle holds both kinds, so all of it is
+`"use client"`. `pnpm check:use-client` checks this after a build.
 
 Stock MUI inside the provider follows the tokens:
 

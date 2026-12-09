@@ -1,3 +1,5 @@
+"use client";
+
 import { forwardRef } from "react";
 import { useTheme } from "@mui/material/styles";
 import { color } from "../theme";
