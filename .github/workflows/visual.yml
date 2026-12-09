@@ -3,9 +3,10 @@ name: Visual regression
 # Screenshots every Storybook story twice on the same runner, once from the pull request's base
 # branch and once from the pull request, and fails if any story looks different, was removed or
 # shows Storybook's error screen. Each changed story's base, head and diff images are uploaded as
-# the storybook-diff artifact. When every change and removal is intended, a reviewer adds the
-# visual-change-approved label: that re-runs this check, and it passes. A story that shows an
-# error fails even with the label.
+# the storybook-diff artifact. When every change and removal is intended, the design system lead
+# adds the visual-change-approved label: that re-runs this check, and it passes. A new push takes
+# the label off again, so an approval only covers what was reviewed. A story that shows an error
+# fails even with the label.
 
 on:
   pull_request:
@@ -93,8 +94,11 @@ jobs:
         id: compare
         run: pnpm compare-stories storybook-base storybook-static $APPROVAL
         env:
+          # Ignored on a new push: the label approved the code before it, and reset-approval
+          # takes it off.
           APPROVAL: >-
-            ${{ contains(github.event.pull_request.labels.*.name, 'visual-change-approved') &&
+            ${{ github.event.action != 'synchronize' &&
+            contains(github.event.pull_request.labels.*.name, 'visual-change-approved') &&
             '--allow-changes' || '' }}
 
       - name: Explain how to approve
@@ -102,10 +106,10 @@ jobs:
         run: |
           {
             echo ""
-            echo "If every change and removal is intended, add the **visual-change-approved** label"
-            echo "to the pull request: the check runs again and passes. The label stays, so later"
-            echo "pushes pass too; remove it if a later change needs checking. A story that shows an"
-            echo "error fails even with the label: fix the story."
+            echo "If every change and removal is intended, ask the design system lead to add the"
+            echo "**visual-change-approved** label: the check runs again and passes. A new push takes"
+            echo "the label off, so anything pushed after an approval is checked again. A story that"
+            echo "shows an error fails even with the label: fix the story."
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload diff images
@@ -115,3 +119,31 @@ jobs:
           name: storybook-diff
           path: reports/storybook-diff/
           retention-days: 14
+
+  # Takes the approval label off after a new push, so the check fails again if the pull request
+  # still changes any story, and the changes need approving again. This job runs no pull request
+  # code. A label removed with this workflow's token doesn't start another run, so it can't loop;
+  # adding the label again re-runs the comparison.
+  reset-approval:
+    name: Clear the visual approval after a new push
+    if: >-
+      ${{ github.event.action == 'synchronize' &&
+      contains(github.event.pull_request.labels.*.name, 'visual-change-approved') }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      pull-requests: write
+    steps:
+      # A REST call rather than `gh pr edit`, which also reads project data this token can't.
+      # A 404 means someone already took the label off.
+      - name: Remove the visual-change-approved label
+        run: |
+          if ! out=$(gh api --method DELETE "repos/$GITHUB_REPOSITORY/issues/$PR/labels/visual-change-approved" 2>&1); then
+            case "$out" in
+              *"(HTTP 404)"*) echo "The label was already removed." ;;
+              *) echo "$out" >&2; exit 1 ;;
+            esac
+          fi
+        env:
+          GH_TOKEN: ${{ github.token }}
+          PR: ${{ github.event.pull_request.number }}
