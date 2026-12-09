@@ -38,9 +38,12 @@ ignored.
 
 - **The run's summary** lists the changed stories. The **storybook-diff** artifact holds each
   one's base, head and diff images.
-- **If every change is intended,** a reviewer adds the `visual-change-approved` label. The check
-  runs again and passes. The label stays on the pull request, so remove it if a later push needs
-  another look.
+- **Removed stories fail the check too,** so a story dropped by accident doesn't slip through.
+- **If every change and removal is intended,** a reviewer adds the `visual-change-approved` label.
+  The check runs again and passes. The label stays on the pull request, so remove it if a later
+  push needs another look.
+- **A story that shows Storybook's error screen fails even with the label.** That includes new
+  stories, and stories that crash the same way on the base branch.
 - **Stories that never render the same twice** (random or animated content) opt out with
   `tags: ["skip-visual"]`.
 - **To run it locally,** build both Storybooks (`pnpm build-storybook`; build the base from a
