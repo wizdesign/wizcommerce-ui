@@ -1,10 +1,12 @@
 # Normalise line endings, so checkouts on Windows don't show every file as changed.
 * text=auto eol=lf
 
-# Generated or snapshot files: GitHub collapses them in pull request diffs.
+# Bulky generated or snapshot files: GitHub collapses them in pull request diffs. Figma token and
+# style data (figma-variables.json, components/*.json, tokens.ts) stays expanded, so it gets reviewed.
 pnpm-lock.yaml linguist-generated=true
-design-data/** linguist-generated=true
-packages/ui/src/theme/tokens.ts linguist-generated=true
+design-data/figma-png/** linguist-generated=true
+design-data/assets/** linguist-generated=true
+design-data/figma-icons.json linguist-generated=true
 packages/ui/src/icons/generated/** linguist-generated=true
 packages/ui/src/**/*.generated.ts linguist-generated=true
 

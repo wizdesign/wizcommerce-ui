@@ -16,13 +16,17 @@
  * differs is rendered again on freshly loaded pages before it counts (see show() and worker()).
  * A story counts as changed when any pixel differs by more than about 1%
  * of the colour range (pixelmatch threshold 0.01; see PIXEL_THRESHOLD) or the page size differs.
- * Stories present in only one build are listed as added or removed. Stories tagged "skip-visual"
- * (animated or random content) are left out.
+ * Stories present in only one build are listed as added or removed; added stories are still
+ * rendered in the head build. A story that shows Storybook's error screen in the head build counts
+ * as an error, even when the base build shows the same screen (two identical error screens would
+ * otherwise pass as unchanged). Stories tagged "skip-visual" (animated or random content) are
+ * left out.
  *
  * Output: reports/storybook-diff/results.json, and for each changed story its base and head
- * screenshots plus a diff PNG (no diff when the sizes differ). Exit code 1 when any story changed,
- * unless --allow-changes is given (CI passes it when a reviewer has approved the changes). On
- * GitHub Actions the results are also written to the job summary.
+ * screenshots plus a diff PNG (no diff when the sizes differ). Exit code 1 when any story changed
+ * or was removed, unless --allow-changes is given (CI passes it when a reviewer has approved the
+ * changes), and always when a story shows an error. On GitHub Actions the results are also
+ * written to the job summary.
  *
  * Usage: pnpm compare-stories <base-dir> <head-dir> [--filter text] [--concurrency 4]
  *        [--allow-changes]
@@ -262,6 +266,10 @@ function compare(id: string, a: Buffer, b: Buffer): { result: Result; diff?: PNG
   return n > 0 ? { result: { id, status: "changed", diffPixels: n }, diff } : undefined;
 }
 
+/** True when the page shows Storybook's error screen: the story threw while rendering. */
+const showsError = (page: Page) =>
+  page.evaluate(() => document.querySelector(".sb-show-errordisplay") !== null);
+
 const baseIds = storyIds(baseDir);
 const headIds = storyIds(headDir);
 const headSet = new Set(headIds);
@@ -286,7 +294,9 @@ await serve(context, "base.local", baseDir);
 await serve(context, "head.local", headDir);
 
 const results: Result[] = [];
+const errored: string[] = [];
 let next = 0;
+let nextAdded = 0;
 let done = 0;
 let rechecked = 0;
 async function worker() {
@@ -317,7 +327,14 @@ async function worker() {
       if (found.diff)
         writeFileSync(join(OUT_DIR, `${id}-diff.png`), PNG.sync.write(found.diff));
     }
+    if (await showsError(headPage)) errored.push(id);
     if (++done % 100 === 0) console.log(`  ${done}/${shared.length}`);
+  }
+  // Added stories have nothing to compare against, but one that crashes still fails the check.
+  while (nextAdded < added.length) {
+    const id = added[nextAdded++]!;
+    await shot(headPage, "head.local", id);
+    if (await showsError(headPage)) errored.push(id);
   }
 }
 await Promise.all(Array.from({ length: Math.max(1, concurrency) }, worker));
@@ -329,13 +346,18 @@ if (rechecked > results.length) {
 }
 
 results.sort((x, y) => x.id.localeCompare(y.id));
+errored.sort();
 writeFileSync(
   join(OUT_DIR, "results.json"),
-  JSON.stringify({ compared: shared.length, changed: results, added, removed }, null, 2),
+  JSON.stringify(
+    { compared: shared.length, changed: results, added, removed, errored },
+    null,
+    2,
+  ),
 );
 
 console.log(
-  `stories compared: ${shared.length}; changed: ${results.length}; added: ${added.length}; removed: ${removed.length}`,
+  `stories compared: ${shared.length}; changed: ${results.length}; added: ${added.length}; removed: ${removed.length}; errors: ${errored.length}`,
 );
 for (const r of results.slice(0, 40)) {
   console.log(
@@ -345,14 +367,21 @@ for (const r of results.slice(0, 40)) {
 if (results.length > 40) console.log(`  … and ${results.length - 40} more`);
 for (const id of removed) console.log(`  removed  ${id}`);
 for (const id of added) console.log(`  added    ${id}`);
+for (const id of errored) console.log(`  error    ${id}`);
 if (results.length) console.log(`diff images: ${OUT_DIR}`);
 
 if (process.env.GITHUB_STEP_SUMMARY) {
   const lines = [
     "## Storybook visual comparison",
     "",
-    `**${results.length} of ${shared.length} stories changed**; ${added.length} added, ${removed.length} removed.`,
+    `**${results.length} of ${shared.length} stories changed**; ${added.length} added, ${removed.length} removed, ${errored.length} with errors.`,
   ];
+  if (errored.length) {
+    lines.push(
+      "",
+      `**Stories that show Storybook's error screen** fail the check even with approval: ${errored.map((id) => `\`${id}\``).join(", ")}`,
+    );
+  }
   if (results.length) {
     lines.push("", "| Story | Change |", "| --- | --- |");
     for (const r of results.slice(0, 50)) {
@@ -365,12 +394,17 @@ if (process.env.GITHUB_STEP_SUMMARY) {
       "",
       "Base, head and diff images for each changed story are in this run's **storybook-diff** artifact.",
     );
-    if (allowChanges) lines.push("", "These changes are approved for this pull request.");
   }
   if (added.length) lines.push("", `Added: ${added.map((id) => `\`${id}\``).join(", ")}`);
   if (removed.length) lines.push("", `Removed: ${removed.map((id) => `\`${id}\``).join(", ")}`);
+  if ((results.length || removed.length) && allowChanges)
+    lines.push("", "These changes and removals are approved for this pull request.");
   appendFileSync(process.env.GITHUB_STEP_SUMMARY, lines.join("\n") + "\n");
 }
 
-if (results.length && allowChanges) console.log("changes allowed (--allow-changes)");
-process.exit(results.length && !allowChanges ? 1 : 0);
+// Changed and removed stories need a reviewer's approval; a story that shows an error never passes.
+const needsApproval = results.length + removed.length > 0;
+if (needsApproval && allowChanges)
+  console.log("changes and removals allowed (--allow-changes)");
+if (errored.length) console.log("stories with errors fail the check even with --allow-changes");
+process.exit(errored.length || (needsApproval && !allowChanges) ? 1 : 0);

@@ -12,8 +12,8 @@ pnpm storybook      # http://127.0.0.1:6006
 pnpm dev            # playground app, http://127.0.0.1:5173
 ```
 
-Use Node 24 (`nvm use` reads `.nvmrc`; anything from 22.18 works). Run `corepack enable` once,
-so the pnpm version pinned in `package.json` is the one that runs.
+Use Node 24 (`nvm use` reads `.nvmrc`). Run `corepack enable` once, so the pnpm version pinned in
+`package.json` is the one that runs.
 
 ## Commands
 
@@ -38,9 +38,12 @@ ignored.
 
 - **The run's summary** lists the changed stories. The **storybook-diff** artifact holds each
   one's base, head and diff images.
-- **If every change is intended,** a reviewer adds the `visual-change-approved` label. The check
-  runs again and passes. The label stays on the pull request, so remove it if a later push needs
-  another look.
+- **Removed stories fail the check too,** so a story dropped by accident doesn't slip through.
+- **If every change and removal is intended,** a reviewer adds the `visual-change-approved` label.
+  The check runs again and passes. The label stays on the pull request, so remove it if a later
+  push needs another look.
+- **A story that shows Storybook's error screen fails even with the label.** That includes new
+  stories, and stories that crash the same way on the base branch.
 - **Stories that never render the same twice** (random or animated content) opt out with
   `tags: ["skip-visual"]`.
 - **To run it locally,** build both Storybooks (`pnpm build-storybook`; build the base from a
@@ -67,8 +70,10 @@ docs/history/      build reports from earlier phases
 
 ## Using it in an app
 
-Peer dependencies: React 19, MUI 9 (`@mui/material`) and Emotion 11. Fonts come from
-`@wizdesign/fonts`. It holds licensed files, so read
+Peer dependencies: React 19, MUI 9 (`@mui/material`) and Emotion 11. Apps on React 18 or MUI 5 need
+to upgrade before adopting this library; MUI's migration guides cover v5 → v9.
+
+Fonts come from `@wizdesign/fonts`. It holds licensed files, so read
 [packages/fonts/LICENSES.md](packages/fonts/LICENSES.md) before using it in a product: Recife
 Text has a monthly page-view limit and may only load on WizCommerce's own domains.
 
@@ -108,7 +113,7 @@ Stock MUI inside the provider follows the tokens:
   | `body1` / `body2`         | Text/MD/Regular, Text/SM/Regular | 16/24, 14/20        |
   | `button`                  | Text/SM/Medium                   | 14/20               |
   | `caption`                 | Text/XS/Regular                  | 12/18               |
-  | `overline`                | Text/2XS caps                    | 10/16               |
+  | `overline`                | Text/2XS/Caps                    | 10/16               |
 
   Recife is for display and navigation only, through the `Display/*` variants. Every Figma text
   style is a variant under its own name and renders a block element: `<p>` for `Text/*` and
@@ -116,6 +121,10 @@ Stock MUI inside the provider follows the tokens:
   `<Typography variant="Text/SM/Medium">`.
 
 - **Page text:** `CssBaseline` sets it to `body1`, 16/24. Use `variant="body2"` for 14 px text.
+- **Dialog and card titles:** MUI's `DialogTitle` (h6 by default) uses Text/LG/Semibold, and
+  `CardHeader` uses Text/MD/Semibold for the title and Text/SM/Regular for the subheader, so
+  titles stay larger than the 16 px body text. Storybook's "Foundations/MUI components" shows
+  stock MUI with the theme.
 - Values are desktop for now; tablet and mobile follow.
 
 Inside components, styles come only from tokens through the helpers:

@@ -37,7 +37,7 @@ const Root = styled("button", { shouldForwardProp: omitProps("on", "isToday") })
   background: c(theme, on ? "background/bold" : "background/surface"),
   color: c(theme, on ? "text/inverse" : "text/primary"),
   "& .weekday": {
-    ...textStyle(theme, "Text/2XS/Semibold (2)"),
+    ...textStyle(theme, "Text/2XS/Caps"),
     color: c(theme, on ? "text/inverse" : "text/secondary"),
   },
   "& .date": textStyle(theme, "Text/MD/Semibold"),

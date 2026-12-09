@@ -1,10 +1,11 @@
 name: Visual regression
 
 # Screenshots every Storybook story twice on the same runner, once from the pull request's base
-# branch and once from the pull request, and fails if any story looks different. Each changed
-# story's base, head and diff images are uploaded as the storybook-diff artifact. When every
-# change is intended, a reviewer adds the visual-change-approved label: that re-runs this check,
-# and it passes.
+# branch and once from the pull request, and fails if any story looks different, was removed or
+# shows Storybook's error screen. Each changed story's base, head and diff images are uploaded as
+# the storybook-diff artifact. When every change and removal is intended, a reviewer adds the
+# visual-change-approved label: that re-runs this check, and it passes. A story that shows an
+# error fails even with the label.
 
 on:
   pull_request:
@@ -101,9 +102,10 @@ jobs:
         run: |
           {
             echo ""
-            echo "If every change is intended, add the **visual-change-approved** label to the"
-            echo "pull request: the check runs again and passes. The label stays, so later pushes"
-            echo "pass too; remove it if a later change needs checking."
+            echo "If every change and removal is intended, add the **visual-change-approved** label"
+            echo "to the pull request: the check runs again and passes. The label stays, so later"
+            echo "pushes pass too; remove it if a later change needs checking. A story that shows an"
+            echo "error fails even with the label: fix the story."
           } >> "$GITHUB_STEP_SUMMARY"
 
       - name: Upload diff images
