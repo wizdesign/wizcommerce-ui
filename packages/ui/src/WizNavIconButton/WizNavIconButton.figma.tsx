@@ -1,10 +1,11 @@
 import type { FigmaMapping } from "../_story/figma";
 import { WizNavIconButton } from "./WizNavIconButton";
+import { HeartIcon } from "@wizdesign/icons";
 
 const mapping: FigmaMapping = {
   render: (p) => (
     <WizNavIconButton
-      icon="heart"
+      icon={HeartIcon}
       aria-label="Wishlist"
       size={p.Size as "sm" | "md"}
       active={p.State === "active"}

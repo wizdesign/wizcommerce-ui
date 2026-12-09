@@ -1,5 +1,5 @@
 import type { ButtonHTMLAttributes, ReactNode } from "react";
-import type { IconName } from "@wizdesign/icons";
+import type { WizIconComponent } from "@wizdesign/icons";
 
 export interface WizFilterDropdownProps extends Omit<
   ButtonHTMLAttributes<HTMLButtonElement>,
@@ -10,9 +10,12 @@ export interface WizFilterDropdownProps extends Omit<
   /** Figma `Subtext` + `Subtext text`: a second line under the label. */
   subtext?: string;
   /** Figma `Leading icon` + `Leading icon swap`. */
-  leadingIcon?: IconName;
-  /** Figma `Trailing icon` + `Trailing icon swap` (chevron-down; it turns to chevron-up when open). */
-  trailingIcon?: IconName;
+  leadingIcon?: WizIconComponent;
+  /**
+   * Figma `Trailing icon` + `Trailing icon swap`. ChevronDownIcon turns to ChevronUpIcon when
+   * open.
+   */
+  trailingIcon?: WizIconComponent;
   /** Figma `Size`: min height sm 32 / md 40 / lg 44. Default sm. */
   size?: "sm" | "md" | "lg";
   /** Figma `Type`. Default square. */

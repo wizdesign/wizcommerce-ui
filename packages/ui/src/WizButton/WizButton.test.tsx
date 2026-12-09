@@ -1,6 +1,7 @@
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { WizButton } from "./WizButton";
+import { PlusIcon } from "@wizdesign/icons";
 
 describe("WizButton", () => {
   it("is a native button named by its label; Enter and Space activate it", async () => {
@@ -25,7 +26,7 @@ describe("WizButton", () => {
     expect(onClick).not.toHaveBeenCalled();
   });
   it("names an icon-only button with aria-label and hides the icon", () => {
-    render(<WizButton iconOnly iconLeft="plus" aria-label="Add product" />);
+    render(<WizButton iconOnly iconLeft={PlusIcon} aria-label="Add product" />);
     const button = screen.getByRole("button", { name: "Add product" });
     expect(button.querySelector("svg")).toHaveAttribute("aria-hidden", "true");
   });

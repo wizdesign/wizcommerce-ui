@@ -2,7 +2,8 @@ import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { WizCheckbox } from "../WizCheckbox";
 import { WizFilterDropdown } from "./WizFilterDropdown";
-import { choose, hidden, pick } from "../_story/controls";
+import { choose, hidden, iconChoice, pick } from "../_story/controls";
+import { ChevronDownIcon } from "@wizdesign/icons";
 
 const meta: Meta<typeof WizFilterDropdown> = {
   title: "Atoms/WizFilterDropdown",
@@ -10,6 +11,8 @@ const meta: Meta<typeof WizFilterDropdown> = {
   argTypes: {
     label: pick(["Price", "Category", "Brand", "Under $50"]),
     subtext: choose({ "(none)": undefined, Subtext: "Subtext", "Any price": "Any price" }),
+    leadingIcon: iconChoice,
+    trailingIcon: iconChoice,
     menu: hidden,
   },
   // menu is a slot for a whole menu; the WithMenu story shows it.
@@ -18,7 +21,7 @@ const meta: Meta<typeof WizFilterDropdown> = {
     label: "Price",
     size: "md",
     shape: "square",
-    trailingIcon: "chevron-down",
+    trailingIcon: ChevronDownIcon,
     selected: false,
     open: false,
   },
@@ -38,7 +41,7 @@ export const WithMenu: StoryObj<typeof WizFilterDropdown> = {
         <WizFilterDropdown
           label="Price"
           size="md"
-          trailingIcon="chevron-down"
+          trailingIcon={ChevronDownIcon}
           selected={on.length > 0}
           open={open}
           aria-label={on.length ? `Price: ${on.join(", ")}` : "Price"}

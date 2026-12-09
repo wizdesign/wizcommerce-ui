@@ -1,5 +1,6 @@
 import { render, screen } from "@testing-library/react";
 import { WizFilterDropdown } from "./WizFilterDropdown";
+import { ChevronDownIcon } from "@wizdesign/icons";
 
 describe("WizFilterDropdown", () => {
   it("is a menu button that says whether it's open", () => {
@@ -11,7 +12,7 @@ describe("WizFilterDropdown", () => {
   });
   it("turns the chevron up when open", () => {
     const { container } = render(
-      <WizFilterDropdown label="Price" trailingIcon="chevron-down" open />,
+      <WizFilterDropdown label="Price" trailingIcon={ChevronDownIcon} open />,
     );
     expect(container.querySelector('svg[data-icon="chevron-up"]')).toBeInTheDocument();
   });

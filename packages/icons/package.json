@@ -41,5 +41,8 @@
   },
   "publishConfig": {
     "registry": "https://npm.pkg.github.com"
+  },
+  "dependencies": {
+    "@tabler/icons-react": "3.55.0"
   }
 }

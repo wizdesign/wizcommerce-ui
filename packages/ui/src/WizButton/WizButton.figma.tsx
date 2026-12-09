@@ -1,6 +1,7 @@
 import type { FigmaMapping } from "../_story/figma";
 import { WizButton } from "./WizButton";
 import type { WizButtonVariant } from "./WizButton.types";
+import { ChevronRightIcon, PlusIcon } from "@wizdesign/icons";
 
 const VARIANT: Record<string, WizButtonVariant> = {
   Primary: "primary",
@@ -21,8 +22,8 @@ const mapping: FigmaMapping = {
         surface={p.Surface === "Inverse" ? "inverse" : "default"}
         size={p.Size as "sm" | "md" | "lg"}
         label={String(p.Label)}
-        iconLeft={iconOnly || p["Icon left"] === true ? "plus" : undefined}
-        iconRight={p["Icon right"] === true ? "chevron-right" : undefined}
+        iconLeft={iconOnly || p["Icon left"] === true ? PlusIcon : undefined}
+        iconRight={p["Icon right"] === true ? ChevronRightIcon : undefined}
         iconOnly={iconOnly}
         aria-label={iconOnly ? "Add" : undefined}
         disabled={p.State === "Disabled"}

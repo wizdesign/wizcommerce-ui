@@ -1,9 +1,16 @@
 # @wizdesign/icons
 
-The WizCommerce design system's 236 icons as React components, generated from the Figma file.
-Depends only on React. `@wizdesign/ui` re-exports all of it.
+The WizCommerce design system's 236 icons as React components. `@wizdesign/ui` re-exports all of
+it. Depends on React and `@tabler/icons-react`.
 
-Don't edit `src/generated/` by hand: `pnpm icons` regenerates it from `design-data/figma-icons.json`.
+Most of Figma's Iconography page is drawn by [Tabler](https://tabler.io/icons): 188 icons wrap a
+Tabler outline icon, sometimes under a product name (`UndoIcon` is Tabler's arrow-back-up). The
+other 48 are drawn from Figma: Wiz and brand marks, icons Tabler doesn't have, and near-matches
+waiting for design's approval. `design-data/tabler-map.json` lists which is which.
+
+Don't edit `src/generated/` by hand. `pnpm icons` regenerates it from
+`design-data/figma-icons.json` and `design-data/tabler-map.json`; `pnpm map-icons` rebuilds the
+map when the Figma icons or the Tabler version change.
 
 ```tsx
 import { CheckIcon } from "@wizdesign/icons/CheckIcon"; // ships one icon
@@ -11,11 +18,24 @@ import { WizIcon } from "@wizdesign/icons";
 
 <CheckIcon size={16} />
 <CheckIcon title="Saved" /> // a title makes it an image with that label; without one it's hidden from screen readers
-<WizIcon name="check" /> // looks the name up at runtime, so it ships every icon
+<WizIcon name={item.icon} /> // looks the name up at runtime, so it ships every icon
 ```
 
-Icons draw in `currentColor`, so they take the surrounding text colour. They have no
-`"use client"`, so React Server Components can render them.
+Components take icons as components, e.g. `<WizButton iconLeft={PlusIcon} />`, so an app ships
+only the icons it uses.
+
+Every icon draws in `currentColor`, so it takes the surrounding text colour, and keeps a 1.5 px
+stroke at every size, as in Figma. Icons have no `"use client"`, so React Server Components can
+render them.
+
+Any other Tabler icon can join the set with the same look:
+
+```tsx
+import { IconRocket } from "@tabler/icons-react";
+import { fromTabler } from "@wizdesign/icons";
+
+export const RocketIcon = fromTabler("rocket", IconRocket);
+```
 
 Single-icon entries (`@wizdesign/icons/CheckIcon`) are ES modules only. `require()` gets the root
 `@wizdesign/icons`.

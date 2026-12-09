@@ -1,4 +1,10 @@
-import { forwardRef, type ReactNode, type SVGProps } from "react";
+import {
+  forwardRef,
+  type ForwardRefExoticComponent,
+  type ReactNode,
+  type RefAttributes,
+  type SVGProps,
+} from "react";
 
 export interface WizIconProps extends Omit<SVGProps<SVGSVGElement>, "ref" | "children"> {
   /** Width and height. Number = px. Default: the icon's Figma size (24 for most). */
@@ -10,10 +16,17 @@ export interface WizIconProps extends Omit<SVGProps<SVGSVGElement>, "ref" | "chi
   title?: string;
 }
 
-export type WizIconComponent = ReturnType<typeof createIcon>;
+/** An icon component: a generated icon, or any icon wrapped with `fromTabler`. */
+export type WizIconComponent = ForwardRefExoticComponent<
+  WizIconProps & RefAttributes<SVGSVGElement>
+>;
 
 /** Wraps generated SVG content in a sized, accessible <svg>. Used by the generated icons. */
-export function createIcon(name: string, viewBox: string, content: ReactNode) {
+export function createIcon(
+  name: string,
+  viewBox: string,
+  content: ReactNode,
+): WizIconComponent {
   const [, , w = 24, h = 24] = viewBox.split(" ").map(Number);
   const Icon = forwardRef<SVGSVGElement, WizIconProps>(function Icon(
     { size = w, title, ...rest },

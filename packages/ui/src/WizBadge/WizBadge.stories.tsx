@@ -1,11 +1,12 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { WizBadge } from "./WizBadge";
-import { choose, pick } from "../_story/controls";
+import { choose, iconChoice, pick } from "../_story/controls";
 
 const meta: Meta<typeof WizBadge> = {
   title: "Atoms/WizBadge",
   component: WizBadge,
   argTypes: {
+    icon: iconChoice,
     label: pick(["Delivered", "Pending", "Cancelled", "Partially paid", "Label"]),
     infoTooltip: choose({
       "(none)": undefined,

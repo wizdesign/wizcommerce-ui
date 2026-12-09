@@ -1,23 +1,17 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { useTheme } from "@mui/material/styles";
 import { color } from "../theme";
-import { iconNames } from "@wizdesign/icons";
 import { WizButton } from "./WizButton";
-import { choose, pick } from "../_story/controls";
+import { iconChoice, pick } from "../_story/controls";
+import { ChevronRightIcon, MoreActionsIcon, PlusIcon } from "@wizdesign/icons";
 
 const meta: Meta<typeof WizButton> = {
   title: "Atoms/WizButton",
   component: WizButton,
   argTypes: {
     label: pick(["Place order", "Save draft", "Cancel", "Delete order", "Button"]),
-    iconLeft: choose({
-      "(none)": undefined,
-      ...Object.fromEntries(iconNames.map((n) => [n, n])),
-    }),
-    iconRight: choose({
-      "(none)": undefined,
-      ...Object.fromEntries(iconNames.map((n) => [n, n])),
-    }),
+    iconLeft: iconChoice,
+    iconRight: iconChoice,
   },
   args: { label: "Place order", variant: "primary", size: "md", surface: "default" },
 };
@@ -31,12 +25,12 @@ export const Actions: StoryObj<typeof WizButton> = {
     <div style={{ display: "flex", gap: 12, alignItems: "center" }}>
       <WizButton variant="tertiary" size="md" label="Cancel" />
       <WizButton variant="secondary" size="md" label="Save draft" />
-      <WizButton size="md" label="Place order" iconRight="chevron-right" />
+      <WizButton size="md" label="Place order" iconRight={ChevronRightIcon} />
       <WizButton
         variant="secondary"
         size="md"
         iconOnly
-        iconLeft="more-actions"
+        iconLeft={MoreActionsIcon}
         aria-label="More actions"
       />
     </div>
@@ -83,14 +77,14 @@ export const WizPilot: StoryObj<typeof WizButton> = {
             variant="wizpilot"
             size={size}
             iconOnly
-            iconLeft="plus"
+            iconLeft={PlusIcon}
             aria-label="Add with WizPilot"
           />
           <WizButton
             variant="wizpilot"
             size={size}
             iconOnly
-            iconLeft="plus"
+            iconLeft={PlusIcon}
             aria-label="Add with WizPilot"
             disabled
           />
@@ -98,7 +92,7 @@ export const WizPilot: StoryObj<typeof WizButton> = {
             variant="wizpilot"
             size={size}
             iconOnly
-            iconLeft="plus"
+            iconLeft={PlusIcon}
             aria-label="Add with WizPilot"
             loading
           />
