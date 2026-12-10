@@ -3,10 +3,12 @@
 The WizCommerce design system's 236 icons as React components. `@wizdesign/ui` re-exports all of
 it. Depends on React and `@tabler/icons-react`.
 
-Most of Figma's Iconography page is drawn by [Tabler](https://tabler.io/icons): 188 icons wrap a
-Tabler outline icon, sometimes under a product name (`UndoIcon` is Tabler's arrow-back-up). The
-other 48 are drawn from Figma: Wiz and brand marks, icons Tabler doesn't have, and near-matches
-waiting for design's approval. `design-data/tabler-map.json` lists which is which.
+Most of Figma's Iconography page is drawn by [Tabler](https://tabler.io/icons): 189 icons are
+exact copies of a Tabler outline icon and wrap it, sometimes under a product name (`UndoIcon` is
+Tabler's arrow-back-up). The other 47 are drawn from Figma: Wiz and brand marks, and icons Tabler
+doesn't have or draws differently. One of those moves to Tabler when Figma's drawing becomes an
+exact copy, or when design approves Tabler's drawing (`APPROVED` in `scripts/map-tabler-icons.ts`).
+`design-data/tabler-map.json` lists which is which.
 
 Don't edit `src/generated/` by hand. `pnpm icons` regenerates it from
 `design-data/figma-icons.json` and `design-data/tabler-map.json`; `pnpm map-icons` rebuilds the

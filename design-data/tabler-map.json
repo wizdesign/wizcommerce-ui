@@ -39,7 +39,7 @@
   },
   "alignment": {
    "source": "figma",
-   "reason": "near-match",
+   "reason": "custom",
    "closest": "align-left-justified",
    "score": 0.97,
    "strict": 0.965
@@ -70,7 +70,7 @@
   },
   "arrow-diagonal": {
    "source": "figma",
-   "reason": "near-match",
+   "reason": "custom",
    "closest": "arrow-up-right-circle",
    "score": 0.862,
    "strict": 0.761
@@ -122,7 +122,7 @@
   },
   "body-text": {
    "source": "figma",
-   "reason": "near-match",
+   "reason": "custom",
    "closest": "infinity",
    "score": 0.877,
    "strict": 0.756
@@ -159,7 +159,7 @@
   },
   "button": {
    "source": "figma",
-   "reason": "near-match",
+   "reason": "custom",
    "closest": "air-conditioning-disabled",
    "score": 0.918,
    "strict": 0.81
@@ -238,10 +238,10 @@
   },
   "cloud-upload": {
    "source": "figma",
-   "reason": "near-match",
-   "closest": "cloud-upload",
-   "score": 0.911,
-   "strict": 0.856
+   "reason": "custom",
+   "closest": "cloud-storm",
+   "score": 0.898,
+   "strict": 0.864
   },
   "code": {
    "source": "tabler",
@@ -285,10 +285,10 @@
   },
   "copy": {
    "source": "figma",
-   "reason": "near-match",
-   "closest": "squares-diagonal",
-   "score": 0.868,
-   "strict": 0.845
+   "reason": "custom",
+   "closest": "layers-linked",
+   "score": 0.86,
+   "strict": 0.852
   },
   "corner-radius": {
    "source": "tabler",
@@ -337,10 +337,10 @@
   },
   "disable": {
    "source": "figma",
-   "reason": "near-match",
-   "closest": "percentage-80",
-   "score": 0.941,
-   "strict": 0.787
+   "reason": "custom",
+   "closest": "brand-cinema-4d",
+   "score": 0.876,
+   "strict": 0.842
   },
   "discount": {
    "source": "tabler",
@@ -414,7 +414,7 @@
   },
   "file-download": {
    "source": "figma",
-   "reason": "near-match",
+   "reason": "custom",
    "closest": "file-download",
    "score": 1,
    "strict": 0.991
@@ -456,7 +456,7 @@
   },
   "forking": {
    "source": "figma",
-   "reason": "near-match",
+   "reason": "custom",
    "closest": "sitemap",
    "score": 1,
    "strict": 0.985
@@ -492,7 +492,7 @@
   },
   "grid-view": {
    "source": "figma",
-   "reason": "near-match",
+   "reason": "custom",
    "closest": "layout-grid",
    "score": 0.985,
    "strict": 0.865
@@ -524,7 +524,7 @@
   },
   "heart": {
    "source": "figma",
-   "reason": "near-match",
+   "reason": "custom",
    "closest": "heart",
    "score": 0.946,
    "strict": 0.768
@@ -626,7 +626,7 @@
   },
   "list-view": {
    "source": "figma",
-   "reason": "near-match",
+   "reason": "custom",
    "closest": "equal",
    "score": 0.864,
    "strict": 0.721
@@ -658,7 +658,7 @@
   },
   "logout": {
    "source": "figma",
-   "reason": "near-match",
+   "reason": "custom",
    "closest": "logout",
    "score": 0.978,
    "strict": 0.975
@@ -717,17 +717,17 @@
   },
   "minus": {
    "source": "figma",
-   "reason": "near-match",
+   "reason": "custom",
    "closest": "minus",
    "score": 0.949,
    "strict": 0.913
   },
   "mirror": {
    "source": "figma",
-   "reason": "near-match",
-   "closest": "square",
-   "score": 0.904,
-   "strict": 0.865
+   "reason": "custom",
+   "closest": "square-letter-i",
+   "score": 0.9,
+   "strict": 0.873
   },
   "mobile": {
    "source": "tabler",
@@ -751,7 +751,7 @@
   },
   "note-add": {
    "source": "figma",
-   "reason": "near-match",
+   "reason": "custom",
    "closest": "edit",
    "score": 0.96,
    "strict": 0.956
@@ -773,10 +773,10 @@
   },
   "overview": {
    "source": "figma",
-   "reason": "near-match",
-   "closest": "table",
-   "score": 0.915,
-   "strict": 0.845
+   "reason": "custom",
+   "closest": "square-f7",
+   "score": 0.899,
+   "strict": 0.865
   },
   "package": {
    "source": "tabler",
@@ -861,10 +861,10 @@
   },
   "popup": {
    "source": "figma",
-   "reason": "near-match",
-   "closest": "library-minus",
-   "score": 0.943,
-   "strict": 0.92
+   "reason": "custom",
+   "closest": "library-plus",
+   "score": 0.939,
+   "strict": 0.925
   },
   "product-listing": {
    "source": "tabler",
@@ -878,7 +878,7 @@
   },
   "prompt-library": {
    "source": "figma",
-   "reason": "near-match",
+   "reason": "custom",
    "closest": "brand-twitch",
    "score": 0.865,
    "strict": 0.768
@@ -935,7 +935,7 @@
   },
   "saved-bookmark": {
    "source": "figma",
-   "reason": "near-match",
+   "reason": "custom",
    "closest": "bookmark",
    "score": 0.869,
    "strict": 0.852
@@ -1041,7 +1041,7 @@
   },
   "star": {
    "source": "figma",
-   "reason": "near-match",
+   "reason": "custom",
    "closest": "joker",
    "score": 0.851,
    "strict": 0.667
@@ -1116,11 +1116,9 @@
    "score": 1
   },
   "transform": {
-   "source": "figma",
-   "reason": "near-match",
-   "closest": "shape",
-   "score": 1,
-   "strict": 0.992
+   "source": "tabler",
+   "tabler": "vector",
+   "score": 1
   },
   "trash": {
    "source": "tabler",

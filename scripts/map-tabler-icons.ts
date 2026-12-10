@@ -7,20 +7,23 @@
  * This script renders every Figma icon and every Tabler outline icon and scores how much of each
  * one's ink lies within 1 px of the other's (1 = identical), in two passes:
  *
- * - At 48 px it finds each Figma icon's closest Tabler icon. 1 px there is half a unit of the
+ * - At 48 px it finds the Tabler icons close to each Figma icon. 1 px there is half a unit of the
  *   24-unit grid, so this pass also matches drawings that differ a little (grid-view's sharp
  *   6.5-unit squares and Tabler layout-grid's rounded 6-unit ones score 0.985).
- * - At 96 px, where 1 px is a quarter unit, it re-scores that candidate (and the same-named
- *   Tabler icon). Only this strict score decides a swap, and it must be exact: all of each
- *   icon's ink within a quarter unit of the other's. Small shapes that differ still score high
- *   (forking's circles against Tabler sitemap's rounded squares: 0.985), so nothing less counts.
+ * - At 96 px, where 1 px is a quarter unit, it re-scores every one of those candidates (and the
+ *   same-named Tabler icon). Only this strict score decides a swap, and it must be exact: all of
+ *   each icon's ink within a quarter unit of the other's. Small shapes that differ still score
+ *   high (forking's circles against Tabler sitemap's rounded squares: 0.985), so nothing less
+ *   counts. The closest icon at 48 px isn't always the exact one: transform scores 1 there
+ *   against both Tabler's shape and Tabler's vector, but only vector is exact.
  *
  * Then, per Figma icon:
  *
  * - Exact strict score: Tabler draws it. The same-named Tabler icon wins when it qualifies.
- * - Otherwise, 48 px score 0.85 or more: a near-match. It stays generated from Figma until design
- *   approves the Tabler drawing: add it to APPROVED below and re-run.
- * - Otherwise: custom (Wiz and brand marks, padding-*, pause…). Stays generated from Figma.
+ * - Otherwise it stays generated from Figma, and the map records its closest Tabler icon and
+ *   both scores. A score can't tell a drifted copy from an unrelated shape (mirror scores 0.873
+ *   against Tabler's square-letter-i), so design decides which Tabler drawings to adopt: add
+ *   them to APPROVED below and re-run.
  *
  * Only 24 px icons whose strokes are all 1.5 px can move to Tabler, so a swap never changes an
  * icon's size or weight. Brand marks always stay.
@@ -39,14 +42,15 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const FIGMA = resolve(root, "design-data/figma-icons.json");
 const OUT = resolve(root, "design-data/tabler-map.json");
 
-/** Near-matches design has approved: Wiz name → Tabler name. */
+/** Tabler drawings design has approved for icons that aren't exact copies: Wiz name → Tabler name. */
 const APPROVED: Record<string, string> = {};
 /** Matches design wants kept as drawn in Figma, though they score as Tabler's. */
 const KEEP_FIGMA = new Set<string>([]);
 
 /** Strict score that counts as the same drawing: exact, give or take rounding. */
 const EXACT = 0.999;
-const NEAR = 0.85;
+/** 48 px score worth re-checking at 96 px. */
+const CANDIDATE = 0.85;
 
 const require = createRequire(import.meta.url);
 const tablerDir = dirname(require.resolve("@tabler/icons/package.json"));
@@ -132,7 +136,7 @@ await page.setContent("<html><body></body></html>");
 // tsx compiles the evaluated function with esbuild's name helper, which the page lacks.
 await page.evaluate("globalThis.__name = (fn) => fn");
 const scored = await page.evaluate(
-  async ({ figmaItems, tablerItems }) => {
+  async ({ figmaItems, tablerItems, candidate }) => {
     const canvases = new Map<number, OffscreenCanvasRenderingContext2D>();
     async function raster(template: string, S: number) {
       const img = new Image();
@@ -209,22 +213,31 @@ const scored = await page.evaluate(
         continue;
       }
       let same: number | null = null;
-      let best: [number, string] = [0, ""];
+      let top: [number, string] = [0, ""];
+      const close: [number, string][] = [];
       for (const t of tablerRasters) {
         const s = score(r, t);
         if (t.name === f.name) same = s;
-        // Ties go to the alphabetically first name, so re-runs agree.
-        if (s > best[0] || (s === best[0] && t.name < best[1])) best = [s, t.name];
+        if (s >= candidate) close.push([s, t.name]);
+        if (s > top[0] || (s === top[0] && t.name < top[1])) top = [s, t.name];
+      }
+      // Re-score every close candidate (or the closest, when none is close) at 96 px. Ties go to
+      // the alphabetically first name, so re-runs agree.
+      let best: Scores & { tabler: string } = { tabler: "", loose: 0, strict: -1 };
+      for (const [loose, name] of close.length ? close : [top]) {
+        const s = await strict(f.svg, name);
+        if (s > best.strict || (s === best.strict && name < best.tabler))
+          best = { tabler: name, loose, strict: s };
       }
       out.push({
         name: f.name,
         same: same === null ? null : { loose: same, strict: await strict(f.svg, f.name) },
-        best: { tabler: best[1], loose: best[0], strict: await strict(f.svg, best[1]) },
+        best,
       });
     }
     return { rendered: tablerRasters.length, icons: out };
   },
-  { figmaItems, tablerItems },
+  { figmaItems, tablerItems, candidate: CANDIDATE },
 );
 await browser.close();
 
@@ -256,8 +269,6 @@ for (const [i, s] of scored.icons.entries()) {
     map[s.name] = { source: "tabler", tabler: s.name, score: round(s.same.strict) };
   else if (s.best && s.best.strict >= EXACT)
     map[s.name] = { source: "tabler", tabler: s.best.tabler, score: round(s.best.strict) };
-  else if (s.best && s.best.loose >= NEAR)
-    map[s.name] = { source: "figma", reason: "near-match", ...closest };
   else map[s.name] = { source: "figma", reason: "custom", ...closest };
 }
 
@@ -279,14 +290,11 @@ const all = Object.entries(sorted);
 const of = (f: (e: Entry) => boolean) => all.filter(([, e]) => f(e)).map(([n]) => n);
 const toTabler = of((e) => e.source === "tabler");
 const renamed = all.filter(([n, e]) => e.source === "tabler" && e.tabler !== n);
-const near = all.filter(([, e]) => e.source === "figma" && e.reason === "near-match");
-const custom = of((e) => e.source === "figma" && e.reason !== "near-match");
+const fromFigma = of((e) => e.source === "figma");
 console.log(
   `Tabler ${tablerVersion}: ${scored.rendered} outline icons; Figma: ${icons.length}`,
 );
 console.log(`Drawn by Tabler: ${toTabler.length} (${renamed.length} under another name)`);
-console.log(`Near-matches for design to review: ${near.length}`);
-for (const [n, e] of near)
-  if (e.source === "figma")
-    console.log(`  ${n} ~ ${e.closest} (48 px ${e.score}, strict ${e.strict})`);
-console.log(`Stay generated from Figma: ${custom.length}`);
+console.log(
+  `Stay generated from Figma: ${fromFigma.length} (the map records each one's closest Tabler icon)`,
+);
