@@ -5,7 +5,7 @@ import CssBaseline from "@mui/material/CssBaseline";
 import { ThemeProvider } from "@mui/material/styles";
 import { createWizTheme } from "./theme";
 import { DensityProvider } from "./density";
-import type { ColorMode, Density } from "./tokens";
+import type { ColorMode, Density } from "@wizdesign/tokens";
 
 export interface WizThemeProviderProps {
   mode?: ColorMode;

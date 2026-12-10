@@ -3,6 +3,8 @@ dist
 storybook-static
 design-data
 pnpm-lock.yaml
-packages/ui/src/theme/tokens.ts
-packages/ui/src/icons/generated
+packages/tokens/src/tokens.ts
+packages/tokens/tokens.css
+packages/tokens/tokens.json
+packages/icons/src/generated
 reports

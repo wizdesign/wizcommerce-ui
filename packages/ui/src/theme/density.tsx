@@ -1,7 +1,7 @@
 "use client";
 
 import { createContext, useContext, type ReactNode } from "react";
-import type { Density } from "./tokens";
+import type { Density } from "@wizdesign/tokens";
 
 /** Figma's `Device` / `Layout` variant values, as they appear on component props. */
 export type LayoutProp = "web" | "mobile";

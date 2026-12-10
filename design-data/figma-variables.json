@@ -1016,6 +1016,9 @@
       "STROKE_COLOR"
      ],
      "description": "Brand orange. Fills for primary buttons, active tabs and indicators, key highlights. Put text and icons on it with primary/on.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-primary-main)"
+     },
      "values": {
       "Light": {
        "alias": "color/orange/500"
@@ -1034,6 +1037,9 @@
       "STROKE_COLOR"
      ],
      "description": "Lighter brand orange. Hover tint and decorative accents on primary elements. Not for text.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-primary-light)"
+     },
      "values": {
       "Light": {
        "alias": "color/orange/400"
@@ -1052,6 +1058,9 @@
       "STROKE_COLOR"
      ],
      "description": "Darker brand orange. Pressed state for primary fills, and orange text or links on light surfaces.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-primary-dark)"
+     },
      "values": {
       "Light": {
        "alias": "color/orange/600"
@@ -1070,6 +1079,9 @@
       "SHAPE_FILL"
      ],
      "description": "Faint orange surface. Selected rows, primary-tinted banners, highlighted cards.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-primary-bg)"
+     },
      "values": {
       "Light": {
        "alias": "color/orange/50"
@@ -1089,6 +1101,9 @@
       "STROKE_COLOR"
      ],
      "description": "Text and icons on primary/main surfaces (primary buttons, orange chips). Dark, for contrast on orange.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-primary-on)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/950"
@@ -1107,6 +1122,9 @@
       "STROKE_COLOR"
      ],
      "description": "Purple accent for AI (WizPilot) features and secondary highlights. Not a second primary button colour.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-secondary-main)"
+     },
      "values": {
       "Light": {
        "alias": "color/purple/600"
@@ -1125,6 +1143,9 @@
       "STROKE_COLOR"
      ],
      "description": "Lighter purple. Hover tint and decorative accents on secondary elements.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-secondary-light)"
+     },
      "values": {
       "Light": {
        "alias": "color/purple/500"
@@ -1143,6 +1164,9 @@
       "STROKE_COLOR"
      ],
      "description": "Darker purple. Pressed state, and purple text on light surfaces.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-secondary-dark)"
+     },
      "values": {
       "Light": {
        "alias": "color/purple/700"
@@ -1161,6 +1185,9 @@
       "SHAPE_FILL"
      ],
      "description": "Faint purple surface. AI panels, secondary chips and tags.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-secondary-bg)"
+     },
      "values": {
       "Light": {
        "alias": "color/purple/100"
@@ -1179,6 +1206,9 @@
       "STROKE_COLOR"
      ],
      "description": "Positive status: completed, paid, in stock, confirmed. Fills for success badges and icons. Text on it uses success/on.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-success-main)"
+     },
      "values": {
       "Light": {
        "alias": "color/green/700"
@@ -1197,6 +1227,9 @@
       "STROKE_COLOR"
      ],
      "description": "Lighter green for success accents and hover states.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-success-light)"
+     },
      "values": {
       "Light": {
        "alias": "color/green/400"
@@ -1215,6 +1248,9 @@
       "STROKE_COLOR"
      ],
      "description": "Darker green. Success text on light surfaces, pressed states.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-success-dark)"
+     },
      "values": {
       "Light": {
        "alias": "color/green/900"
@@ -1233,6 +1269,9 @@
       "SHAPE_FILL"
      ],
      "description": "Faint green surface for success banners, alerts and badges.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-success-bg)"
+     },
      "values": {
       "Light": {
        "alias": "color/green/100"
@@ -1252,6 +1291,9 @@
       "STROKE_COLOR"
      ],
      "description": "Text and icons on success/main fills.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-success-on)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/950"
@@ -1270,6 +1312,9 @@
       "STROKE_COLOR"
      ],
      "description": "Errors and destructive actions: validation, failed states, delete buttons. Text on it uses error/on.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-error-main)"
+     },
      "values": {
       "Light": {
        "alias": "color/red/600"
@@ -1288,6 +1333,9 @@
       "STROKE_COLOR"
      ],
      "description": "Lighter red for error accents and hover on destructive elements.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-error-light)"
+     },
      "values": {
       "Light": {
        "alias": "color/red/300"
@@ -1306,6 +1354,9 @@
       "STROKE_COLOR"
      ],
      "description": "Darker red. Error text on light surfaces, pressed destructive buttons.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-error-dark)"
+     },
      "values": {
       "Light": {
        "alias": "color/red/700"
@@ -1324,6 +1375,9 @@
       "SHAPE_FILL"
      ],
      "description": "Faint red surface for error banners, alerts and invalid fields.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-error-bg)"
+     },
      "values": {
       "Light": {
        "alias": "color/red/100"
@@ -1343,6 +1397,9 @@
       "STROKE_COLOR"
      ],
      "description": "Text and icons on error/main fills (destructive buttons, error badges).",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-error-on)"
+     },
      "values": {
       "Light": {
        "alias": "color/base/white"
@@ -1361,6 +1418,9 @@
       "STROKE_COLOR"
      ],
      "description": "Caution status: pending, low stock, needs attention. Fills for warning badges and icons. Never for text; put text on it with warning/on.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-warning-main)"
+     },
      "values": {
       "Light": {
        "alias": "color/amber/500"
@@ -1379,6 +1439,9 @@
       "STROKE_COLOR"
      ],
      "description": "Lighter amber for warning accents and hover states.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-warning-light)"
+     },
      "values": {
       "Light": {
        "alias": "color/amber/300"
@@ -1397,6 +1460,9 @@
       "STROKE_COLOR"
      ],
      "description": "Darker amber. Warning text on light surfaces, pressed states.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-warning-dark)"
+     },
      "values": {
       "Light": {
        "alias": "color/amber/600"
@@ -1415,6 +1481,9 @@
       "SHAPE_FILL"
      ],
      "description": "Faint amber surface for warning banners, alerts and badges.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-warning-bg)"
+     },
      "values": {
       "Light": {
        "alias": "color/amber/100"
@@ -1434,6 +1503,9 @@
       "STROKE_COLOR"
      ],
      "description": "Text and icons on warning/main fills.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-warning-on)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/950"
@@ -1452,6 +1524,9 @@
       "STROKE_COLOR"
      ],
      "description": "Informational status: tips, notices, in-progress states. Fills for info badges and icons.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-info-main)"
+     },
      "values": {
       "Light": {
        "alias": "color/teal/600"
@@ -1470,6 +1545,9 @@
       "STROKE_COLOR"
      ],
      "description": "Lighter teal for info accents and hover states.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-info-light)"
+     },
      "values": {
       "Light": {
        "alias": "color/teal/400"
@@ -1488,6 +1566,9 @@
       "STROKE_COLOR"
      ],
      "description": "Darker teal. Info text on light surfaces, pressed states.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-info-dark)"
+     },
      "values": {
       "Light": {
        "alias": "color/teal/800"
@@ -1506,6 +1587,9 @@
       "SHAPE_FILL"
      ],
      "description": "Faint teal surface for info banners, alerts and badges.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-info-bg)"
+     },
      "values": {
       "Light": {
        "alias": "color/teal/100"
@@ -1523,6 +1607,9 @@
       "TEXT_FILL"
      ],
      "description": "Default text: headings, body copy, table values, input values.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-text-primary)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/950"
@@ -1540,6 +1627,9 @@
       "TEXT_FILL"
      ],
      "description": "Supporting text: labels, descriptions, metadata, table headers. 7.8:1 on white.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-text-secondary)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/800"
@@ -1557,6 +1647,9 @@
       "TEXT_FILL"
      ],
      "description": "Lowest-emphasis readable text: timestamps, hints, helper text. Meets 4.5:1 on white, canvas and muted.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-text-tertiary)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/700"
@@ -1574,6 +1667,9 @@
       "TEXT_FILL"
      ],
      "description": "Text on disabled controls only. Intentionally low contrast (WCAG exempts inactive UI) but distinct from background/disabled. Never for readable content.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-text-disabled)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/500"
@@ -1591,6 +1687,9 @@
       "TEXT_FILL"
      ],
      "description": "Placeholder text in empty inputs and search fields. Meets 4.5:1 on white, canvas and muted.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-text-placeholder)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/700"
@@ -1608,6 +1707,9 @@
       "TEXT_FILL"
      ],
      "description": "Text on dark surfaces: background/bold, tooltips, dark nav, filled status badges. Dark (beta): flips to near-black, because bold surfaces flip to light. On photos or fixed dark backdrops use text/on-media.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-text-inverse)"
+     },
      "values": {
       "Light": {
        "alias": "color/base/white"
@@ -1626,6 +1728,9 @@
       "SHAPE_FILL"
      ],
      "description": "App canvas: page background and the area around cards and panels.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-background-canvas)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/50"
@@ -1644,6 +1749,9 @@
       "SHAPE_FILL"
      ],
      "description": "Default surface: cards, panels, tables, modals, inputs, menus.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-background-surface)"
+     },
      "values": {
       "Light": {
        "alias": "color/base/white"
@@ -1662,6 +1770,9 @@
       "SHAPE_FILL"
      ],
      "description": "Subtle surface: grouped content, table headers, read-only fields, secondary panels.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-background-muted)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/100"
@@ -1680,6 +1791,9 @@
       "SHAPE_FILL"
      ],
      "description": "Solid near-black fill. Legacy, under review in M2. For modal backdrops use overlay/scrim.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-background-overlay)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/950"
@@ -1699,6 +1813,9 @@
       "STROKE_COLOR"
      ],
      "description": "Lightest divider: row separators, section dividers, inner table lines. Also allowed as the fill of 1px divider shapes.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-border-hairline)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/300"
@@ -1718,6 +1835,9 @@
       "STROKE_COLOR"
      ],
      "description": "Standard container border: cards, panels, menus, non-interactive outlines. Also allowed as the fill of 1px divider shapes.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-border-default)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/400"
@@ -1735,6 +1855,9 @@
       "STROKE_COLOR"
      ],
      "description": "Border for interactive controls at rest: inputs, selects, checkboxes, clickable cards. Meets 3:1 on white, canvas and muted.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-border-strong)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/600"
@@ -1752,6 +1875,9 @@
       "STROKE_COLOR"
      ],
      "description": "High-emphasis dark border: dark outlined buttons, emphasised selected cards.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-border-bold)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/900"
@@ -1769,6 +1895,9 @@
       "STROKE_COLOR"
      ],
      "description": "Keyboard focus ring and focused input border. Use on every focusable control.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-border-focus)"
+     },
      "values": {
       "Light": {
        "alias": "color/blue/600"
@@ -1787,6 +1916,9 @@
       "SHAPE_FILL"
      ],
      "description": "Backdrop behind modals, drawers and side sheets. Alias of overlay/40.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-overlay-scrim)"
+     },
      "values": {
       "Light": {
        "alias": "palette/overlay/40"
@@ -1805,6 +1937,9 @@
       "SHAPE_FILL"
      ],
      "description": "Tooltip and dark popover background. Text on it uses text/inverse.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-background-tooltip)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/900"
@@ -1823,6 +1958,9 @@
       "SHAPE_FILL"
      ],
      "description": "Hover state for neutral surfaces: list and table rows, menu items, ghost buttons.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-background-hover)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/200"
@@ -1841,6 +1979,9 @@
       "SHAPE_FILL"
      ],
      "description": "Selected state for neutral surfaces: active list item, selected row, chosen option.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-background-selected)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/300"
@@ -1859,6 +2000,9 @@
       "SHAPE_FILL"
      ],
      "description": "Fill for disabled controls (inputs, neutral buttons, switch tracks). Pair with text/disabled and border/disabled.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-background-disabled)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/400"
@@ -1877,6 +2021,9 @@
       "STROKE_COLOR"
      ],
      "description": "Informational icons. Meets 3:1 on white.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-icon-info)"
+     },
      "values": {
       "Light": {
        "alias": "color/orange/600"
@@ -1895,6 +2042,9 @@
       "STROKE_COLOR"
      ],
      "description": "Default icon colour. Pairs with text/primary.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-icon-primary)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/950"
@@ -1913,6 +2063,9 @@
       "STROKE_COLOR"
      ],
      "description": "Supporting icons. Pairs with text/secondary.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-icon-secondary)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/800"
@@ -1931,6 +2084,9 @@
       "STROKE_COLOR"
      ],
      "description": "Icons on disabled controls.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-icon-disabled)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/500"
@@ -1949,6 +2105,9 @@
       "STROKE_COLOR"
      ],
      "description": "Icons on dark surfaces (background/bold, tooltips). Dark (beta): flips to near-black, like text/inverse.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-icon-inverse)"
+     },
      "values": {
       "Light": {
        "alias": "color/base/white"
@@ -1967,6 +2126,9 @@
       "STROKE_COLOR"
      ],
      "description": "Error and destructive icons. Follows error/main.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-icon-error)"
+     },
      "values": {
       "Light": {
        "alias": "palette/error/main"
@@ -1985,6 +2147,9 @@
       "STROKE_COLOR"
      ],
      "description": "Warning icons. Darker amber so icons meet 3:1 on white.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-icon-warning)"
+     },
      "values": {
       "Light": {
        "alias": "color/amber/700"
@@ -2003,6 +2168,9 @@
       "STROKE_COLOR"
      ],
      "description": "Success icons. Follows success/main.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-icon-success)"
+     },
      "values": {
       "Light": {
        "alias": "palette/success/main"
@@ -2020,6 +2188,9 @@
       "STROKE_COLOR"
      ],
      "description": "Border for disabled controls.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-border-disabled)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/400"
@@ -2038,6 +2209,9 @@
       "SHAPE_FILL"
      ],
      "description": "Dark overlay at 20%: light dimming, image hover.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-overlay-20)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/950",
@@ -2058,6 +2232,9 @@
       "SHAPE_FILL"
      ],
      "description": "Dark overlay at 40%: standard dimming (same strength as scrim).",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-overlay-40)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/950",
@@ -2078,6 +2255,9 @@
       "SHAPE_FILL"
      ],
      "description": "Dark overlay at 60%: strong dimming, text over images.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-overlay-60)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/950",
@@ -2098,6 +2278,9 @@
       "SHAPE_FILL"
      ],
      "description": "Dark overlay at 80%: heavy dimming, media viewers.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-overlay-80)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/950",
@@ -2117,6 +2300,9 @@
       "STROKE_COLOR"
      ],
      "description": "White border for elements on dark or image backgrounds (avatar stacks, chips on photos). Stays white in every mode.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-border-white)"
+     },
      "values": {
       "Light": {
        "alias": "color/base/white"
@@ -2135,6 +2321,9 @@
       "SHAPE_FILL"
      ],
      "description": "High-emphasis dark surface: black buttons, dark nav bar, dark chips. Text on it uses text/inverse. Dark (beta): flips to near-white, with text/inverse (near-black) on it.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-background-bold)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/950"
@@ -2153,6 +2342,9 @@
       "SHAPE_FILL"
      ],
      "description": "Hover state for background/bold.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-background-bold-hover)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/900"
@@ -2171,6 +2363,9 @@
       "SHAPE_FILL"
      ],
      "description": "Pressed state for background/bold.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-background-bold-pressed)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/800"
@@ -2189,6 +2384,9 @@
       "SHAPE_FILL"
      ],
      "description": "Disabled state for background/bold. Text on it uses text/disabled.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-background-bold-disabled)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/400"
@@ -2207,6 +2405,9 @@
       "SHAPE_FILL"
      ],
      "description": "Blue fill for selection boundaries: selected cells, drag or marquee selection. Pairs with border/boundary-selection.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-background-boundary-selection)"
+     },
      "values": {
       "Light": {
        "alias": "color/blue/500"
@@ -2224,6 +2425,9 @@
       "STROKE_COLOR"
      ],
      "description": "Border for selected neutral items: chosen card, selected option tile. Darker than border/strong so the selection reads.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-border-selected)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/700"
@@ -2241,6 +2445,9 @@
       "STROKE_COLOR"
      ],
      "description": "Blue border for selection boundaries. Pairs with background/boundary-selection.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-border-boundary-selection)"
+     },
      "values": {
       "Light": {
        "alias": "color/blue/500"
@@ -2258,6 +2465,9 @@
       "TEXT_FILL"
      ],
      "description": "Orange text on light surfaces: emphasised labels, counts, inline highlights. Use instead of primary/main for text (5.5:1 on white).",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-primary-text)"
+     },
      "values": {
       "Light": {
        "alias": "color/orange/600"
@@ -2275,6 +2485,9 @@
       "TEXT_FILL"
      ],
      "description": "Error text on light surfaces and on error/bg: validation messages, failed states (7.6:1 on white).",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-error-text)"
+     },
      "values": {
       "Light": {
        "alias": "color/red/700"
@@ -2292,6 +2505,9 @@
       "TEXT_FILL"
      ],
      "description": "Success text on light surfaces and on success/bg: paid, confirmed, in stock (6.6:1 on white).",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-success-text)"
+     },
      "values": {
       "Light": {
        "alias": "color/green/800"
@@ -2309,6 +2525,9 @@
       "TEXT_FILL"
      ],
      "description": "Warning text on light surfaces and on warning/bg: pending, low stock (6.7:1 on white).",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-warning-text)"
+     },
      "values": {
       "Light": {
        "alias": "color/amber/800"
@@ -2326,6 +2545,9 @@
       "TEXT_FILL"
      ],
      "description": "Informational text on light surfaces and on info/bg: tips, notices (5.3:1 on white).",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-info-text)"
+     },
      "values": {
       "Light": {
        "alias": "color/teal/800"
@@ -2345,6 +2567,9 @@
       "STROKE_COLOR"
      ],
      "description": "Text and icons on info/main fills.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-info-on)"
+     },
      "values": {
       "Light": {
        "alias": "color/gray/950"
@@ -2364,6 +2589,9 @@
       "STROKE_COLOR"
      ],
      "description": "Text and icons on secondary/main (purple) fills.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-secondary-on)"
+     },
      "values": {
       "Light": {
        "alias": "color/base/white"
@@ -2382,6 +2610,9 @@
       "STROKE_COLOR"
      ],
      "description": "Informational icons. Meets 3:1 on white.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-icon-info)"
+     },
      "values": {
       "Light": {
        "alias": "color/teal/700"
@@ -2399,6 +2630,9 @@
       "TEXT_FILL"
      ],
      "description": "Inline links and text buttons at rest.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-link-default)"
+     },
      "values": {
       "Light": {
        "alias": "color/orange/600"
@@ -2416,6 +2650,9 @@
       "TEXT_FILL"
      ],
      "description": "Inline links and text buttons on hover or press.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-link-hover)"
+     },
      "values": {
       "Light": {
        "alias": "color/orange/700"
@@ -2433,6 +2670,9 @@
       "STROKE_COLOR"
      ],
      "description": "Keyboard focus ring around any focusable control. Follows border/focus.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-focus-ring)"
+     },
      "values": {
       "Light": {
        "alias": "palette/border/focus"
@@ -2506,6 +2746,9 @@
       "TEXT_FILL"
      ],
      "description": "Text on photos, video and fixed dark backdrops (e.g. the WizButton White/Outline variant). White in every mode. For text on bold surfaces use text/inverse, which flips in Dark.",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-text-on-media)"
+     },
      "values": {
       "Light": {
        "alias": "color/base/white"
@@ -2533,6 +2776,9 @@
       "FONT_FAMILY"
      ],
      "description": "Display/heading typeface. Will be updated to LTF Recife when license is procured.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-family-heading)"
+     },
      "values": {
       "Desktop": "RecifeText",
       "Mobile": "RecifeText",
@@ -2547,6 +2793,9 @@
       "FONT_FAMILY"
      ],
      "description": "Body and UI typeface. Primary typeface across WizOrder and Kai Assistant.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-family-body)"
+     },
      "values": {
       "Desktop": "General Sans",
       "Mobile": "General Sans",
@@ -2561,6 +2810,9 @@
       "FONT_STYLE"
      ],
      "description": "font-weight: 300. Use for large display text, decorative contexts.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-weight-book)"
+     },
      "values": {
       "Desktop": "Book",
       "Mobile": "Book",
@@ -2575,6 +2827,9 @@
       "FONT_FAMILY"
      ],
      "description": "System UI elements — buttons, labels, navigation, data tables.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-family-ui)"
+     },
      "values": {
       "Desktop": "General Sans",
       "Mobile": "General Sans",
@@ -2589,6 +2844,9 @@
       "FONT_STYLE"
      ],
      "description": "font-weight: 300. Use for large display text, decorative contexts.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-weight-light)"
+     },
      "values": {
       "Desktop": "Light",
       "Mobile": "Light",
@@ -2603,6 +2861,9 @@
       "FONT_STYLE"
      ],
      "description": "font-weight: 400. Default body weight.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-weight-regular)"
+     },
      "values": {
       "Desktop": "Regular",
       "Mobile": "Regular",
@@ -2617,6 +2878,9 @@
       "FONT_STYLE"
      ],
      "description": "font-weight: 500. Emphasis, subheadings, interactive labels.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-weight-medium)"
+     },
      "values": {
       "Desktop": "Medium",
       "Mobile": "Medium",
@@ -2631,6 +2895,9 @@
       "FONT_STYLE"
      ],
      "description": "font-weight: 600. Strong emphasis, headings, active states.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-weight-semibold)"
+     },
      "values": {
       "Desktop": "Semi Bold",
       "Mobile": "Semi Bold",
@@ -2645,6 +2912,9 @@
       "FONT_SIZE"
      ],
      "description": "Hero / page-level display. 64px desktop → 40px mobile.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-size-display-xl)"
+     },
      "values": {
       "Desktop": 64,
       "Mobile": 40,
@@ -2659,6 +2929,9 @@
       "FONT_SIZE"
      ],
      "description": "Section-level display. 48px desktop → 32px mobile.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-size-display-lg)"
+     },
      "values": {
       "Desktop": 48,
       "Mobile": 32,
@@ -2673,6 +2946,9 @@
       "FONT_SIZE"
      ],
      "description": "Panel/card header display. 40px desktop → 28px mobile.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-size-display-md)"
+     },
      "values": {
       "Desktop": 40,
       "Mobile": 28,
@@ -2687,6 +2963,9 @@
       "FONT_SIZE"
      ],
      "description": "Sub-section display. 32px desktop → 24px mobile.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-size-display-sm)"
+     },
      "values": {
       "Desktop": 32,
       "Mobile": 24,
@@ -2701,6 +2980,9 @@
       "FONT_SIZE"
      ],
      "description": "Sub-section display. 32px desktop → 24px mobile.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-size-display-xs)"
+     },
      "values": {
       "Desktop": 24,
       "Mobile": 20,
@@ -2715,6 +2997,9 @@
       "FONT_SIZE"
      ],
      "description": "Large UI heading in body typeface (General Sans). 32px desktop → 28px mobile. Distinct from display/sm which will use Recife. Use for section labels, modal titles, card headers in component contexts.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-size-text-3xl)"
+     },
      "values": {
       "Desktop": 32,
       "Mobile": 28,
@@ -2729,6 +3014,9 @@
       "FONT_SIZE"
      ],
      "description": "Large body / intro paragraphs. 24px → 20px mobile.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-size-text-2xl)"
+     },
      "values": {
       "Desktop": 24,
       "Mobile": 20,
@@ -2743,6 +3031,9 @@
       "FONT_SIZE"
      ],
      "description": "Sub-body / callouts. 20px → 18px mobile.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-size-text-xl)"
+     },
      "values": {
       "Desktop": 20,
       "Mobile": 18,
@@ -2757,6 +3048,9 @@
       "FONT_SIZE"
      ],
      "description": "Large body text. 18px → 16px mobile.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-size-text-lg)"
+     },
      "values": {
       "Desktop": 18,
       "Mobile": 16,
@@ -2771,6 +3065,9 @@
       "FONT_SIZE"
      ],
      "description": "Default body. 16px → 14px mobile. Primary reading size.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-size-text-md)"
+     },
      "values": {
       "Desktop": 16,
       "Mobile": 16,
@@ -2785,6 +3082,9 @@
       "FONT_SIZE"
      ],
      "description": "Secondary / supporting text. Stays 14px — minimum readable size.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-size-text-sm)"
+     },
      "values": {
       "Desktop": 14,
       "Mobile": 14,
@@ -2799,6 +3099,9 @@
       "FONT_SIZE"
      ],
      "description": "Captions, labels, timestamps. Stays 12px — minimum for B2B dense UI.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-size-text-xs)"
+     },
      "values": {
       "Desktop": 12,
       "Mobile": 12,
@@ -2813,6 +3116,9 @@
       "LINE_HEIGHT"
      ],
      "description": "Line height as percentage of font size. Desktop: 110% | Mobile: 120%. Maps to CSS line-height and MUI typography lineHeight.",
+     "codeSyntax": {
+      "WEB": "var(--wc-line-height-display-xl)"
+     },
      "values": {
       "Desktop": 70,
       "Mobile": 48,
@@ -2827,6 +3133,9 @@
       "LINE_HEIGHT"
      ],
      "description": "Line height as percentage of font size. Desktop: 120% | Mobile: 125%. Maps to CSS line-height and MUI typography lineHeight.",
+     "codeSyntax": {
+      "WEB": "var(--wc-line-height-display-lg)"
+     },
      "values": {
       "Desktop": 60,
       "Mobile": 40,
@@ -2841,6 +3150,9 @@
       "LINE_HEIGHT"
      ],
      "description": "Line height as percentage of font size. Desktop: 120% | Mobile: 130%. Maps to CSS line-height and MUI typography lineHeight.",
+     "codeSyntax": {
+      "WEB": "var(--wc-line-height-display-md)"
+     },
      "values": {
       "Desktop": 48,
       "Mobile": 36,
@@ -2855,6 +3167,9 @@
       "LINE_HEIGHT"
      ],
      "description": "Line height as percentage of font size. Desktop: 120% | Mobile: 140%. Maps to CSS line-height and MUI typography lineHeight.",
+     "codeSyntax": {
+      "WEB": "var(--wc-line-height-display-sm)"
+     },
      "values": {
       "Desktop": 40,
       "Mobile": 32,
@@ -2869,6 +3184,9 @@
       "LINE_HEIGHT"
      ],
      "description": "Line height as percentage of font size. Desktop: 120% | Mobile: 140%. Maps to CSS line-height and MUI typography lineHeight.",
+     "codeSyntax": {
+      "WEB": "var(--wc-line-height-display-xs)"
+     },
      "values": {
       "Desktop": 36,
       "Mobile": 28,
@@ -2883,6 +3201,9 @@
       "LINE_HEIGHT"
      ],
      "description": "Line height for text-3xl. Desktop: 48px (150% of 32px). Mobile: 40px (143% of 28px, nearest 4px grid). Consistent with body-scale leading convention.",
+     "codeSyntax": {
+      "WEB": "var(--wc-line-height-text-3xl)"
+     },
      "values": {
       "Desktop": 48,
       "Mobile": 40,
@@ -2897,6 +3218,9 @@
       "LINE_HEIGHT"
      ],
      "description": "Line height as percentage of font size. Desktop: 160% | Mobile: 160%. Maps to CSS line-height and MUI typography lineHeight.",
+     "codeSyntax": {
+      "WEB": "var(--wc-line-height-text-2xl)"
+     },
      "values": {
       "Desktop": 40,
       "Mobile": 32,
@@ -2911,6 +3235,9 @@
       "LINE_HEIGHT"
      ],
      "description": "Line height as percentage of font size. Desktop: 180% | Mobile: 160%. Maps to CSS line-height and MUI typography lineHeight.",
+     "codeSyntax": {
+      "WEB": "var(--wc-line-height-text-xl)"
+     },
      "values": {
       "Desktop": 36,
       "Mobile": 28,
@@ -2925,6 +3252,9 @@
       "LINE_HEIGHT"
      ],
      "description": "Line height as percentage of font size. Desktop: 160% | Mobile: 160%. Maps to CSS line-height and MUI typography lineHeight.",
+     "codeSyntax": {
+      "WEB": "var(--wc-line-height-text-lg)"
+     },
      "values": {
       "Desktop": 28,
       "Mobile": 24,
@@ -2939,6 +3269,9 @@
       "LINE_HEIGHT"
      ],
      "description": "Line height as percentage of font size. Desktop: 150% | Mobile: 150%. Maps to CSS line-height and MUI typography lineHeight.",
+     "codeSyntax": {
+      "WEB": "var(--wc-line-height-text-md)"
+     },
      "values": {
       "Desktop": 24,
       "Mobile": 20,
@@ -2953,6 +3286,9 @@
       "LINE_HEIGHT"
      ],
      "description": "Line height as percentage of font size. Desktop: 150% | Mobile: 150%. Maps to CSS line-height and MUI typography lineHeight.",
+     "codeSyntax": {
+      "WEB": "var(--wc-line-height-text-sm)"
+     },
      "values": {
       "Desktop": 20,
       "Mobile": 20,
@@ -2967,6 +3303,9 @@
       "LINE_HEIGHT"
      ],
      "description": "Line height as percentage of font size. Desktop: 150% | Mobile: 150%. Maps to CSS line-height and MUI typography lineHeight.",
+     "codeSyntax": {
+      "WEB": "var(--wc-line-height-text-xs)"
+     },
      "values": {
       "Desktop": 18,
       "Mobile": 18,
@@ -2981,6 +3320,9 @@
       "LETTER_SPACING"
      ],
      "description": "-1.5% of font size. At 64px = -0.96px. Tightens optical spacing at large scale. Same value on mobile (40px = -0.6px — still optically correct).",
+     "codeSyntax": {
+      "WEB": "var(--wc-letter-spacing-display-xl)"
+     },
      "values": {
       "Desktop": -1.5,
       "Mobile": -1.5,
@@ -2995,6 +3337,9 @@
       "LETTER_SPACING"
      ],
      "description": "-1.0% of font size. At 48px = -0.48px.",
+     "codeSyntax": {
+      "WEB": "var(--wc-letter-spacing-display-lg)"
+     },
      "values": {
       "Desktop": -1,
       "Mobile": -1,
@@ -3009,6 +3354,9 @@
       "LETTER_SPACING"
      ],
      "description": "-0.75% of font size. At 40px = -0.3px. Subtle tightening.",
+     "codeSyntax": {
+      "WEB": "var(--wc-letter-spacing-display-md)"
+     },
      "values": {
       "Desktop": -0.75,
       "Mobile": -0.75,
@@ -3023,6 +3371,9 @@
       "LETTER_SPACING"
      ],
      "description": "-0.5% of font size. At 32px = -0.16px. Near-neutral with light pull.",
+     "codeSyntax": {
+      "WEB": "var(--wc-letter-spacing-display-sm)"
+     },
      "values": {
       "Desktop": -0.5,
       "Mobile": -0.5,
@@ -3037,6 +3388,9 @@
       "LETTER_SPACING"
      ],
      "description": "-0.5% of font size. At 32px = -0.16px. Near-neutral with light pull.",
+     "codeSyntax": {
+      "WEB": "var(--wc-letter-spacing-display-xs)"
+     },
      "values": {
       "Desktop": -0.5,
       "Mobile": -0.5,
@@ -3051,6 +3405,9 @@
       "LETTER_SPACING"
      ],
      "description": "-0.25px letter-spacing. Matches text-2xl convention. At 32px body size, subtle negative tracking improves optical rhythm without display-scale tightening. Same value on mobile.",
+     "codeSyntax": {
+      "WEB": "var(--wc-letter-spacing-text-3xl)"
+     },
      "values": {
       "Desktop": -0.25,
       "Mobile": -0.25,
@@ -3065,6 +3422,9 @@
       "LETTER_SPACING"
      ],
      "description": "-0.25% of font size. Very subtle tightening at large body sizes.",
+     "codeSyntax": {
+      "WEB": "var(--wc-letter-spacing-text-2xl)"
+     },
      "values": {
       "Desktop": -0.25,
       "Mobile": -0.25,
@@ -3079,6 +3439,9 @@
       "LETTER_SPACING"
      ],
      "description": "Neutral tracking. 20px body reads cleanly at 0%.",
+     "codeSyntax": {
+      "WEB": "var(--wc-letter-spacing-text-xl)"
+     },
      "values": {
       "Desktop": 0,
       "Mobile": 0,
@@ -3093,6 +3456,9 @@
       "LETTER_SPACING"
      ],
      "description": "Neutral tracking. 18px body standard.",
+     "codeSyntax": {
+      "WEB": "var(--wc-letter-spacing-text-lg)"
+     },
      "values": {
       "Desktop": 0,
       "Mobile": 0,
@@ -3107,6 +3473,9 @@
       "LETTER_SPACING"
      ],
      "description": "Neutral tracking. Default body size.",
+     "codeSyntax": {
+      "WEB": "var(--wc-letter-spacing-text-md)"
+     },
      "values": {
       "Desktop": 0,
       "Mobile": 0,
@@ -3121,6 +3490,9 @@
       "LETTER_SPACING"
      ],
      "description": "Neutral tracking. 14px secondary text.",
+     "codeSyntax": {
+      "WEB": "var(--wc-letter-spacing-text-sm)"
+     },
      "values": {
       "Desktop": 0,
       "Mobile": 0,
@@ -3135,6 +3507,9 @@
       "LETTER_SPACING"
      ],
      "description": "+0.25% of font size. Slight open tracking at 12px improves legibility of small type. At 12px = 0.03px.",
+     "codeSyntax": {
+      "WEB": "var(--wc-letter-spacing-text-xs)"
+     },
      "values": {
       "Desktop": 0.25,
       "Mobile": 0.25,
@@ -3149,6 +3524,9 @@
       "FONT_SIZE"
      ],
      "description": "Micro UI text. 10px — minimum size floor, stays 10px on mobile. Use for tags, keyboard shortcuts, badge labels, data density contexts. Never use for body text or anything requiring legibility at arm&#39;s length.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-size-text-2xs)"
+     },
      "values": {
       "Desktop": 10,
       "Mobile": 10,
@@ -3163,6 +3541,9 @@
       "LINE_HEIGHT"
      ],
      "description": "Line height for text-2xs. 16px (160% of 10px, rounded to nearest 4px grid — 15px would not snap). Stays 16px on mobile. Ensures the 10px text has enough vertical breathing room to remain readable.",
+     "codeSyntax": {
+      "WEB": "var(--wc-line-height-text-2xs)"
+     },
      "values": {
       "Desktop": 16,
       "Mobile": 16,
@@ -3177,6 +3558,9 @@
       "LETTER_SPACING"
      ],
      "description": "+0.5px letter-spacing. Extrapolates the +0.25px step from text-xs downward. At 10px, positive tracking is essential — character shapes are too similar at tight spacing. Same value on mobile.",
+     "codeSyntax": {
+      "WEB": "var(--wc-letter-spacing-text-2xs)"
+     },
      "values": {
       "Desktop": 0.5,
       "Mobile": 0.5,
@@ -3191,6 +3575,9 @@
       "FONT_FAMILY"
      ],
      "description": "Monospace family for code, token names, IDs and field keys (order numbers, UUIDs, SKUs). Product and docs. Engineering loads JetBrains Mono Regular and Medium.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-family-mono)"
+     },
      "values": {
       "Desktop": "JetBrains Mono",
       "Mobile": "JetBrains Mono",
@@ -3205,6 +3592,9 @@
       "LETTER_SPACING"
      ],
      "description": "Letter spacing for the Mono styles. Monospaced glyphs are already evenly spaced, so it stays 0 at every size (text-xs tracking is +0.25, tuned for General Sans).",
+     "codeSyntax": {
+      "WEB": "var(--wc-letter-spacing-mono)"
+     },
      "values": {
       "Desktop": 0,
       "Mobile": 0,
@@ -3227,6 +3617,9 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "4px — Tight internal padding (chip, badge, tag). MUI spacing(0.5)",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-0)"
+     },
      "values": {
       "Desktop": 0,
       "Tablet": 0,
@@ -3239,6 +3632,9 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "4px — Tight internal padding (chip, badge, tag). MUI spacing(0.5)",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-1)"
+     },
      "values": {
       "Desktop": 4,
       "Tablet": 4,
@@ -3251,6 +3647,9 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "8px — Base unit. MUI spacing(1)",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-2)"
+     },
      "values": {
       "Desktop": 8,
       "Tablet": 8,
@@ -3263,6 +3662,9 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "12px — Compact gap between related elements. MUI spacing(1.5)",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-3)"
+     },
      "values": {
       "Desktop": 12,
       "Tablet": 12,
@@ -3275,6 +3677,9 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "16px — Default inner padding (card, input, list item). MUI spacing(2)",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-4)"
+     },
      "values": {
       "Desktop": 16,
       "Tablet": 16,
@@ -3287,6 +3692,9 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "20px — Medium gap. MUI spacing(2.5)",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-5)"
+     },
      "values": {
       "Desktop": 20,
       "Tablet": 20,
@@ -3299,6 +3707,9 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "24px D / 20px M — Section gap within a card. MUI spacing(3)",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-6)"
+     },
      "values": {
       "Desktop": 24,
       "Tablet": 24,
@@ -3311,6 +3722,9 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "32px D / 28px T / 24px M — Component group separation. MUI spacing(4)",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-7)"
+     },
      "values": {
       "Desktop": 32,
       "Tablet": 28,
@@ -3323,6 +3737,9 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "40px D / 32px T / 28px M — Large section gap. MUI spacing(5)",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-8)"
+     },
      "values": {
       "Desktop": 40,
       "Tablet": 32,
@@ -3335,6 +3752,9 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "48px D / 40px T / 32px M — Page section spacing. MUI spacing(6)",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-9)"
+     },
      "values": {
       "Desktop": 48,
       "Tablet": 40,
@@ -3347,6 +3767,9 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "64px D / 48px T / 40px M — Hero / large layout gap. MUI spacing(8)",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-10)"
+     },
      "values": {
       "Desktop": 64,
       "Tablet": 48,
@@ -3361,6 +3784,9 @@
       "GAP"
      ],
      "description": "Extra-small internal gap (icon+label, chip padding)",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-component-none)"
+     },
      "values": {
       "Desktop": {
        "alias": "spacing/0"
@@ -3381,6 +3807,9 @@
       "GAP"
      ],
      "description": "Extra-small internal gap (icon+label, chip padding)",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-component-xs)"
+     },
      "values": {
       "Desktop": {
        "alias": "spacing/1"
@@ -3401,6 +3830,9 @@
       "GAP"
      ],
      "description": "Small internal gap (button padding-x, input icon margin)",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-component-sm)"
+     },
      "values": {
       "Desktop": {
        "alias": "spacing/2"
@@ -3421,6 +3853,9 @@
       "GAP"
      ],
      "description": "Large component padding (dialog, modal body)",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-component-md)"
+     },
      "values": {
       "Desktop": {
        "alias": "spacing/3"
@@ -3441,6 +3876,9 @@
       "GAP"
      ],
      "description": "Default component padding (card, list-item, panel)",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-component-lg)"
+     },
      "values": {
       "Desktop": {
        "alias": "spacing/4"
@@ -3461,6 +3899,9 @@
       "GAP"
      ],
      "description": "Tight layout gap between sibling components",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-layout-none)"
+     },
      "values": {
       "Desktop": {
        "alias": "spacing/0"
@@ -3481,6 +3922,9 @@
       "GAP"
      ],
      "description": "Large component padding (dialog, modal body)",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-component-xl)"
+     },
      "values": {
       "Desktop": {
        "alias": "spacing/6"
@@ -3501,6 +3945,9 @@
       "GAP"
      ],
      "description": "Tight layout gap between sibling components",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-layout-xs)"
+     },
      "values": {
       "Desktop": {
        "alias": "spacing/4"
@@ -3521,6 +3968,9 @@
       "GAP"
      ],
      "description": "Small layout gap (form rows, stacked fields)",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-layout-sm)"
+     },
      "values": {
       "Desktop": {
        "alias": "spacing/6"
@@ -3541,6 +3991,9 @@
       "GAP"
      ],
      "description": "Default layout section gap",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-layout-md)"
+     },
      "values": {
       "Desktop": {
        "alias": "spacing/7"
@@ -3561,6 +4014,9 @@
       "GAP"
      ],
      "description": "Large page-level section gap",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-layout-lg)"
+     },
      "values": {
       "Desktop": {
        "alias": "spacing/9"
@@ -3581,6 +4037,9 @@
       "GAP"
      ],
      "description": "Hero / max layout gap",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-layout-xl)"
+     },
      "values": {
       "Desktop": {
        "alias": "spacing/10"
@@ -3601,6 +4060,9 @@
       "GAP"
      ],
      "description": "Outer horizontal page margin",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-page-margin)"
+     },
      "values": {
       "Desktop": {
        "alias": "spacing/8"
@@ -3621,6 +4083,9 @@
       "CORNER_RADIUS"
      ],
      "description": "0px — Sharp corners (table cells, dividers)",
+     "codeSyntax": {
+      "WEB": "var(--wc-radius-none)"
+     },
      "values": {
       "Desktop": 0,
       "Tablet": 0,
@@ -3635,6 +4100,9 @@
       "CORNER_RADIUS"
      ],
      "description": "2px — Minimal rounding. Tags, status badges",
+     "codeSyntax": {
+      "WEB": "var(--wc-radius-xs)"
+     },
      "values": {
       "Desktop": 2,
       "Tablet": 2,
@@ -3649,6 +4117,9 @@
       "CORNER_RADIUS"
      ],
      "description": "4px — Inputs, selects, compact buttons",
+     "codeSyntax": {
+      "WEB": "var(--wc-radius-sm)"
+     },
      "values": {
       "Desktop": 4,
       "Tablet": 4,
@@ -3663,6 +4134,9 @@
       "CORNER_RADIUS"
      ],
      "description": "8px — Default. Buttons, cards, panels. MUI default",
+     "codeSyntax": {
+      "WEB": "var(--wc-radius-md)"
+     },
      "values": {
       "Desktop": 8,
       "Tablet": 8,
@@ -3677,6 +4151,9 @@
       "CORNER_RADIUS"
      ],
      "description": "12px — Modals, drawers, large cards",
+     "codeSyntax": {
+      "WEB": "var(--wc-radius-lg)"
+     },
      "values": {
       "Desktop": 12,
       "Tablet": 12,
@@ -3691,6 +4168,9 @@
       "CORNER_RADIUS"
      ],
      "description": "16px — Bottom sheets, featured content",
+     "codeSyntax": {
+      "WEB": "var(--wc-radius-xl)"
+     },
      "values": {
       "Desktop": 16,
       "Tablet": 16,
@@ -3705,6 +4185,9 @@
       "CORNER_RADIUS"
      ],
      "description": "24px — Large floating surfaces",
+     "codeSyntax": {
+      "WEB": "var(--wc-radius-2xl)"
+     },
      "values": {
       "Desktop": 24,
       "Tablet": 24,
@@ -3719,6 +4202,9 @@
       "CORNER_RADIUS"
      ],
      "description": "9999px — Full pill. Toggle chips, avatar, FAB",
+     "codeSyntax": {
+      "WEB": "var(--wc-radius-full)"
+     },
      "values": {
       "Desktop": 999,
       "Tablet": 999,
@@ -3731,6 +4217,9 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "Column count per breakpoint",
+     "codeSyntax": {
+      "WEB": "var(--wc-grid-columns)"
+     },
      "values": {
       "Desktop": 12,
       "Tablet": 12,
@@ -3746,6 +4235,9 @@
       "GAP"
      ],
      "description": "Gutter (px) between columns",
+     "codeSyntax": {
+      "WEB": "var(--wc-grid-gutter)"
+     },
      "values": {
       "Desktop": 24,
       "Tablet": 20,
@@ -3761,6 +4253,9 @@
       "GAP"
      ],
      "description": "Outer page margin (px) left + right",
+     "codeSyntax": {
+      "WEB": "var(--wc-grid-margin)"
+     },
      "values": {
       "Desktop": 48,
       "Tablet": 32,
@@ -3776,6 +4271,9 @@
       "GAP"
      ],
      "description": "Max content width (px)",
+     "codeSyntax": {
+      "WEB": "var(--wc-grid-max-width)"
+     },
      "values": {
       "Desktop": 1280,
       "Tablet": 1024,
@@ -4048,6 +4546,9 @@
      "type": "STRING",
      "scopes": [],
      "description": "Instant feedback: checkbox tick, switch thumb, hover colour.",
+     "codeSyntax": {
+      "WEB": "var(--wc-motion-duration-instant)"
+     },
      "values": {
       "Value": "100ms"
      }
@@ -4058,6 +4559,9 @@
      "type": "STRING",
      "scopes": [],
      "description": "Small state changes: button press, tooltip, chip select.",
+     "codeSyntax": {
+      "WEB": "var(--wc-motion-duration-fast)"
+     },
      "values": {
       "Value": "150ms"
      }
@@ -4068,6 +4572,9 @@
      "type": "STRING",
      "scopes": [],
      "description": "Default for most UI transitions: tabs, accordions, dropdowns.",
+     "codeSyntax": {
+      "WEB": "var(--wc-motion-duration-normal)"
+     },
      "values": {
       "Value": "250ms"
      }
@@ -4078,6 +4585,9 @@
      "type": "STRING",
      "scopes": [],
      "description": "Larger surfaces: side sheets, drawers, modals entering.",
+     "codeSyntax": {
+      "WEB": "var(--wc-motion-duration-slow)"
+     },
      "values": {
       "Value": "350ms"
      }
@@ -4088,6 +4598,9 @@
      "type": "STRING",
      "scopes": [],
      "description": "Page-level or multi-step transitions.",
+     "codeSyntax": {
+      "WEB": "var(--wc-motion-duration-slower)"
+     },
      "values": {
       "Value": "500ms"
      }
@@ -4098,6 +4611,9 @@
      "type": "STRING",
      "scopes": [],
      "description": "Rare. Onboarding or celebratory moments only.",
+     "codeSyntax": {
+      "WEB": "var(--wc-motion-duration-slowest)"
+     },
      "values": {
       "Value": "700ms"
      }
@@ -4108,6 +4624,9 @@
      "type": "STRING",
      "scopes": [],
      "description": "Most UI transitions (tabs, accordions, button states). MD3 standard.",
+     "codeSyntax": {
+      "WEB": "var(--wc-motion-easing-standard)"
+     },
      "values": {
       "Value": "cubic-bezier(0.4, 0, 0.2, 1)"
      }
@@ -4118,6 +4637,9 @@
      "type": "STRING",
      "scopes": [],
      "description": "Elements entering: modals, drawers, dropdowns opening. Decelerate.",
+     "codeSyntax": {
+      "WEB": "var(--wc-motion-easing-enter)"
+     },
      "values": {
       "Value": "cubic-bezier(0, 0, 0.2, 1)"
      }
@@ -4128,6 +4650,9 @@
      "type": "STRING",
      "scopes": [],
      "description": "Elements leaving: modal dismiss, toast hide, dropdown close. Accelerate.",
+     "codeSyntax": {
+      "WEB": "var(--wc-motion-easing-exit)"
+     },
      "values": {
       "Value": "cubic-bezier(0.4, 0, 1, 1)"
      }
@@ -4138,6 +4663,9 @@
      "type": "STRING",
      "scopes": [],
      "description": "Slight overshoot. Use sparingly: toggle snap, chip add, chat message pop.",
+     "codeSyntax": {
+      "WEB": "var(--wc-motion-easing-spring)"
+     },
      "values": {
       "Value": "cubic-bezier(0.2, 0.8, 0.2, 1)"
      }
@@ -4148,6 +4676,9 @@
      "type": "STRING",
      "scopes": [],
      "description": "Constant speed. Progress bars, spinners, shimmer only.",
+     "codeSyntax": {
+      "WEB": "var(--wc-motion-easing-linear)"
+     },
      "values": {
       "Value": "linear"
      }
@@ -4158,6 +4689,9 @@
      "type": "STRING",
      "scopes": [],
      "description": "No delay.",
+     "codeSyntax": {
+      "WEB": "var(--wc-motion-delay-none)"
+     },
      "values": {
       "Value": "0ms"
      }
@@ -4168,6 +4702,9 @@
      "type": "STRING",
      "scopes": [],
      "description": "Stagger between list items.",
+     "codeSyntax": {
+      "WEB": "var(--wc-motion-delay-short)"
+     },
      "values": {
       "Value": "50ms"
      }
@@ -4178,6 +4715,9 @@
      "type": "STRING",
      "scopes": [],
      "description": "Delay before secondary content appears.",
+     "codeSyntax": {
+      "WEB": "var(--wc-motion-delay-medium)"
+     },
      "values": {
       "Value": "100ms"
      }
@@ -4188,6 +4728,9 @@
      "type": "STRING",
      "scopes": [],
      "description": "Delay before tooltips or non-urgent hints.",
+     "codeSyntax": {
+      "WEB": "var(--wc-motion-delay-long)"
+     },
      "values": {
       "Value": "200ms"
      }

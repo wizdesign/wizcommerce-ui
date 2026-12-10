@@ -1,13 +1,8 @@
 {
+  // tsc typechecks against the packages' source (the "@wizdesign/source" condition in
+  // tsconfig.base.json), so `pnpm typecheck` works before `pnpm build`. Vite resolves the built
+  // packages, as an app would.
   "extends": "../../tsconfig.base.json",
-  "compilerOptions": {
-    "types": ["vite/client"],
-    // Typecheck against the library's source, so `pnpm typecheck` works before `pnpm build`.
-    // Vite still resolves the built package, as an app would.
-    "paths": {
-      "@wizcommerce/ui": ["../../packages/ui/src/index.ts"],
-      "@wizcommerce/ui/*": ["../../packages/ui/src/*/index.ts"]
-    }
-  },
+  "compilerOptions": { "types": ["vite/client"] },
   "include": ["src"]
 }

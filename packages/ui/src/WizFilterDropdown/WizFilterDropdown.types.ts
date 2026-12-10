@@ -1,5 +1,5 @@
 import type { ButtonHTMLAttributes, ReactNode } from "react";
-import type { IconName } from "../icons";
+import type { IconName } from "@wizdesign/icons";
 
 export interface WizFilterDropdownProps extends Omit<
   ButtonHTMLAttributes<HTMLButtonElement>,

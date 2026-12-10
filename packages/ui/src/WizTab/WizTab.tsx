@@ -15,7 +15,7 @@ import {
   visuallyHidden,
 } from "../theme";
 import type { PaletteToken, RadiusToken, SpaceToken } from "../theme";
-import { WizIcon } from "../icons";
+import { WizIcon } from "@wizdesign/icons";
 import type { WizTabProps, WizTabVariant } from "./WizTab.types";
 
 interface Look {

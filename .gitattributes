@@ -2,12 +2,13 @@
 * text=auto eol=lf
 
 # Bulky generated or snapshot files: GitHub collapses them in pull request diffs. Figma token and
-# style data (figma-variables.json, components/*.json, tokens.ts) stays expanded, so it gets reviewed.
+# style data (figma-variables.json, components/*.json, and tokens.ts, tokens.css and tokens.json in
+# packages/tokens) stays expanded, so it gets reviewed.
 pnpm-lock.yaml linguist-generated=true
 design-data/figma-png/** linguist-generated=true
 design-data/assets/** linguist-generated=true
 design-data/figma-icons.json linguist-generated=true
-packages/ui/src/icons/generated/** linguist-generated=true
+packages/icons/src/generated/** linguist-generated=true
 packages/ui/src/**/*.generated.ts linguist-generated=true
 
 # Font files and licence PDFs are binary.

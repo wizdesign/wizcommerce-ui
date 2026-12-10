@@ -1,8 +1,19 @@
-# @wizcommerce/ui
+# WizCommerce design system
 
-WizCommerce's React component library, built from the **WizCommerce Design System (WIP)** Figma
-file (`mYoU1DbajxHWwC58oSpPsS`). Figma is the source of truth for how things look; this repo is
-the source of truth for code.
+WizCommerce's React component library and design tokens, built from the **WizCommerce Design
+System (WIP)** Figma file (`mYoU1DbajxHWwC58oSpPsS`). Figma is the source of truth for how things
+look; this repo is the source of truth for code.
+
+| Package                                | What it holds                                                     | Depends on      |
+| -------------------------------------- | ----------------------------------------------------------------- | --------------- |
+| [`@wizdesign/ui`](packages/ui)         | Theme (`createWizTheme`, `WizThemeProvider`, helpers), components | MUI 9, React 19 |
+| [`@wizdesign/tokens`](packages/tokens) | Tokens as TypeScript, `tokens.json` and `tokens.css`              | nothing         |
+| [`@wizdesign/icons`](packages/icons)   | The 236 Figma icons as React components                           | React           |
+| [`@wizdesign/fonts`](packages/fonts)   | The self-hosted web fonts and their licences (private)            | nothing         |
+
+`@wizdesign/ui` re-exports the tokens and icons, so an app on MUI installs `@wizdesign/ui` and
+`@wizdesign/fonts`. React Native and apps without MUI use `@wizdesign/tokens` and
+`@wizdesign/icons` on their own.
 
 ## Run it
 
@@ -17,14 +28,15 @@ Use Node 24 (`nvm use` reads `.nvmrc`). Run `corepack enable` once, so the pnpm 
 
 ## Commands
 
-| Command                                                      | What it does                                                                          |
-| ------------------------------------------------------------ | ------------------------------------------------------------------------------------- |
-| `pnpm tokens`                                                | Regenerates `packages/ui/src/theme/tokens.ts` from `design-data/figma-variables.json` |
-| `pnpm icons`                                                 | Regenerates the 236 icon components from `design-data/figma-icons.json`               |
-| `pnpm visual [Component]`                                    | Pixel-diffs Storybook stories against Figma PNG exports (Storybook must be running)   |
-| `pnpm compare-stories <base> <head>`                         | Pixel-diffs every story in two Storybook builds (see "Visual regression" below)       |
-| `pnpm build`                                                 | Builds the library (ESM + CJS + types) and the playground                             |
-| `pnpm typecheck` / `pnpm lint` / `pnpm test` / `pnpm format` | TypeScript strict, ESLint, Vitest, Prettier (width 96)                                |
+| Command                                                      | What it does                                                                                                 |
+| ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------------------ |
+| `pnpm tokens`                                                | Regenerates `packages/tokens` from `design-data/figma-variables.json`                                        |
+| `pnpm icons`                                                 | Regenerates the 236 icon components in `packages/icons` from `design-data/figma-icons.json`                  |
+| `pnpm visual [Component]`                                    | Pixel-diffs Storybook stories against Figma PNG exports (Storybook must be running)                          |
+| `pnpm compare-stories <base> <head>`                         | Pixel-diffs every story in two Storybook builds (see "Visual regression" below)                              |
+| `pnpm build`                                                 | Builds every package (ESM + CJS + types), then the playground                                                |
+| `pnpm check:use-client` / `pnpm check:tokens`                | After a build: server components can import what they should; `@wizdesign/tokens` works without React or MUI |
+| `pnpm typecheck` / `pnpm lint` / `pnpm test` / `pnpm format` | TypeScript strict, ESLint, Vitest, Prettier (width 96)                                                       |
 
 How to refresh the Figma snapshots: [scripts/figma/README.md](scripts/figma/README.md).
 
@@ -57,12 +69,13 @@ This check is for changes nobody meant to make. How closely the components match
 ## Layout
 
 ```
+packages/tokens/   @wizdesign/tokens: src/tokens.ts · tokens.css · tokens.json (all generated)
+packages/icons/    @wizdesign/icons: src/generated/ (236 icons + IconName) · createIcon.tsx · WizIcon.tsx
 packages/ui/src/
-  theme/     tokens.ts (generated) · theme.ts · density.tsx · helpers.ts · WizThemeProvider.tsx
-  icons/     generated/ (236 icon components + IconName) · createIcon.tsx · WizIcon.tsx
-  WizX/      one folder per component (from Phase 2)
+  theme/     theme.ts · density.tsx · helpers.ts · WizThemeProvider.tsx · Foundations and Icons stories
+  WizX/      one folder per component
 packages/fonts/    @wizdesign/fonts: the self-hosted web fonts and their licences (private)
-apps/playground/   a sample app that imports only @wizcommerce/ui and @wizdesign/fonts
+apps/playground/   a sample app that imports only @wizdesign/ui and @wizdesign/fonts, built as an app would
 design-data/       read-only snapshots of Figma (variables, icon geometry, PNG exports)
 scripts/           generate-tokens.ts · generate-icons.ts · visual-diff.ts · figma/
 reports/visual/    visual-diff reports per component (report.md is committed; images and JSON are not)
@@ -80,18 +93,19 @@ Text has a monthly page-view limit and may only load on WizCommerce's own domain
 
 ```tsx
 import "@wizdesign/fonts/fonts.css"; // once, at the app's entry point
-import { WizThemeProvider, WizIcon } from "@wizcommerce/ui";
+import { WizThemeProvider, WizIcon } from "@wizdesign/ui";
 
 <WizThemeProvider mode="light" density="desktop">
   <App />
 </WizThemeProvider>;
 ```
 
-Apps only ship the components they import. `@wizcommerce/ui/WizButton` (any component folder,
-plus `theme` and `icons`) imports a single component; the root import works too. Single-component
-imports are ES modules only: `require()` (for example Jest in CommonJS mode) gets the root
-`@wizcommerce/ui`, which is one CommonJS bundle. Components whose icon props take a name
-(`iconLeft="plus"`) still include every icon, because the name is looked up at runtime.
+Apps only ship the components they import. `@wizdesign/ui/WizButton` (any component folder,
+plus `theme`) imports a single component, and `@wizdesign/icons/CheckIcon` a single icon; the root
+import works too. Single-component and single-icon imports are ES modules only: `require()` (for
+example Jest in CommonJS mode) gets the root `@wizdesign/ui`, which is one CommonJS bundle.
+Components whose icon props take a name (`iconLeft="plus"`) still include every icon, because the
+name is looked up at runtime.
 
 For Next.js, only the files with component code are marked `"use client"`: the components,
 `WizThemeProvider`, `DensityProvider` and `useDensity`. Tokens, `createWizTheme`, the theme

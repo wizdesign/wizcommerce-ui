@@ -1,6 +1,6 @@
 import type { CSSObject, Theme } from "@mui/material/styles";
 import { createWizTheme, type WizTokens } from "./theme";
-import { baseSpacing } from "./tokens";
+import { baseSpacing } from "@wizdesign/tokens";
 import type {
   DelayToken,
   Density,
@@ -11,7 +11,7 @@ import type {
   RadiusToken,
   SpaceToken,
   TextStyleName,
-} from "./tokens";
+} from "@wizdesign/tokens";
 
 const px = (n: number) => `${n}px`;
 

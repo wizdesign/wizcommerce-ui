@@ -10,8 +10,8 @@
     "@emotion/react": "^11.14.0",
     "@emotion/styled": "^11.14.1",
     "@mui/material": "^9.6.0",
-    "@wizcommerce/ui": "workspace:*",
     "@wizdesign/fonts": "workspace:*",
+    "@wizdesign/ui": "workspace:*",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
   }

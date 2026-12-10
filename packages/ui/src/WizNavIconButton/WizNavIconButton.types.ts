@@ -1,5 +1,5 @@
 import type { ButtonHTMLAttributes } from "react";
-import type { IconName } from "../icons";
+import type { IconName } from "@wizdesign/icons";
 
 export interface WizNavIconButtonProps extends Omit<
   ButtonHTMLAttributes<HTMLButtonElement>,

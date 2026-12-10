@@ -3,7 +3,7 @@
 import { forwardRef } from "react";
 import { styled } from "@mui/material/styles";
 import { color, corner, ease, focusRing, insideStroke, omitProps } from "../theme";
-import { WizIcon } from "../icons";
+import { WizIcon } from "@wizdesign/icons";
 import type { WizNavIconButtonProps } from "./WizNavIconButton.types";
 
 const Root = styled("button", { shouldForwardProp: omitProps("size", "on") })<{

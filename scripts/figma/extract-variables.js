@@ -49,6 +49,8 @@ const out = {
           type: v.resolvedType,
           scopes: v.scopes,
           description: v.description,
+          // Figma's code syntax: the CSS variable name designers see in Dev Mode.
+          codeSyntax: v.codeSyntax,
           values,
         };
       }),
