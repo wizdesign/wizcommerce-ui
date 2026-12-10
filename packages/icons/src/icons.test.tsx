@@ -43,6 +43,16 @@ describe("icons", () => {
     rerender(<PlusIcon size={48} />);
     expect(svg()).toHaveAttribute("stroke-width", "0.75");
   });
+  it("reads px strings for the Tabler stroke and keeps other units proportional", () => {
+    const { container, rerender } = render(<PlusIcon size="16px" />);
+    const svg = () => container.querySelector("svg")!;
+    expect(svg()).toHaveAttribute("width", "16px");
+    expect(svg()).toHaveAttribute("stroke-width", "2.25");
+    rerender(<PlusIcon size="20" />);
+    expect(svg()).toHaveAttribute("stroke-width", "1.8"); // 1.8 units × 20/24 = 1.5 px
+    rerender(<PlusIcon size="1em" />);
+    expect(svg()).toHaveAttribute("stroke-width", "1.5"); // 1.5 of 24 units, scaling with the icon
+  });
   it("keeps Figma strokes at 1.5 px whatever the size", () => {
     const { container } = render(<WaveIcon size={16} />);
     const stroked = container.querySelector("[stroke-width]")!;

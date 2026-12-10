@@ -28,14 +28,17 @@
  * Only 24 px icons whose strokes are all 1.5 px can move to Tabler, so a swap never changes an
  * icon's size or weight. Brand marks always stay.
  *
- * Re-run when design-data/figma-icons.json or the Tabler version changes. It needs Playwright's
- * Chromium. Usage: pnpm map-icons
+ * Each entry also stores a fingerprint of the Figma drawing it was decided on, and pnpm icons
+ * stops when a drawing no longer matches, so a redrawn icon is always re-checked. Re-run when
+ * design-data/figma-icons.json or the Tabler version changes. It needs Playwright's Chromium.
+ * Usage: pnpm map-icons
  */
 import { readFileSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { chromium } from "playwright";
+import { fingerprint, type DrawnLayer } from "./figma/fingerprint";
 import { kebab } from "./figma/naming";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
@@ -61,20 +64,11 @@ const tabler = JSON.parse(
   readFileSync(resolve(tablerDir, "tabler-nodes-outline.json"), "utf8"),
 ) as Record<string, [string, Record<string, string>][]>;
 
-interface El {
-  tf: string;
-  fills: unknown[];
-  strokes: unknown[];
-  sw?: number;
-  cap?: string;
-  join?: string;
-  paths?: { d: string; rule: string }[];
-}
 interface FigmaIcon {
   name: string;
   w: number;
   h: number;
-  els: El[];
+  els: DrawnLayer[];
 }
 const { icons } = JSON.parse(readFileSync(FIGMA, "utf8")) as { icons: FigmaIcon[] };
 
@@ -88,14 +82,17 @@ function figmaSvg(icon: FigmaIcon) {
     const stroke = e.strokes.length > 0 && e.sw;
     const fill = e.fills.length > 0;
     if (!stroke && !fill) continue;
-    for (const p of e.paths ?? []) {
-      const strokeAttrs = stroke
+    const paint =
+      `transform="${esc(e.tf)}" fill="${fill ? "#000" : "none"}"` +
+      (stroke
         ? ` stroke="#000" stroke-width="${e.sw}" stroke-linecap="${CAP[e.cap ?? "NONE"] ?? "round"}" stroke-linejoin="${(e.join ?? "round").toLowerCase()}"`
-        : "";
+        : "");
+    // The same layers pnpm icons draws: paths, rectangles, and outlined text.
+    if (e.type === "RECTANGLE")
+      parts.push(`<rect width="${e.w}" height="${e.h}" rx="${e.rx ?? 0}" ${paint}/>`);
+    for (const p of e.paths ?? e.fillGeo ?? []) {
       const rule = p.rule === "EVENODD" ? ` fill-rule="evenodd"` : "";
-      parts.push(
-        `<path transform="${esc(e.tf)}" d="${esc(p.d)}" fill="${fill ? "#000" : "none"}"${rule}${strokeAttrs}/>`,
-      );
+      parts.push(`<path d="${esc(p.d)}"${rule} ${paint}/>`);
     }
   }
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${icon.w} ${icon.h}" width="PX" height="PX">${parts.join("")}</svg>`;
@@ -242,18 +239,27 @@ const scored = await page.evaluate(
 await browser.close();
 
 type Entry =
-  | { source: "tabler"; tabler: string; score: number; approved?: true }
-  | { source: "figma"; reason: string; closest?: string; score?: number; strict?: number };
+  | { source: "tabler"; tabler: string; score: number; approved?: true; drawing: string }
+  | {
+      source: "figma";
+      reason: string;
+      closest?: string;
+      score?: number;
+      strict?: number;
+      drawing: string;
+    };
 const round = (n: number) => Math.round(n * 1000) / 1000;
 const map: Record<string, Entry> = {};
 for (const [i, s] of scored.icons.entries()) {
   const icon = icons[i]!;
   const why = ineligible(icon);
+  // What the Figma drawing was when this was decided: pnpm icons checks it is unchanged.
+  const drawing = fingerprint(icon);
   // For icons that stay: the closest Tabler icon, its 48 px score and its strict score.
   const closest = s.best
     ? { closest: s.best.tabler, score: round(s.best.loose), strict: round(s.best.strict) }
     : {};
-  if (why) map[s.name] = { source: "figma", reason: why, ...closest };
+  if (why) map[s.name] = { source: "figma", reason: why, ...closest, drawing };
   else if (APPROVED[s.name]) {
     const t = APPROVED[s.name]!;
     if (!tabler[t]) throw new Error(`APPROVED: Tabler has no outline icon "${t}"`);
@@ -262,14 +268,20 @@ for (const [i, s] of scored.icons.entries()) {
       tabler: t,
       score: round(s.best?.strict ?? 0),
       approved: true,
+      drawing,
     };
   } else if (KEEP_FIGMA.has(s.name))
-    map[s.name] = { source: "figma", reason: "kept", ...closest };
+    map[s.name] = { source: "figma", reason: "kept", ...closest, drawing };
   else if (s.same && s.same.strict >= EXACT)
-    map[s.name] = { source: "tabler", tabler: s.name, score: round(s.same.strict) };
+    map[s.name] = { source: "tabler", tabler: s.name, score: round(s.same.strict), drawing };
   else if (s.best && s.best.strict >= EXACT)
-    map[s.name] = { source: "tabler", tabler: s.best.tabler, score: round(s.best.strict) };
-  else map[s.name] = { source: "figma", reason: "custom", ...closest };
+    map[s.name] = {
+      source: "tabler",
+      tabler: s.best.tabler,
+      score: round(s.best.strict),
+      drawing,
+    };
+  else map[s.name] = { source: "figma", reason: "custom", ...closest, drawing };
 }
 
 const sorted = Object.fromEntries(Object.entries(map).sort(([a], [b]) => a.localeCompare(b)));

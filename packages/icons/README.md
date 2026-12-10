@@ -12,7 +12,9 @@ exact copy, or when design approves Tabler's drawing (`APPROVED` in `scripts/map
 
 Don't edit `src/generated/` by hand. `pnpm icons` regenerates it from
 `design-data/figma-icons.json` and `design-data/tabler-map.json`; `pnpm map-icons` rebuilds the
-map when the Figma icons or the Tabler version change.
+map when the Figma icons or the Tabler version change. The map records a fingerprint of each Figma
+drawing, so `pnpm icons` stops if an icon has been redrawn since, until `pnpm map-icons` has
+checked it against Tabler again.
 
 ```tsx
 import { CheckIcon } from "@wizdesign/icons/CheckIcon"; // ships one icon
@@ -27,17 +29,22 @@ Components take icons as components, e.g. `<WizButton iconLeft={PlusIcon} />`, s
 only the icons it uses.
 
 Every icon draws in `currentColor`, so it takes the surrounding text colour, and keeps a 1.5 px
-stroke at every size, as in Figma. Icons have no `"use client"`, so React Server Components can
+stroke at every size, as in Figma. Give `size` in px (`16`, `"16px"`) for that: with other units,
+such as `"1em"`, Tabler-drawn icons keep a stroke proportional to their size instead. Icons have no `"use client"`, so React Server Components can
 render them.
 
 Any other Tabler icon can join the set with the same look:
 
 ```tsx
-import { IconRocket } from "@tabler/icons-react";
+import IconRocket from "@tabler/icons-react/icons/IconRocket";
 import { fromTabler } from "@wizdesign/icons";
 
 export const RocketIcon = fromTabler("rocket", IconRocket);
 ```
+
+Import Tabler's file for the icon, as above, not `{ IconRocket } from "@tabler/icons-react"`: the
+package root re-exports all of Tabler's icons, which a dev server such as Vite loads in full. The
+generated icons do the same.
 
 Single-icon entries (`@wizdesign/icons/CheckIcon`) are ES modules only. `require()` gets the root
 `@wizdesign/icons`.
