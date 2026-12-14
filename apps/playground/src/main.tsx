@@ -10,7 +10,7 @@ import {
   textStyle,
   useDensity,
   type ColorMode,
-} from "@wiz-design/ui";
+} from "@wizdesign/ui";
 
 // Phase 1 placeholder: proves the published package, theme, density and icons work in an app.
 // Real screens arrive once the atoms are built.

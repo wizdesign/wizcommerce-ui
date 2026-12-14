@@ -12,7 +12,7 @@ import {
   textStyle,
 } from "../theme";
 import type { PaletteToken, TextStyleName } from "../theme";
-import { InfoCircleIcon } from "@wiz-design/icons/InfoCircleIcon";
+import { InfoCircleIcon } from "@wizdesign/icons/InfoCircleIcon";
 import { WizTooltip } from "../WizTooltip";
 import type { WizBadgeColor, WizBadgeProps } from "./WizBadge.types";
 

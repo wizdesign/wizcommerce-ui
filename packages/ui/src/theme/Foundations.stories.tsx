@@ -12,7 +12,7 @@ import {
   textStyles,
   type PaletteToken,
   type TextStyleName,
-} from "@wiz-design/tokens";
+} from "@wizdesign/tokens";
 
 const meta: Meta = { title: "Foundations/Tokens", parameters: { layout: "padded" } };
 export default meta;

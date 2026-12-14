@@ -14,8 +14,7 @@ concurrency:
 permissions:
   contents: write # version commits and release tags
   pull-requests: write # the "Version packages" pull request
-  packages: write # @wizdesign/fonts on GitHub Packages
-  id-token: write # npm trusted publishing: npm trusts this workflow, no npm token stored
+  packages: write # publishing to GitHub Packages
 
 jobs:
   release:
@@ -36,19 +35,12 @@ jobs:
 
       - run: pnpm install --frozen-lockfile
 
-      # @wizdesign/fonts publishes to GitHub Packages with this workflow's token. The
-      # @wiz-design/* packages publish to npm through trusted publishing, so npm needs no token
-      # here. NPM_TOKEN is only for the very first publish, before trusted publishing can be set
-      # up on npmjs.com; delete the secret afterwards.
+      # Every package publishes to GitHub Packages with this workflow's own token: no other
+      # credential is stored.
       - name: Registry credentials
-        run: |
-          echo "//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}" >> ~/.npmrc
-          if [ -n "${NPM_TOKEN}" ]; then
-            echo "//registry.npmjs.org/:_authToken=${NPM_TOKEN}" >> ~/.npmrc
-          fi
+        run: echo "//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}" >> ~/.npmrc
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
 
       - uses: changesets/action@v1
         with:

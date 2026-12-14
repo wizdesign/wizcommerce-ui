@@ -1,7 +1,7 @@
-// @wiz-design/ui — public exports. The theme re-exports @wiz-design/tokens; the icons come from
-// @wiz-design/icons, so an app can import everything from this one package.
+// @wizdesign/ui — public exports. The theme re-exports @wizdesign/tokens; the icons come from
+// @wizdesign/icons, so an app can import everything from this one package.
 export * from "./theme";
-export * from "@wiz-design/icons";
+export * from "@wizdesign/icons";
 
 // Atoms
 export * from "./WizActionChip";

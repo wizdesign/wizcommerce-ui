@@ -4,16 +4,16 @@ WizCommerce's React component library and design tokens, built from the **WizCom
 System (WIP)** Figma file (`mYoU1DbajxHWwC58oSpPsS`). Figma is the source of truth for how things
 look; this repo is the source of truth for code.
 
-| Package                                 | What it holds                                                     | Depends on      |
-| --------------------------------------- | ----------------------------------------------------------------- | --------------- |
-| [`@wiz-design/ui`](packages/ui)         | Theme (`createWizTheme`, `WizThemeProvider`, helpers), components | MUI 9, React 19 |
-| [`@wiz-design/tokens`](packages/tokens) | Tokens as TypeScript, `tokens.json` and `tokens.css`              | nothing         |
-| [`@wiz-design/icons`](packages/icons)   | The 236 Figma icons as React components, most drawn by Tabler     | React, Tabler   |
-| [`@wizdesign/fonts`](packages/fonts)    | The self-hosted web fonts and their licences (private)            | nothing         |
+| Package                                | What it holds                                                     | Depends on      |
+| -------------------------------------- | ----------------------------------------------------------------- | --------------- |
+| [`@wizdesign/ui`](packages/ui)         | Theme (`createWizTheme`, `WizThemeProvider`, helpers), components | MUI 9, React 19 |
+| [`@wizdesign/tokens`](packages/tokens) | Tokens as TypeScript, `tokens.json` and `tokens.css`              | nothing         |
+| [`@wizdesign/icons`](packages/icons)   | The 236 Figma icons as React components, most drawn by Tabler     | React, Tabler   |
+| [`@wizdesign/fonts`](packages/fonts)   | The self-hosted web fonts and their licences (private)            | nothing         |
 
-`@wiz-design/ui` re-exports the tokens and icons, so an app on MUI installs `@wiz-design/ui` and
-`@wizdesign/fonts`. React Native and apps without MUI use `@wiz-design/tokens` and
-`@wiz-design/icons` on their own.
+`@wizdesign/ui` re-exports the tokens and icons, so an app on MUI installs `@wizdesign/ui` and
+`@wizdesign/fonts`. React Native and apps without MUI use `@wizdesign/tokens` and
+`@wizdesign/icons` on their own.
 
 ## Run it
 
@@ -36,7 +36,7 @@ Use Node 24 (`nvm use` reads `.nvmrc`). Run `corepack enable` once, so the pnpm 
 | `pnpm visual [Component]`                                    | Pixel-diffs Storybook stories against Figma PNG exports (Storybook must be running)                            |
 | `pnpm compare-stories <base> <head>`                         | Pixel-diffs every story in two Storybook builds (see "Visual regression" below)                                |
 | `pnpm build`                                                 | Builds every package (ESM + CJS + types), then the playground                                                  |
-| `pnpm check:use-client` / `pnpm check:tokens`                | After a build: server components can import what they should; `@wiz-design/tokens` works without React or MUI  |
+| `pnpm check:use-client` / `pnpm check:tokens`                | After a build: server components can import what they should; `@wizdesign/tokens` works without React or MUI   |
 | `pnpm check:pack`                                            | After a build: what each package would publish, and to which registry (see "Releasing")                        |
 | `pnpm changeset`                                             | Records a package change for the next release (see "Releasing")                                                |
 | `pnpm typecheck` / `pnpm lint` / `pnpm test` / `pnpm format` | TypeScript strict, ESLint, Vitest, Prettier (width 96)                                                         |
@@ -79,31 +79,25 @@ On `main`, the **Release** workflow keeps a "Version packages" pull request open
 versions and changelogs. Merging it publishes every package whose new version isn't on its
 registry yet, and tags it:
 
-- `@wiz-design/tokens`, `@wiz-design/icons`, `@wiz-design/ui`: public npm, through npm's trusted
-  publishing (npm trusts this repository's Release workflow, so no npm token is stored).
-- `@wizdesign/fonts`: GitHub Packages, privately, with the workflow's own token.
+All four packages go to GitHub Packages, privately, with the workflow's own token: no other
+credential is stored. `pnpm check:pack`, in CI and before every publish, fails if a package would
+go to any other registry (the fonts are licensed and must never be public), or would ship stories,
+tests, sources or a `workspace:` range.
 
-`pnpm check:pack`, in CI and before every publish, fails if the fonts package would go anywhere
-but GitHub Packages, or if a package would ship stories, tests, sources or a `workspace:` range.
-
-**One-time setup** (repository and npm admins):
-
-1. In the repository's Settings → Actions → General, allow GitHub Actions to create pull requests.
-2. For the first publish only: add an `NPM_TOKEN` secret, a granular npm token with write access
-   to the `wiz-design` organisation's packages, then merge the first "Version packages" pull request.
-3. On npmjs.com, for each `@wiz-design/*` package: Settings → Trusted publishing → GitHub Actions,
-   repository `wizdesign/wizcommerce-ui`, workflow `release.yml`. Then delete the `NPM_TOKEN` secret.
+**One-time setup** (organisation and repository admins): allow GitHub Actions to create pull
+requests, first in the organisation's Settings → Actions → General, then in the repository's.
+Without it the Release workflow can't open the "Version packages" pull request.
 
 ## Layout
 
 ```
-packages/tokens/   @wiz-design/tokens: src/tokens.ts · tokens.css · tokens.json (all generated)
-packages/icons/    @wiz-design/icons: src/generated/ (236 icons + IconName) · createIcon.tsx · fromTabler.tsx · WizIcon.tsx
+packages/tokens/   @wizdesign/tokens: src/tokens.ts · tokens.css · tokens.json (all generated)
+packages/icons/    @wizdesign/icons: src/generated/ (236 icons + IconName) · createIcon.tsx · fromTabler.tsx · WizIcon.tsx
 packages/ui/src/
   theme/     theme.ts · density.tsx · helpers.ts · WizThemeProvider.tsx · Foundations and Icons stories
   WizX/      one folder per component
 packages/fonts/    @wizdesign/fonts: the self-hosted web fonts and their licences (private)
-apps/playground/   a sample app that imports only @wiz-design/ui and @wizdesign/fonts, built as an app would
+apps/playground/   a sample app that imports only @wizdesign/ui and @wizdesign/fonts, built as an app would
 design-data/       read-only snapshots of Figma (variables, icon geometry, PNG exports)
 scripts/           generate-tokens.ts · generate-icons.ts · map-tabler-icons.ts · visual-diff.ts · figma/
 reports/visual/    visual-diff reports per component (report.md is committed; images and JSON are not)
@@ -117,29 +111,22 @@ to upgrade before adopting this library; MUI's migration guides cover v5 → v9.
 
 ### Installing
 
-`@wiz-design/ui`, `@wiz-design/tokens` and `@wiz-design/icons` are public on npm and install like
-any other package:
-
-```bash
-pnpm add @wiz-design/ui @mui/material @emotion/react @emotion/styled
-```
-
-`@wizdesign/fonts` (no hyphen) is private, on GitHub Packages, because the fonts are licensed.
-An app that uses it adds this to its `.npmrc`, committed:
+The packages are private, on GitHub Packages. An app adds this to its `.npmrc`, committed:
 
 ```ini
 @wizdesign:registry=https://npm.pkg.github.com
 //npm.pkg.github.com/:_authToken=${GITHUB_PACKAGES_TOKEN}
 ```
 
+Only `@wizdesign/*` comes from GitHub; every other package still comes from npm.
 `GITHUB_PACKAGES_TOKEN` is a GitHub personal access token (classic) with only the
 `read:packages` scope, from someone in the `wizdesign` organisation. Set it in each developer's
 shell, in CI and in the hosting provider's build settings (for example a Vercel environment
 variable); never commit the token itself. In this organisation's GitHub Actions,
-`${{ secrets.GITHUB_TOKEN }}` works instead, once the package grants that repository access. Then:
+`${{ secrets.GITHUB_TOKEN }}` works instead, once the packages grant that repository access. Then:
 
 ```bash
-pnpm add @wizdesign/fonts
+pnpm add @wizdesign/ui @wizdesign/fonts @mui/material @emotion/react @emotion/styled
 ```
 
 Fonts come from `@wizdesign/fonts`. It holds licensed files, so read
@@ -148,17 +135,17 @@ Text has a monthly page-view limit and may only load on WizCommerce's own domain
 
 ```tsx
 import "@wizdesign/fonts/fonts.css"; // once, at the app's entry point
-import { WizThemeProvider, WizIcon } from "@wiz-design/ui";
+import { WizThemeProvider, WizIcon } from "@wizdesign/ui";
 
 <WizThemeProvider mode="light" density="desktop">
   <App />
 </WizThemeProvider>;
 ```
 
-Apps only ship the components they import. `@wiz-design/ui/WizButton` (any component folder,
-plus `theme`) imports a single component, and `@wiz-design/icons/CheckIcon` a single icon; the root
+Apps only ship the components they import. `@wizdesign/ui/WizButton` (any component folder,
+plus `theme`) imports a single component, and `@wizdesign/icons/CheckIcon` a single icon; the root
 import works too. Single-component and single-icon imports are ES modules only: `require()` (for
-example Jest in CommonJS mode) gets the root `@wiz-design/ui`, which is one CommonJS bundle.
+example Jest in CommonJS mode) gets the root `@wizdesign/ui`, which is one CommonJS bundle.
 Icon props take a component, e.g. `iconLeft={PlusIcon}`, so a component ships only the icons
 passed to it. `<WizIcon name="plus" />` is there for icons chosen at runtime (from data, say); it
 includes every icon.

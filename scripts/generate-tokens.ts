@@ -1,5 +1,5 @@
 /**
- * Generates @wiz-design/tokens from the Figma variable snapshot:
+ * Generates @wizdesign/tokens from the Figma variable snapshot:
  *
  *   - packages/tokens/src/tokens.ts: the values the theme and components use.
  *   - packages/tokens/tokens.css: the same values as --wc-* CSS variables, named after Figma's

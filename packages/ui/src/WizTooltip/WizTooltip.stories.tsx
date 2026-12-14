@@ -3,7 +3,7 @@ import { WizButton } from "../WizButton";
 import { WizBadge } from "../WizBadge";
 import { WizTooltip } from "./WizTooltip";
 import { pick } from "../_story/controls";
-import { MoreActionsIcon } from "@wiz-design/icons";
+import { MoreActionsIcon } from "@wizdesign/icons";
 
 const meta: Meta<typeof WizTooltip> = {
   title: "Atoms/WizTooltip",

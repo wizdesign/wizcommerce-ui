@@ -1,6 +1,6 @@
 import { render, screen } from "@testing-library/react";
 import { WizFilterDropdown } from "./WizFilterDropdown";
-import { ChevronDownIcon } from "@wiz-design/icons";
+import { ChevronDownIcon } from "@wizdesign/icons";
 
 describe("WizFilterDropdown", () => {
   it("is a menu button that says whether it's open", () => {

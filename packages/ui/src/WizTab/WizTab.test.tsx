@@ -1,6 +1,6 @@
 import { render, screen } from "@testing-library/react";
 import { WizTab } from "./WizTab";
-import { GridViewIcon } from "@wiz-design/icons";
+import { GridViewIcon } from "@wizdesign/icons";
 
 describe("WizTab", () => {
   it("is a tab; only the selected one is in the Tab order; badges are read in the name", () => {

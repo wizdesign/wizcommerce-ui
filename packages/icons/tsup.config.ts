@@ -36,7 +36,7 @@ const tablerRoot: EsbuildPlugin = {
 export default defineConfig([
   {
     ...shared,
-    // ESM, one entry per icon with shared chunks, so `@wiz-design/icons/CheckIcon` ships one icon.
+    // ESM, one entry per icon with shared chunks, so `@wizdesign/icons/CheckIcon` ships one icon.
     // Icons and createIcon have no React state or context, so no "use client": server components
     // can render them.
     entry: ["src/index.ts", "src/generated/*.tsx"],
@@ -45,7 +45,7 @@ export default defineConfig([
   },
   {
     ...shared,
-    // CommonJS as one bundle for `require("@wiz-design/icons")`.
+    // CommonJS as one bundle for `require("@wizdesign/icons")`.
     entry: ["src/index.ts"],
     format: ["cjs"],
     splitting: false,

@@ -1,6 +1,6 @@
 import type { FigmaMapping } from "../_story/figma";
 import { WizNavIconButton } from "./WizNavIconButton";
-import { HeartIcon } from "@wiz-design/icons";
+import { HeartIcon } from "@wizdesign/icons";
 
 const mapping: FigmaMapping = {
   render: (p) => (

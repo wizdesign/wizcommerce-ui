@@ -1,9 +1,9 @@
 ---
-"@wiz-design/tokens": minor
-"@wiz-design/icons": minor
-"@wiz-design/ui": minor
+"@wizdesign/tokens": minor
+"@wizdesign/icons": minor
+"@wizdesign/ui": minor
 "@wizdesign/fonts": minor
 ---
 
-First release: tokens, icons and components on public npm as `@wiz-design/*`, fonts privately on
-GitHub Packages as `@wizdesign/fonts`.
+First release: `@wizdesign/tokens`, `@wizdesign/icons`, `@wizdesign/ui` and `@wizdesign/fonts`,
+privately on GitHub Packages.

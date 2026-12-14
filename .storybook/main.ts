@@ -26,10 +26,10 @@ const config: StorybookConfig = {
       esbuild: { ...(config.esbuild || {}), jsx: "automatic" },
       resolve: {
         ...config.resolve,
-        // @wiz-design/tokens and @wiz-design/icons load from their source, so Storybook needs no
+        // @wizdesign/tokens and @wizdesign/icons load from their source, so Storybook needs no
         // build of them first.
         conditions: [
-          "@wiz-design/source",
+          "@wizdesign/source",
           ...(config.resolve?.conditions ?? defaultClientConditions),
         ],
       },

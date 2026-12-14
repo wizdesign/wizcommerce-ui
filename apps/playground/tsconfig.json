@@ -1,5 +1,5 @@
 {
-  // tsc typechecks against the packages' source (the "@wiz-design/source" condition in
+  // tsc typechecks against the packages' source (the "@wizdesign/source" condition in
   // tsconfig.base.json), so `pnpm typecheck` works before `pnpm build`. Vite resolves the built
   // packages, as an app would.
   "extends": "../../tsconfig.base.json",

@@ -39,7 +39,7 @@ export default tseslint.config(
     rules: { "no-restricted-syntax": "off" },
   },
   {
-    // The @wiz-design/icons root imports all 236 icons (WizIcon looks names up in all of them), so a
+    // The @wizdesign/icons root imports all 236 icons (WizIcon looks names up in all of them), so a
     // component that takes anything but types from it ships every icon. Components import single
     // icons from their own entry and take icon props as components.
     files: ["packages/ui/src/Wiz*/**/*.tsx"],
@@ -50,10 +50,10 @@ export default tseslint.config(
         {
           patterns: [
             {
-              regex: "^@wiz-design/icons$",
+              regex: "^@wizdesign/icons$",
               allowImportNames: ["WizIconComponent", "WizIconProps", "IconName"],
               message:
-                'Import single icons from their own entry, e.g. "@wiz-design/icons/CheckIcon".',
+                'Import single icons from their own entry, e.g. "@wizdesign/icons/CheckIcon".',
             },
           ],
         },

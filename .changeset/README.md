@@ -11,5 +11,4 @@ creates here.
 Changes that ship nothing (stories, tests, CI, docs) need no changeset.
 
 On `main`, the Release workflow keeps a "Version packages" pull request open with the bumped
-versions and changelogs. Merging it publishes: `@wiz-design/tokens`, `@wiz-design/icons` and
-`@wiz-design/ui` to public npm, and `@wizdesign/fonts` privately to GitHub Packages.
+versions and changelogs. Merging it publishes the packages privately to GitHub Packages.

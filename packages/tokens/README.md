@@ -1,15 +1,15 @@
-# @wiz-design/tokens
+# @wizdesign/tokens
 
 The WizCommerce design system's tokens (colours, spacing, radii, text styles, elevation and
 motion), generated from the Figma file's variables. It has no dependencies, so it works in React
-Native, in apps without MUI and in plain CSS. `@wiz-design/ui` re-exports all of it.
+Native, in apps without MUI and in plain CSS. `@wizdesign/ui` re-exports all of it.
 
 Don't edit the files by hand: `pnpm tokens` regenerates them from `design-data/figma-variables.json`.
 
 ## In TypeScript or JavaScript
 
 ```ts
-import { palette, spacing, radius, textStyles } from "@wiz-design/tokens";
+import { palette, spacing, radius, textStyles } from "@wizdesign/tokens";
 
 palette.light["primary/main"]; // "#fd691f"
 spacing.desktop["component/sm"]; // 8 (px)
@@ -17,13 +17,13 @@ radius.desktop.md; // 8 (px)
 textStyles["Text/SM/Medium"]; // { family: "body", fontWeight: 500, size: "text-sm", … }
 ```
 
-ES modules and CommonJS both work. The same values are in `@wiz-design/tokens/tokens.json` for
+ES modules and CommonJS both work. The same values are in `@wizdesign/tokens/tokens.json` for
 tools that read JSON.
 
 ## In CSS
 
 ```ts
-import "@wiz-design/tokens/tokens.css"; // once, at the app's entry point
+import "@wizdesign/tokens/tokens.css"; // once, at the app's entry point
 ```
 
 ```css

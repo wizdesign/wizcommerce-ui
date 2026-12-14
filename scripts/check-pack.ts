@@ -2,8 +2,8 @@
  * Checks what each package would publish, from the tarball `pnpm pack` makes (the same one
  * `changeset publish` uploads). Run after `pnpm build`.
  *
- * - Registry: @wizdesign/fonts holds licensed fonts, so it may only go to GitHub Packages, never
- *   to public npm. Every other package goes to public npm.
+ * - Registry: every package publishes to GitHub Packages, privately. None may go to public npm:
+ *   @wizdesign/fonts holds licensed fonts, and the design system isn't public.
  * - Contents: no stories, tests, Code Connect files or sources; every file that `exports`
  *   points at is in the tarball.
  * - Dependencies: no `workspace:` ranges left in the published package.json.
@@ -15,7 +15,6 @@ import path from "node:path";
 
 const root = path.resolve(import.meta.dirname, "..");
 const GITHUB = "https://npm.pkg.github.com";
-const PRIVATE = new Set(["@wizdesign/fonts"]);
 const FORBIDDEN = [
   /\.stories\.[jt]sx?$/,
   /\.test\.[jt]sx?$/,
@@ -64,21 +63,11 @@ try {
     const { name } = manifest;
     const registry = manifest.publishConfig?.registry;
 
-    if (PRIVATE.has(name)) {
-      if (registry !== GITHUB)
-        problems.push(`${name}: must publish to ${GITHUB}, not public npm`);
-      if (manifest.publishConfig?.access === "public") {
-        problems.push(
-          `${name}: holds licensed fonts, so publishConfig.access can't be "public"`,
-        );
-      }
-    } else {
-      if (registry) problems.push(`${name}: publishes to ${registry}; expected public npm`);
-      if (manifest.publishConfig?.access !== "public") {
-        problems.push(
-          `${name}: needs publishConfig.access "public" (scoped packages default to private)`,
-        );
-      }
+    if (registry !== GITHUB) {
+      problems.push(`${name}: publishes to ${registry ?? "public npm"}; must be ${GITHUB}`);
+    }
+    if (manifest.publishConfig?.access === "public") {
+      problems.push(`${name}: publishConfig.access is "public"; the packages stay private`);
     }
 
     const dest = path.join(out, dir);
@@ -109,7 +98,7 @@ try {
 
     const size = readFileSync(tarball).length;
     console.log(
-      `${name}@${manifest.version}: ${files.length} files, ${(size / 1024).toFixed(1)} KB → ${registry ?? "npm (public)"}`,
+      `${name}@${manifest.version}: ${files.length} files, ${(size / 1024).toFixed(1)} KB → ${registry}`,
     );
   }
 } finally {

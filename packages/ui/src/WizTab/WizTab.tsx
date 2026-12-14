@@ -15,8 +15,8 @@ import {
   visuallyHidden,
 } from "../theme";
 import type { PaletteToken, RadiusToken, SpaceToken } from "../theme";
-import { ChevronDownIcon } from "@wiz-design/icons/ChevronDownIcon";
-import { ListViewIcon } from "@wiz-design/icons/ListViewIcon";
+import { ChevronDownIcon } from "@wizdesign/icons/ChevronDownIcon";
+import { ListViewIcon } from "@wizdesign/icons/ListViewIcon";
 import type { WizTabProps, WizTabVariant } from "./WizTab.types";
 
 interface Look {

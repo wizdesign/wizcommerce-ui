@@ -8,14 +8,14 @@ const shared: Options = {
   // "use client". The plugin carries that onto the output files that contain them and nothing
   // else, so Next.js server components can still read tokens and call createWizTheme.
   esbuildPlugins: [addUseClientDirectives()],
-  // @wiz-design/tokens and @wiz-design/icons stay separate packages: apps get one copy of each.
+  // @wizdesign/tokens and @wizdesign/icons stay separate packages: apps get one copy of each.
   external: [
     "react",
     "react-dom",
     "@mui/material",
     "@emotion/react",
     "@emotion/styled",
-    /^@wiz-design\//,
+    /^@wizdesign\//,
   ],
   esbuildOptions(options) {
     options.jsx = "automatic";
@@ -24,13 +24,13 @@ const shared: Options = {
 
 type EsbuildPlugin = NonNullable<Options["esbuildPlugins"]>[number];
 
-// Single-icon entries (`@wiz-design/icons/CheckIcon`) are ESM only, like this package's component
+// Single-icon entries (`@wizdesign/icons/CheckIcon`) are ESM only, like this package's component
 // entries. The CommonJS bundle requires the icons package as a whole instead.
 const iconsAsOnePackage: EsbuildPlugin = {
   name: "icons-as-one-package",
   setup(build) {
-    build.onResolve({ filter: /^@wiz-design\/icons\/./ }, () => ({
-      path: "@wiz-design/icons",
+    build.onResolve({ filter: /^@wizdesign\/icons\/./ }, () => ({
+      path: "@wizdesign/icons",
       external: true,
     }));
   },
@@ -41,7 +41,7 @@ export default defineConfig([
   {
     ...shared,
     // ESM, one entry per component folder (plus theme) with shared chunks, so apps only ship
-    // what they import. `@wiz-design/ui/WizButton` imports a single component.
+    // what they import. `@wizdesign/ui/WizButton` imports a single component.
     // theme/core isn't a public import. It is an entry so that esbuild puts the server-safe
     // theme code in chunks of its own: esbuild groups modules by the entries that reach them,
     // and without it the theme modules and the client density context share one chunk.
@@ -51,7 +51,7 @@ export default defineConfig([
   },
   {
     ...shared,
-    // CommonJS as one bundle for `require("@wiz-design/ui")`. Split CJS bundles would each get
+    // CommonJS as one bundle for `require("@wizdesign/ui")`. Split CJS bundles would each get
     // their own copy of shared React context (density, theme fallback), which breaks it. The
     // bundle holds component code, so the whole file is "use client".
     entry: ["src/index.ts"],
@@ -59,7 +59,7 @@ export default defineConfig([
     splitting: false,
     // tsup's own external check runs before esbuildPlugins; noExternal makes it pass these paths
     // on to iconsAsOnePackage.
-    noExternal: [/^@wiz-design\/icons\/./],
+    noExternal: [/^@wizdesign\/icons\/./],
     esbuildPlugins: [addUseClientDirectives(), iconsAsOnePackage],
   },
 ]);

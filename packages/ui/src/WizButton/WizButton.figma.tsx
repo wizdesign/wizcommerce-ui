@@ -1,7 +1,7 @@
 import type { FigmaMapping } from "../_story/figma";
 import { WizButton } from "./WizButton";
 import type { WizButtonVariant } from "./WizButton.types";
-import { ChevronRightIcon, PlusIcon } from "@wiz-design/icons";
+import { ChevronRightIcon, PlusIcon } from "@wizdesign/icons";
 
 const VARIANT: Record<string, WizButtonVariant> = {
   Primary: "primary",

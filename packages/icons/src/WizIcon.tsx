@@ -8,7 +8,7 @@ export interface WizIconByNameProps extends WizIconProps {
 
 /**
  * Renders an icon by name, for icons chosen at runtime (from data, say). It includes every icon:
- * import single icons (`@wiz-design/icons/CheckIcon`) when the icon is known.
+ * import single icons (`@wizdesign/icons/CheckIcon`) when the icon is known.
  */
 export const WizIcon = forwardRef<SVGSVGElement, WizIconByNameProps>(function WizIcon(
   { name, ...rest },

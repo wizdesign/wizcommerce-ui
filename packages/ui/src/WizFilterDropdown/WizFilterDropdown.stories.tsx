@@ -3,7 +3,7 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 import { WizCheckbox } from "../WizCheckbox";
 import { WizFilterDropdown } from "./WizFilterDropdown";
 import { choose, hidden, iconChoice, pick } from "../_story/controls";
-import { ChevronDownIcon } from "@wiz-design/icons";
+import { ChevronDownIcon } from "@wizdesign/icons";
 
 const meta: Meta<typeof WizFilterDropdown> = {
   title: "Atoms/WizFilterDropdown",

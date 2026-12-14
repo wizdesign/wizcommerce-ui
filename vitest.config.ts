@@ -2,8 +2,8 @@ import { defineConfig } from "vitest/config";
 import { defaultClientConditions, defaultServerConditions } from "vite";
 import react from "@vitejs/plugin-react";
 
-// @wiz-design/* packages load from their source, so tests need no build first.
-const source = "@wiz-design/source";
+// @wizdesign/* packages load from their source, so tests need no build first.
+const source = "@wizdesign/source";
 
 export default defineConfig({
   plugins: [react()],
