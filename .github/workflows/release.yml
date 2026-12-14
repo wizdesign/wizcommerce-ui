@@ -2,7 +2,7 @@ name: Release
 
 # On main: while changesets are pending, keep a "Version packages" pull request open with the
 # bumped versions and changelogs. Once that is merged (no changesets left), publish every package
-# whose version isn't on its registry yet, and tag it.
+# whose version isn't on its registry yet, and tag it (last step).
 on:
   push:
     branches: [main]
@@ -42,7 +42,8 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
-      - uses: changesets/action@v1
+      - id: changesets
+        uses: changesets/action@v1
         with:
           version: pnpm changeset version
           publish: pnpm release
@@ -50,3 +51,17 @@ jobs:
           commit: Version packages
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      # changesets/action only pushes tags it reads from the publish output, and the Changesets 3
+      # CLI no longer prints them in the format it expects (0.1.0 was published untagged). So tag
+      # here once nothing is pending: git-tag tags each package at its current version, skipping
+      # tags that already exist. A failed publish stops the job before this step.
+      - name: Tag published versions
+        if: steps.changesets.outputs.hasChangesets == 'false'
+        run: |
+          git fetch --tags --quiet origin
+          pnpm changeset git-tag
+          git push origin --tags
+        env:
+          GIT_COMMITTER_NAME: github-actions[bot]
+          GIT_COMMITTER_EMAIL: 41898282+github-actions[bot]@users.noreply.github.com
