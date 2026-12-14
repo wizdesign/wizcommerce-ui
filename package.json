@@ -22,9 +22,13 @@
     "assets": "tsx scripts/generate-assets.ts",
     "check:playgrounds": "tsx scripts/check-playgrounds.ts",
     "check:use-client": "tsx scripts/check-use-client.ts",
-    "check:tokens": "tsx scripts/check-tokens.ts"
+    "check:tokens": "tsx scripts/check-tokens.ts",
+    "check:pack": "tsx scripts/check-pack.ts",
+    "changeset": "changeset",
+    "release": "pnpm build && pnpm check:pack && changeset publish"
   },
   "devDependencies": {
+    "@changesets/cli": "^3.2.0",
     "@eslint/js": "^10.0.1",
     "@storybook/addon-a11y": "^11.0.2",
     "@storybook/react-vite": "^11.0.2",

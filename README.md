@@ -37,6 +37,8 @@ Use Node 24 (`nvm use` reads `.nvmrc`). Run `corepack enable` once, so the pnpm 
 | `pnpm compare-stories <base> <head>`                         | Pixel-diffs every story in two Storybook builds (see "Visual regression" below)                                |
 | `pnpm build`                                                 | Builds every package (ESM + CJS + types), then the playground                                                  |
 | `pnpm check:use-client` / `pnpm check:tokens`                | After a build: server components can import what they should; `@wizdesign/tokens` works without React or MUI   |
+| `pnpm check:pack`                                            | After a build: what each package would publish, and to which registry (see "Releasing")                        |
+| `pnpm changeset`                                             | Records a package change for the next release (see "Releasing")                                                |
 | `pnpm typecheck` / `pnpm lint` / `pnpm test` / `pnpm format` | TypeScript strict, ESLint, Vitest, Prettier (width 96)                                                         |
 
 How to refresh the Figma snapshots: [scripts/figma/README.md](scripts/figma/README.md).
@@ -67,6 +69,25 @@ ignored.
 This check is for changes nobody meant to make. How closely the components match Figma is
 `pnpm visual`'s job, run locally.
 
+## Releasing
+
+Packages are versioned with [Changesets](https://changesets.dev). A pull request that changes what
+a package ships runs `pnpm changeset` and commits the file it makes; [.changeset/README.md](.changeset/README.md)
+says which bump to pick.
+
+On `main`, the **Release** workflow keeps a "Version packages" pull request open with the bumped
+versions and changelogs. Merging it publishes every package whose new version isn't on its
+registry yet, and tags it:
+
+All four packages go to GitHub Packages, privately, with the workflow's own token: no other
+credential is stored. `pnpm check:pack`, in CI and before every publish, fails if a package would
+go to any other registry (the fonts are licensed and must never be public), or would ship stories,
+tests, sources or a `workspace:` range.
+
+**One-time setup** (organisation and repository admins): allow GitHub Actions to create pull
+requests, first in the organisation's Settings → Actions → General, then in the repository's.
+Without it the Release workflow can't open the "Version packages" pull request.
+
 ## Layout
 
 ```
@@ -87,6 +108,26 @@ docs/history/      build reports from earlier phases
 
 Peer dependencies: React 19, MUI 9 (`@mui/material`) and Emotion 11. Apps on React 18 or MUI 5 need
 to upgrade before adopting this library; MUI's migration guides cover v5 → v9.
+
+### Installing
+
+The packages are private, on GitHub Packages. An app adds this to its `.npmrc`, committed:
+
+```ini
+@wizdesign:registry=https://npm.pkg.github.com
+//npm.pkg.github.com/:_authToken=${GITHUB_PACKAGES_TOKEN}
+```
+
+Only `@wizdesign/*` comes from GitHub; every other package still comes from npm.
+`GITHUB_PACKAGES_TOKEN` is a GitHub personal access token (classic) with only the
+`read:packages` scope, from someone in the `wizdesign` organisation. Set it in each developer's
+shell, in CI and in the hosting provider's build settings (for example a Vercel environment
+variable); never commit the token itself. In this organisation's GitHub Actions,
+`${{ secrets.GITHUB_TOKEN }}` works instead, once the packages grant that repository access. Then:
+
+```bash
+pnpm add @wizdesign/ui @wizdesign/fonts @mui/material @emotion/react @emotion/styled
+```
 
 Fonts come from `@wizdesign/fonts`. It holds licensed files, so read
 [packages/fonts/LICENSES.md](packages/fonts/LICENSES.md) before using it in a product: Recife

@@ -69,5 +69,10 @@ jobs:
       - name: "@wizdesign/tokens works without React or MUI"
         run: pnpm check:tokens
 
+      # What each package would publish: the right registry (licensed fonts never go to public
+      # npm), no stories, tests or sources, every exported file present, no workspace: ranges.
+      - name: Package contents
+        run: pnpm check:pack
+
       - name: Build Storybook
         run: pnpm build-storybook --quiet

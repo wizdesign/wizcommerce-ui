@@ -6,6 +6,11 @@ name these families, so import this package once in every app that uses the comp
 **Licensed, internal use only.** Read [LICENSES.md](LICENSES.md) before using it in a product:
 Recife Text is capped at a monthly page-view limit and may only load on WizCommerce's own domains.
 
+Like the other `@wizdesign` packages, it's published privately to GitHub Packages: see
+"Installing" in the [root README](../../README.md#installing) for the `.npmrc` lines and token an
+app needs. It must never be published to public npm; `pnpm check:pack` fails if its registry
+changes.
+
 ```ts
 // Vite: src/main.tsx. Next.js App Router: app/layout.tsx.
 import "@wizdesign/fonts/fonts.css";
