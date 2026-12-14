@@ -1,5 +1,5 @@
 import type { ButtonHTMLAttributes } from "react";
-import type { IconName } from "@wizdesign/icons";
+import type { WizIconComponent } from "@wizdesign/icons";
 
 export type WizButtonVariant =
   | "primary"
@@ -29,10 +29,13 @@ export interface WizButtonProps extends Omit<
   surface?: "default" | "inverse";
   /** Figma `Size`: 32 / 40 / 48 px (tertiary and wizpilot are 24 px at every size). Default sm. */
   size?: "sm" | "md" | "lg";
-  /** Figma `Icon left` + `Left icon`: the icon before the label. */
-  iconLeft?: IconName;
+  /**
+   * Figma `Icon left` + `Left icon`: the icon before the label, as a component, e.g.
+   * `iconLeft={PlusIcon}` with `import { PlusIcon } from "@wizdesign/icons/PlusIcon"`.
+   */
+  iconLeft?: WizIconComponent;
   /** Figma `Icon right` + `Right icon`: the icon after the label (menus, "next"). */
-  iconRight?: IconName;
+  iconRight?: WizIconComponent;
   /**
    * Figma `Icon only`: a square showing `iconLeft` (plus if none is given), label hidden.
    * `aria-label` is required.

@@ -1,6 +1,7 @@
 import type { FigmaMapping } from "../_story/figma";
 import { WizTab } from "./WizTab";
 import type { WizTabVariant } from "./WizTab.types";
+import { GridViewIcon, ListViewIcon } from "@wizdesign/icons";
 
 const VARIANT: Record<string, WizTabVariant> = {
   Chip: "chip",
@@ -29,7 +30,7 @@ const mapping: FigmaMapping = {
       }
       showChevron={p.Chevron === true}
       // Figma's Segment - icon draws grid-view when Active and list-view otherwise.
-      icon={p.State === "Active" ? "grid-view" : "list-view"}
+      icon={p.State === "Active" ? GridViewIcon : ListViewIcon}
     />
   ),
   state: (p) =>

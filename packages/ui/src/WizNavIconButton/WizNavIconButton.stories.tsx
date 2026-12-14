@@ -1,12 +1,16 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { WizNavIconButton } from "./WizNavIconButton";
-import { pick } from "../_story/controls";
+import { iconChoice, pick } from "../_story/controls";
+import { CartIcon, HeartIcon, SearchIcon } from "@wizdesign/icons";
 
 const meta: Meta<typeof WizNavIconButton> = {
   title: "Atoms/WizNavIconButton",
   component: WizNavIconButton,
-  argTypes: { "aria-label": pick(["Wishlist", "Search", "Cart", "Notifications"]) },
-  args: { icon: "heart", "aria-label": "Wishlist", size: "md", active: false },
+  argTypes: {
+    icon: iconChoice,
+    "aria-label": pick(["Wishlist", "Search", "Cart", "Notifications"]),
+  },
+  args: { icon: HeartIcon, "aria-label": "Wishlist", size: "md", active: false },
 };
 export default meta;
 
@@ -15,9 +19,9 @@ export const Playground: StoryObj<typeof WizNavIconButton> = {};
 export const Toolbar: StoryObj<typeof WizNavIconButton> = {
   render: () => (
     <nav aria-label="Shop tools" style={{ display: "flex", gap: 8 }}>
-      <WizNavIconButton icon="search" aria-label="Search" />
-      <WizNavIconButton icon="heart" aria-label="Wishlist" active />
-      <WizNavIconButton icon="cart" aria-label="Cart" />
+      <WizNavIconButton icon={SearchIcon} aria-label="Search" />
+      <WizNavIconButton icon={HeartIcon} aria-label="Wishlist" active />
+      <WizNavIconButton icon={CartIcon} aria-label="Cart" />
     </nav>
   ),
 };

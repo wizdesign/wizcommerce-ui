@@ -14,7 +14,8 @@ import {
   wizTokens,
 } from "../theme";
 import type { PaletteToken, TextStyleName } from "../theme";
-import { WizIcon, WizPilotIcon } from "@wizdesign/icons";
+import { PlusIcon } from "@wizdesign/icons/PlusIcon";
+import { WizPilotIcon } from "@wizdesign/icons/WizPilotIcon";
 import type { WizButtonProps, WizButtonVariant } from "./WizButton.types";
 
 type Size = NonNullable<WizButtonProps["size"]>;
@@ -335,7 +336,8 @@ export const WizButton = forwardRef<HTMLButtonElement, WizButtonProps>(function 
   const text = FIXED_LABEL[variant] ?? label ?? "";
   const iconSize = ICON[size] ?? ICON.sm;
   // Icon only always shows an icon: Figma's default "Left icon" (plus) when none is given.
-  const leftIcon = iconLeft ?? (iconOnly ? "plus" : undefined);
+  const LeftIcon = iconLeft ?? (iconOnly ? PlusIcon : undefined);
+  const RightIcon = iconRight;
   const handleClick = (e: MouseEvent<HTMLButtonElement>) => {
     if (loading) {
       e.preventDefault();
@@ -365,9 +367,9 @@ export const WizButton = forwardRef<HTMLButtonElement, WizButtonProps>(function 
           </span>
         )
       ) : null}
-      {!pilot && leftIcon ? <WizIcon name={leftIcon} size={iconSize} /> : null}
+      {!pilot && LeftIcon ? <LeftIcon size={iconSize} /> : null}
       {iconOnly ? null : <span className="wiz-button-label">{text}</span>}
-      {!pilot && !iconOnly && iconRight ? <WizIcon name={iconRight} size={iconSize} /> : null}
+      {!pilot && !iconOnly && RightIcon ? <RightIcon size={iconSize} /> : null}
       {loading && !pilot ? <Spinner size={iconSize} /> : null}
     </Root>
   );

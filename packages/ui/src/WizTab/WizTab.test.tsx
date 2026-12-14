@@ -1,5 +1,6 @@
 import { render, screen } from "@testing-library/react";
 import { WizTab } from "./WizTab";
+import { GridViewIcon } from "@wizdesign/icons";
 
 describe("WizTab", () => {
   it("is a tab; only the selected one is in the Tab order; badges are read in the name", () => {
@@ -15,7 +16,7 @@ describe("WizTab", () => {
     expect(screen.getByRole("tab", { name: "Orders" })).toHaveAttribute("tabindex", "-1");
   });
   it("names icon-only segments", () => {
-    render(<WizTab variant="segment-icon" label="Grid view" icon="grid-view" />);
+    render(<WizTab variant="segment-icon" label="Grid view" icon={GridViewIcon} />);
     expect(screen.getByRole("tab", { name: "Grid view" })).toBeInTheDocument();
   });
 });

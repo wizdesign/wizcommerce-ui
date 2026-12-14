@@ -6,7 +6,10 @@ export interface WizIconByNameProps extends WizIconProps {
   name: IconName;
 }
 
-/** Renders a Figma icon by name. Components use this for every `icon?: IconName` prop. */
+/**
+ * Renders an icon by name, for icons chosen at runtime (from data, say). It includes every icon:
+ * import single icons (`@wizdesign/icons/CheckIcon`) when the icon is known.
+ */
 export const WizIcon = forwardRef<SVGSVGElement, WizIconByNameProps>(function WizIcon(
   { name, ...rest },
   ref,

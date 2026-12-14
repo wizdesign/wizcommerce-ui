@@ -1,5 +1,5 @@
 import type { HTMLAttributes } from "react";
-import type { IconName } from "@wizdesign/icons";
+import type { WizIconComponent } from "@wizdesign/icons";
 
 export type WizBadgeColor =
   "green" | "red" | "yellow" | "purple" | "blue" | "neutral" | "orange" | "neutral-inverse";
@@ -25,8 +25,8 @@ export interface WizBadgeProps extends Omit<
   showDotIcon?: boolean;
   /** Figma `Info Icon`. Default false. */
   showInfoIcon?: boolean;
-  /** Figma `Icon`: the info icon's glyph. Default info-circle. */
-  icon?: IconName;
+  /** Figma `Icon`: the info icon's glyph, as a component. Default InfoCircleIcon. */
+  icon?: WizIconComponent;
   /** Figma `Icon Position`: where the info icon sits; the dot takes the other end. Default trailing. */
   iconPosition?: "trailing" | "leading";
   /**

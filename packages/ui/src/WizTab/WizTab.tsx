@@ -15,7 +15,8 @@ import {
   visuallyHidden,
 } from "../theme";
 import type { PaletteToken, RadiusToken, SpaceToken } from "../theme";
-import { WizIcon } from "@wizdesign/icons";
+import { ChevronDownIcon } from "@wizdesign/icons/ChevronDownIcon";
+import { ListViewIcon } from "@wizdesign/icons/ListViewIcon";
 import type { WizTabProps, WizTabVariant } from "./WizTab.types";
 
 interface Look {
@@ -169,7 +170,7 @@ export const WizTab = forwardRef<HTMLButtonElement, WizTabProps>(function WizTab
     count,
     notification,
     showChevron = false,
-    icon = "list-view",
+    icon: Icon = ListViewIcon,
     type = "button",
     ...rest
   },
@@ -188,7 +189,7 @@ export const WizTab = forwardRef<HTMLButtonElement, WizTabProps>(function WizTab
       on={selected}
       {...rest}
     >
-      {iconOnly ? <WizIcon name={icon} size={20} /> : label}
+      {iconOnly ? <Icon size={20} /> : label}
       {!iconOnly && notification && count ? (
         <>
           <span className={`badge ${notification}`} aria-hidden>
@@ -197,7 +198,7 @@ export const WizTab = forwardRef<HTMLButtonElement, WizTabProps>(function WizTab
           <span className="sr">, {count} new</span>
         </>
       ) : null}
-      {!iconOnly && showChevron ? <WizIcon name="chevron-down" size={16} /> : null}
+      {!iconOnly && showChevron ? <ChevronDownIcon size={16} /> : null}
     </Root>
   );
 });

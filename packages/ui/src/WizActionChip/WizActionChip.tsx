@@ -12,13 +12,17 @@ import {
   space,
   textStyle,
 } from "../theme";
-import { WizIcon, type IconName } from "@wizdesign/icons";
+import type { WizIconComponent } from "@wizdesign/icons";
+import { ChevronDownIcon } from "@wizdesign/icons/ChevronDownIcon";
+import { NoteAddIcon } from "@wizdesign/icons/NoteAddIcon";
+import { PlusIcon } from "@wizdesign/icons/PlusIcon";
+import { ViewSimilarIcon } from "@wizdesign/icons/ViewSimilarIcon";
 import type { WizActionChipAction, WizActionChipProps } from "./WizActionChip.types";
 
-const ACTION: Record<WizActionChipAction, { icon: IconName; label: string }> = {
-  "view-similar": { icon: "view-similar", label: "View similar" },
-  "add-note": { icon: "note-add", label: "Add note" },
-  variants: { icon: "plus", label: "3 variants" },
+const ACTION: Record<WizActionChipAction, { Icon: WizIconComponent; label: string }> = {
+  "view-similar": { Icon: ViewSimilarIcon, label: "View similar" },
+  "add-note": { Icon: NoteAddIcon, label: "Add note" },
+  variants: { Icon: PlusIcon, label: "3 variants" },
 };
 
 const line = (color: string) => `inset 0 0 0 1px ${color}, `;
@@ -92,9 +96,9 @@ export const WizActionChip = forwardRef<HTMLButtonElement, WizActionChipProps>(
         aria-label={iconOnly ? text : undefined}
         {...rest}
       >
-        {iconOnly || leadingIcon ? <WizIcon name={a.icon} size={16} /> : null}
+        {iconOnly || leadingIcon ? <a.Icon size={16} /> : null}
         {iconOnly ? null : text}
-        {!iconOnly && trailingIcon ? <WizIcon name="chevron-down" size={16} /> : null}
+        {!iconOnly && trailingIcon ? <ChevronDownIcon size={16} /> : null}
       </Root>
     );
   },

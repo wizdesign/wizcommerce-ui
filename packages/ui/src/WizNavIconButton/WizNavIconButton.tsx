@@ -3,7 +3,7 @@
 import { forwardRef } from "react";
 import { styled } from "@mui/material/styles";
 import { color, corner, ease, focusRing, insideStroke, omitProps } from "../theme";
-import { WizIcon } from "@wizdesign/icons";
+
 import type { WizNavIconButtonProps } from "./WizNavIconButton.types";
 
 const Root = styled("button", { shouldForwardProp: omitProps("size", "on") })<{
@@ -37,7 +37,10 @@ const Root = styled("button", { shouldForwardProp: omitProps("size", "on") })<{
 
 /** Icon button for navbars and toolbars. Name it with aria-label. */
 export const WizNavIconButton = forwardRef<HTMLButtonElement, WizNavIconButtonProps>(
-  function WizNavIconButton({ icon, size = "md", active, type = "button", ...rest }, ref) {
+  function WizNavIconButton(
+    { icon: Icon, size = "md", active, type = "button", ...rest },
+    ref,
+  ) {
     return (
       <Root
         ref={ref}
@@ -47,7 +50,7 @@ export const WizNavIconButton = forwardRef<HTMLButtonElement, WizNavIconButtonPr
         aria-pressed={active}
         {...rest}
       >
-        <WizIcon name={icon} size={size === "md" ? 24 : 16} />
+        <Icon size={size === "md" ? 24 : 16} />
       </Root>
     );
   },

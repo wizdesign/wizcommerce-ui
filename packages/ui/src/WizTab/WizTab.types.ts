@@ -1,5 +1,5 @@
 import type { ButtonHTMLAttributes } from "react";
-import type { IconName } from "@wizdesign/icons";
+import type { WizIconComponent } from "@wizdesign/icons";
 
 export type WizTabVariant =
   | "chip"
@@ -23,6 +23,6 @@ export interface WizTabProps extends Omit<ButtonHTMLAttributes<HTMLButtonElement
   notification?: "red" | "grey";
   /** Figma `Chevron`. */
   showChevron?: boolean;
-  /** The icon on segment-icon tabs. Default list-view. */
-  icon?: IconName;
+  /** The icon on segment-icon tabs, as a component. Default ListViewIcon. */
+  icon?: WizIconComponent;
 }

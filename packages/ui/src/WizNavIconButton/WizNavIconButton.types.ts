@@ -1,12 +1,12 @@
 import type { ButtonHTMLAttributes } from "react";
-import type { IconName } from "@wizdesign/icons";
+import type { WizIconComponent } from "@wizdesign/icons";
 
 export interface WizNavIconButtonProps extends Omit<
   ButtonHTMLAttributes<HTMLButtonElement>,
   "children"
 > {
-  /** The icon (Figma's nested icon swap). */
-  icon: IconName;
+  /** The icon (Figma's nested icon swap), as a component, e.g. `icon={HeartIcon}`. */
+  icon: WizIconComponent;
   /** Required: the action, e.g. "Wishlist". */
   "aria-label": string;
   /** Figma `Size`: sm 24 px, md 40 px. Default md. */

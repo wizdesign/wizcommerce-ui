@@ -1,7 +1,8 @@
 import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { WizTab } from "./WizTab";
-import { pick } from "../_story/controls";
+import { iconChoice, pick } from "../_story/controls";
+import { GridViewIcon, ListViewIcon } from "@wizdesign/icons";
 
 const meta: Meta<typeof WizTab> = {
   title: "Atoms/WizTab",
@@ -9,6 +10,7 @@ const meta: Meta<typeof WizTab> = {
   argTypes: {
     label: pick(["Quotes", "Orders", "Invoices", "Tab1"]),
     count: pick(["1", "3", "12", "99+"]),
+    icon: iconChoice,
   },
   args: { label: "Quotes", variant: "chip", selected: true, count: "3", showChevron: false },
   render: (args) => (
@@ -58,8 +60,8 @@ export const TabLists: StoryObj<typeof WizTab> = {
           </div>
         ))}
         <div role="tablist" aria-label="View" style={{ display: "flex", gap: 4 }}>
-          <WizTab variant="segment-icon" label="Grid view" icon="grid-view" selected />
-          <WizTab variant="segment-icon" label="List view" icon="list-view" />
+          <WizTab variant="segment-icon" label="Grid view" icon={GridViewIcon} selected />
+          <WizTab variant="segment-icon" label="List view" icon={ListViewIcon} />
         </div>
       </div>
     );

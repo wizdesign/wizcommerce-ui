@@ -14,7 +14,8 @@ import {
   textStyle,
 } from "../theme";
 import type { SpaceToken, TextStyleName } from "../theme";
-import { WizIcon } from "@wizdesign/icons";
+import { ChevronDownIcon } from "@wizdesign/icons/ChevronDownIcon";
+import { ChevronUpIcon } from "@wizdesign/icons/ChevronUpIcon";
 import type { WizFilterDropdownProps } from "./WizFilterDropdown.types";
 
 type Size = "sm" | "md" | "lg";
@@ -119,7 +120,7 @@ export const WizFilterDropdown = forwardRef<HTMLButtonElement, WizFilterDropdown
     {
       label,
       subtext,
-      leadingIcon,
+      leadingIcon: LeadingIcon,
       trailingIcon,
       size = "sm",
       shape = "square",
@@ -134,7 +135,8 @@ export const WizFilterDropdown = forwardRef<HTMLButtonElement, WizFilterDropdown
     ref,
   ) {
     const s = SIZE[size] ?? SIZE.sm;
-    const trailing = open && trailingIcon === "chevron-down" ? "chevron-up" : trailingIcon;
+    const TrailingIcon =
+      open && trailingIcon === ChevronDownIcon ? ChevronUpIcon : trailingIcon;
     return (
       <Wrap className={className} style={style}>
         <Trigger
@@ -148,12 +150,12 @@ export const WizFilterDropdown = forwardRef<HTMLButtonElement, WizFilterDropdown
           {...rest}
         >
           {selected ? <i className="dot" aria-hidden /> : null}
-          {leadingIcon ? <WizIcon name={leadingIcon} size={s.icon} /> : null}
+          {LeadingIcon ? <LeadingIcon size={s.icon} /> : null}
           <span className="content">
             <span>{label}</span>
             {subtext ? <span className="sub">{subtext}</span> : null}
           </span>
-          {trailing ? <WizIcon name={trailing} size={s.icon} /> : null}
+          {TrailingIcon ? <TrailingIcon size={s.icon} /> : null}
         </Trigger>
         {open && menu ? <Menu>{menu}</Menu> : null}
       </Wrap>

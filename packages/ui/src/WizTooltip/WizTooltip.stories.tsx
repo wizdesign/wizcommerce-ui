@@ -3,6 +3,7 @@ import { WizButton } from "../WizButton";
 import { WizBadge } from "../WizBadge";
 import { WizTooltip } from "./WizTooltip";
 import { pick } from "../_story/controls";
+import { MoreActionsIcon } from "@wizdesign/icons";
 
 const meta: Meta<typeof WizTooltip> = {
   title: "Atoms/WizTooltip",
@@ -45,7 +46,7 @@ export const IconOnlyLabel: StoryObj<typeof WizTooltip> = {
   render: (args) => (
     <div style={{ padding: 64 }}>
       <WizTooltip {...args}>
-        <WizButton variant="secondary" size="md" iconOnly iconLeft="more-actions" />
+        <WizButton variant="secondary" size="md" iconOnly iconLeft={MoreActionsIcon} />
       </WizTooltip>
     </div>
   ),
