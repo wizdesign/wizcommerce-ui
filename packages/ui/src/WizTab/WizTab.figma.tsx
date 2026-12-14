@@ -1,7 +1,7 @@
 import type { FigmaMapping } from "../_story/figma";
 import { WizTab } from "./WizTab";
 import type { WizTabVariant } from "./WizTab.types";
-import { GridViewIcon, ListViewIcon } from "@wizdesign/icons";
+import { GridViewIcon, ListViewIcon } from "@wiz-design/icons";
 
 const VARIANT: Record<string, WizTabVariant> = {
   Chip: "chip",

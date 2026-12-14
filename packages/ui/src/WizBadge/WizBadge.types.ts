@@ -1,5 +1,5 @@
 import type { HTMLAttributes } from "react";
-import type { WizIconComponent } from "@wizdesign/icons";
+import type { WizIconComponent } from "@wiz-design/icons";
 
 export type WizBadgeColor =
   "green" | "red" | "yellow" | "purple" | "blue" | "neutral" | "orange" | "neutral-inverse";

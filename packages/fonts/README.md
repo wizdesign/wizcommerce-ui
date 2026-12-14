@@ -1,10 +1,14 @@
 # @wizdesign/fonts
 
-The WizCommerce design system's typefaces as self-hosted web fonts. `@wizdesign/tokens`
+The WizCommerce design system's typefaces as self-hosted web fonts. `@wiz-design/tokens`
 name these families, so import this package once in every app that uses the components.
 
 **Licensed, internal use only.** Read [LICENSES.md](LICENSES.md) before using it in a product:
 Recife Text is capped at a monthly page-view limit and may only load on WizCommerce's own domains.
+
+It's published privately to GitHub Packages, not npm: see "Installing" in the
+[root README](../../README.md#installing) for the `.npmrc` lines and token an app needs. It must
+never be published to public npm; `pnpm check:pack` fails if its registry changes.
 
 ```ts
 // Vite: src/main.tsx. Next.js App Router: app/layout.tsx.

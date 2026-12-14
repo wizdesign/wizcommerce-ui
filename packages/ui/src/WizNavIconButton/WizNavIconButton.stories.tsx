@@ -1,7 +1,7 @@
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { WizNavIconButton } from "./WizNavIconButton";
 import { iconChoice, pick } from "../_story/controls";
-import { CartIcon, HeartIcon, SearchIcon } from "@wizdesign/icons";
+import { CartIcon, HeartIcon, SearchIcon } from "@wiz-design/icons";
 
 const meta: Meta<typeof WizNavIconButton> = {
   title: "Atoms/WizNavIconButton",

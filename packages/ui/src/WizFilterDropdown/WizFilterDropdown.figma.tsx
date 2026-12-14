@@ -1,6 +1,6 @@
 import type { FigmaMapping } from "../_story/figma";
 import { WizFilterDropdown } from "./WizFilterDropdown";
-import { ChevronDownIcon, UserIcon } from "@wizdesign/icons";
+import { ChevronDownIcon, UserIcon } from "@wiz-design/icons";
 
 // State=Open also draws the WizDropdownMenu below the trigger. That menu is a Phase 3 molecule,
 // so the Open stories show the trigger only (its border and chevron change are checked).

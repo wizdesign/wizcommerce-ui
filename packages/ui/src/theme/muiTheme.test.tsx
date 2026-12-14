@@ -5,7 +5,7 @@ import Typography from "@mui/material/Typography";
 import { ThemeProvider } from "@mui/material/styles";
 import { wizSpace } from "./helpers";
 import { createWizTheme, textStyleCss } from "./theme";
-import { baseSpacing } from "@wizdesign/tokens";
+import { baseSpacing } from "@wiz-design/tokens";
 
 describe("createWizTheme: stock MUI follows the design tokens", () => {
   const theme = createWizTheme("light");

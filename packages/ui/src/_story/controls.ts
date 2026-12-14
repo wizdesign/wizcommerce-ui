@@ -1,6 +1,6 @@
 // Click-only Storybook controls for the Playground stories. Not part of the public API.
 // Every prop gets a dropdown, radio, slider, colour picker or switch, never a free-text box.
-import { iconRegistry } from "@wizdesign/icons";
+import { iconRegistry } from "@wiz-design/icons";
 
 /** A dropdown of named choices; the name is shown, the value is passed to the component. */
 export function choose(values: Record<string, unknown>) {

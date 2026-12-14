@@ -12,11 +12,11 @@ import {
   space,
   textStyle,
 } from "../theme";
-import type { WizIconComponent } from "@wizdesign/icons";
-import { ChevronDownIcon } from "@wizdesign/icons/ChevronDownIcon";
-import { NoteAddIcon } from "@wizdesign/icons/NoteAddIcon";
-import { PlusIcon } from "@wizdesign/icons/PlusIcon";
-import { ViewSimilarIcon } from "@wizdesign/icons/ViewSimilarIcon";
+import type { WizIconComponent } from "@wiz-design/icons";
+import { ChevronDownIcon } from "@wiz-design/icons/ChevronDownIcon";
+import { NoteAddIcon } from "@wiz-design/icons/NoteAddIcon";
+import { PlusIcon } from "@wiz-design/icons/PlusIcon";
+import { ViewSimilarIcon } from "@wiz-design/icons/ViewSimilarIcon";
 import type { WizActionChipAction, WizActionChipProps } from "./WizActionChip.types";
 
 const ACTION: Record<WizActionChipAction, { Icon: WizIconComponent; label: string }> = {

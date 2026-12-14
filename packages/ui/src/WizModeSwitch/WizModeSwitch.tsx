@@ -14,8 +14,8 @@ import {
   textStyle,
 } from "../theme";
 import type { PaletteToken } from "../theme";
-import { ActionsIcon } from "@wizdesign/icons/ActionsIcon";
-import { CartIcon } from "@wizdesign/icons/CartIcon";
+import { ActionsIcon } from "@wiz-design/icons/ActionsIcon";
+import { CartIcon } from "@wiz-design/icons/CartIcon";
 import type { WizModeSwitchProps } from "./WizModeSwitch.types";
 
 // [track fill, label, knob outline, knob icon] per mode and style, from the Figma variants.

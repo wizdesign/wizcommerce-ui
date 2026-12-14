@@ -3,7 +3,7 @@
 import { forwardRef } from "react";
 import { styled } from "@mui/material/styles";
 import { color as c, corner, insideStroke, omitProps } from "../theme";
-import { CheckIcon } from "@wizdesign/icons/CheckIcon";
+import { CheckIcon } from "@wiz-design/icons/CheckIcon";
 import type { WizStepperDotProps } from "./WizStepperDot.types";
 
 type State = NonNullable<WizStepperDotProps["state"]>;

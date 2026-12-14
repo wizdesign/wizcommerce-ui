@@ -1,6 +1,6 @@
-# @wizdesign/icons
+# @wiz-design/icons
 
-The WizCommerce design system's 236 icons as React components. `@wizdesign/ui` re-exports all of
+The WizCommerce design system's 236 icons as React components. `@wiz-design/ui` re-exports all of
 it. Depends on React and `@tabler/icons-react`.
 
 Most of Figma's Iconography page is drawn by [Tabler](https://tabler.io/icons): 189 icons are
@@ -17,8 +17,8 @@ drawing, so `pnpm icons` stops if an icon has been redrawn since, until `pnpm ma
 checked it against Tabler again.
 
 ```tsx
-import { CheckIcon } from "@wizdesign/icons/CheckIcon"; // ships one icon
-import { WizIcon } from "@wizdesign/icons";
+import { CheckIcon } from "@wiz-design/icons/CheckIcon"; // ships one icon
+import { WizIcon } from "@wiz-design/icons";
 
 <CheckIcon size={16} />
 <CheckIcon title="Saved" /> // a title makes it an image with that label; without one it's hidden from screen readers
@@ -37,7 +37,7 @@ Any other Tabler icon can join the set with the same look:
 
 ```tsx
 import IconRocket from "@tabler/icons-react/icons/IconRocket";
-import { fromTabler } from "@wizdesign/icons";
+import { fromTabler } from "@wiz-design/icons";
 
 export const RocketIcon = fromTabler("rocket", IconRocket);
 ```
@@ -46,5 +46,5 @@ Import Tabler's file for the icon, as above, not `{ IconRocket } from "@tabler/i
 package root re-exports all of Tabler's icons, which a dev server such as Vite loads in full. The
 generated icons do the same.
 
-Single-icon entries (`@wizdesign/icons/CheckIcon`) are ES modules only. `require()` gets the root
-`@wizdesign/icons`.
+Single-icon entries (`@wiz-design/icons/CheckIcon`) are ES modules only. `require()` gets the root
+`@wiz-design/icons`.

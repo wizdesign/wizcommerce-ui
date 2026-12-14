@@ -14,8 +14,8 @@ import {
   textStyle,
 } from "../theme";
 import type { SpaceToken, TextStyleName } from "../theme";
-import { ChevronDownIcon } from "@wizdesign/icons/ChevronDownIcon";
-import { ChevronUpIcon } from "@wizdesign/icons/ChevronUpIcon";
+import { ChevronDownIcon } from "@wiz-design/icons/ChevronDownIcon";
+import { ChevronUpIcon } from "@wiz-design/icons/ChevronUpIcon";
 import type { WizFilterDropdownProps } from "./WizFilterDropdown.types";
 
 type Size = "sm" | "md" | "lg";

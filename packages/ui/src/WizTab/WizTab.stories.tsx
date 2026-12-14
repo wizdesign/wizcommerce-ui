@@ -2,7 +2,7 @@ import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { WizTab } from "./WizTab";
 import { iconChoice, pick } from "../_story/controls";
-import { GridViewIcon, ListViewIcon } from "@wizdesign/icons";
+import { GridViewIcon, ListViewIcon } from "@wiz-design/icons";
 
 const meta: Meta<typeof WizTab> = {
   title: "Atoms/WizTab",

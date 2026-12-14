@@ -16,7 +16,7 @@ import {
   type Density,
   type PaletteToken,
   type TextStyleName,
-} from "@wizdesign/tokens";
+} from "@wiz-design/tokens";
 
 /** Everything from the Figma variables, available on `theme.wiz`. */
 export interface WizTokens {

@@ -3,8 +3,8 @@
 import { forwardRef, type KeyboardEvent } from "react";
 import { styled } from "@mui/material/styles";
 import { color as c, corner, focusRing, omitProps, space, textStyle } from "../theme";
-import { MinusIcon } from "@wizdesign/icons/MinusIcon";
-import { PlusIcon } from "@wizdesign/icons/PlusIcon";
+import { MinusIcon } from "@wiz-design/icons/MinusIcon";
+import { PlusIcon } from "@wiz-design/icons/PlusIcon";
 import { WizCheckbox } from "../WizCheckbox";
 import type { WizTreeNodeProps } from "./WizTreeNode.types";
 

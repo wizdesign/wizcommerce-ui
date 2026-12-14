@@ -4,11 +4,11 @@
  * references; every other dist file runs with React's server build, which has no context or
  * state hooks.
  *
- * - @wizdesign/tokens and @wizdesign/icons have no client references at all: server components
+ * - @wiz-design/tokens and @wiz-design/icons have no client references at all: server components
  *   can read tokens and render icons.
- * - @wizdesign/ui's theme entry exports real code apart from components and hooks, so server
+ * - @wiz-design/ui's theme entry exports real code apart from components and hooks, so server
  *   components can call createWizTheme and the style helpers.
- * - @wizdesign/ui's root entry exports the same values as the theme, tokens and icons.
+ * - @wiz-design/ui's root entry exports the same values as the theme, tokens and icons.
  * - Each component folder's component is a client reference.
  *
  * Run it after `pnpm build`. Usage: pnpm check:use-client
@@ -72,10 +72,10 @@ for (const name of ["tokens", "icons"]) {
   const mod = await load("index.js", urlOf(distOf(name)));
   for (const [exported, value] of Object.entries(mod)) {
     if (isReference(value)) {
-      problems.push(`@wizdesign/${name}: ${exported} is a client reference`);
+      problems.push(`@wiz-design/${name}: ${exported} is a client reference`);
     }
     if (root[exported] !== value)
-      problems.push(`root: ${exported} differs from @wizdesign/${name}'s`);
+      problems.push(`root: ${exported} differs from @wiz-design/${name}'s`);
   }
 }
 
@@ -111,10 +111,10 @@ const markedIn = (dir: string) =>
     .filter((file) => readFileSync(path.join(dir, file), "utf8").startsWith('"use client"'))
     .sort();
 const marked = markedIn(dist);
-console.log(`"use client" is on ${marked.length} @wizdesign/ui files: ${marked.join(", ")}`);
+console.log(`"use client" is on ${marked.length} @wiz-design/ui files: ${marked.join(", ")}`);
 for (const name of ["tokens", "icons"]) {
   const files = markedIn(distOf(name));
-  if (files.length) problems.push(`@wizdesign/${name}: "use client" on ${files.join(", ")}`);
+  if (files.length) problems.push(`@wiz-design/${name}: "use client" on ${files.join(", ")}`);
 }
 
 if (problems.length > 0) {

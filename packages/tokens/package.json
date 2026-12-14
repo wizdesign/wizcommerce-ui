@@ -1,6 +1,6 @@
 {
-  "name": "@wizdesign/tokens",
-  "version": "0.1.0",
+  "name": "@wiz-design/tokens",
+  "version": "0.0.0",
   "description": "The WizCommerce design system's tokens, generated from Figma: TypeScript, CSS variables and JSON. No React or MUI.",
   "type": "module",
   "sideEffects": [
@@ -11,7 +11,7 @@
   "types": "./dist/index.d.ts",
   "exports": {
     ".": {
-      "@wizdesign/source": "./src/index.ts",
+      "@wiz-design/source": "./src/index.ts",
       "types": "./dist/index.d.ts",
       "import": "./dist/index.js",
       "require": "./dist/index.cjs"
@@ -37,6 +37,6 @@
     "directory": "packages/tokens"
   },
   "publishConfig": {
-    "registry": "https://npm.pkg.github.com"
+    "access": "public"
   }
 }

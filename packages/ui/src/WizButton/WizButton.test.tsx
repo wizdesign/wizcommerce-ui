@@ -1,7 +1,7 @@
 import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { WizButton } from "./WizButton";
-import { PlusIcon } from "@wizdesign/icons";
+import { PlusIcon } from "@wiz-design/icons";
 
 describe("WizButton", () => {
   it("is a native button named by its label; Enter and Space activate it", async () => {

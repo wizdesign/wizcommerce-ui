@@ -20,8 +20,8 @@ export {
   spacing,
   textStyles,
   typeScale,
-} from "@wizdesign/tokens";
-export type * from "@wizdesign/tokens";
+} from "@wiz-design/tokens";
+export type * from "@wiz-design/tokens";
 export * from "./theme";
 export * from "./helpers";
 export * from "./controls";

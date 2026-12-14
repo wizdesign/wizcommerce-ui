@@ -1,0 +1,60 @@
+name: Release
+
+# On main: while changesets are pending, keep a "Version packages" pull request open with the
+# bumped versions and changelogs. Once that is merged (no changesets left), publish every package
+# whose version isn't on its registry yet, and tag it.
+on:
+  push:
+    branches: [main]
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+permissions:
+  contents: write # version commits and release tags
+  pull-requests: write # the "Version packages" pull request
+  packages: write # @wizdesign/fonts on GitHub Packages
+  id-token: write # npm trusted publishing: npm trusts this workflow, no npm token stored
+
+jobs:
+  release:
+    name: Version or publish
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    env:
+      NODE_OPTIONS: --max-old-space-size=4096
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      # @wizdesign/fonts publishes to GitHub Packages with this workflow's token. The
+      # @wiz-design/* packages publish to npm through trusted publishing, so npm needs no token
+      # here. NPM_TOKEN is only for the very first publish, before trusted publishing can be set
+      # up on npmjs.com; delete the secret afterwards.
+      - name: Registry credentials
+        run: |
+          echo "//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}" >> ~/.npmrc
+          if [ -n "${NPM_TOKEN}" ]; then
+            echo "//registry.npmjs.org/:_authToken=${NPM_TOKEN}" >> ~/.npmrc
+          fi
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
+
+      - uses: changesets/action@v1
+        with:
+          version: pnpm changeset version
+          publish: pnpm release
+          title: Version packages
+          commit: Version packages
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

@@ -4,7 +4,7 @@ import { forwardRef, useState } from "react";
 import { styled } from "@mui/material/styles";
 import { color as c, corner, insideStroke, omitProps, textStyle } from "../theme";
 import type { PaletteToken, TextStyleName } from "../theme";
-import { UserIcon } from "@wizdesign/icons/UserIcon";
+import { UserIcon } from "@wiz-design/icons/UserIcon";
 import type { WizAvatarColor, WizAvatarProps, WizAvatarSize } from "./WizAvatar.types";
 
 const SIZE: Record<WizAvatarSize, { px: number; text: TextStyleName; icon: number }> = {

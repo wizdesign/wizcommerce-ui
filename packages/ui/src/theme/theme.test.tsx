@@ -3,7 +3,7 @@ import { ThemeProvider } from "@mui/material/styles";
 import { createWizTheme } from "./theme";
 import { DensityProvider, useDensity } from "./density";
 import { corner, ease, focusRing, shadow, space, textStyle } from "./helpers";
-import { palette } from "@wizdesign/tokens";
+import { palette } from "@wiz-design/tokens";
 
 describe("createWizTheme", () => {
   it("maps semantic tokens onto MUI keys for each mode", () => {

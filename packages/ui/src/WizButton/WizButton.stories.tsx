@@ -3,7 +3,7 @@ import { useTheme } from "@mui/material/styles";
 import { color } from "../theme";
 import { WizButton } from "./WizButton";
 import { iconChoice, pick } from "../_story/controls";
-import { ChevronRightIcon, MoreActionsIcon, PlusIcon } from "@wizdesign/icons";
+import { ChevronRightIcon, MoreActionsIcon, PlusIcon } from "@wiz-design/icons";
 
 const meta: Meta<typeof WizButton> = {
   title: "Atoms/WizButton",

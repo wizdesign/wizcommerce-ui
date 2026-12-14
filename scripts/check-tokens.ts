@@ -1,5 +1,5 @@
 /**
- * Checks that @wizdesign/tokens works with nothing else installed: no React, no MUI. That is what
+ * Checks that @wiz-design/tokens works with nothing else installed: no React, no MUI. That is what
  * React Native and apps without the MUI theme rely on.
  *
  * Copies the files the package publishes (its "files" list) into node_modules of an empty folder,
@@ -19,14 +19,14 @@ const pkg = JSON.parse(readFileSync(path.join(pkgDir, "package.json"), "utf8")) 
 };
 
 const CHECK = String.raw`
-import * as tokens from "@wizdesign/tokens";
+import * as tokens from "@wiz-design/tokens";
 import { createRequire } from "node:module";
 import { readFileSync } from "node:fs";
 
 const require = createRequire(import.meta.url);
-const cjs = require("@wizdesign/tokens");
-const json = JSON.parse(readFileSync(require.resolve("@wizdesign/tokens/tokens.json"), "utf8"));
-const css = readFileSync(require.resolve("@wizdesign/tokens/tokens.css"), "utf8");
+const cjs = require("@wiz-design/tokens");
+const json = JSON.parse(readFileSync(require.resolve("@wiz-design/tokens/tokens.json"), "utf8"));
+const css = readFileSync(require.resolve("@wiz-design/tokens/tokens.css"), "utf8");
 
 const problems = [];
 const same = (a, b) => JSON.stringify(a) === JSON.stringify(b);
@@ -44,14 +44,14 @@ if (problems.length) {
   process.exit(1);
 }
 console.log(
-  "@wizdesign/tokens loads with nothing else installed: ESM, CommonJS, tokens.json and " +
+  "@wiz-design/tokens loads with nothing else installed: ESM, CommonJS, tokens.json and " +
     "tokens.css agree (" + names.length + " CSS variables).",
 );
 `;
 
 const app = mkdtempSync(path.join(tmpdir(), "wizdesign-tokens-"));
 try {
-  const target = path.join(app, "node_modules/@wizdesign/tokens");
+  const target = path.join(app, "node_modules/@wiz-design/tokens");
   mkdirSync(target, { recursive: true });
   cpSync(path.join(pkgDir, "package.json"), path.join(target, "package.json"));
   for (const file of pkg.files)
