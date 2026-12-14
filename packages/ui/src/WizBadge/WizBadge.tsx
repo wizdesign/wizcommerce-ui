@@ -12,7 +12,7 @@ import {
   textStyle,
 } from "../theme";
 import type { PaletteToken, TextStyleName } from "../theme";
-import { InfoCircleIcon } from "@wizdesign/icons/InfoCircleIcon";
+import { InfoSquareRoundedIcon } from "@wizdesign/icons/InfoSquareRoundedIcon";
 import { WizTooltip } from "../WizTooltip";
 import type { WizBadgeColor, WizBadgeProps } from "./WizBadge.types";
 
@@ -121,7 +121,7 @@ export const WizBadge = forwardRef<HTMLSpanElement, WizBadgeProps>(function WizB
     shape = "rounded",
     showDotIcon = true,
     showInfoIcon = false,
-    icon: Icon = InfoCircleIcon,
+    icon: Icon = InfoSquareRoundedIcon,
     iconPosition = "trailing",
     infoTooltip,
     ...rest

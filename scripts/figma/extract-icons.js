@@ -83,7 +83,8 @@ for (const c of f.children) {
   const els = [],
     defs = [];
   let gi = 0;
-  if (/^(WizPilot|WizLogo\/|WizMobileCart)/.test(c.name)) {
+  // Same rule as isBrandMark in naming.ts (this runs inside Figma, so it can't import it).
+  if (/^(wiz-?pilot|wizlogo\/|wiz-?mobile-?cart)/i.test(c.name)) {
     // Brand marks keep their own background tile (e.g. the dark WizPilot Mark square).
     const fills = [];
     for (const p of c.fills || [])

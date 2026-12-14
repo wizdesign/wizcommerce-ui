@@ -13,7 +13,7 @@ const { icons } = JSON.parse(
   readFileSync(new URL("../../design-data/figma-icons.json", import.meta.url), "utf8"),
 ) as { icons: Icon[] };
 // undo: an invisible bounding box and two stroked paths.
-const undo = icons.find((i) => i.name === "undo")!;
+const undo = icons.find((i) => i.name === "arrow-back-up")!;
 const edit = (change: (icon: Icon) => void) => {
   const icon = structuredClone(undo);
   change(icon);

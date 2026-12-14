@@ -16,11 +16,11 @@ import type { WizIconComponent } from "@wizdesign/icons";
 import { ChevronDownIcon } from "@wizdesign/icons/ChevronDownIcon";
 import { NoteAddIcon } from "@wizdesign/icons/NoteAddIcon";
 import { PlusIcon } from "@wizdesign/icons/PlusIcon";
-import { ViewSimilarIcon } from "@wizdesign/icons/ViewSimilarIcon";
+import { CardsIcon } from "@wizdesign/icons/CardsIcon";
 import type { WizActionChipAction, WizActionChipProps } from "./WizActionChip.types";
 
 const ACTION: Record<WizActionChipAction, { Icon: WizIconComponent; label: string }> = {
-  "view-similar": { Icon: ViewSimilarIcon, label: "View similar" },
+  "view-similar": { Icon: CardsIcon, label: "View similar" },
   "add-note": { Icon: NoteAddIcon, label: "Add note" },
   variants: { Icon: PlusIcon, label: "3 variants" },
 };

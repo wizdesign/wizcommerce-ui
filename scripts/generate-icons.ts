@@ -11,14 +11,16 @@
  * name → component registry used by `<WizIcon name="…" />`.
  *
  * Monochrome icons draw with `currentColor`, so they take the colour of the text around them.
- * Brand marks (WizPilot, WizLogo/*, WizMobileCart) keep their own colours.
+ * Brand marks (wiz-pilot, WizLogo/*, wiz-mobile-cart) keep their own colours. Icons the designers
+ * retired (`deprecated/…` in Figma, kept there for old instances) get no component, the way
+ * `pnpm tokens` skips deprecated variables.
  */
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
 import { createRequire } from "node:module";
 import { fileURLToPath } from "node:url";
 import { dirname, resolve } from "node:path";
 import { fingerprint } from "./figma/fingerprint";
-import { kebab } from "./figma/naming";
+import { isBrandMark, isDeprecated, kebab } from "./figma/naming";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const SRC = resolve(root, "design-data/figma-icons.json");
@@ -76,10 +78,12 @@ interface Icon {
   defs: string[];
 }
 
-const { icons } = JSON.parse(readFileSync(SRC, "utf8")) as { icons: Icon[] };
+const icons = (JSON.parse(readFileSync(SRC, "utf8")) as { icons: Icon[] }).icons.filter(
+  (icon) => !isDeprecated(icon.name),
+);
 const notes: string[] = [];
 
-const isBrand = (n: string) => /^(WizPilot|WizLogo\/|WizMobileCart)/.test(n);
+const isBrand = isBrandMark;
 
 const pascal = (k: string) =>
   k

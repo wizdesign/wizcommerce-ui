@@ -25,7 +25,7 @@ export interface WizBadgeProps extends Omit<
   showDotIcon?: boolean;
   /** Figma `Info Icon`. Default false. */
   showInfoIcon?: boolean;
-  /** Figma `Icon`: the info icon's glyph, as a component. Default InfoCircleIcon. */
+  /** Figma `Icon`: the info icon's glyph, as a component. Default InfoSquareRoundedIcon. */
   icon?: WizIconComponent;
   /** Figma `Icon Position`: where the info icon sits; the dot takes the other end. Default trailing. */
   iconPosition?: "trailing" | "leading";

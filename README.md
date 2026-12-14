@@ -8,7 +8,7 @@ look; this repo is the source of truth for code.
 | -------------------------------------- | ----------------------------------------------------------------- | --------------- |
 | [`@wizdesign/ui`](packages/ui)         | Theme (`createWizTheme`, `WizThemeProvider`, helpers), components | MUI 9, React 19 |
 | [`@wizdesign/tokens`](packages/tokens) | Tokens as TypeScript, `tokens.json` and `tokens.css`              | nothing         |
-| [`@wizdesign/icons`](packages/icons)   | The 236 Figma icons as React components, most drawn by Tabler     | React, Tabler   |
+| [`@wizdesign/icons`](packages/icons)   | The 227 Figma icons as React components, most drawn by Tabler     | React, Tabler   |
 | [`@wizdesign/fonts`](packages/fonts)   | The self-hosted web fonts and their licences (private)            | nothing         |
 
 `@wizdesign/ui` re-exports the tokens and icons, so an app on MUI installs `@wizdesign/ui` and
@@ -31,7 +31,7 @@ Use Node 24 (`nvm use` reads `.nvmrc`). Run `corepack enable` once, so the pnpm 
 | Command                                                      | What it does                                                                                                   |
 | ------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------- |
 | `pnpm tokens`                                                | Regenerates `packages/tokens` from `design-data/figma-variables.json`                                          |
-| `pnpm icons`                                                 | Regenerates the 236 icon components in `packages/icons` from `design-data/figma-icons.json`                    |
+| `pnpm icons`                                                 | Regenerates the 227 icon components in `packages/icons` from `design-data/figma-icons.json`                    |
 | `pnpm map-icons`                                             | Re-decides which icons Tabler draws (`design-data/tabler-map.json`); run when the Figma icons or Tabler change |
 | `pnpm visual [Component]`                                    | Pixel-diffs Storybook stories against Figma PNG exports (Storybook must be running)                            |
 | `pnpm compare-stories <base> <head>`                         | Pixel-diffs every story in two Storybook builds (see "Visual regression" below)                                |
@@ -92,7 +92,7 @@ Without it the Release workflow can't open the "Version packages" pull request.
 
 ```
 packages/tokens/   @wizdesign/tokens: src/tokens.ts · tokens.css · tokens.json (all generated)
-packages/icons/    @wizdesign/icons: src/generated/ (236 icons + IconName) · createIcon.tsx · fromTabler.tsx · WizIcon.tsx
+packages/icons/    @wizdesign/icons: src/generated/ (227 icons + IconName) · createIcon.tsx · fromTabler.tsx · WizIcon.tsx
 packages/ui/src/
   theme/     theme.ts · density.tsx · helpers.ts · WizThemeProvider.tsx · Foundations and Icons stories
   WizX/      one folder per component

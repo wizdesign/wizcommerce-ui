@@ -22,7 +22,7 @@ origin. No CDN and no third-party requests.
 | Family (CSS `font-family`) | Weights              | Used for                           |
 | -------------------------- | -------------------- | ---------------------------------- |
 | `"General Sans"`           | 400, 500, 600        | Body text (`Text/*` styles)        |
-| `"RecifeText"`             | 350 (Book), 400, 500 | Headings (`Display/*` styles)      |
+| `"Recife Text"`            | 350 (Book), 400, 500 | Headings (`Display/*` styles)      |
 | `"JetBrains Mono"`         | 400, 500             | Code and numbers (`Mono/*` styles) |
 
 All files are WOFF2, upright only, and exactly as each foundry ships them.

@@ -9,9 +9,14 @@ import tablerMap from "../../../design-data/tabler-map.json";
 const BOTH: IconName[] = ["plus", "wave"];
 
 describe("icons", () => {
-  it("has every icon from the Figma Iconography page, including stop", () => {
-    expect(iconNames.length).toBe(236);
+  it("has every live icon from the Figma Iconography page, including stop", () => {
+    expect(iconNames.length).toBe(227);
     expect(iconNames).toContain("stop");
+  });
+  it("leaves out icons design retired in Figma (deprecated/…)", () => {
+    for (const retired of ["visits", "grid-view", "arrow-back", "deprecated-visits"])
+      expect(iconNames).not.toContain(retired);
+    expect(iconNames).toContain("map-pin");
   });
   it("has the two kinds of icon these tests rely on", () => {
     expect(tablerMap.icons.plus.source).toBe("tabler");
