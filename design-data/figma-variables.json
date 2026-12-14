@@ -1,5 +1,5 @@
 {
- "extractedAt": "2026-12-08T14:35:33.036Z",
+ "extractedAt": "2026-12-14T11:12:37.593Z",
  "fileKey": "mYoU1DbajxHWwC58oSpPsS",
  "collections": [
   {
@@ -14,6 +14,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#fcf2ee"
      }
@@ -24,6 +25,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#f1e1cd"
      }
@@ -34,6 +36,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#f9c597"
      }
@@ -44,6 +47,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#fb905b"
      }
@@ -54,6 +58,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#ff7e3d"
      }
@@ -64,6 +69,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#fd691f"
      }
@@ -74,6 +80,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#b94100"
      }
@@ -84,6 +91,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#922700"
      }
@@ -94,6 +102,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#6a1000"
      }
@@ -104,6 +113,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#410400"
      }
@@ -114,6 +124,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#2a0200"
      }
@@ -124,6 +135,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#f8eaff"
      }
@@ -134,6 +146,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#efd0ff"
      }
@@ -144,6 +157,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#e6b6ff"
      }
@@ -154,6 +168,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#db98ff"
      }
@@ -164,6 +179,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#d384ff"
      }
@@ -174,6 +190,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#8a2fc8"
      }
@@ -184,6 +201,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#6a19a6"
      }
@@ -194,6 +212,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#5c1190"
      }
@@ -204,6 +223,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#3d0864"
      }
@@ -214,6 +234,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#320055"
      }
@@ -224,6 +245,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#b9e3d2"
      }
@@ -234,6 +256,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#95d2b9"
      }
@@ -244,6 +267,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#6ec9a4"
      }
@@ -254,6 +278,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#63be93"
      }
@@ -264,6 +289,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#3cbe89"
      }
@@ -274,6 +300,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#0db873"
      }
@@ -284,6 +311,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#49a479"
      }
@@ -294,6 +322,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#146a47"
      }
@@ -304,6 +333,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#1a4331"
      }
@@ -314,6 +344,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#123024"
      }
@@ -324,6 +355,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#eff6f7"
      }
@@ -334,6 +366,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#d9eef2"
      }
@@ -344,6 +377,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#bce7ee"
      }
@@ -354,6 +388,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#a6dde5"
      }
@@ -364,6 +399,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#7bcedc"
      }
@@ -374,6 +410,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#4bbed1"
      }
@@ -384,6 +421,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#2fa0b3"
      }
@@ -394,6 +432,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#267582"
      }
@@ -404,6 +443,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#1d4950"
      }
@@ -414,6 +454,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#112022"
      }
@@ -424,6 +465,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "Deprecated warm neutral. Use the gray ramp through semantic tokens (text/*, background/*, border/*). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Value": "#f9f6f3"
      }
@@ -434,6 +476,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "Deprecated warm neutral. Use the gray ramp through semantic tokens (text/*, background/*, border/*). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Value": "#e7e2dc"
      }
@@ -444,6 +487,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "Deprecated warm neutral. Use the gray ramp through semantic tokens (text/*, background/*, border/*). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Value": "#c7c2bc"
      }
@@ -454,6 +498,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "Deprecated warm neutral. Use the gray ramp through semantic tokens (text/*, background/*, border/*). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Value": "#a8a39c"
      }
@@ -464,6 +509,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "Deprecated warm neutral. Use the gray ramp through semantic tokens (text/*, background/*, border/*). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Value": "#8a857f"
      }
@@ -474,6 +520,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "Deprecated warm neutral. Use the gray ramp through semantic tokens (text/*, background/*, border/*). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Value": "#6d6862"
      }
@@ -484,6 +531,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "Deprecated warm neutral. Use the gray ramp through semantic tokens (text/*, background/*, border/*). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Value": "#524e49"
      }
@@ -494,6 +542,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "Deprecated warm neutral. Use the gray ramp through semantic tokens (text/*, background/*, border/*). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Value": "#36332f"
      }
@@ -504,6 +553,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "Deprecated warm neutral. Use the gray ramp through semantic tokens (text/*, background/*, border/*). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Value": "#100e0b"
      }
@@ -514,6 +564,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "Deprecated warm neutral. Use the gray ramp through semantic tokens (text/*, background/*, border/*). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Value": "#080706"
      }
@@ -524,6 +575,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#ffffff"
      }
@@ -534,6 +586,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#080706"
      }
@@ -544,6 +597,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "WizCommerce primitive — red/100 (#FFEAEA)",
+     "codeSyntax": {},
      "values": {
       "Value": "#ffeaea"
      }
@@ -554,6 +608,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "WizCommerce primitive — red/200 (#FFCCCC)",
+     "codeSyntax": {},
      "values": {
       "Value": "#ffcccc"
      }
@@ -564,6 +619,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "WizCommerce primitive — red/300 (#FF9999)",
+     "codeSyntax": {},
      "values": {
       "Value": "#ff9999"
      }
@@ -574,6 +630,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "WizCommerce primitive — red/400 (#FF6B6B)",
+     "codeSyntax": {},
      "values": {
       "Value": "#ff6b6b"
      }
@@ -584,6 +641,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "WizCommerce primitive — red/500 (#F03D3D)",
+     "codeSyntax": {},
      "values": {
       "Value": "#f03d3d"
      }
@@ -594,6 +652,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "WizCommerce primitive — red/600 (#D32020)",
+     "codeSyntax": {},
      "values": {
       "Value": "#d32020"
      }
@@ -604,6 +663,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "WizCommerce primitive — red/700 (#A81414)",
+     "codeSyntax": {},
      "values": {
       "Value": "#a81414"
      }
@@ -614,6 +674,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "WizCommerce primitive — red/800 (#7C0A0A)",
+     "codeSyntax": {},
      "values": {
       "Value": "#7c0a0a"
      }
@@ -624,6 +685,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "WizCommerce primitive — red/900 (#500404)",
+     "codeSyntax": {},
      "values": {
       "Value": "#500404"
      }
@@ -634,6 +696,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "WizCommerce primitive — red/950 (#2E0101)",
+     "codeSyntax": {},
      "values": {
       "Value": "#2e0101"
      }
@@ -644,6 +707,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "WizCommerce primitive — amber/100 (#FFF8E6)",
+     "codeSyntax": {},
      "values": {
       "Value": "#fff8e6"
      }
@@ -654,6 +718,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "WizCommerce primitive — amber/200 (#FEEFC0)",
+     "codeSyntax": {},
      "values": {
       "Value": "#feefc0"
      }
@@ -664,6 +729,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "WizCommerce primitive — amber/300 (#FDE38A)",
+     "codeSyntax": {},
      "values": {
       "Value": "#fde38a"
      }
@@ -674,6 +740,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "WizCommerce primitive — amber/400 (#FBD155)",
+     "codeSyntax": {},
      "values": {
       "Value": "#fbd155"
      }
@@ -684,6 +751,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "WizCommerce primitive — amber/500 (#F5BA20)",
+     "codeSyntax": {},
      "values": {
       "Value": "#f5ba20"
      }
@@ -694,6 +762,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "WizCommerce primitive — amber/600 (#D49800)",
+     "codeSyntax": {},
      "values": {
       "Value": "#d49800"
      }
@@ -704,6 +773,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "WizCommerce primitive — amber/700 (#A67600)",
+     "codeSyntax": {},
      "values": {
       "Value": "#a67600"
      }
@@ -714,6 +784,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "WizCommerce primitive — amber/800 (#7A5500)",
+     "codeSyntax": {},
      "values": {
       "Value": "#7a5500"
      }
@@ -724,6 +795,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "WizCommerce primitive — amber/900 (#4D3500)",
+     "codeSyntax": {},
      "values": {
       "Value": "#4d3500"
      }
@@ -734,6 +806,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "WizCommerce primitive — amber/950 (#2E1F00)",
+     "codeSyntax": {},
      "values": {
       "Value": "#2e1f00"
      }
@@ -744,6 +817,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#fafaf9"
      }
@@ -754,6 +828,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#f5f5f4"
      }
@@ -764,6 +839,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#f0f0ef"
      }
@@ -774,6 +850,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#ebebe9"
      }
@@ -784,6 +861,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#e2e2e0"
      }
@@ -794,6 +872,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#b4b4b2"
      }
@@ -804,6 +883,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#8c8c8a"
      }
@@ -814,6 +894,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#535251"
      }
@@ -824,6 +905,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#6f6f6d"
      }
@@ -834,6 +916,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#333333"
      }
@@ -844,6 +927,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#0a0a0a"
      }
@@ -854,6 +938,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "Deprecated — use color/gray/950. Kept for one direct binding; removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Value": "#040404"
      }
@@ -864,6 +949,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#e8eefd"
      }
@@ -874,6 +960,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#c7d7fa"
      }
@@ -884,6 +971,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#98b6f5"
      }
@@ -894,6 +982,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#5c8bf0"
      }
@@ -904,6 +993,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#2563eb"
      }
@@ -914,6 +1004,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#1450d2"
      }
@@ -924,6 +1015,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#1042ad"
      }
@@ -934,6 +1026,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#0c3283"
      }
@@ -944,6 +1037,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#082054"
      }
@@ -954,6 +1048,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#051538"
      }
@@ -964,6 +1059,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#2b2a29"
      }
@@ -974,6 +1070,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#222221"
      }
@@ -984,6 +1081,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#1a1918"
      }
@@ -994,6 +1092,7 @@
      "type": "COLOR",
      "scopes": [],
      "description": "",
+     "codeSyntax": {},
      "values": {
       "Value": "#121111"
      }
@@ -2022,7 +2121,7 @@
      ],
      "description": "Informational icons. Meets 3:1 on white.",
      "codeSyntax": {
-      "WEB": "var(--wc-color-icon-info)"
+      "WEB": "var(--wc-color-icon-brand)"
      },
      "values": {
       "Light": {
@@ -2691,6 +2790,9 @@
       "STROKE_COLOR"
      ],
      "description": " Stays white in every mode (for media and dark backdrops).",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-inverse-hover)"
+     },
      "values": {
       "Light": "#ffffff1a",
       "Dark (beta)": "#ffffff1a"
@@ -2705,6 +2807,9 @@
       "STROKE_COLOR"
      ],
      "description": " Stays white in every mode (for media and dark backdrops).",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-inverse-pressed)"
+     },
      "values": {
       "Light": "#ffffff29",
       "Dark (beta)": "#ffffff29"
@@ -2719,6 +2824,9 @@
       "STROKE_COLOR"
      ],
      "description": " Stays white in every mode (for media and dark backdrops).",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-inverse-border-disabled)"
+     },
      "values": {
       "Light": "#ffffff4d",
       "Dark (beta)": "#ffffff4d"
@@ -2733,6 +2841,9 @@
       "STROKE_COLOR"
      ],
      "description": " Stays white in every mode (for media and dark backdrops).",
+     "codeSyntax": {
+      "WEB": "var(--wc-color-inverse-text-disabled)"
+     },
      "values": {
       "Light": "#ffffff66",
       "Dark (beta)": "#ffffff66"
@@ -2803,23 +2914,6 @@
      }
     },
     {
-     "id": "VariableID:583:139",
-     "name": "typography/weight/book",
-     "type": "STRING",
-     "scopes": [
-      "FONT_STYLE"
-     ],
-     "description": "font-weight: 300. Use for large display text, decorative contexts.",
-     "codeSyntax": {
-      "WEB": "var(--wc-font-weight-book)"
-     },
-     "values": {
-      "Desktop": "Book",
-      "Mobile": "Book",
-      "Tablet": "Book"
-     }
-    },
-    {
      "id": "VariableID:128:5",
      "name": "typography/family/ui",
      "type": "STRING",
@@ -2837,13 +2931,30 @@
      }
     },
     {
-     "id": "VariableID:128:6",
-     "name": "typography/weight/light",
+     "id": "VariableID:583:139",
+     "name": "typography/weight/book",
      "type": "STRING",
      "scopes": [
       "FONT_STYLE"
      ],
      "description": "font-weight: 300. Use for large display text, decorative contexts.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-weight-book)"
+     },
+     "values": {
+      "Desktop": "Book",
+      "Mobile": "Book",
+      "Tablet": "Book"
+     }
+    },
+    {
+     "id": "VariableID:128:6",
+     "name": "deprecated/typography/weight/light",
+     "type": "STRING",
+     "scopes": [
+      "FONT_STYLE"
+     ],
+     "description": "Deprecated — use typography/weight/book. No text style uses it since 11 Dec 2026; delete after a release with zero bindings.",
      "codeSyntax": {
       "WEB": "var(--wc-font-weight-light)"
      },
@@ -3762,21 +3873,6 @@
      }
     },
     {
-     "id": "VariableID:199:13",
-     "name": "spacing/10",
-     "type": "FLOAT",
-     "scopes": [],
-     "description": "64px D / 48px T / 40px M — Hero / large layout gap. MUI spacing(8)",
-     "codeSyntax": {
-      "WEB": "var(--wc-space-10)"
-     },
-     "values": {
-      "Desktop": 64,
-      "Tablet": 48,
-      "Mobile": 40
-     }
-    },
-    {
      "id": "VariableID:2895:12367",
      "name": "spacing/component/none",
      "type": "FLOAT",
@@ -3797,6 +3893,21 @@
       "Mobile": {
        "alias": "spacing/0"
       }
+     }
+    },
+    {
+     "id": "VariableID:199:13",
+     "name": "spacing/10",
+     "type": "FLOAT",
+     "scopes": [],
+     "description": "64px D / 48px T / 40px M — Hero / large layout gap. MUI spacing(8)",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-10)"
+     },
+     "values": {
+      "Desktop": 64,
+      "Tablet": 48,
+      "Mobile": 40
      }
     },
     {
@@ -4286,6 +4397,7 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "Deprecated — use the elevation/0 effect style. Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Desktop": 0,
       "Tablet": 0,
@@ -4298,6 +4410,7 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "Deprecated — use the elevation/1 effect style. Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Desktop": 1,
       "Tablet": 1,
@@ -4310,6 +4423,7 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "Deprecated — use the elevation/2 effect style. Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Desktop": 2,
       "Tablet": 2,
@@ -4322,6 +4436,7 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "Deprecated — use the elevation/3 effect style. Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Desktop": 3,
       "Tablet": 3,
@@ -4334,6 +4449,7 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "Deprecated — use the elevation/4 effect style. Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Desktop": 4,
       "Tablet": 4,
@@ -4346,6 +4462,7 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "Deprecated — use the elevation/5 effect style. Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Desktop": 5,
       "Tablet": 5,
@@ -4358,6 +4475,7 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "Deprecated — use Motion › duration/instant (STRING). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Desktop": 100,
       "Tablet": 100,
@@ -4370,6 +4488,7 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "Deprecated — use Motion › duration/fast (STRING). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Desktop": 150,
       "Tablet": 150,
@@ -4382,6 +4501,7 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "Deprecated — use Motion › duration/normal (STRING). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Desktop": 250,
       "Tablet": 250,
@@ -4394,6 +4514,7 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "Deprecated — use Motion › duration/slow (STRING). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Desktop": 350,
       "Tablet": 350,
@@ -4406,6 +4527,7 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "Deprecated — use Motion › duration/slower (STRING). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Desktop": 500,
       "Tablet": 500,
@@ -4418,6 +4540,7 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "Deprecated — use Motion › duration/slowest (STRING). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Desktop": 700,
       "Tablet": 700,
@@ -4430,6 +4553,7 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "Deprecated — use Motion › easing/standard (STRING). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Desktop": 0.4000000059604645,
       "Tablet": 0.4000000059604645,
@@ -4442,6 +4566,7 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "Deprecated — use Motion › easing/enter (STRING). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Desktop": 0,
       "Tablet": 0,
@@ -4454,6 +4579,7 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "Deprecated — use Motion › easing/exit (STRING). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Desktop": 0.4000000059604645,
       "Tablet": 0.4000000059604645,
@@ -4466,6 +4592,7 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "Deprecated — use Motion › easing/spring (STRING). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Desktop": 0.20000000298023224,
       "Tablet": 0.20000000298023224,
@@ -4478,6 +4605,7 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "Deprecated — use Motion › easing/linear (STRING). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Desktop": 0,
       "Tablet": 0,
@@ -4490,6 +4618,7 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "Deprecated — use Motion › delay/none (STRING). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Desktop": 0,
       "Tablet": 0,
@@ -4502,6 +4631,7 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "Deprecated — use Motion › delay/short (STRING). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Desktop": 50,
       "Tablet": 50,
@@ -4514,6 +4644,7 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "Deprecated — use Motion › delay/medium (STRING). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Desktop": 100,
       "Tablet": 100,
@@ -4526,6 +4657,7 @@
      "type": "FLOAT",
      "scopes": [],
      "description": "Deprecated — use Motion › delay/long (STRING). Removed after one release once usage is zero.",
+     "codeSyntax": {},
      "values": {
       "Desktop": 200,
       "Tablet": 200,
@@ -4742,7 +4874,7 @@
   {
    "id": "S:4e88d23c1b9f7a8bc3a76e02019e8559644a8087,",
    "name": "Display/XL/Book",
-   "description": "",
+   "description": "WizCommerce — Display/XL/Book. 64px Recife Text Book. Leading: 70px. Tracking: -1.5px. Hero and marketing headlines.",
    "fontName": {
     "family": "RecifeText",
     "style": "Book"
@@ -4769,7 +4901,7 @@
   {
    "id": "S:314d222a1634a689a6f853ce688f144fae4ffeb5,",
    "name": "Display/XL/Regular",
-   "description": "",
+   "description": "WizCommerce — Display/XL/Regular. 64px Recife Text Regular. Leading: 70px. Tracking: -1.5px. Hero and marketing headlines.",
    "fontName": {
     "family": "RecifeText",
     "style": "Regular"
@@ -4796,7 +4928,7 @@
   {
    "id": "S:003bc32fdbf94d154696b5293bb4481ea11942c3,",
    "name": "Display/XL/Medium",
-   "description": "",
+   "description": "WizCommerce — Display/XL/Medium. 64px Recife Text. Leading: 70px. Tracking: -1.5px. Hero and marketing headlines. Intended weight: Medium (500). The style&#39;s font is still set to Regular until Recife Medium is installed, so it renders Regular in code.",
    "fontName": {
     "family": "RecifeText",
     "style": "Regular"
@@ -4822,11 +4954,11 @@
   },
   {
    "id": "S:59325206f58831ee447f82800e64d551c9ca2864,",
-   "name": "Display/LG/Regular",
-   "description": "",
+   "name": "Display/LG/Book",
+   "description": "WizCommerce — Display/LG/Book. 48px Recife Text Book. Leading: 60px. Tracking: -1px. Large page headlines.",
    "fontName": {
     "family": "RecifeText",
-    "style": "Regular"
+    "style": "Book"
    },
    "fontSize": 48,
    "lineHeight": {
@@ -4842,15 +4974,15 @@
    "bound": {
     "letterSpacing": "typography/tracking/display-lg",
     "fontSize": "typography/size/display-lg",
-    "fontStyle": "typography/weight/light",
+    "fontStyle": "typography/weight/book",
     "fontFamily": "typography/family/heading",
     "lineHeight": "typography/leading/display-lg"
    }
   },
   {
    "id": "S:b791b870fd64feba8bc62115d7afee313a0d57b0,",
-   "name": "Display/LG/Medium",
-   "description": "",
+   "name": "Display/LG/Regular",
+   "description": "WizCommerce — Display/LG/Regular. 48px Recife Text Regular. Leading: 60px. Tracking: -1px. Large page headlines.",
    "fontName": {
     "family": "RecifeText",
     "style": "Regular"
@@ -4876,8 +5008,8 @@
   },
   {
    "id": "S:6e58c8ff1afd434a495307f34fdce0e59ee4e519,",
-   "name": "Display/LG/Semibold",
-   "description": "",
+   "name": "Display/LG/Medium",
+   "description": "WizCommerce — Display/LG/Medium. 48px Recife Text. Leading: 60px. Tracking: -1px. Large page headlines. Intended weight: Medium (500). The style&#39;s font is still set to SemiBold until Recife Medium is installed, so it renders SemiBold in code.",
    "fontName": {
     "family": "RecifeText",
     "style": "SemiBold"
@@ -4896,18 +5028,18 @@
    "bound": {
     "letterSpacing": "typography/tracking/display-lg",
     "fontSize": "typography/size/display-lg",
-    "fontStyle": "typography/weight/semibold",
+    "fontStyle": "typography/weight/medium",
     "fontFamily": "typography/family/heading",
     "lineHeight": "typography/leading/display-lg"
    }
   },
   {
    "id": "S:09a06f265c4f08a7ed16e28e242734fa0ade775f,",
-   "name": "Display/MD/Regular",
-   "description": "",
+   "name": "Display/MD/Book",
+   "description": "WizCommerce — Display/MD/Book. 40px Recife Text Book. Leading: 48px. Tracking: -0.75px. Section headlines on marketing and onboarding pages.",
    "fontName": {
     "family": "RecifeText",
-    "style": "Regular"
+    "style": "Book"
    },
    "fontSize": 40,
    "lineHeight": {
@@ -4923,15 +5055,15 @@
    "bound": {
     "letterSpacing": "typography/tracking/display-md",
     "fontSize": "typography/size/display-md",
-    "fontStyle": "typography/weight/light",
+    "fontStyle": "typography/weight/book",
     "fontFamily": "typography/family/heading",
     "lineHeight": "typography/leading/display-md"
    }
   },
   {
    "id": "S:a85cac85bd14cfa0ae341be2abde70f34fcd19f0,",
-   "name": "Display/MD/Medium",
-   "description": "",
+   "name": "Display/MD/Regular",
+   "description": "WizCommerce — Display/MD/Regular. 40px Recife Text Regular. Leading: 48px. Tracking: -0.75px. Section headlines on marketing and onboarding pages.",
    "fontName": {
     "family": "RecifeText",
     "style": "Regular"
@@ -4957,8 +5089,8 @@
   },
   {
    "id": "S:d50338a53e6510b2095f4ef650829682ad97ef55,",
-   "name": "Display/MD/Semibold",
-   "description": "",
+   "name": "Display/MD/Medium",
+   "description": "WizCommerce — Display/MD/Medium. 40px Recife Text. Leading: 48px. Tracking: -0.75px. Section headlines on marketing and onboarding pages. Intended weight: Medium (500). The style&#39;s font is still set to Regular until Recife Medium is installed, so it renders Regular in code.",
    "fontName": {
     "family": "RecifeText",
     "style": "Regular"
@@ -4984,11 +5116,11 @@
   },
   {
    "id": "S:67b0e69fa5dd0aca4e8c9241321d04b161d47c57,",
-   "name": "Display/SM/Regular",
-   "description": "",
+   "name": "Display/SM/Book",
+   "description": "WizCommerce — Display/SM/Book. 32px Recife Text Book. Leading: 40px. Tracking: -0.5px. Doc and section titles.",
    "fontName": {
     "family": "RecifeText",
-    "style": "Regular"
+    "style": "Book"
    },
    "fontSize": 32,
    "lineHeight": {
@@ -5004,15 +5136,15 @@
    "bound": {
     "letterSpacing": "typography/tracking/display-sm",
     "fontSize": "typography/size/display-sm",
-    "fontStyle": "typography/weight/light",
+    "fontStyle": "typography/weight/book",
     "fontFamily": "typography/family/heading",
     "lineHeight": "typography/leading/display-sm"
    }
   },
   {
    "id": "S:de9584fd89035094a8c84635243c5ec159ff01a2,",
-   "name": "Display/SM/Medium",
-   "description": "",
+   "name": "Display/SM/Regular",
+   "description": "WizCommerce — Display/SM/Regular. 32px Recife Text Regular. Leading: 40px. Tracking: -0.5px. Doc and section titles.",
    "fontName": {
     "family": "RecifeText",
     "style": "Regular"
@@ -5038,8 +5170,8 @@
   },
   {
    "id": "S:60943074d38c6302d59bac0a41923138233809f7,",
-   "name": "Display/SM/Semibold",
-   "description": "",
+   "name": "Display/SM/Medium",
+   "description": "WizCommerce — Display/SM/Medium. 32px Recife Text. Leading: 40px. Tracking: -0.5px. Doc and section titles. Intended weight: Medium (500). The style&#39;s font is still set to Regular until Recife Medium is installed, so it renders Regular in code.",
    "fontName": {
     "family": "RecifeText",
     "style": "Regular"
@@ -5066,7 +5198,7 @@
   {
    "id": "S:f28f521259128f5622ae5d50046e1fa323b8a2b7,",
    "name": "Display/XS/Book",
-   "description": "",
+   "description": "WizCommerce — Display/XS/Book. 24px Recife Text Book. Leading: 36px. Tracking: -0.5px. Nav titles and small display headings.",
    "fontName": {
     "family": "RecifeText",
     "style": "Book"
@@ -5093,7 +5225,7 @@
   {
    "id": "S:3982715ecbd716bef28663515d30b93e63df0b02,",
    "name": "Display/XS/Regular",
-   "description": "",
+   "description": "WizCommerce — Display/XS/Regular. 24px Recife Text Regular. Leading: 36px. Tracking: -0.5px. Nav titles and small display headings.",
    "fontName": {
     "family": "RecifeText",
     "style": "Regular"
@@ -5120,7 +5252,7 @@
   {
    "id": "S:8c7cb34fcbfe55c8781fb7cc1cf637223e04d5ac,",
    "name": "Display/XS/Medium",
-   "description": "",
+   "description": "WizCommerce — Display/XS/Medium. 24px Recife Text. Leading: 36px. Tracking: -0.5px. Nav titles and small display headings. Intended weight: Medium (500). The style&#39;s font is still set to Regular until Recife Medium is installed, so it renders Regular in code.",
    "fontName": {
     "family": "RecifeText",
     "style": "Regular"

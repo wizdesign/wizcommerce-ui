@@ -32,7 +32,7 @@ export function createIcon(
     { size = w, title, ...rest },
     ref,
   ) {
-    // `size` sets the width; non-square marks (e.g. WizPilot, 16×18) keep their proportions.
+    // `size` sets the width; non-square marks (e.g. WizPilotIcon, 16×18) keep their proportions.
     const height = typeof size === "number" ? (size * h) / w : size;
     const a11y = title
       ? { role: "img" as const, "aria-label": title }

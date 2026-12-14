@@ -14,7 +14,7 @@ import {
   textStyle,
 } from "../theme";
 import type { PaletteToken } from "../theme";
-import { ActionsIcon } from "@wizdesign/icons/ActionsIcon";
+import { ClickIcon } from "@wizdesign/icons/ClickIcon";
 import { CartIcon } from "@wizdesign/icons/CartIcon";
 import type { WizModeSwitchProps } from "./WizModeSwitch.types";
 
@@ -122,7 +122,7 @@ export const WizModeSwitch = forwardRef<HTMLButtonElement, WizModeSwitchProps>(
       >
         <span aria-hidden>{checked ? selectLabel : orderLabel}</span>
         <span className="knob" aria-hidden>
-          {checked ? <ActionsIcon size={18} /> : <CartIcon size={18} />}
+          {checked ? <ClickIcon size={18} /> : <CartIcon size={18} />}
         </span>
       </Root>
     );

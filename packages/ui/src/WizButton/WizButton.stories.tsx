@@ -3,7 +3,7 @@ import { useTheme } from "@mui/material/styles";
 import { color } from "../theme";
 import { WizButton } from "./WizButton";
 import { iconChoice, pick } from "../_story/controls";
-import { ChevronRightIcon, MoreActionsIcon, PlusIcon } from "@wizdesign/icons";
+import { ChevronRightIcon, LayoutGridIcon, PlusIcon } from "@wizdesign/icons";
 
 const meta: Meta<typeof WizButton> = {
   title: "Atoms/WizButton",
@@ -30,7 +30,7 @@ export const Actions: StoryObj<typeof WizButton> = {
         variant="secondary"
         size="md"
         iconOnly
-        iconLeft={MoreActionsIcon}
+        iconLeft={LayoutGridIcon}
         aria-label="More actions"
       />
     </div>

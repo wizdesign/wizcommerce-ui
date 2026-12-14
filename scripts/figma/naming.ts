@@ -10,3 +10,14 @@ export function kebab(name: string): string {
     .replace(/^-|-$/g, "")
     .toLowerCase();
 }
+
+/**
+ * Brand marks keep their own colours and background tile. Matches the Figma names before and after
+ * the December 2026 rename to Tabler-style names ("WizPilot" → "wiz-pilot"). Keep in step with
+ * extract-icons.js, which runs inside Figma and can't import this.
+ */
+export const isBrandMark = (figmaName: string): boolean =>
+  /^(wiz-?pilot|wizlogo\/|wiz-?mobile-?cart)/i.test(figmaName);
+
+/** Icons the designers retired: kept in Figma as `deprecated/…` for old instances, never in code. */
+export const isDeprecated = (figmaName: string): boolean => /^deprecated\//i.test(figmaName);

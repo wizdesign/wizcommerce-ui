@@ -85,11 +85,11 @@
    "clips": true
   },
   {
-   "name": "write",
+   "name": "writing-sign",
    "id": "58927:6987",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: write",
    "els": [
     {
      "type": "VECTOR",
@@ -137,11 +137,11 @@
    "clips": true
   },
   {
-   "name": "world-www 1",
+   "name": "world-www",
    "id": "59689:89973",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: world-www 1",
    "els": [
     {
      "type": "VECTOR",
@@ -403,11 +403,11 @@
    "clips": true
   },
   {
-   "name": "WizPilot",
+   "name": "wiz-pilot",
    "id": "56901:469939",
    "w": 16,
    "h": 18,
-   "desc": "",
+   "desc": "Was: WizPilot",
    "els": [
     {
      "type": "VECTOR",
@@ -441,11 +441,11 @@
    "clips": true
   },
   {
-   "name": "WizMobileCart",
+   "name": "wiz-mobile-cart",
    "id": "55557:175403",
    "w": 48,
    "h": 48,
-   "desc": "",
+   "desc": "Was: WizMobileCart",
    "els": [
     {
      "type": "RECTANGLE",
@@ -1147,11 +1147,11 @@
    "clips": false
   },
   {
-   "name": "wand 1",
+   "name": "wand",
    "id": "59714:76713",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: wand 1",
    "els": [
     {
      "type": "VECTOR",
@@ -1283,11 +1283,11 @@
    "clips": true
   },
   {
-   "name": "visits",
+   "name": "deprecated/visits",
    "id": "626:18009",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Deprecated — use map-pin (the same drawing). Instances in this file moved on 11 Dec 2026.",
    "els": [
     {
      "type": "VECTOR",
@@ -1367,11 +1367,11 @@
    "clips": true
   },
   {
-   "name": "view-similar",
+   "name": "cards",
    "id": "743:3759",
    "w": 24.00001335144043,
    "h": 24,
-   "desc": "",
+   "desc": "Was: view-similar",
    "els": [
     {
      "type": "VECTOR",
@@ -1561,11 +1561,11 @@
    "clips": true
   },
   {
-   "name": "variants",
+   "name": "versions",
    "id": "917:1217",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: variants",
    "els": [
     {
      "type": "VECTOR",
@@ -2131,11 +2131,11 @@
    "clips": true
   },
   {
-   "name": "user-cog 1",
+   "name": "user-cog",
    "id": "59689:88888",
    "w": 24,
    "h": 24,
-   "desc": "user-cog 1",
+   "desc": "user-cog 1\nWas: user-cog 1",
    "els": [
     {
      "type": "VECTOR",
@@ -2635,11 +2635,11 @@
    "clips": true
   },
   {
-   "name": "undo",
+   "name": "arrow-back-up",
    "id": "2321:17351",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: undo",
    "els": [
     {
      "type": "VECTOR",
@@ -2763,11 +2763,11 @@
    "clips": true
   },
   {
-   "name": "UI",
+   "name": "app-window-bottom",
    "id": "53898:3093",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: UI",
    "els": [
     {
      "type": "VECTOR",
@@ -2853,11 +2853,11 @@
    "clips": true
   },
   {
-   "name": "truck",
+   "name": "truck-delivery",
    "id": "912:6618",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: truck",
    "els": [
     {
      "type": "VECTOR",
@@ -3151,11 +3151,11 @@
    "clips": true
   },
   {
-   "name": "transform",
+   "name": "vector",
    "id": "53741:626",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: transform",
    "els": [
     {
      "type": "VECTOR",
@@ -3391,11 +3391,11 @@
    "clips": true
   },
   {
-   "name": "toggle-left 1",
+   "name": "toggle-left",
    "id": "57512:265658",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: toggle-left 1",
    "els": [
     {
      "type": "VECTOR",
@@ -3563,11 +3563,11 @@
    "clips": false
   },
   {
-   "name": "theme",
+   "name": "palette",
    "id": "2317:17226",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: theme",
    "els": [
     {
      "type": "VECTOR",
@@ -3699,11 +3699,11 @@
    "clips": true
   },
   {
-   "name": "text 2",
+   "name": "text-size",
    "id": "57507:244190",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: text 2",
    "els": [
     {
      "type": "VECTOR",
@@ -3887,11 +3887,11 @@
    "clips": true
   },
   {
-   "name": "text",
+   "name": "text-recognition",
    "id": "52561:1634",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: text",
    "els": [
     {
      "type": "VECTOR",
@@ -4311,11 +4311,11 @@
    "clips": true
   },
   {
-   "name": "tablet",
+   "name": "device-tablet",
    "id": "52817:559",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: tablet",
    "els": [
     {
      "type": "VECTOR",
@@ -4395,11 +4395,11 @@
    "clips": true
   },
   {
-   "name": "tabler-icon-clock-hour-4",
+   "name": "clock-hour-4",
    "id": "59872:2532",
    "w": 24,
    "h": 24,
-   "desc": "tabler-icon-clock-hour-4",
+   "desc": "tabler-icon-clock-hour-4\nWas: tabler-icon-clock-hour-4",
    "els": [
     {
      "type": "VECTOR",
@@ -4491,11 +4491,11 @@
    "clips": true
   },
   {
-   "name": "structure",
+   "name": "app-window",
    "id": "53912:3089",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: structure",
    "els": [
     {
      "type": "VECTOR",
@@ -4809,11 +4809,11 @@
    "clips": true
   },
   {
-   "name": "sparkle",
+   "name": "sparkles",
    "id": "1230:8490",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: sparkle",
    "els": [
     {
      "type": "VECTOR",
@@ -4867,11 +4867,11 @@
    "clips": true
   },
   {
-   "name": "spacing",
+   "name": "spacing-horizontal",
    "id": "53640:606",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: spacing",
    "els": [
     {
      "type": "VECTOR",
@@ -5025,11 +5025,11 @@
    "clips": false
   },
   {
-   "name": "Signature",
+   "name": "signature",
    "id": "54066:410474",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: Signature",
    "els": [
     {
      "type": "VECTOR",
@@ -5073,11 +5073,11 @@
    "clips": true
   },
   {
-   "name": "sidebar-open",
+   "name": "layout-sidebar-left-expand",
    "id": "633:2916",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: sidebar-open",
    "els": [
     {
      "type": "VECTOR",
@@ -5183,11 +5183,11 @@
    "clips": true
   },
   {
-   "name": "sidebar-close",
+   "name": "layout-sidebar-left-collapse",
    "id": "633:2917",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: sidebar-close",
    "els": [
     {
      "type": "VECTOR",
@@ -5293,11 +5293,11 @@
    "clips": true
   },
   {
-   "name": "shopping-cart-plus 1",
+   "name": "shopping-cart-plus",
    "id": "58984:357007",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: shopping-cart-plus 1",
    "els": [
     {
      "type": "VECTOR",
@@ -5921,11 +5921,11 @@
    "clips": true
   },
   {
-   "name": "send",
+   "name": "send-2",
    "id": "54025:187755",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: send",
    "els": [
     {
      "type": "VECTOR",
@@ -6053,11 +6053,11 @@
    "clips": true
   },
   {
-   "name": "select",
+   "name": "checkbox",
    "id": "57509:250203",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: select",
    "els": [
     {
      "type": "VECTOR",
@@ -6221,11 +6221,11 @@
    "clips": true
   },
   {
-   "name": "Scan Barcode",
+   "name": "scan-barcode",
    "id": "55047:257430",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: Scan Barcode",
    "els": [
     {
      "type": "VECTOR",
@@ -6273,11 +6273,11 @@
    "clips": true
   },
   {
-   "name": "Saved bookmark",
+   "name": "deprecated/Saved bookmark",
    "id": "54760:92513",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Deprecated — use bookmark (Tabler&#39;s drawing). Instances in this file moved on 11 Dec 2026.",
    "els": [
     {
      "type": "VECTOR",
@@ -6343,11 +6343,11 @@
    "clips": true
   },
   {
-   "name": "sales",
+   "name": "receipt-2",
    "id": "625:17999",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: sales",
    "els": [
     {
      "type": "VECTOR",
@@ -6427,11 +6427,11 @@
    "clips": true
   },
   {
-   "name": "ruler-measure 1",
+   "name": "ruler-measure",
    "id": "59270:43",
    "w": 24,
    "h": 24,
-   "desc": "ruler-measure 1",
+   "desc": "ruler-measure 1\nWas: ruler-measure 1",
    "els": [
     {
      "type": "VECTOR",
@@ -6803,11 +6803,11 @@
    "clips": true
   },
   {
-   "name": "retry",
+   "name": "rotate",
    "id": "54763:92579",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: retry",
    "els": [
     {
      "type": "VECTOR",
@@ -6847,11 +6847,11 @@
    "clips": true
   },
   {
-   "name": "report",
+   "name": "file-report",
    "id": "626:18005",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: report",
    "els": [
     {
      "type": "VECTOR",
@@ -7119,11 +7119,11 @@
    "clips": true
   },
   {
-   "name": "rename",
+   "name": "forms",
    "id": "56425:28702",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: rename",
    "els": [
     {
      "type": "VECTOR",
@@ -7307,11 +7307,11 @@
    "clips": true
   },
   {
-   "name": "Refresh",
+   "name": "refresh",
    "id": "56880:434984",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: Refresh",
    "els": [
     {
      "type": "VECTOR",
@@ -7351,11 +7351,11 @@
    "clips": true
   },
   {
-   "name": "redo",
+   "name": "arrow-forward-up",
    "id": "2321:17350",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: redo",
    "els": [
     {
      "type": "VECTOR",
@@ -7567,11 +7567,11 @@
    "clips": false
   },
   {
-   "name": "product tools",
+   "name": "packages",
    "id": "625:18004",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: product tools",
    "els": [
     {
      "type": "VECTOR",
@@ -7833,11 +7833,11 @@
    "clips": true
   },
   {
-   "name": "product listing",
+   "name": "list-details",
    "id": "626:18010",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: product listing",
    "els": [
     {
      "type": "VECTOR",
@@ -8311,11 +8311,11 @@
    "clips": false
   },
   {
-   "name": "play",
+   "name": "player-play",
    "id": "55647:31358",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: play",
    "els": [
     {
      "type": "VECTOR",
@@ -9215,11 +9215,11 @@
    "clips": true
   },
   {
-   "name": "Open",
+   "name": "deprecated/Open",
    "id": "54762:92520",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Deprecated — use external-link (the same drawing). Instances in this file moved on 11 Dec 2026.",
    "els": [
     {
      "type": "VECTOR",
@@ -9369,11 +9369,11 @@
    "clips": true
   },
   {
-   "name": "notifications",
+   "name": "deprecated/notifications",
    "id": "626:18035",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Deprecated — use bell (the same drawing). Instances in this file moved on 11 Dec 2026.",
    "els": [
     {
      "type": "VECTOR",
@@ -9563,11 +9563,11 @@
    "clips": false
   },
   {
-   "name": "multi select",
+   "name": "list-check",
    "id": "57512:265595",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: multi select",
    "els": [
     {
      "type": "VECTOR",
@@ -9751,11 +9751,11 @@
    "clips": true
   },
   {
-   "name": "motion",
+   "name": "bounce-right",
    "id": "53640:51777",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: motion",
    "els": [
     {
      "type": "VECTOR",
@@ -9835,11 +9835,11 @@
    "clips": true
   },
   {
-   "name": "more-actions",
+   "name": "layout-grid",
    "id": "55791:150626",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: more-actions",
    "els": [
     {
      "type": "VECTOR",
@@ -9971,11 +9971,11 @@
    "clips": false
   },
   {
-   "name": "mobile",
+   "name": "deprecated/mobile",
    "id": "52817:560",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Deprecated — use device-mobile (the same drawing). Instances in this file moved on 11 Dec 2026.",
    "els": [
     {
      "type": "VECTOR",
@@ -10617,11 +10617,11 @@
    "clips": false
   },
   {
-   "name": "Mic",
+   "name": "microphone",
    "id": "54687:7758",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: Mic",
    "els": [
     {
      "type": "VECTOR",
@@ -10665,11 +10665,11 @@
    "clips": true
   },
   {
-   "name": "message 2",
+   "name": "message-2-spark",
    "id": "58970:57",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: message 2",
    "els": [
     {
      "type": "VECTOR",
@@ -11117,11 +11117,11 @@
    "clips": true
   },
   {
-   "name": "map 2",
+   "name": "map-2",
    "id": "57512:265829",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: map 2",
    "els": [
     {
      "type": "VECTOR",
@@ -11279,11 +11279,11 @@
    "clips": true
   },
   {
-   "name": "manage-columns",
+   "name": "layout-columns",
    "id": "1679:12789",
    "w": 24.000003814697266,
    "h": 24,
-   "desc": "",
+   "desc": "Was: manage-columns",
    "els": [
     {
      "type": "VECTOR",
@@ -11363,11 +11363,11 @@
    "clips": false
   },
   {
-   "name": "manage",
+   "name": "adjustments-alt",
    "id": "626:18007",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: manage",
    "els": [
     {
      "type": "VECTOR",
@@ -11629,11 +11629,11 @@
    "clips": true
   },
   {
-   "name": "mail-off 1",
+   "name": "mail-off",
    "id": "57677:207983",
    "w": 24,
    "h": 24,
-   "desc": "mail-off 1",
+   "desc": "mail-off 1\nWas: mail-off 1",
    "els": [
     {
      "type": "VECTOR",
@@ -11739,11 +11739,11 @@
    "clips": true
   },
   {
-   "name": "long text",
+   "name": "text-plus",
    "id": "57512:265581",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: long text",
    "els": [
     {
      "type": "VECTOR",
@@ -12011,11 +12011,11 @@
    "clips": false
   },
   {
-   "name": "logo",
+   "name": "square-letter-l",
    "id": "55010:219",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: logo",
    "els": [
     {
      "type": "VECTOR",
@@ -12095,11 +12095,11 @@
    "clips": true
   },
   {
-   "name": "logic-or 1",
+   "name": "logic-or",
    "id": "59713:76686",
    "w": 24,
    "h": 24,
-   "desc": "logic-or 1",
+   "desc": "logic-or 1\nWas: logic-or 1",
    "els": [
     {
      "type": "VECTOR",
@@ -12217,11 +12217,11 @@
    "clips": true
   },
   {
-   "name": "logic-and 1",
+   "name": "logic-and",
    "id": "59713:76693",
    "w": 24,
    "h": 24,
-   "desc": "logic-and 1",
+   "desc": "logic-and 1\nWas: logic-and 1",
    "els": [
     {
      "type": "VECTOR",
@@ -12617,11 +12617,11 @@
    "clips": false
   },
   {
-   "name": "list 1",
+   "name": "list",
    "id": "58969:141378",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: list 1",
    "els": [
     {
      "type": "VECTOR",
@@ -13051,11 +13051,11 @@
    "clips": true
   },
   {
-   "name": "leads",
+   "name": "headset",
    "id": "625:18001",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: leads",
    "els": [
     {
      "type": "VECTOR",
@@ -13323,11 +13323,11 @@
    "clips": true
   },
   {
-   "name": "layout",
+   "name": "columns-3",
    "id": "54172:3824",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: layout",
    "els": [
     {
      "type": "VECTOR",
@@ -13433,11 +13433,11 @@
    "clips": true
   },
   {
-   "name": "layers",
+   "name": "stack-2",
    "id": "2317:17228",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: layers",
    "els": [
     {
      "type": "VECTOR",
@@ -13587,11 +13587,11 @@
    "clips": true
   },
   {
-   "name": "integrations",
+   "name": "plug-connected",
    "id": "625:18002",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: integrations",
    "els": [
     {
      "type": "VECTOR",
@@ -13775,11 +13775,11 @@
    "clips": true
   },
   {
-   "name": "info-circle",
+   "name": "info-square-rounded",
    "id": "872:4657",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: info-circle",
    "els": [
     {
      "type": "VECTOR",
@@ -13885,11 +13885,11 @@
    "clips": true
   },
   {
-   "name": "image-suggestion",
+   "name": "photo-spark",
    "id": "1178:7156",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: image-suggestion",
    "els": [
     {
      "type": "VECTOR",
@@ -14047,11 +14047,11 @@
    "clips": true
   },
   {
-   "name": "image download",
+   "name": "photo-down",
    "id": "52472:28916",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: image download",
    "els": [
     {
      "type": "VECTOR",
@@ -14091,11 +14091,11 @@
    "clips": true
   },
   {
-   "name": "image",
+   "name": "photo",
    "id": "52561:1635",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: image",
    "els": [
     {
      "type": "VECTOR",
@@ -14389,11 +14389,11 @@
    "clips": true
   },
   {
-   "name": "iconography",
+   "name": "settings-2",
    "id": "55010:220",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: iconography",
    "els": [
     {
      "type": "VECTOR",
@@ -14473,11 +14473,11 @@
    "clips": true
   },
   {
-   "name": "html",
+   "name": "file-type-html",
    "id": "57512:265776",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: html",
    "els": [
     {
      "type": "VECTOR",
@@ -15061,11 +15061,11 @@
    "clips": false
   },
   {
-   "name": "heading-text",
+   "name": "letter-case",
    "id": "52561:1633",
    "w": 24,
    "h": 24,
-   "desc": "heading-text",
+   "desc": "heading-text\nWas: heading-text",
    "els": [
     {
      "type": "VECTOR",
@@ -15411,11 +15411,11 @@
    "clips": true
   },
   {
-   "name": "header",
+   "name": "layout-navbar",
    "id": "2341:18735",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: header",
    "els": [
     {
      "type": "VECTOR",
@@ -15495,11 +15495,11 @@
    "clips": true
   },
   {
-   "name": "hamburger",
+   "name": "menu-2",
    "id": "626:18008",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: hamburger",
    "els": [
     {
      "type": "VECTOR",
@@ -15605,11 +15605,11 @@
    "clips": true
   },
   {
-   "name": "guest",
+   "name": "spy",
    "id": "56449:158223",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: guest",
    "els": [
     {
      "type": "VECTOR",
@@ -15657,11 +15657,11 @@
    "clips": true
   },
   {
-   "name": "grid-view",
+   "name": "deprecated/grid-view",
    "id": "692:2",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Deprecated — use layout-grid (Tabler&#39;s drawing). Instances in this file moved on 11 Dec 2026.",
    "els": [
     {
      "type": "VECTOR",
@@ -15701,11 +15701,11 @@
    "clips": false
   },
   {
-   "name": "grid-dots 1",
+   "name": "grid-dots",
    "id": "58969:141377",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: grid-dots 1",
    "els": [
     {
      "type": "VECTOR",
@@ -15740,7 +15740,7 @@
        "v": "palette/icon/primary"
       }
      ],
-     "sw": 1.2000000476837158,
+     "sw": 1.5,
      "cap": "ROUND",
      "join": "ROUND",
      "align": "CENTER",
@@ -15772,7 +15772,7 @@
        "v": "palette/icon/primary"
       }
      ],
-     "sw": 1.2000000476837158,
+     "sw": 1.5,
      "cap": "ROUND",
      "join": "ROUND",
      "align": "CENTER",
@@ -15804,7 +15804,7 @@
        "v": "palette/icon/primary"
       }
      ],
-     "sw": 1.2000000476837158,
+     "sw": 1.5,
      "cap": "ROUND",
      "join": "ROUND",
      "align": "CENTER",
@@ -15836,7 +15836,7 @@
        "v": "palette/icon/primary"
       }
      ],
-     "sw": 1.2000000476837158,
+     "sw": 1.5,
      "cap": "ROUND",
      "join": "ROUND",
      "align": "CENTER",
@@ -15868,7 +15868,7 @@
        "v": "palette/icon/primary"
       }
      ],
-     "sw": 1.2000000476837158,
+     "sw": 1.5,
      "cap": "ROUND",
      "join": "ROUND",
      "align": "CENTER",
@@ -15900,7 +15900,7 @@
        "v": "palette/icon/primary"
       }
      ],
-     "sw": 1.2000000476837158,
+     "sw": 1.5,
      "cap": "ROUND",
      "join": "ROUND",
      "align": "CENTER",
@@ -15932,7 +15932,7 @@
        "v": "palette/icon/primary"
       }
      ],
-     "sw": 1.2000000476837158,
+     "sw": 1.5,
      "cap": "ROUND",
      "join": "ROUND",
      "align": "CENTER",
@@ -15964,7 +15964,7 @@
        "v": "palette/icon/primary"
       }
      ],
-     "sw": 1.2000000476837158,
+     "sw": 1.5,
      "cap": "ROUND",
      "join": "ROUND",
      "align": "CENTER",
@@ -15996,7 +15996,7 @@
        "v": "palette/icon/primary"
       }
      ],
-     "sw": 1.2000000476837158,
+     "sw": 1.5,
      "cap": "ROUND",
      "join": "ROUND",
      "align": "CENTER",
@@ -16021,11 +16021,11 @@
    "clips": true
   },
   {
-   "name": "Graph",
+   "name": "activity",
    "id": "2335:23665",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: Graph",
    "els": [
     {
      "type": "VECTOR",
@@ -16065,11 +16065,11 @@
    "clips": true
   },
   {
-   "name": "git-fork 1",
+   "name": "git-fork",
    "id": "58185:167209",
    "w": 24,
    "h": 24,
-   "desc": "git-fork 1",
+   "desc": "git-fork 1\nWas: git-fork 1",
    "els": [
     {
      "type": "VECTOR",
@@ -16227,11 +16227,11 @@
    "clips": true
   },
   {
-   "name": "Frame",
+   "name": "frame",
    "id": "58409:3541",
    "w": 24,
    "h": 24,
-   "desc": "Frame",
+   "desc": "Frame\nWas: Frame",
    "els": [
     {
      "type": "VECTOR",
@@ -16363,11 +16363,11 @@
    "clips": true
   },
   {
-   "name": "Forward",
+   "name": "corner-up-right-double",
    "id": "54025:187757",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: Forward",
    "els": [
     {
      "type": "VECTOR",
@@ -16555,11 +16555,11 @@
    "clips": true
   },
   {
-   "name": "footer",
+   "name": "layout-bottombar",
    "id": "2341:18734",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: footer",
    "els": [
     {
      "type": "VECTOR",
@@ -16865,11 +16865,11 @@
    "clips": true
   },
   {
-   "name": "files",
+   "name": "folder",
    "id": "625:18003",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: files",
    "els": [
     {
      "type": "VECTOR",
@@ -17383,11 +17383,11 @@
    "clips": false
   },
   {
-   "name": "file-2",
+   "name": "file",
    "id": "462:25",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: file-2",
    "els": [
     {
      "type": "VECTOR",
@@ -17661,11 +17661,11 @@
    "clips": true
   },
   {
-   "name": "External Link",
+   "name": "external-link",
    "id": "56810:63454",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: External Link",
    "els": [
     {
      "type": "VECTOR",
@@ -17705,11 +17705,11 @@
    "clips": true
   },
   {
-   "name": "excel-export",
+   "name": "file-export",
    "id": "1679:12788",
    "w": 24.000001907348633,
    "h": 24.000001907348633,
-   "desc": "",
+   "desc": "Was: excel-export",
    "els": [
     {
      "type": "VECTOR",
@@ -17753,11 +17753,11 @@
    "clips": true
   },
   {
-   "name": "email",
+   "name": "mail",
    "id": "57512:266059",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: email",
    "els": [
     {
      "type": "VECTOR",
@@ -17837,11 +17837,11 @@
    "clips": true
   },
   {
-   "name": "edit",
+   "name": "pencil",
    "id": "1168:4659",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: edit",
    "els": [
     {
      "type": "VECTOR",
@@ -17921,11 +17921,11 @@
    "clips": true
   },
   {
-   "name": "drag",
+   "name": "grip-vertical",
    "id": "2331:17971",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: drag",
    "els": [
     {
      "type": "VECTOR",
@@ -18329,11 +18329,11 @@
    "clips": true
   },
   {
-   "name": "dots-horizontal",
+   "name": "dots",
    "id": "2322:17754",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: dots-horizontal",
    "els": [
     {
      "type": "VECTOR",
@@ -18439,11 +18439,11 @@
    "clips": true
   },
   {
-   "name": "door-exit 1",
+   "name": "door-exit",
    "id": "57673:39378",
    "w": 24,
    "h": 24,
-   "desc": "door-exit 1",
+   "desc": "door-exit 1\nWas: door-exit 1",
    "els": [
     {
      "type": "VECTOR",
@@ -18575,11 +18575,11 @@
    "clips": true
   },
   {
-   "name": "document",
+   "name": "deprecated/document",
    "id": "53100:521",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Deprecated — use file (the same drawing). Instances in this file moved on 11 Dec 2026.",
    "els": [
     {
      "type": "VECTOR",
@@ -18659,11 +18659,11 @@
    "clips": true
   },
   {
-   "name": "discount",
+   "name": "receipt-tax",
    "id": "407:644",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: discount",
    "els": [
     {
      "type": "VECTOR",
@@ -19041,11 +19041,11 @@
    "clips": true
   },
   {
-   "name": "desktop",
+   "name": "device-desktop",
    "id": "52817:561",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: desktop",
    "els": [
     {
      "type": "VECTOR",
@@ -19177,11 +19177,11 @@
    "clips": true
   },
   {
-   "name": "deals",
+   "name": "heart-handshake",
    "id": "625:18000",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: deals",
    "els": [
     {
      "type": "VECTOR",
@@ -19423,11 +19423,11 @@
    "clips": true
   },
   {
-   "name": "dashboard",
+   "name": "layout",
    "id": "626:18011",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: dashboard",
    "els": [
     {
      "type": "VECTOR",
@@ -19533,11 +19533,11 @@
    "clips": true
   },
   {
-   "name": "cureency-dollar",
+   "name": "currency-dollar",
    "id": "760:3511",
    "w": 24.000009536743164,
    "h": 24,
-   "desc": "",
+   "desc": "Was: cureency-dollar",
    "els": [
     {
      "type": "VECTOR",
@@ -19811,11 +19811,11 @@
    "clips": true
   },
   {
-   "name": "corner-radius",
+   "name": "border-radius",
    "id": "54172:3825",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: corner-radius",
    "els": [
     {
      "type": "VECTOR",
@@ -20239,11 +20239,11 @@
    "clips": false
   },
   {
-   "name": "content",
+   "name": "library",
    "id": "53741:627",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: content",
    "els": [
     {
      "type": "VECTOR",
@@ -20537,11 +20537,11 @@
    "clips": true
   },
   {
-   "name": "comment",
+   "name": "message-circle",
    "id": "53938:49962",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: comment",
    "els": [
     {
      "type": "VECTOR",
@@ -20581,11 +20581,11 @@
    "clips": true
   },
   {
-   "name": "colours",
+   "name": "color-swatch",
    "id": "55010:221",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: colours",
    "els": [
     {
      "type": "VECTOR",
@@ -20717,11 +20717,11 @@
    "clips": true
   },
   {
-   "name": "color-picker",
+   "name": "text-color",
    "id": "57430:225459",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: color-picker",
    "els": [
     {
      "type": "VECTOR",
@@ -20761,11 +20761,11 @@
    "clips": true
   },
   {
-   "name": "collapse",
+   "name": "arrows-diagonal-minimize-2",
    "id": "59615:173249",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: collapse",
    "els": [
     {
      "type": "VECTOR",
@@ -21587,11 +21587,11 @@
    "clips": true
   },
   {
-   "name": "Chart",
+   "name": "chart-histogram",
    "id": "54748:89479",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: Chart",
    "els": [
     {
      "type": "VECTOR",
@@ -22013,11 +22013,11 @@
    "clips": false
   },
   {
-   "name": "calendar-week 1",
+   "name": "calendar-week",
    "id": "57512:265674",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: calendar-week 1",
    "els": [
     {
      "type": "VECTOR",
@@ -22813,11 +22813,11 @@
    "clips": true
   },
   {
-   "name": "Books",
+   "name": "books",
    "id": "54749:89499",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: Books",
    "els": [
     {
      "type": "VECTOR",
@@ -22869,11 +22869,11 @@
    "clips": true
   },
   {
-   "name": "Bookmark",
+   "name": "bookmark",
    "id": "54760:92425",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: Bookmark",
    "els": [
     {
      "type": "VECTOR",
@@ -23075,11 +23075,11 @@
    "clips": true
   },
   {
-   "name": "Bolt",
+   "name": "bolt",
    "id": "56336:161817",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: Bolt",
    "els": [
     {
      "type": "VECTOR",
@@ -23601,11 +23601,11 @@
    "clips": true
   },
   {
-   "name": "Attachment",
+   "name": "paperclip",
    "id": "54744:31",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: Attachment",
    "els": [
     {
      "type": "VECTOR",
@@ -24059,11 +24059,11 @@
    "clips": false
   },
   {
-   "name": "arrow-horizontal",
+   "name": "arrows-horizontal",
    "id": "54172:3826",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: arrow-horizontal",
    "els": [
     {
      "type": "VECTOR",
@@ -24279,11 +24279,11 @@
    "clips": true
   },
   {
-   "name": "arrow-diagonal",
+   "name": "deprecated/arrow-diagonal",
    "id": "54172:66328",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Deprecated — use arrow-up-right (Tabler&#39;s drawing). Instances in this file moved on 11 Dec 2026.",
    "els": [
     {
      "type": "VECTOR",
@@ -24389,11 +24389,11 @@
    "clips": true
   },
   {
-   "name": "arrow back",
+   "name": "deprecated/arrow back",
    "id": "2804:14451",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Deprecated — use arrow-left (the same drawing). Instances in this file moved on 11 Dec 2026.",
    "els": [
     {
      "type": "VECTOR",
@@ -24466,7 +24466,7 @@
        "v": "palette/icon/primary"
       }
      ],
-     "sw": 1.399999976158142,
+     "sw": 1.5,
      "cap": "ROUND",
      "join": "ROUND",
      "align": "CENTER",
@@ -24492,7 +24492,7 @@
        "v": "palette/icon/primary"
       }
      ],
-     "sw": 1.399999976158142,
+     "sw": 1.5,
      "cap": "ROUND",
      "join": "ROUND",
      "align": "CENTER",
@@ -24518,7 +24518,7 @@
        "v": "palette/icon/primary"
       }
      ],
-     "sw": 1.399999976158142,
+     "sw": 1.5,
      "cap": "ROUND",
      "join": "ROUND",
      "align": "CENTER",
@@ -24543,11 +24543,11 @@
    "clips": true
   },
   {
-   "name": "app store",
+   "name": "building-store",
    "id": "626:18026",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: app store",
    "els": [
     {
      "type": "VECTOR",
@@ -25143,11 +25143,11 @@
    "clips": true
   },
   {
-   "name": "agent",
+   "name": "robot-face",
    "id": "57784:3896",
    "w": 24,
    "h": 24,
-   "desc": "agent",
+   "desc": "agent\nWas: agent",
    "els": [
     {
      "type": "VECTOR",
@@ -25645,11 +25645,11 @@
    "clips": true
   },
   {
-   "name": "add-user",
+   "name": "user-plus",
    "id": "56449:136028",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: add-user",
    "els": [
     {
      "type": "VECTOR",
@@ -25693,11 +25693,11 @@
    "clips": true
   },
   {
-   "name": "actions",
+   "name": "click",
    "id": "53912:3090",
    "w": 24,
    "h": 24,
-   "desc": "",
+   "desc": "Was: actions",
    "els": [
     {
      "type": "VECTOR",

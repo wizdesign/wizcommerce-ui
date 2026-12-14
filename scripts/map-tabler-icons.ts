@@ -39,7 +39,7 @@ import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { chromium } from "playwright";
 import { fingerprint, type DrawnLayer } from "./figma/fingerprint";
-import { kebab } from "./figma/naming";
+import { isBrandMark, isDeprecated, kebab } from "./figma/naming";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const FIGMA = resolve(root, "design-data/figma-icons.json");
@@ -70,7 +70,10 @@ interface FigmaIcon {
   h: number;
   els: DrawnLayer[];
 }
-const { icons } = JSON.parse(readFileSync(FIGMA, "utf8")) as { icons: FigmaIcon[] };
+// Retired `deprecated/…` icons get no component, so they need no decision.
+const icons = (JSON.parse(readFileSync(FIGMA, "utf8")) as { icons: FigmaIcon[] }).icons.filter(
+  (icon) => !isDeprecated(icon.name),
+);
 
 const esc = (s: string | number) =>
   String(s).replace(/&/g, "&amp;").replace(/"/g, "&quot;").replace(/</g, "&lt;");
@@ -113,7 +116,7 @@ function tablerSvg(nodes: [string, Record<string, string>][]) {
 
 /** Why an icon can't move to Tabler whatever it scores, or null if it can. */
 function ineligible(icon: FigmaIcon): string | null {
-  if (/^(WizPilot|WizLogo\/|WizMobileCart)/.test(icon.name)) return "brand mark";
+  if (isBrandMark(icon.name)) return "brand mark";
   const px = (n: number) => Math.round(n * 100) / 100;
   if (px(icon.w) !== 24 || px(icon.h) !== 24) return `${px(icon.w)}×${px(icon.h)} px, not 24`;
   const widths = icon.els.filter((e) => e.strokes.length && e.sw).map((e) => px(e.sw!));

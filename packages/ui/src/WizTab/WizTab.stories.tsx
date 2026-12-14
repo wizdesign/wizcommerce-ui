@@ -2,7 +2,7 @@ import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { WizTab } from "./WizTab";
 import { iconChoice, pick } from "../_story/controls";
-import { GridViewIcon, ListViewIcon } from "@wizdesign/icons";
+import { LayoutGridIcon, ListViewIcon } from "@wizdesign/icons";
 
 const meta: Meta<typeof WizTab> = {
   title: "Atoms/WizTab",
@@ -60,7 +60,7 @@ export const TabLists: StoryObj<typeof WizTab> = {
           </div>
         ))}
         <div role="tablist" aria-label="View" style={{ display: "flex", gap: 4 }}>
-          <WizTab variant="segment-icon" label="Grid view" icon={GridViewIcon} selected />
+          <WizTab variant="segment-icon" label="Grid view" icon={LayoutGridIcon} selected />
           <WizTab variant="segment-icon" label="List view" icon={ListViewIcon} />
         </div>
       </div>
