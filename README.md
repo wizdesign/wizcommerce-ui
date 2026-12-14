@@ -111,19 +111,49 @@ to upgrade before adopting this library; MUI's migration guides cover v5 → v9.
 
 ### Installing
 
-The packages are private, on GitHub Packages. An app adds this to its `.npmrc`, committed:
+The packages are private, on GitHub Packages. Only `@wizdesign/*` comes from GitHub; every other
+package still comes from npm. Setup comes in two parts, and the token never goes in the app's repo:
+pnpm 12 ignores `${VAR}` token references in a project's `.npmrc`, so a committed token line
+silently sends no token and the install fails with 401.
+
+**1. The app's repo** commits an `.npmrc` with only the scope line:
 
 ```ini
 @wizdesign:registry=https://npm.pkg.github.com
-//npm.pkg.github.com/:_authToken=${GITHUB_PACKAGES_TOKEN}
 ```
 
-Only `@wizdesign/*` comes from GitHub; every other package still comes from npm.
-`GITHUB_PACKAGES_TOKEN` is a GitHub personal access token (classic) with only the
-`read:packages` scope, from someone in the `wizdesign` organisation. Set it in each developer's
-shell, in CI and in the hosting provider's build settings (for example a Vercel environment
-variable); never commit the token itself. In this organisation's GitHub Actions,
-`${{ secrets.GITHUB_TOKEN }}` works instead, once the packages grant that repository access. Then:
+**2. Each developer, once**, needs a GitHub account that can see the packages (a member of the
+`wizdesign` organisation with access to this repo, or added under the package's _Manage access_)
+and a token in their own `~/.npmrc`. With the GitHub CLI there is no token to copy:
+
+```bash
+gh auth refresh -h github.com -s read:packages
+echo 'export GITHUB_PACKAGES_TOKEN=$(gh auth token)' >> ~/.zshrc
+echo '//npm.pkg.github.com/:_authToken=${GITHUB_PACKAGES_TOKEN}' >> ~/.npmrc
+```
+
+Without the CLI, create a personal access token (classic) with only the `read:packages` scope
+(GitHub → your Settings → Developer settings → Personal access tokens → Tokens (classic); fine-grained
+tokens don't work with GitHub Packages), save it as `GITHUB_PACKAGES_TOKEN` in your shell profile,
+and add the same `~/.npmrc` line. Keep the single quotes, so the file holds the variable name, not
+the token.
+
+**CI and hosting** use one token each, written at build time:
+
+- **GitHub Actions in the app's repo:** once the repo is added under each package's _Manage Actions
+  access_, the workflow's own token works. Before installing:
+
+  ```yaml
+  - run: echo "//npm.pkg.github.com/:_authToken=${{ secrets.GITHUB_TOKEN }}" >> ~/.npmrc
+  ```
+
+  with `permissions: packages: read` on the job.
+
+- **Vercel:** set an `NPM_RC` environment variable holding both lines with the token itself
+  (`//npm.pkg.github.com/:_authToken=ghp_…`). Use a token from a shared bot account in the
+  organisation, not a person's, so builds don't break when someone leaves.
+
+Then:
 
 ```bash
 pnpm add @wizdesign/ui @wizdesign/fonts @mui/material @emotion/react @emotion/styled
