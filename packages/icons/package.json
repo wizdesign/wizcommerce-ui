@@ -1,6 +1,6 @@
 {
   "name": "@wizdesign/icons",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "The WizCommerce design system's icons as React components: Tabler's drawings where Figma's are exact copies, the rest generated from Figma. Depends on React and @tabler/icons-react.",
   "type": "module",
   "sideEffects": false,
