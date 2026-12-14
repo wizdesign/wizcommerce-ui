@@ -227,7 +227,7 @@ const WEIGHT: Record<string, number> = {
   Bold: 700,
 };
 const FALLBACK: Record<string, string> = {
-  RecifeText: '"RecifeText", Georgia, "Times New Roman", serif',
+  "Recife Text": '"Recife Text", Georgia, "Times New Roman", serif',
   "General Sans": '"General Sans", system-ui, -apple-system, "Segoe UI", sans-serif',
   "JetBrains Mono": '"JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, monospace',
 };

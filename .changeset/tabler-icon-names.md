@@ -2,6 +2,7 @@
 "@wizdesign/icons": minor
 "@wizdesign/ui": minor
 "@wizdesign/tokens": minor
+"@wizdesign/fonts": minor
 ---
 
 Icons now use Tabler's names, following design's rename in Figma. **Breaking:** update imports
@@ -15,8 +16,11 @@ Icons now use Tabler's names, following design's rename in Figma. **Breaking:** 
 - `ArchiveIcon` and `GridDotsIcon` are now drawn by Tabler, after design moved them to 1.5 px lines.
 - Components keep their look: `WizActionChip`, `WizBadge` and `WizModeSwitch` use the new names.
 - Tokens: `Display/LG|MD|SM/Book` text styles added (weight 350); `Display/LG|MD|SM/Semibold`
-  removed; `Display/LG/Medium` now renders 600, as in Figma, until Recife Medium is bought.
-  `--wc-font-weight-light` is removed (Light is retired in Figma).
+  removed; every `Display/*/Medium` style now uses Recife Text Medium (500): LG was 600, the
+  others 400. `--wc-font-weight-light` is removed (Light is retired in Figma).
+- Fonts: the heading family is now named `"Recife Text"` (was `"RecifeText"`), in both
+  `--wc-font-family-heading` and `@wizdesign/fonts/fonts.css`. Update any CSS that names the
+  family directly; the theme and `textStyle()` pick it up automatically.
 
 | Old                        | New                             |
 | -------------------------- | ------------------------------- |
