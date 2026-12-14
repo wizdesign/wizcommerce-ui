@@ -36,9 +36,13 @@ jobs:
       - run: pnpm install --frozen-lockfile
 
       # Every package publishes to GitHub Packages with this workflow's own token: no other
-      # credential is stored.
+      # credential is stored. The scope line matters too: to see which versions are already
+      # published, Changesets runs `pnpm info`, which ignores publishConfig.registry. Without
+      # it pnpm asks public npm, gets a 404 and tries to publish the same version again.
       - name: Registry credentials
-        run: echo "//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}" >> ~/.npmrc
+        run: |
+          echo "@wizdesign:registry=https://npm.pkg.github.com" >> ~/.npmrc
+          echo "//npm.pkg.github.com/:_authToken=${GITHUB_TOKEN}" >> ~/.npmrc
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 

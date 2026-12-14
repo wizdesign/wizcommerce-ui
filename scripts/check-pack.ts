@@ -105,6 +105,15 @@ try {
   rmSync(out, { recursive: true, force: true });
 }
 
+// Changesets checks what is already published with `pnpm info`, which reads the scope
+// registry from .npmrc and ignores publishConfig. The Release workflow must set it, or every
+// push to main tries to publish the current versions again.
+const release = readFileSync(path.join(root, ".github/workflows/release.yml"), "utf8");
+if (!release.includes(`@wizdesign:registry=${GITHUB}`))
+  problems.push(
+    `release.yml: the Release job must set @wizdesign:registry=${GITHUB} in ~/.npmrc`,
+  );
+
 if (problems.length) {
   console.error(`\n${problems.length} problem(s):\n- ${problems.join("\n- ")}`);
   process.exit(1);
