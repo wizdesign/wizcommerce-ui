@@ -1,5 +1,11 @@
 # @wizdesign/ui
 
+## 0.1.1
+
+### Patch Changes
+
+- 210d995: Doc comments on `WizButton`, `WizKeyValueRow`, `WizModeSwitch` and `WizSwitch` put HTML element names in code formatting, so editors and the docs site show `<button>` instead of an empty element.
+
 ## 0.1.0
 
 ### Minor Changes
