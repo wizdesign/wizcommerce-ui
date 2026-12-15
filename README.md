@@ -11,6 +11,10 @@ look; this repo is the source of truth for code.
 | [`@wizdesign/icons`](packages/icons)   | The 227 Figma icons as React components, most drawn by Tabler     | React, Tabler   |
 | [`@wizdesign/fonts`](packages/fonts)   | The self-hosted web fonts and their licences (private)            | nothing         |
 
+**Docs site (team only): [wizdesign.github.io/wizcommerce-ui](https://wizdesign.github.io/wizcommerce-ui/).**
+Every component with its props, live examples and Figma variants, plus the install and contributing
+guides. It's Storybook, rebuilt after each merge to `main`; it moves to design.wizcommerce.com later.
+
 `@wizdesign/ui` re-exports the tokens and icons, so an app on MUI installs `@wizdesign/ui` and
 `@wizdesign/fonts`. React Native and apps without MUI use `@wizdesign/tokens` and
 `@wizdesign/icons` on their own.

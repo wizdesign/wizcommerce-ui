@@ -61,5 +61,7 @@ const preview: Preview = {
     controls: { expanded: true, exclude: /^(on[A-Z].*|children|ref)$/ },
     a11y: { test: "error" },
   },
+  // A Docs page per component: its description, props table and stories.
+  tags: ["autodocs"],
 };
 export default preview;

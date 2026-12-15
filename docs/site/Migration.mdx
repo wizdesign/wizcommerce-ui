@@ -1,0 +1,7 @@
+import { Markdown, Meta } from "@storybook/addon-docs/blocks";
+import doc from "../migration.md?raw";
+import { forSite } from "./markdown";
+
+<Meta title="Start here/Moving an existing app" />
+
+<Markdown>{forSite(doc, "docs/migration.md")}</Markdown>

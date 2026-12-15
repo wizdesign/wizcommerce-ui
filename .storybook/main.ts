@@ -2,8 +2,26 @@ import type { StorybookConfig } from "@storybook/react-vite";
 import { defaultClientConditions } from "vite";
 
 const config: StorybookConfig = {
-  stories: ["../packages/ui/src/**/*.stories.@(ts|tsx)"],
-  addons: ["@storybook/addon-a11y", "storybook-addon-pseudo-states"],
+  // The guide pages (docs/site) come first in the sidebar, then the components.
+  stories: ["../docs/site/*.mdx", "../packages/ui/src/**/*.stories.@(ts|tsx)"],
+  // Sidebar order (Storybook 11 reads it here, not from preview parameters).
+  storySorts: [
+    {
+      order: [
+        "Start here",
+        [
+          "Introduction",
+          "Installing and using",
+          "Moving an existing app",
+          "How components are built",
+          "Contributing",
+        ],
+        "Foundations",
+        "Atoms",
+      ],
+    },
+  ],
+  addons: ["@storybook/addon-docs", "@storybook/addon-a11y", "storybook-addon-pseudo-states"],
   // Sample photos from Figma (e.g. the avatar sample) for stories only; never shipped.
   staticDirs: [{ from: "../design-data/assets", to: "/figma-assets" }],
   framework: { name: "@storybook/react-vite", options: {} },

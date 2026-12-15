@@ -1,0 +1,7 @@
+import { Markdown, Meta } from "@storybook/addon-docs/blocks";
+import doc from "../adr/0001-component-architecture.md?raw";
+import { forSite } from "./markdown";
+
+<Meta title="Start here/How components are built" />
+
+<Markdown>{forSite(doc, "docs/adr/0001-component-architecture.md")}</Markdown>
