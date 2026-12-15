@@ -315,7 +315,7 @@ const FIXED_LABEL: Partial<Record<WizButtonVariant, string>> = {
   "wizpilot-summarize": "Summarize with WizPilot",
 };
 
-/** The action button. A native <button>: Tab focuses it, Enter and Space activate it. */
+/** The action button. A native `<button>`: Tab focuses it, Enter and Space activate it. */
 export const WizButton = forwardRef<HTMLButtonElement, WizButtonProps>(function WizButton(
   {
     label,

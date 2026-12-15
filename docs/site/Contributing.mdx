@@ -1,0 +1,7 @@
+import { Markdown, Meta } from "@storybook/addon-docs/blocks";
+import doc from "../../CONTRIBUTING.md?raw";
+import { forSite } from "./markdown";
+
+<Meta title="Start here/Contributing" />
+
+<Markdown>{forSite(doc, "CONTRIBUTING.md")}</Markdown>

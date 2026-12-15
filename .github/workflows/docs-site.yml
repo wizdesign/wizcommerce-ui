@@ -1,0 +1,72 @@
+# Publishes Storybook (components, Docs pages and the "Start here" guides) to GitHub Pages:
+# https://wizdesign.github.io/wizcommerce-ui/
+#
+# Runs after every merge to main that touches the components, the guides or Storybook's setup,
+# and by hand from the Actions tab. For the team only: the page asks search engines not to index
+# it (.storybook/manager-head.html), but anyone with the link can open it. It moves to
+# design.wizcommerce.com behind company sign-in later; the Recife and General Sans licences don't
+# allow serving the fonts on a public site long term.
+name: Docs site
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "packages/**"
+      - ".storybook/**"
+      - "docs/**"
+      - "README.md"
+      - "CONTRIBUTING.md"
+      - "design-data/assets/**"
+      - "pnpm-lock.yaml"
+      - ".github/workflows/docs-site.yml"
+  workflow_dispatch:
+
+# One deployment at a time; a newer push replaces a queued one but never cancels a running deploy.
+concurrency:
+  group: docs-site
+  cancel-in-progress: false
+
+permissions:
+  contents: read
+
+jobs:
+  build:
+    name: Build Storybook
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    env:
+      NODE_OPTIONS: --max-old-space-size=4096
+    steps:
+      - uses: actions/checkout@v5
+
+      # pnpm version comes from "packageManager" in package.json.
+      - uses: pnpm/action-setup@v4
+
+      - uses: actions/setup-node@v5
+        with:
+          node-version-file: .nvmrc
+          cache: pnpm
+
+      - run: pnpm install --frozen-lockfile
+
+      - run: pnpm build-storybook --quiet
+
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: storybook-static
+
+  deploy:
+    name: Deploy to GitHub Pages
+    needs: build
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

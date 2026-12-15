@@ -81,7 +81,7 @@ const Root = styled("span", { shouldForwardProp: omitProps("size") })<{ size: "s
 
 /**
  * An on/off toggle that applies at once. A native checkbox with role="switch": Space toggles it.
- * Name it with a visible <label htmlFor> or aria-label.
+ * Name it with a visible `<label htmlFor>` or aria-label.
  */
 export const WizSwitch = forwardRef<HTMLInputElement, WizSwitchProps>(function WizSwitch(
   { size = "md", onCheckedChange, onChange, className, style, ...rest },

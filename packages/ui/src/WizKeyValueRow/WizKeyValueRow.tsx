@@ -29,7 +29,7 @@ const Value = styled("dd")(({ theme }) => ({
 }));
 
 /**
- * A label and its value on one line. Rows render a <dt>/<dd> pair, so put them inside a <dl>
+ * A label and its value on one line. Rows render a `<dt>`/`<dd>` pair, so put them inside a `<dl>`
  * and screen readers read each label with its value.
  */
 export const WizKeyValueRow = forwardRef<HTMLDivElement, WizKeyValueRowProps>(

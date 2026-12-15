@@ -88,7 +88,7 @@ const Root = styled("button", { shouldForwardProp: omitProps("select", "light") 
 });
 
 /**
- * Toggles WizOrder between Order mode and Select mode: <button role="switch" aria-checked>,
+ * Toggles WizOrder between Order mode and Select mode: `<button role="switch" aria-checked>`,
  * checked = Select mode. Its name stays "Select mode"; the visible label shows the current mode.
  */
 export const WizModeSwitch = forwardRef<HTMLButtonElement, WizModeSwitchProps>(

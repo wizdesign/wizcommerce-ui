@@ -1,0 +1,7 @@
+import { Markdown, Meta } from "@storybook/addon-docs/blocks";
+import readme from "../../README.md?raw";
+import { forSite } from "./markdown";
+
+<Meta title="Start here/Installing and using" />
+
+<Markdown>{forSite(readme, "README.md", "## Using it in an app")}</Markdown>
