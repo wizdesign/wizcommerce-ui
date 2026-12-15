@@ -101,10 +101,15 @@ apps/playground/   a sample app that imports only @wizdesign/ui and @wizdesign/f
 design-data/       read-only snapshots of Figma (variables, icon geometry, PNG exports)
 scripts/           generate-tokens.ts · generate-icons.ts · map-tabler-icons.ts · visual-diff.ts · figma/
 reports/visual/    visual-diff reports per component (report.md is committed; images and JSON are not)
+docs/adr/          architecture decisions (0001: how components are built)
+docs/migration.md  what changes when an existing app adopts the design system
 docs/history/      build reports from earlier phases
 ```
 
 ## Using it in an app
+
+Moving an existing app over? Read [docs/migration.md](docs/migration.md) too. Adding or changing a
+component: [CONTRIBUTING.md](CONTRIBUTING.md).
 
 Peer dependencies: React 19, MUI 9 (`@mui/material`) and Emotion 11. Apps on React 18 or MUI 5 need
 to upgrade before adopting this library; MUI's migration guides cover v5 → v9.
