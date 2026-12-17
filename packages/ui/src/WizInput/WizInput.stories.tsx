@@ -6,7 +6,7 @@ import { WizInput } from "./WizInput";
 import { choose } from "../_story/controls";
 
 const meta: Meta<typeof WizInput> = {
-  title: "Atoms/WizInput",
+  title: "Molecules/WizInput",
   component: WizInput,
   argTypes: {
     iconLeft: choose({ None: undefined, Search: SearchIcon }),
