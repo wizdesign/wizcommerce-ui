@@ -1,0 +1,47 @@
+[
+  {
+    "variant": "Type=Actions",
+    "nodeId": "824:25",
+    "file": "type-actions.png",
+    "story": {
+      "title": "Atoms/WizDropdownMenu/Figma variants",
+      "name": "Type=Actions"
+    }
+  },
+  {
+    "variant": "Type=Choices",
+    "nodeId": "56416:211980",
+    "file": "type-choices.png",
+    "story": {
+      "title": "Atoms/WizDropdownMenu/Figma variants",
+      "name": "Type=Choices"
+    }
+  },
+  {
+    "variant": "Type=Described",
+    "nodeId": "58835:570248",
+    "file": "type-described.png",
+    "story": {
+      "title": "Atoms/WizDropdownMenu/Figma variants",
+      "name": "Type=Described"
+    }
+  },
+  {
+    "variant": "Type=Export",
+    "nodeId": "59795:586514",
+    "file": "type-export.png",
+    "story": {
+      "title": "Atoms/WizDropdownMenu/Figma variants",
+      "name": "Type=Export"
+    }
+  },
+  {
+    "variant": "Type=Filter",
+    "nodeId": "701:2",
+    "file": "type-filter.png",
+    "story": {
+      "title": "Atoms/WizDropdownMenu/Figma variants",
+      "name": "Type=Filter"
+    }
+  }
+]
