@@ -117,8 +117,9 @@ const Menu = styled("div")(({ theme }) => ({
 
 /**
  * A filter trigger for toolbars and filter rows: a button that opens a WizDropdownMenu
- * (aria-haspopup="menu", aria-expanded, aria-controls). Pass the rows as children and the rest
- * of the menu (search, footer) in `menuProps`. The applied dot is decorative; name the value in
+ * (aria-haspopup, aria-expanded, aria-controls). Pass the rows as children and the rest of the
+ * menu (search, footer) in `menuProps`; with a search or footer the popup is a dialog and the
+ * trigger says aria-haspopup="dialog". The applied dot is decorative; name the value in
  * aria-label, e.g. "Price: Under $50".
  */
 export const WizFilterDropdown = forwardRef<HTMLButtonElement, WizFilterDropdownProps>(
@@ -168,7 +169,9 @@ export const WizFilterDropdown = forwardRef<HTMLButtonElement, WizFilterDropdown
           size={size}
           shape={shape}
           isOpen={open}
-          aria-haspopup="menu"
+          aria-haspopup={
+            hasRows && (menuProps?.search || menuProps?.footer) ? "dialog" : "menu"
+          }
           aria-expanded={open}
           aria-controls={open && hasRows ? (menuProps?.id ?? menuId) : undefined}
           onClick={(e) => {

@@ -129,6 +129,12 @@ describe("WizFilterDropdown", () => {
       expect(screen.getByRole("searchbox", { name: "Search categories" })).toHaveFocus(),
     );
     expect(screen.getByRole("button", { name: "Apply" })).toBeInTheDocument();
+    // With a search or footer the popup is a dialog, and the trigger says so.
+    expect(screen.getByRole("dialog", { name: "Category" })).toBeInTheDocument();
+    expect(screen.getByRole("button", { name: "Category" })).toHaveAttribute(
+      "aria-haspopup",
+      "dialog",
+    );
   });
 
   it("still forwards its ref and onClick", async () => {

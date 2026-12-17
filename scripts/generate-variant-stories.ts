@@ -45,6 +45,15 @@ const names = readdirSync(SRC).filter(
     existsSync(resolve(SRC, d, `${d}.figma.tsx`)) && (!wanted.length || wanted.includes(d)),
 );
 
+/** The Storybook section a component's own stories use ("Atoms", "Molecules"…); default Atoms. */
+const section = (name: string) => {
+  const stories = resolve(SRC, name, `${name}.stories.tsx`);
+  const m = existsSync(stories)
+    ? new RegExp(`title: "([^"/]+)/${name}"`).exec(readFileSync(stories, "utf8"))
+    : null;
+  return m?.[1] ?? "Atoms";
+};
+
 for (const name of names) {
   const file = resolve(DATA, `${name}.json`);
   if (!existsSync(file)) throw new Error(`${name}: no design-data/components/${name}.json`);
@@ -75,7 +84,7 @@ import { figmaStory } from "../_story/figma";
 import mapping from "./${name}.figma";
 
 const meta: Meta = {
-  title: "Atoms/${name}/Figma variants",
+  title: "${section(name)}/${name}/Figma variants",
   parameters: { layout: "fullscreen", figma: { set: "${data.id}" } },
 };
 export default meta;
