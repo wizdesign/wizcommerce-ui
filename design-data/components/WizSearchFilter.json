@@ -1,0 +1,210 @@
+{
+ "name": "WizSearchFilter",
+ "id": "1664:107",
+ "description": "Compact table-toolbar search: WizSearchBar (sm) plus a WizNavIconButton for the filter menu. Set the search state and placeholder on the nested Search bar; swap the button icon for other toolbar actions. Filters applied boolean shows a primary dot on the filter button when any column filter is active (announce \u201cFilters, 2 applied\u201d in code).",
+ "defs": {
+  "Filters applied": {
+   "type": "BOOLEAN",
+   "default": false
+  }
+ },
+ "variants": [
+  {
+   "name": "WizSearchFilter",
+   "id": "1664:107",
+   "props": {},
+   "tree": {
+    "n": "WizSearchFilter",
+    "t": "COMPONENT",
+    "w": 200,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 4,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
+    },
+    "c": [
+     {
+      "n": "Search bar",
+      "t": "INSTANCE",
+      "w": 164,
+      "h": 32,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/sm",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/background/surface"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "main": "WizSearchBar / Size=sm, State=default, ImageSuggestion=false",
+      "props": {
+       "Image suggestion": true,
+       "Value": "Velvet accent chair",
+       "Placeholder": "Search",
+       "Size": "sm",
+       "State": "default",
+       "ImageSuggestion": "false"
+      }
+     },
+     {
+      "n": "WizNavIconButton",
+      "t": "INSTANCE",
+      "w": 32,
+      "h": 32,
+      "x": 168,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/none",
+       "topLeftRadius": "shape/radius/md"
+      },
+      "radius": 6.400000095367432,
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/background/surface"
+       }
+      ],
+      "stroke": {
+       "w": 0.800000011920929,
+       "align": "INSIDE"
+      },
+      "main": "WizNavIconButton / State=default, Size=md",
+      "props": {
+       "State": "default",
+       "Size": "md"
+      }
+     },
+     {
+      "n": "Filters applied dot",
+      "t": "ELLIPSE",
+      "hidden": true,
+      "w": 8,
+      "h": 8,
+      "x": 190,
+      "y": 2,
+      "abs": true,
+      "fills": [
+       {
+        "c": "#b94100",
+        "v": "palette/icon/brand"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#ffffff",
+        "v": "palette/background/surface"
+       }
+      ],
+      "stroke": {
+       "w": 1.5,
+       "align": "OUTSIDE"
+      }
+     }
+    ]
+   }
+  }
+ ],
+ "docsText": [
+  "Composed \u203a Search & Filters",
+  "Compact table-toolbar search with a filter button \u2014 a nested WizSearchBar (sm) plus WizNavIconButton. Nothing here is bespoke.",
+  "WizSearchFilter is the table toolbar\u2019s search-and-filter pair: a WizSearchBar (sm) and a WizNavIconButton with the filter icon. Both children are exposed \u2014 the search states come from the nested bar, and the button icon can be swapped for other toolbar actions.",
+  "Composed from existing parts (1\u00d7): WizSearchBar sm + WizNavIconButton.",
+  "Searching rows in a table or list, right in the toolbar.",
+  "Opening the column-filter menu from the same spot.",
+  "Any toolbar that needs search + one icon action at 32 px.",
+  "Page-level search: use WizSearchBar md on its own.",
+  "A second icon action inside it \u2014 put extra actions in the toolbar.",
+  "Rebuilding the search box by hand \u2014 it is a nested WizSearchBar.",
+  "It can\u2019t drift from WizSearchBar",
+  "The search box is a nested instance of WizSearchBar sm. Fixes and states land here automatically \u2014 never detach it to tweak the box.",
+  "One component. The states below are the nested Search bar\u2019s own states, set through the exposed instance.",
+  "Search states via the nested bar (1\u00d7).",
+  "It stretches: the nested bar fills, the button keeps 32 px.",
+  "Shown at 2\u00d7. Three parts, two of them nested components.",
+  "200 \u00d7 32 \u00b7 gap 4 \u00b7 no fill",
+  "auto layout row; the bar fills, the button hugs",
+  "164 \u00d7 32 \u00b7 WizSearchBar sm",
+  "exposed \u2014 set State, Placeholder and Value here",
+  "exposed \u2014 swap the icon for other toolbar actions",
+  "No properties of its own \u2014 everything is set on the two exposed children.",
+  "default \u00b7 hover \u00b7 focused \u00b7 filled",
+  "The nested WizSearchBar sm state",
+  "Name the table it searches",
+  "Swap for other 32 px toolbar actions",
+  "Brand dot on the filter button while any column filter is active",
+  "All visual specs come from the nested components \u2014 see the WizSearchBar and WizNavIconButton docs. Listed here for the composition only.",
+  "Colours (from the nested parts)",
+  "Bar fills, button keeps 32",
+  "Both parts keep their own specs \u2014 the bar from WizSearchBar sm, the button from WizNavIconButton.",
+  "The pairs below repeat the nested components\u2019 checks in this composition. Full tables live in the WizSearchBar doc.",
+  "The bar border is advisory \u2014 the search icon and placeholder identify the field. The Filters applied dot is icon/brand at 5.5 : 1 with a surface ring.",
+  "Screen readers and keyboard",
+  "A search landmark + a menu button.",
+  "The bar is the same <input type=\"search\"> as WizSearchBar. The filter button is <button aria-label=\"Filter columns\" aria-haspopup=\"menu\" aria-expanded>.",
+  "Input first, filter button second. The filter menu returns focus to the button on Esc.",
+  "Announce the filtered result.",
+  "After searching or filtering, announce the row count in a polite live region (\"12 of 128 products\").",
+  "When Filters applied is on, the button\u2019s name carries it: aria-label \"Filters, 2 applied\". The dot is decorative (aria-hidden)."
+ ],
+ "docsId": "60103:662638",
+ "page": "680:2"
+}

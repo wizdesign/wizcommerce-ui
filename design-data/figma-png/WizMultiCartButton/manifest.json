@@ -1,0 +1,29 @@
+[
+  {
+    "variant": "State=Default",
+    "nodeId": "1602:10808",
+    "file": "state-default.png",
+    "story": {
+      "title": "Atoms/WizMultiCartButton/Figma variants",
+      "name": "State=Default"
+    }
+  },
+  {
+    "variant": "State=Hover",
+    "nodeId": "60715:652760",
+    "file": "state-hover.png",
+    "story": {
+      "title": "Atoms/WizMultiCartButton/Figma variants",
+      "name": "State=Hover"
+    }
+  },
+  {
+    "variant": "State=Open",
+    "nodeId": "60727:803641",
+    "file": "state-open.png",
+    "story": {
+      "title": "Atoms/WizMultiCartButton/Figma variants",
+      "name": "State=Open"
+    }
+  }
+]
