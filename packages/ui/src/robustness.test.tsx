@@ -11,6 +11,7 @@ import {
   WizGraphLines,
   WizInput,
   WizProgressBar,
+  WizSearchBar,
   WizStatusIcon,
   WizStepperDot,
   WizTooltip,
@@ -28,6 +29,7 @@ const cases: [string, ReactElement][] = [
   ["WizGraphLines", <WizGraphLines trend={bad} tone={bad} />],
   ["WizInput", <WizInput label="Company" variant={bad} size={bad} labelPlacement={bad} />],
   ["WizProgressBar", <WizProgressBar value={50} variant={bad} size={bad} aria-label="Done" />],
+  ["WizSearchBar", <WizSearchBar placeholder="Search" size={bad} />],
   ["WizStatusIcon", <WizStatusIcon state={bad} />],
   ["WizStepperDot", <WizStepperDot state={bad} color={bad} />],
   [
