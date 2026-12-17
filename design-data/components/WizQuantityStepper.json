@@ -1,0 +1,2279 @@
+{
+ "name": "WizQuantityStepper",
+ "id": "734:31",
+ "description": "Sets how many of a product to add. State: Add (just a + button, before anything is in the cart), Minimum (at the minimum quantity, so the left button deletes), Default (above the minimum: \u2212 and +), Read-only (shows the quantity, e.g. on a placed order). Size sm (32, mobile) or md (40, web); Shape Square or Round (md only). Quantity is a text property; Show variants added adds a &quot;2/8 added&quot; chip under the value (md Square). Prototype: + on Add \u2192 Minimum \u2192 + \u2192 Default; \u2212 on Default \u2192 Minimum; delete on Minimum \u2192 Add.",
+ "defs": {
+  "Show variants added": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Quantity": {
+   "type": "TEXT",
+   "default": "12"
+  },
+  "Variants added": {
+   "type": "TEXT",
+   "default": "2/8 added"
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Add",
+   "options": [
+    "Add",
+    "Read-only",
+    "Minimum",
+    "Default"
+   ]
+  },
+  "Size": {
+   "type": "VARIANT",
+   "default": "sm",
+   "options": [
+    "sm",
+    "md"
+   ]
+  },
+  "Shape": {
+   "type": "VARIANT",
+   "default": "Square",
+   "options": [
+    "Square",
+    "Round"
+   ]
+  }
+ },
+ "variants": [
+  {
+   "name": "State=Minimum, Size=sm, Shape=Square",
+   "id": "3054:15584",
+   "props": {
+    "State": "Minimum",
+    "Size": "sm",
+    "Shape": "Square"
+   },
+   "tree": {
+    "n": "State=Minimum, Size=sm, Shape=Square",
+    "t": "COMPONENT",
+    "w": 124,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/0",
+     "paddingRight": "spacing/0",
+     "paddingBottom": "spacing/0",
+     "paddingLeft": "spacing/0",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "clip": true,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Decrease",
+      "t": "FRAME",
+      "w": 32,
+      "h": 32,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/0",
+       "paddingRight": "spacing/0",
+       "paddingBottom": "spacing/0",
+       "paddingLeft": "spacing/0",
+       "itemSpacing": "spacing/component/none",
+       "topLeftRadius": "shape/radius/none",
+       "topRightRadius": "shape/radius/none",
+       "bottomLeftRadius": "shape/radius/none",
+       "bottomRightRadius": "shape/radius/none"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/background/selected"
+       }
+      ],
+      "c": [
+       {
+        "n": "trash",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 8,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "trash"
+       }
+      ]
+     },
+     {
+      "n": "Quantity",
+      "t": "FRAME",
+      "w": 60,
+      "h": 32,
+      "x": 32,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "itemSpacing": "spacing/component/none"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "c": "#f5f5f4",
+        "v": "palette/background/muted"
+       }
+      ],
+      "c": [
+       {
+        "n": "Value",
+        "t": "TEXT",
+        "w": 12,
+        "h": 18,
+        "x": 56,
+        "y": 7,
+        "props": {
+         "characters": "Quantity"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "12",
+        "style": "Text/XS/Semibold",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Increase",
+      "t": "FRAME",
+      "w": 32,
+      "h": 32,
+      "x": 92,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/0",
+       "paddingRight": "spacing/0",
+       "paddingBottom": "spacing/0",
+       "paddingLeft": "spacing/0",
+       "itemSpacing": "spacing/component/none",
+       "topLeftRadius": "shape/radius/none",
+       "topRightRadius": "shape/radius/none",
+       "bottomLeftRadius": "shape/radius/none",
+       "bottomRightRadius": "shape/radius/none"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/background/selected"
+       }
+      ],
+      "c": [
+       {
+        "n": "plus",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 100,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "plus"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Default, Size=sm, Shape=Square",
+   "id": "52372:1587",
+   "props": {
+    "State": "Default",
+    "Size": "sm",
+    "Shape": "Square"
+   },
+   "tree": {
+    "n": "State=Default, Size=sm, Shape=Square",
+    "t": "COMPONENT",
+    "w": 124,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/0",
+     "paddingRight": "spacing/0",
+     "paddingBottom": "spacing/0",
+     "paddingLeft": "spacing/0",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "clip": true,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Decrease",
+      "t": "FRAME",
+      "w": 32,
+      "h": 32,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/0",
+       "paddingRight": "spacing/0",
+       "paddingBottom": "spacing/0",
+       "paddingLeft": "spacing/0",
+       "itemSpacing": "spacing/component/none",
+       "topLeftRadius": "shape/radius/none",
+       "topRightRadius": "shape/radius/none",
+       "bottomLeftRadius": "shape/radius/none",
+       "bottomRightRadius": "shape/radius/none"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/background/selected"
+       }
+      ],
+      "c": [
+       {
+        "n": "minus",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 8,
+        "y": 8,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "main": "minus"
+       }
+      ]
+     },
+     {
+      "n": "Quantity",
+      "t": "FRAME",
+      "w": 60,
+      "h": 32,
+      "x": 32,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "itemSpacing": "spacing/component/none"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "c": "#f5f5f4",
+        "v": "palette/background/muted"
+       }
+      ],
+      "c": [
+       {
+        "n": "Value",
+        "t": "TEXT",
+        "w": 12,
+        "h": 18,
+        "x": 56,
+        "y": 7,
+        "props": {
+         "characters": "Quantity"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "12",
+        "style": "Text/XS/Semibold",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Increase",
+      "t": "FRAME",
+      "w": 32,
+      "h": 32,
+      "x": 92,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/0",
+       "paddingRight": "spacing/0",
+       "paddingBottom": "spacing/0",
+       "paddingLeft": "spacing/0",
+       "itemSpacing": "spacing/component/none",
+       "topLeftRadius": "shape/radius/none",
+       "topRightRadius": "shape/radius/none",
+       "bottomLeftRadius": "shape/radius/none",
+       "bottomRightRadius": "shape/radius/none"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/background/selected"
+       }
+      ],
+      "c": [
+       {
+        "n": "plus",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 100,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "plus"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Add, Size=sm, Shape=Square",
+   "id": "52877:29974",
+   "props": {
+    "State": "Add",
+    "Size": "sm",
+    "Shape": "Square"
+   },
+   "tree": {
+    "n": "State=Add, Size=sm, Shape=Square",
+    "t": "COMPONENT",
+    "w": 124,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "MAX",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/0",
+     "paddingRight": "spacing/0",
+     "paddingBottom": "spacing/0",
+     "paddingLeft": "spacing/0",
+     "itemSpacing": "spacing/component/none"
+    },
+    "c": [
+     {
+      "n": "Add",
+      "t": "FRAME",
+      "w": 32,
+      "h": 32,
+      "x": 92,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        6,
+        6,
+        6,
+        6
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "itemSpacing": "spacing/component/none",
+       "topLeftRadius": "shape/radius/none",
+       "topRightRadius": "shape/radius/none",
+       "bottomLeftRadius": "shape/radius/none",
+       "bottomRightRadius": "shape/radius/none"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/background/bold"
+       }
+      ],
+      "c": [
+       {
+        "n": "plus",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 98,
+        "y": 6,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "plus"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Read-only, Size=sm, Shape=Square",
+   "id": "2589:29283",
+   "props": {
+    "State": "Read-only",
+    "Size": "sm",
+    "Shape": "Square"
+   },
+   "tree": {
+    "n": "State=Read-only, Size=sm, Shape=Square",
+    "t": "COMPONENT",
+    "w": 94,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      24,
+      0,
+      24
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/0",
+     "paddingRight": "spacing/component/xl",
+     "paddingBottom": "spacing/0",
+     "paddingLeft": "spacing/component/xl",
+     "itemSpacing": "spacing/component/none"
+    },
+    "radius": 6,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Quantity",
+      "t": "FRAME",
+      "w": 46,
+      "h": 20,
+      "x": 24,
+      "y": 6,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "itemSpacing": "spacing/2"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 25,
+        "h": 18,
+        "x": 24,
+        "y": 7,
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#6f6f6d",
+          "v": "palette/text/tertiary"
+         }
+        ],
+        "text": "QTY",
+        "style": "Text/XS/Medium",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       },
+       {
+        "n": "Value",
+        "t": "TEXT",
+        "w": 13,
+        "h": 20,
+        "x": 57,
+        "y": 6,
+        "props": {
+         "characters": "Quantity"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "12",
+        "style": "Text/SM/Semibold",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Minimum, Size=md, Shape=Square",
+   "id": "55832:171077",
+   "props": {
+    "State": "Minimum",
+    "Size": "md",
+    "Shape": "Square"
+   },
+   "tree": {
+    "n": "State=Minimum, Size=md, Shape=Square",
+    "t": "COMPONENT",
+    "w": 140,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/0",
+     "paddingRight": "spacing/0",
+     "paddingBottom": "spacing/0",
+     "paddingLeft": "spacing/0",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "clip": true,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Decrease",
+      "t": "FRAME",
+      "w": 40,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FILL",
+      "bound": {
+       "paddingTop": "spacing/0",
+       "paddingRight": "spacing/0",
+       "paddingBottom": "spacing/0",
+       "paddingLeft": "spacing/0",
+       "itemSpacing": "spacing/component/none",
+       "topLeftRadius": "shape/radius/none",
+       "topRightRadius": "shape/radius/none",
+       "bottomLeftRadius": "shape/radius/none",
+       "bottomRightRadius": "shape/radius/none"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/background/selected"
+       }
+      ],
+      "c": [
+       {
+        "n": "trash",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 12,
+        "y": 12,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "trash"
+       }
+      ]
+     },
+     {
+      "n": "Quantity",
+      "t": "FRAME",
+      "w": 60,
+      "h": 40,
+      "x": 40,
+      "y": 0,
+      "layout": {
+       "mode": "VERTICAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FILL",
+      "bound": {
+       "itemSpacing": "spacing/component/none"
+      },
+      "fills": [
+       {
+        "c": "#f5f5f4",
+        "v": "palette/background/muted"
+       }
+      ],
+      "c": [
+       {
+        "n": "Value",
+        "t": "TEXT",
+        "w": 12,
+        "h": 18,
+        "x": 64,
+        "y": 11,
+        "props": {
+         "characters": "Quantity"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "12",
+        "style": "Text/XS/Semibold",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       },
+       {
+        "n": "Variants added",
+        "t": "FRAME",
+        "hidden": true,
+        "w": 67,
+        "h": 16,
+        "x": 37,
+        "y": 30,
+        "props": {
+         "visible": "Show variants added"
+        },
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          8,
+          0,
+          8
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "abs": true,
+        "bound": {
+         "itemSpacing": "spacing/component/none",
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "c": [
+         {
+          "n": "Added",
+          "t": "TEXT",
+          "w": 51,
+          "h": 16,
+          "x": 45,
+          "y": 30,
+          "props": {
+           "characters": "Variants added"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#6f6f6d",
+            "v": "palette/text/tertiary"
+           }
+          ],
+          "text": "2/8 added",
+          "style": "Text/2XS/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Increase",
+      "t": "FRAME",
+      "w": 40,
+      "h": 40,
+      "x": 100,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FILL",
+      "bound": {
+       "paddingTop": "spacing/0",
+       "paddingRight": "spacing/0",
+       "paddingBottom": "spacing/0",
+       "paddingLeft": "spacing/0",
+       "itemSpacing": "spacing/component/none",
+       "topLeftRadius": "shape/radius/none",
+       "topRightRadius": "shape/radius/none",
+       "bottomLeftRadius": "shape/radius/none",
+       "bottomRightRadius": "shape/radius/none"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/background/selected"
+       }
+      ],
+      "c": [
+       {
+        "n": "plus",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 112,
+        "y": 12,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "plus"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Default, Size=md, Shape=Square",
+   "id": "55832:171084",
+   "props": {
+    "State": "Default",
+    "Size": "md",
+    "Shape": "Square"
+   },
+   "tree": {
+    "n": "State=Default, Size=md, Shape=Square",
+    "t": "COMPONENT",
+    "w": 140,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/0",
+     "paddingRight": "spacing/0",
+     "paddingBottom": "spacing/0",
+     "paddingLeft": "spacing/0",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "clip": true,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Decrease",
+      "t": "FRAME",
+      "w": 40,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FILL",
+      "bound": {
+       "paddingTop": "spacing/0",
+       "paddingRight": "spacing/0",
+       "paddingBottom": "spacing/0",
+       "paddingLeft": "spacing/0",
+       "itemSpacing": "spacing/component/none",
+       "topLeftRadius": "shape/radius/none",
+       "topRightRadius": "shape/radius/none",
+       "bottomLeftRadius": "shape/radius/none",
+       "bottomRightRadius": "shape/radius/none"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/background/selected"
+       }
+      ],
+      "c": [
+       {
+        "n": "minus",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 12,
+        "y": 12,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "main": "minus"
+       }
+      ]
+     },
+     {
+      "n": "Quantity",
+      "t": "FRAME",
+      "w": 60,
+      "h": 40,
+      "x": 40,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FILL",
+      "bound": {
+       "itemSpacing": "spacing/component/none"
+      },
+      "fills": [
+       {
+        "c": "#f5f5f4",
+        "v": "palette/background/muted"
+       }
+      ],
+      "c": [
+       {
+        "n": "Value",
+        "t": "TEXT",
+        "w": 12,
+        "h": 18,
+        "x": 64,
+        "y": 11,
+        "props": {
+         "characters": "Quantity"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "12",
+        "style": "Text/XS/Semibold",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       },
+       {
+        "n": "Variants added",
+        "t": "FRAME",
+        "hidden": true,
+        "w": 67,
+        "h": 16,
+        "x": 37,
+        "y": 30,
+        "props": {
+         "visible": "Show variants added"
+        },
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          8,
+          0,
+          8
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "abs": true,
+        "bound": {
+         "itemSpacing": "spacing/component/none",
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "c": [
+         {
+          "n": "Added",
+          "t": "TEXT",
+          "w": 51,
+          "h": 16,
+          "x": 45,
+          "y": 30,
+          "props": {
+           "characters": "Variants added"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#6f6f6d",
+            "v": "palette/text/tertiary"
+           }
+          ],
+          "text": "2/8 added",
+          "style": "Text/2XS/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Increase",
+      "t": "FRAME",
+      "w": 40,
+      "h": 40,
+      "x": 100,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FILL",
+      "bound": {
+       "paddingTop": "spacing/0",
+       "paddingRight": "spacing/0",
+       "paddingBottom": "spacing/0",
+       "paddingLeft": "spacing/0",
+       "itemSpacing": "spacing/component/none",
+       "topLeftRadius": "shape/radius/none",
+       "topRightRadius": "shape/radius/none",
+       "bottomLeftRadius": "shape/radius/none",
+       "bottomRightRadius": "shape/radius/none"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/background/selected"
+       }
+      ],
+      "c": [
+       {
+        "n": "plus",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 112,
+        "y": 12,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "plus"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Add, Size=md, Shape=Square",
+   "id": "60693:14997",
+   "props": {
+    "State": "Add",
+    "Size": "md",
+    "Shape": "Square"
+   },
+   "tree": {
+    "n": "State=Add, Size=md, Shape=Square",
+    "t": "COMPONENT",
+    "w": 140,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "MAX",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/0",
+     "paddingRight": "spacing/0",
+     "paddingBottom": "spacing/0",
+     "paddingLeft": "spacing/0",
+     "itemSpacing": "spacing/component/none"
+    },
+    "c": [
+     {
+      "n": "Add",
+      "t": "FRAME",
+      "w": 40,
+      "h": 40,
+      "x": 100,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/0",
+       "paddingRight": "spacing/0",
+       "paddingBottom": "spacing/0",
+       "paddingLeft": "spacing/0",
+       "itemSpacing": "spacing/component/none",
+       "topLeftRadius": "shape/radius/none",
+       "topRightRadius": "shape/radius/none",
+       "bottomLeftRadius": "shape/radius/none",
+       "bottomRightRadius": "shape/radius/none"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/background/bold"
+       }
+      ],
+      "c": [
+       {
+        "n": "plus",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 110,
+        "y": 10,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "plus"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Minimum, Size=md, Shape=Round",
+   "id": "734:5",
+   "props": {
+    "State": "Minimum",
+    "Size": "md",
+    "Shape": "Round"
+   },
+   "tree": {
+    "n": "State=Minimum, Size=md, Shape=Round",
+    "t": "COMPONENT",
+    "w": 136,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/0",
+     "paddingBottom": "spacing/0",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Decrease",
+      "t": "FRAME",
+      "w": 40,
+      "h": 40,
+      "x": 1,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/0",
+       "paddingRight": "spacing/0",
+       "paddingBottom": "spacing/0",
+       "paddingLeft": "spacing/0",
+       "itemSpacing": "spacing/component/none",
+       "topLeftRadius": "shape/radius/full",
+       "topRightRadius": "shape/radius/full",
+       "bottomLeftRadius": "shape/radius/full",
+       "bottomRightRadius": "shape/radius/full"
+      },
+      "radius": 999,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/background/surface"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#333333",
+        "v": "palette/border/bold"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "trash",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 11,
+        "y": 10,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "trash"
+       }
+      ]
+     },
+     {
+      "n": "Quantity",
+      "t": "FRAME",
+      "w": 54,
+      "h": 38,
+      "x": 41,
+      "y": 1,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/FIXED",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/component/none"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "c": "#f5f5f4",
+        "v": "palette/background/muted"
+       }
+      ],
+      "c": [
+       {
+        "n": "Value",
+        "t": "TEXT",
+        "w": 13,
+        "h": 20,
+        "x": 61.5,
+        "y": 10,
+        "props": {
+         "characters": "Quantity"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "12",
+        "style": "Text/SM/Semibold",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Increase",
+      "t": "FRAME",
+      "w": 40,
+      "h": 40,
+      "x": 95,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/0",
+       "paddingRight": "spacing/0",
+       "paddingBottom": "spacing/0",
+       "paddingLeft": "spacing/0",
+       "itemSpacing": "spacing/component/none",
+       "topLeftRadius": "shape/radius/full",
+       "topRightRadius": "shape/radius/full",
+       "bottomLeftRadius": "shape/radius/full",
+       "bottomRightRadius": "shape/radius/full"
+      },
+      "radius": 999,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/background/bold"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#333333",
+        "v": "palette/border/bold"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "plus",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 105,
+        "y": 10,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "plus"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Default, Size=md, Shape=Round",
+   "id": "734:21",
+   "props": {
+    "State": "Default",
+    "Size": "md",
+    "Shape": "Round"
+   },
+   "tree": {
+    "n": "State=Default, Size=md, Shape=Round",
+    "t": "COMPONENT",
+    "w": 136,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      1,
+      0,
+      1
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/0",
+     "paddingBottom": "spacing/0",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Decrease",
+      "t": "FRAME",
+      "w": 40,
+      "h": 40,
+      "x": 1,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/0",
+       "paddingRight": "spacing/0",
+       "paddingBottom": "spacing/0",
+       "paddingLeft": "spacing/0",
+       "itemSpacing": "spacing/component/none",
+       "topLeftRadius": "shape/radius/full",
+       "topRightRadius": "shape/radius/full",
+       "bottomLeftRadius": "shape/radius/full",
+       "bottomRightRadius": "shape/radius/full"
+      },
+      "radius": 999,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/background/surface"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#333333",
+        "v": "palette/border/bold"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "minus",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 11,
+        "y": 10,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "main": "minus"
+       }
+      ]
+     },
+     {
+      "n": "Quantity",
+      "t": "FRAME",
+      "w": 54,
+      "h": 38,
+      "x": 41,
+      "y": 1,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/FIXED",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/component/none"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "c": "#f5f5f4",
+        "v": "palette/background/muted"
+       }
+      ],
+      "c": [
+       {
+        "n": "Value",
+        "t": "TEXT",
+        "w": 13,
+        "h": 20,
+        "x": 61.5,
+        "y": 10,
+        "props": {
+         "characters": "Quantity"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "12",
+        "style": "Text/SM/Semibold",
+        "align": "LEFT",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Increase",
+      "t": "FRAME",
+      "w": 40,
+      "h": 40,
+      "x": 95,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/0",
+       "paddingRight": "spacing/0",
+       "paddingBottom": "spacing/0",
+       "paddingLeft": "spacing/0",
+       "itemSpacing": "spacing/component/none",
+       "topLeftRadius": "shape/radius/full",
+       "topRightRadius": "shape/radius/full",
+       "bottomLeftRadius": "shape/radius/full",
+       "bottomRightRadius": "shape/radius/full"
+      },
+      "radius": 999,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/background/bold"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#333333",
+        "v": "palette/border/bold"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "c": [
+       {
+        "n": "plus",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 105,
+        "y": 10,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "plus"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Add, Size=md, Shape=Round",
+   "id": "60693:15000",
+   "props": {
+    "State": "Add",
+    "Size": "md",
+    "Shape": "Round"
+   },
+   "tree": {
+    "n": "State=Add, Size=md, Shape=Round",
+    "t": "COMPONENT",
+    "w": 136,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "MAX",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/0",
+     "paddingRight": "spacing/0",
+     "paddingBottom": "spacing/0",
+     "paddingLeft": "spacing/0",
+     "itemSpacing": "spacing/component/none"
+    },
+    "c": [
+     {
+      "n": "Add",
+      "t": "FRAME",
+      "w": 40,
+      "h": 40,
+      "x": 96,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/0",
+       "paddingRight": "spacing/0",
+       "paddingBottom": "spacing/0",
+       "paddingLeft": "spacing/0",
+       "itemSpacing": "spacing/component/none",
+       "topLeftRadius": "shape/radius/full",
+       "topRightRadius": "shape/radius/full",
+       "bottomLeftRadius": "shape/radius/full",
+       "bottomRightRadius": "shape/radius/full"
+      },
+      "radius": 999,
+      "clip": true,
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/background/bold"
+       }
+      ],
+      "c": [
+       {
+        "n": "plus",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 106,
+        "y": 10,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "plus"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "docs": [
+  "200\t1840\tMAIN COMPONENT",
+  "256\t280\tComposed \u203a Quantity Stepper",
+  "325\t1920\t12",
+  "328\t2294\t12",
+  "329\t2112\t12",
+  "348\t2093\t2/8 added",
+  "358\t264\tWizQuantityStepper",
+  "389\t1920\t12",
+  "392\t2294\t12",
+  "393\t2112\t12",
+  "412\t2093\t2/8 added",
+  "428\t1092\t\u2192",
+  "428\t1331\t\u2192",
+  "438\t1213\t12",
+  "438\t1450\t24",
+  "444\t264\tSets how many of a product to add: an Add button first, then \u2212 / quantity / + once it is in the cart.",
+  "452\t1921\t12",
+  "453\t1888\tQTY",
+  "602\t264\tVariants",
+  "602\t368\tUses",
+  "602\t445\tMUI",
+  "602\t579\tUpdated",
+  "624\t264\t10",
+  "624\t368\t92",
+  "624\t445\tButtonGroup",
+  "624\t579\t1 Dec, 2026",
+  "765\t808\tWizQuantityStepper sets how many of a product go in the cart. It starts as a single + button; once something is added it becomes \u2212 / quantity / +, and at the minimum the \u2212 turns into delete.",
+  "771\t264\t01",
+  "801\t264\tOverview",
+  "977\t746\tSofa set with 4 chairs",
+  "1001\t746\t9876UOKLHGBV",
+  "1023\t746\t$59.00",
+  "1023\t794\t$245.00",
+  "1047\t746\tFinish: Antique Brass",
+  "1093\t746\tDining table with 6 chairs",
+  "1117\t746\t4532QWERTYUI",
+  "1128\t1126\t12",
+  "1139\t746\t$120.00",
+  "1139\t799\t$245.00",
+  "1163\t746\tFinish: Antique Brass",
+  "1209\t746\tBookshelf with 5 shelves",
+  "1233\t746\t9087POIUYTRE",
+  "1244\t1125\t36",
+  "1255\t746\t$45.00",
+  "1255\t795\t$245.00",
+  "1279\t746\tFinish: Antique Brass",
+  "1398\t288\tIn a product list at 1\u00d7: not added yet (Add), at the minimum of 12 (Minimum), and above it (Default).",
+  "1503\t297\tUse it when",
+  "1503\t965\tDon't use it for",
+  "1551\t325\tBuyers set a quantity right where they see the product (lists, PDP, cart).",
+  "1551\t993\tLarge or exact quantities (e.g. 1,250) \u2014 use WizInput type number.",
+  "1595\t325\tThere is a minimum order quantity or a step (e.g. packs of 12).",
+  "1595\t993\tPicking a pack or size \u2014 use finish-selector with Text swatches.",
+  "1639\t325\tThe number usually stays small enough to reach with a few taps.",
+  "1639\t993\tShowing quantity on a placed order \u2014 use State=Read-only or plain text.",
+  "1752\t316\tOne tap to add",
+  "1776\t316\tStart with State=Add. The first tap adds the minimum quantity and switches to Minimum, so buyers never see a stepper at 0.",
+  "1957\t808\tThree variant properties. State: Add, Minimum, Default, Read-only. Size: sm (32, mobile) and md (40, web). Shape: Square and Round (md only). Quantity is a text property; Show variants added adds a \"2/8 added\" chip on md Square.",
+  "1963\t264\t02",
+  "1993\t264\tVariants",
+  "2189\t669\tAdd \u00b7 sm \u00b7 Square",
+  "2193\t841\tAdd \u00b7 md \u00b7 Square",
+  "2193\t1029\tAdd \u00b7 md \u00b7 Round",
+  "2249\t1097\t12",
+  "2250\t725\t12",
+  "2250\t912\t12",
+  "2291\t669\tMinimum \u00b7 sm \u00b7 Square",
+  "2295\t848\tMinimum \u00b7 md \u00b7 Square",
+  "2295\t1036\tMinimum \u00b7 md \u00b7 Round",
+  "2351\t1088\t24",
+  "2352\t724\t24",
+  "2352\t904\t24",
+  "2393\t669\tDefault \u00b7 sm \u00b7 Square",
+  "2397\t841\tDefault \u00b7 md \u00b7 Square",
+  "2397\t1029\tDefault \u00b7 md \u00b7 Round",
+  "2449\t726\t24",
+  "2450\t693\tQTY",
+  "2491\t669\tRead-only \u00b7 sm \u00b7 Square",
+  "2543\t726\t24",
+  "2544\t693\tQTY",
+  "2585\t669\tRead-only \u00b7 sm \u00b7 Square",
+  "2672\t288\tState \u00d7 Size \u00d7 Shape at 1\u00d7. Read-only exists at sm Square only.",
+  "2838\t820\t12",
+  "2838\t1008\t12",
+  "2857\t989\t2/8 added",
+  "2883\t756\tOff",
+  "2883\t944\tOn",
+  "2997\t288\tShow variants added at 1\u00d7 (md Square): how many of a product's variants are already in the cart.",
+  "3174\t264\t03",
+  "3196\t808\tThree parts in one bordered group: a decrease button (delete at the minimum), the quantity, and an increase button. Add is just the increase button on its own.",
+  "3204\t264\tAnatomy",
+  "3429\t706\t1",
+  "3429\t865\t3",
+  "3429\t1056\t4",
+  "3556\t779\t12",
+  "3556\t1129\t24",
+  "3561\t1299\t5",
+  "3669\t785\t2",
+  "3837\t288\tMinimum (left) and Default (right), md Square at 1.6\u00d7.",
+  "3934\t289\tWIZQUANTITYSTEPPER \u00b7 PARTS",
+  "3970\t325\tDelete",
+  "3971\t377\tMinimum only",
+  "3973\t299\t1",
+  "3994\t325\tReplaces decrease at the minimum quantity: removes the line. trash icon, icon/primary on background/selected.",
+  "4034\t325\tQuantity",
+  "4035\t392\tRequired",
+  "4037\t298\t2",
+  "4058\t325\tThe current quantity. Text/XS/Semibold (Square) or Text/SM/Semibold (Round), text/primary, on background/muted. Quantity property.",
+  "4098\t325\tIncrease",
+  "4099\t391\tRequired",
+  "4101\t298\t3",
+  "4122\t325\tplus icon. Square: background/selected. Round: background/bold with icon/inverse. Alone, it is State=Add.",
+  "4162\t325\tDecrease",
+  "4163\t397\tDefault only",
+  "4165\t297\t4",
+  "4186\t325\tminus icon. Steps down by one step (or one pack).",
+  "4226\t325\tGroup",
+  "4227\t376\tRequired",
+  "4229\t298\t5",
+  "4250\t325\tbackground/muted with a 1 px border/default edge, shape/radius/xs (Square) or full (Round). 32 tall (sm) or 40 (md).",
+  "4440\t264\t04",
+  "4462\t808\tState follows the quantity: Add at 0, Minimum at the minimum, Default above it. Size and Shape follow the platform and the surface. Quantity is a text property.",
+  "4470\t264\tProperties",
+  "4571\t281\tProperty",
+  "4571\t501\tDefault",
+  "4571\t741\tWhat it does",
+  "4617\t281\tState",
+  "4617\t741\tAdd (0) \u00b7 Minimum (at min, \u2212 deletes) \u00b7 Default (above min) \u00b7 Read-only.",
+  "4618\t509\tMinimum",
+  "4668\t281\tSize",
+  "4668\t741\tsm 32 (mobile) \u00b7 md 40 (web).",
+  "4669\t509\tsm",
+  "4719\t281\tShape",
+  "4719\t741\tSquare for lists and tables; Round for the PDP (md only).",
+  "4720\t509\tSquare",
+  "4770\t281\tQuantity",
+  "4770\t741\tCurrent quantity.",
+  "4771\t509\t12",
+  "4821\t281\tShow variants added",
+  "4821\t741\t\"2/8 added\" chip under the value (md Square).",
+  "4822\t509\tOff",
+  "4872\t281\tVariants added",
+  "4872\t741\tChip text: added of total variants.",
+  "4873\t509\t2/8 added",
+  "5054\t264\t05",
+  "5076\t808\tMeasured from the component. Every colour, gap, padding and radius is bound to a token or spacing variable.",
+  "5084\t264\tSpecs",
+  "5172\t264\tSize",
+  "5229\t281\tPart",
+  "5229\t521\tSize",
+  "5229\t741\tPadding",
+  "5229\t961\tGap",
+  "5229\t1161\tText",
+  "5272\t281\tsm Square",
+  "5272\t521\t124 \u00d7 32",
+  "5272\t741\t0",
+  "5272\t961\t0",
+  "5272\t1161\tButtons 32 \u00d7 32 \u00b7 value 60 \u00b7 icons 16",
+  "5317\t281\tmd Square",
+  "5317\t521\t140 \u00d7 40",
+  "5317\t741\t0",
+  "5317\t961\t0",
+  "5317\t1161\tButtons 40 \u00d7 40 \u00b7 value 60 \u00b7 icons 16",
+  "5362\t281\tmd Round",
+  "5362\t521\t136 \u00d7 40",
+  "5362\t741\t0 / 1",
+  "5362\t961\t0",
+  "5362\t1161\tButtons 40 \u00d7 40 circles \u00b7 value 54 \u00b7 icons 20",
+  "5407\t521\t124 or 140 \u00d7 32/40 (sm/md), button right-aligned",
+  "5417\t281\tAdd",
+  "5417\t741\t0",
+  "5417\t961\t0",
+  "5417\t1161\tKeeps the stepper's footprint so the row doesn't jump",
+  "5472\t281\tRead-only",
+  "5472\t521\tHug \u00d7 32",
+  "5472\t741\t0 / 24",
+  "5472\t961\t8 (spacing/2) label \u2192 value",
+  "5472\t1161\tQTY Text/XS/Medium \u00b7 value Text/SM/Semibold",
+  "5546\t264\tColours",
+  "5603\t281\tPart",
+  "5603\t521\tToken",
+  "5603\t789\tOn",
+  "5603\t1057\tRatio",
+  "5603\t1325\tNote",
+  "5646\t281\tGroup",
+  "5646\t537\tbackground/muted",
+  "5646\t789\t\u2014",
+  "5646\t1057\t\u2014",
+  "5646\t1325\tEdge border/default",
+  "5691\t281\tSquare buttons",
+  "5691\t537\tbackground/selected",
+  "5691\t789\tbackground/muted",
+  "5691\t1057\t\u2014",
+  "5691\t1325\tIcons icon/primary (16.59 : 1)",
+  "5736\t281\tRound +, Add",
+  "5736\t537\tbackground/bold",
+  "5736\t789\t\u2014",
+  "5736\t1057\t\u2014",
+  "5736\t1325\tIcon icon/inverse (19.80 : 1)",
+  "5781\t281\tRound \u2212, delete",
+  "5781\t537\tbackground/surface",
+  "5781\t789\t\u2014",
+  "5781\t1057\t\u2014",
+  "5781\t1325\t1 px border/bold edge (12.63 : 1)",
+  "5826\t281\tQuantity",
+  "5826\t537\ttext/primary",
+  "5826\t789\tbackground/muted",
+  "5826\t1057\t18.15 : 1",
+  "5826\t1325\t\u2014",
+  "5871\t281\tRead-only label",
+  "5871\t537\ttext/tertiary",
+  "5871\t789\tbackground/muted",
+  "5871\t1057\t4.62 : 1",
+  "5871\t1325\tValue text/secondary 7.15 : 1",
+  "5945\t264\tParts",
+  "6002\t281\tPart",
+  "6002\t541\tSpec",
+  "6045\t281\tFootprint",
+  "6045\t541\tAdd, Minimum and Default share a width, so switching state never moves the row.",
+  "6090\t281\tDelete",
+  "6090\t541\tOnly at the minimum. One more tap on \u2212 would go below it, so it removes the line instead.",
+  "6135\t281\tStep",
+  "6135\t541\tEach tap changes the quantity by one step (1, or the pack size).",
+  "6180\t281\tCorners",
+  "6180\t541\tSquare: shape/radius/xs on the group. Round: shape/radius/full on the group and buttons.",
+  "6254\t264\tColour tokens",
+  "6314\t325\tbackground/muted",
+  "6314\t657\tborder/default",
+  "6314\t989\tbackground/selected",
+  "6314\t1321\tbackground/bold",
+  "6336\t325\tGroup",
+  "6336\t657\tGroup edge",
+  "6336\t989\tSquare buttons",
+  "6336\t1321\tPrimary +",
+  "6402\t325\ttext/primary",
+  "6402\t657\ticon/primary",
+  "6424\t325\tQuantity",
+  "6424\t657\tIcons",
+  "6603\t264\t06",
+  "6625\t808\tText and icons pass AA. Every button needs a name that includes the product, and quantity changes must be announced.",
+  "6633\t264\tAccessibility",
+  "6721\t264\tContrast",
+  "6778\t281\tPair",
+  "6778\t593\tForeground",
+  "6778\t813\tBackground",
+  "6778\t1033\tRatio",
+  "6778\t1193\tNeeds",
+  "6778\t1353\tResult",
+  "6824\t281\tQuantity",
+  "6824\t1033\t18.15 : 1",
+  "6824\t1193\t4.5 : 1",
+  "6825\t601\ttext/primary",
+  "6825\t821\tbackground/muted",
+  "6826\t1361\tPass",
+  "6875\t281\tSquare button icons",
+  "6875\t1033\t16.59 : 1",
+  "6875\t1193\t3 : 1",
+  "6876\t601\ticon/primary",
+  "6876\t821\tbackground/selected",
+  "6877\t1361\tPass",
+  "6926\t281\tRound + / Add icon",
+  "6926\t1033\t19.80 : 1",
+  "6926\t1193\t3 : 1",
+  "6927\t601\ticon/inverse",
+  "6927\t821\tbackground/bold",
+  "6928\t1361\tPass",
+  "6977\t281\tRead-only label",
+  "6977\t1033\t4.62 : 1",
+  "6977\t1193\t4.5 : 1",
+  "6978\t601\ttext/tertiary",
+  "6978\t821\tbackground/muted",
+  "6979\t1361\tPass",
+  "7028\t281\tRound \u2212 edge",
+  "7028\t1033\t12.63 : 1",
+  "7028\t1193\t3 : 1",
+  "7029\t601\tborder/bold",
+  "7029\t821\tbackground/surface",
+  "7030\t1361\tPass",
+  "7105\t264\tTarget size",
+  "7162\t281\tTarget",
+  "7162\t593\tSize",
+  "7162\t853\tNeeds (2.5.8)",
+  "7162\t1113\tResult",
+  "7162\t1353\tNote",
+  "7205\t1353\tMobile: 44 is better; keep rows tappable",
+  "7215\t281\tsm buttons",
+  "7215\t593\t32 \u00d7 32",
+  "7215\t853\t24 \u00d7 24",
+  "7217\t1121\tPass",
+  "7272\t281\tmd buttons",
+  "7272\t593\t40 \u00d7 40",
+  "7272\t853\t24 \u00d7 24",
+  "7272\t1353\t\u2014",
+  "7274\t1121\tPass",
+  "7348\t264\tScreen readers and keyboard",
+  "7417\t289\tName every button.",
+  "7417\t623\tAnnounce the value.",
+  "7417\t957\tKeep focus in place.",
+  "7417\t1291\tArrow keys.",
+  "7449\t289\t\"Add Sofa set\", \"Increase quantity of Sofa set\", \"Remove Sofa set\". Icons alone are just \"button\".",
+  "7449\t623\tA polite live region reads the new quantity: \"Sofa set, 24\". Or make the value a spinbutton with aria-valuenow.",
+  "7449\t957\tWhen Add turns into the stepper, move focus to + so the next tap keeps working; on delete, move focus back to Add.",
+  "7449\t1291\tAs a spinbutton: Up / Down change by one step, Home goes to the minimum.",
+  "7679\t264\t07",
+  "7709\t264\tContent",
+  "7729\t808\tPlain numbers in the stepper, the unit outside it, and real counts in the variants chip.",
+  "7810\t281\tRule",
+  "7810\t599\tDo",
+  "7810\t1055\tDon\u2019t",
+  "7864\t662\t24",
+  "7864\t1106\t24 pcs",
+  "7879\t281\tQuantity: number only",
+  "7901\t627\tFits and reads at a glance.",
+  "7901\t1083\tUnits squeeze the value; say the unit in the row.",
+  "7961\t654\t1,200",
+  "7961\t1112\t1200",
+  "7976\t281\tLarge numbers: grouped",
+  "7998\t627\tThousands separator from the locale.",
+  "7998\t1083\tHarder to read at a glance.",
+  "8058\t662\t24",
+  "8058\t1118\t24",
+  "8073\t281\tVariants chip: added of total",
+  "8077\t644\t2/8 added",
+  "8077\t1114\t25%",
+  "8095\t627\tSays how many variants are in.",
+  "8095\t1083\tA percentage means nothing here.",
+  "8278\t264\t08",
+  "8300\t808\tStart every product at Add, use sm on mobile and md on web, and keep one Shape per screen: Square in lists, Round on the PDP.",
+  "8308\t264\tUsage",
+  "8396\t264\tWhich control",
+  "8453\t281\tSituation",
+  "8453\t761\tUse",
+  "8496\t281\tQuick quantity in a list, PDP or cart",
+  "8496\t761\tWizQuantityStepper",
+  "8541\t281\tTyping an exact or large quantity",
+  "8541\t761\tWizInput (number)",
+  "8586\t281\tQuantity on a placed order",
+  "8586\t761\tWizQuantityStepper Read-only",
+  "8631\t281\tChoosing a pack size",
+  "8631\t761\tfinish-selector (Text swatches)",
+  "8676\t281\tVolume price breaks",
+  "8676\t761\tWizPricingTable",
+  "8750\t264\tDo and don't",
+  "8914\t1249\t0",
+  "9072\t313\tDo",
+  "9072\t981\tDon't",
+  "9100\t289\tStart at Add",
+  "9100\t957\tDon't show a stepper at 0",
+  "9132\t289\tThe first tap adds the minimum.",
+  "9132\t957\t\"0\" with a delete button makes no sense.",
+  "9313\t578\t12",
+  "9313\t1248\t11",
+  "9471\t313\tDo",
+  "9471\t981\tDon't",
+  "9499\t289\tDelete at the minimum",
+  "9499\t957\tDon't let \u2212 go below the minimum",
+  "9531\t289\tThe left button removes the line.",
+  "9531\t957\tA disabled \u2212 or \"11\" below a 12 MOQ is a dead end.",
+  "9713\t1344\t12",
+  "9714\t479\t24",
+  "9714\t677\t12",
+  "9714\t1150\t24",
+  "9870\t313\tDo",
+  "9870\t981\tDon't",
+  "9898\t289\tOne shape per screen",
+  "9898\t957\tDon't mix Square and Round",
+  "9930\t289\tSquare in a list.",
+  "9930\t957\tTwo styles of the same control look like two different things.",
+  "10120\t264\tChangelog",
+  "10177\t281\tDate",
+  "10177\t461\tChange",
+  "10219\t461\tComponent fixes: variant properties rebuilt as State (Add / Minimum / Default / Read-only) \u00d7 Size (sm / md) \u00d7 Shape (Square / Round), replacing \"count\", \"Qty - 12 (Least)\", \"Qty - 24\", \"Add Button\", \"Rounded - 1/more\" and Device; Minimum \u00b7 sm \u00b7 Square is now the default (most used); new Add \u00b7 md \u00b7 Square and Add \u00b7 md \u00b7 Round; Quantity and Variants added text properties, Show variants added boolean (was Variant count); Add button fill moved from text/primary to background/bold; Round Minimum + now matches Round Default (background/bold); widths whole (124 / 140), spacing and radius bound to variables, off-grid 1.6 px padding removed; layers named (Decrease, Quantity, Increase, Add, Value, Label, Variants added); description added. All 92 instances kept their quantity.",
+  "10259\t281\t1 Dec, 2026",
+  "10344\t461\tPrototype: + on Add \u2192 Minimum, + on Minimum \u2192 Default, \u2212 on Default \u2192 Minimum, delete on Minimum \u2192 Add, for sm Square, md Square and md Round (Smart animate, 150 ms).",
+  "10354\t281\t1 Dec, 2026",
+  "10409\t281\t1 Dec, 2026",
+  "10409\t461\tDocs v2 created. The v1 contrast issue is fixed (QTY label text/tertiary on background/muted, 4.62 : 1).",
+  "10454\t281\t17 Nov, 2026",
+  "10454\t461\tDocs v1. Review found no description, mixed-case state names, off-grid values, fractional sizes, an unnamed layer, low contrast and no text properties."
+ ]
+}

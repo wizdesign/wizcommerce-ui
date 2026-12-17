@@ -1,0 +1,92 @@
+[
+  {
+    "variant": "State=Minimum, Size=sm, Shape=Square",
+    "nodeId": "3054:15584",
+    "file": "state-minimum-size-sm-shape-square.png",
+    "story": {
+      "title": "Atoms/WizQuantityStepper/Figma variants",
+      "name": "State=Minimum, Size=sm, Shape=Square"
+    }
+  },
+  {
+    "variant": "State=Default, Size=sm, Shape=Square",
+    "nodeId": "52372:1587",
+    "file": "state-default-size-sm-shape-square.png",
+    "story": {
+      "title": "Atoms/WizQuantityStepper/Figma variants",
+      "name": "State=Default, Size=sm, Shape=Square"
+    }
+  },
+  {
+    "variant": "State=Add, Size=sm, Shape=Square",
+    "nodeId": "52877:29974",
+    "file": "state-add-size-sm-shape-square.png",
+    "story": {
+      "title": "Atoms/WizQuantityStepper/Figma variants",
+      "name": "State=Add, Size=sm, Shape=Square"
+    }
+  },
+  {
+    "variant": "State=Read-only, Size=sm, Shape=Square",
+    "nodeId": "2589:29283",
+    "file": "state-read-only-size-sm-shape-square.png",
+    "story": {
+      "title": "Atoms/WizQuantityStepper/Figma variants",
+      "name": "State=Read-only, Size=sm, Shape=Square"
+    }
+  },
+  {
+    "variant": "State=Minimum, Size=md, Shape=Square",
+    "nodeId": "55832:171077",
+    "file": "state-minimum-size-md-shape-square.png",
+    "story": {
+      "title": "Atoms/WizQuantityStepper/Figma variants",
+      "name": "State=Minimum, Size=md, Shape=Square"
+    }
+  },
+  {
+    "variant": "State=Default, Size=md, Shape=Square",
+    "nodeId": "55832:171084",
+    "file": "state-default-size-md-shape-square.png",
+    "story": {
+      "title": "Atoms/WizQuantityStepper/Figma variants",
+      "name": "State=Default, Size=md, Shape=Square"
+    }
+  },
+  {
+    "variant": "State=Add, Size=md, Shape=Square",
+    "nodeId": "60693:14997",
+    "file": "state-add-size-md-shape-square.png",
+    "story": {
+      "title": "Atoms/WizQuantityStepper/Figma variants",
+      "name": "State=Add, Size=md, Shape=Square"
+    }
+  },
+  {
+    "variant": "State=Minimum, Size=md, Shape=Round",
+    "nodeId": "734:5",
+    "file": "state-minimum-size-md-shape-round.png",
+    "story": {
+      "title": "Atoms/WizQuantityStepper/Figma variants",
+      "name": "State=Minimum, Size=md, Shape=Round"
+    }
+  },
+  {
+    "variant": "State=Default, Size=md, Shape=Round",
+    "nodeId": "734:21",
+    "file": "state-default-size-md-shape-round.png",
+    "story": {
+      "title": "Atoms/WizQuantityStepper/Figma variants",
+      "name": "State=Default, Size=md, Shape=Round"
+    }
+  },
+  {
+    "variant": "State=Add, Size=md, Shape=Round",
+    "nodeId": "60693:15000",
+    "file": "state-add-size-md-shape-round.png",
+    "story": {
+      "title": "Atoms/WizQuantityStepper/Figma variants",
+      "name": "State=Add, Size=md, Shape=Round"
+    }
+  }
+]

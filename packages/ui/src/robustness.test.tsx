@@ -10,6 +10,7 @@ import {
   WizCardBrand,
   WizGraphLines,
   WizProgressBar,
+  WizQuantityStepper,
   WizStatusIcon,
   WizStepperDot,
   WizTooltip,
@@ -26,6 +27,17 @@ const cases: [string, ReactElement][] = [
   ["WizCardBrand", <WizCardBrand brand={bad} />],
   ["WizGraphLines", <WizGraphLines trend={bad} tone={bad} />],
   ["WizProgressBar", <WizProgressBar value={50} variant={bad} size={bad} aria-label="Done" />],
+  [
+    "WizQuantityStepper",
+    <WizQuantityStepper
+      value={3}
+      productName="Sofa"
+      size={bad}
+      shape={bad}
+      min={-2}
+      step={0}
+    />,
+  ],
   ["WizStatusIcon", <WizStatusIcon state={bad} />],
   ["WizStepperDot", <WizStepperDot state={bad} color={bad} />],
   [
