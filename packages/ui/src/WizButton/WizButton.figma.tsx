@@ -7,6 +7,7 @@ const VARIANT: Record<string, WizButtonVariant> = {
   Primary: "primary",
   Secondary: "secondary",
   Tertiary: "tertiary",
+  "Tertiary Neutral": "tertiary-neutral",
   Error: "error",
   WizPilot: "wizpilot",
   "WizPilot Ask": "wizpilot-ask",

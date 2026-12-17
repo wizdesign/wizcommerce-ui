@@ -2,6 +2,8 @@ import { render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { WizButton } from "./WizButton";
 import { PlusIcon } from "@wizdesign/icons";
+import { ThemeProvider } from "@mui/material/styles";
+import { color, createWizTheme } from "../theme";
 
 describe("WizButton", () => {
   it("is a native button named by its label; Enter and Space activate it", async () => {
@@ -42,5 +44,22 @@ describe("WizButton", () => {
   it("can be disabled", () => {
     render(<WizButton label="Save" disabled />);
     expect(screen.getByRole("button", { name: "Save" })).toBeDisabled();
+  });
+  it("draws tertiary-neutral in grey and tertiary in brand colour, inverse alike", () => {
+    const theme = createWizTheme("light");
+    render(
+      <ThemeProvider theme={theme}>
+        <WizButton variant="tertiary" label="Clear" />
+        <WizButton variant="tertiary-neutral" label="Reset" />
+        <WizButton variant="tertiary-neutral" surface="inverse" label="Undo" />
+        <WizButton variant="tertiary" surface="inverse" label="Redo" />
+      </ThemeProvider>,
+    );
+    const ink = (name: string) => getComputedStyle(screen.getByRole("button", { name })).color;
+    expect(screen.getByRole("button", { name: "Reset" })).toHaveStyle({
+      color: color(theme, "text/secondary"),
+    });
+    expect(ink("Reset")).not.toBe(ink("Clear"));
+    expect(ink("Undo")).toBe(ink("Redo"));
   });
 });
