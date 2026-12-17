@@ -4,7 +4,7 @@
     "nodeId": "1602:10808",
     "file": "state-default.png",
     "story": {
-      "title": "Atoms/WizMultiCartButton/Figma variants",
+      "title": "Molecules/WizMultiCartButton/Figma variants",
       "name": "State=Default"
     }
   },
@@ -13,7 +13,7 @@
     "nodeId": "60715:652760",
     "file": "state-hover.png",
     "story": {
-      "title": "Atoms/WizMultiCartButton/Figma variants",
+      "title": "Molecules/WizMultiCartButton/Figma variants",
       "name": "State=Hover"
     }
   },
@@ -22,7 +22,7 @@
     "nodeId": "60727:803641",
     "file": "state-open.png",
     "story": {
-      "title": "Atoms/WizMultiCartButton/Figma variants",
+      "title": "Molecules/WizMultiCartButton/Figma variants",
       "name": "State=Open"
     }
   }

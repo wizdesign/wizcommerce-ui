@@ -5,7 +5,7 @@ import { figmaStory } from "../_story/figma";
 import mapping from "./WizMultiCartButton.figma";
 
 const meta: Meta = {
-  title: "Atoms/WizMultiCartButton/Figma variants",
+  title: "Molecules/WizMultiCartButton/Figma variants",
   parameters: { layout: "fullscreen", figma: { set: "60715:652766" } },
 };
 export default meta;

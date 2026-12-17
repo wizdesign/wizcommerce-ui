@@ -6,7 +6,7 @@ import { WizSearchFilter } from "./WizSearchFilter";
 const columns = ["Status", "Owner", "Channel", "Created"];
 
 const meta: Meta<typeof WizSearchFilter> = {
-  title: "Atoms/WizSearchFilter",
+  title: "Molecules/WizSearchFilter",
   component: WizSearchFilter,
   args: { placeholder: "Search products", filtersApplied: 0 },
   argTypes: { children: { control: false } },

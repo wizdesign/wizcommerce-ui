@@ -5,7 +5,7 @@ import { figmaStory } from "../_story/figma";
 import mapping from "./WizSearchFilter.figma";
 
 const meta: Meta = {
-  title: "Atoms/WizSearchFilter/Figma variants",
+  title: "Molecules/WizSearchFilter/Figma variants",
   parameters: { layout: "fullscreen", figma: { set: "1664:107" } },
 };
 export default meta;

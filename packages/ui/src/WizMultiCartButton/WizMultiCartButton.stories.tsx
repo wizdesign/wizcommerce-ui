@@ -6,7 +6,7 @@ import { WizMultiCartButton } from "./WizMultiCartButton";
 const carts = ["Hollis Home", "Birch & Co", "Marlow Interiors"];
 
 const meta: Meta<typeof WizMultiCartButton> = {
-  title: "Atoms/WizMultiCartButton",
+  title: "Molecules/WizMultiCartButton",
   component: WizMultiCartButton,
   args: { count: 3 },
   argTypes: { children: { control: false } },
