@@ -100,7 +100,7 @@ const byType: Record<string, () => ReactNode> = {
       search={<WizSearchBar placeholder="Search categories" />}
       footer={
         <>
-          <WizButton variant="tertiary" label="Clear" />
+          <WizButton variant="tertiary-neutral" label="Clear" />
           <WizButton label="Apply" />
         </>
       }

@@ -75,7 +75,11 @@ export const WithMenu: StoryObj<typeof WizFilterDropdown> = {
             ),
             footer: (
               <>
-                <WizButton variant="tertiary" label="Clear" onClick={() => setPicked([])} />
+                <WizButton
+                  variant="tertiary-neutral"
+                  label="Clear"
+                  onClick={() => setPicked([])}
+                />
                 <WizButton label="Apply" onClick={() => setOpen(false)} />
               </>
             ),

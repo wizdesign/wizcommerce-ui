@@ -5,7 +5,7 @@ import { figmaStory } from "../_story/figma";
 import mapping from "./WizDropdownMenu.figma";
 
 const meta: Meta = {
-  title: "Atoms/WizDropdownMenu/Figma variants",
+  title: "Molecules/WizDropdownMenu/Figma variants",
   parameters: { layout: "fullscreen", figma: { set: "1114:67" } },
 };
 export default meta;
@@ -30,7 +30,7 @@ export const TypeDescribed: StoryObj = {
   ...figmaStory(
     mapping,
     { "Show breakdown": true, "Show CSV": true, Type: "Described" },
-    { w: 320, h: 190 },
+    { w: 320, h: 188 },
   ),
   name: "Type=Described",
 };
@@ -38,7 +38,7 @@ export const TypeExport: StoryObj = {
   ...figmaStory(
     mapping,
     { "Show breakdown": true, "Show CSV": true, Type: "Export" },
-    { w: 256, h: 208 },
+    { w: 256, h: 206 },
   ),
   name: "Type=Export",
 };

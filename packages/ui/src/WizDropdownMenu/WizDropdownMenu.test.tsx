@@ -133,6 +133,60 @@ describe("WizDropdownMenu", () => {
     expect(screen.getByRole("menuitem", { name: "Add note" })).toHaveFocus();
   });
 
+  it("is a plain menu without a search or footer", async () => {
+    await openMenu();
+    expect(screen.queryByRole("dialog")).not.toBeInTheDocument();
+    expect(screen.queryByRole("tooltip")).not.toBeInTheDocument();
+    expect(screen.getByRole("menu", { name: "Line actions" })).toBeInTheDocument();
+  });
+
+  it("with a search or footer it is a named dialog holding the menu", async () => {
+    await openMenu({ id: "line-actions", footer: <WizButton label="Apply" /> });
+    const dialog = screen.getByRole("dialog", { name: "Line actions" });
+    expect(dialog).toHaveAttribute("id", "line-actions");
+    const menu = screen.getByRole("menu", { name: "Line actions" });
+    expect(dialog).toContainElement(menu);
+    expect(menu).not.toHaveAttribute("id");
+    // The footer's actions sit in the dialog, outside the menu.
+    expect(menu).not.toContainElement(screen.getByRole("button", { name: "Apply" }));
+  });
+
+  it("a header names the dialog too", async () => {
+    await openMenu({ header: "Download as", footer: <WizButton label="Apply" /> });
+    expect(screen.getByRole("dialog", { name: "Download as" })).toBeInTheDocument();
+  });
+
+  it("ArrowUp from the first row goes back to the search field", async () => {
+    const user = await openMenu({
+      search: <WizSearchBar placeholder="Search categories" aria-label="Search categories" />,
+    });
+    const field = screen.getByRole("searchbox", { name: "Search categories" });
+    await waitFor(() => expect(field).toHaveFocus());
+    await user.keyboard("{ArrowDown}{ArrowDown}");
+    expect(screen.getByRole("menuitem", { name: "Duplicate line item" })).toHaveFocus();
+    await user.keyboard("{ArrowUp}");
+    expect(screen.getByRole("menuitem", { name: "Add note" })).toHaveFocus();
+    await user.keyboard("{ArrowUp}");
+    expect(field).toHaveFocus();
+  });
+
+  it("without a search, ArrowUp from the first row wraps to the last", async () => {
+    const user = await openMenu();
+    await waitFor(() =>
+      expect(screen.getByRole("menuitem", { name: "Add note" })).toHaveFocus(),
+    );
+    await user.keyboard("{ArrowUp}");
+    expect(screen.getByRole("menuitem", { name: "Remove from cart" })).toHaveFocus();
+  });
+
+  it("tells the panel how much room the window has", async () => {
+    await openMenu();
+    const popper = screen.getByRole("menu").closest(".MuiPopper-root") as HTMLElement;
+    await waitFor(() =>
+      expect(popper.style.getPropertyValue("--wiz-dropdown-room")).toMatch(/px$/),
+    );
+  });
+
   it("re-rendering (e.g. after a row toggles) leaves focus where it is", async () => {
     function Filter() {
       const [on, setOn] = useState(false);
