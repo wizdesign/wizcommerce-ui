@@ -1,0 +1,836 @@
+{
+ "name": "WizMenuItem",
+ "id": "60633:790141",
+ "description": "One row in a WizDropdownMenu. Leading picks what sits on the left; Tone=Destructive for actions that remove or delete.",
+ "defs": {
+  "Label": {
+   "type": "TEXT",
+   "default": "View similar"
+  },
+  "Description": {
+   "type": "TEXT",
+   "default": "Description"
+  },
+  "Show description": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Count": {
+   "type": "TEXT",
+   "default": "24"
+  },
+  "Show count": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Show chevron": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Icon": {
+   "type": "INSTANCE_SWAP",
+   "default": "743:3759"
+  },
+  "Leading": {
+   "type": "VARIANT",
+   "default": "Icon",
+   "options": [
+    "Icon",
+    "None",
+    "Radio",
+    "Checkbox",
+    "Tile"
+   ]
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Default",
+   "options": [
+    "Default",
+    "Hover",
+    "Focus",
+    "Disabled"
+   ]
+  },
+  "Tone": {
+   "type": "VARIANT",
+   "default": "Default",
+   "options": [
+    "Default",
+    "Destructive"
+   ]
+  }
+ },
+ "variants": [
+  {
+   "name": "Leading=Icon, State=Default, Tone=Default",
+   "id": "60633:790068",
+   "props": {
+    "Leading": "Icon",
+    "State": "Default",
+    "Tone": "Default"
+   },
+   "tree": {
+    "w": 280,
+    "h": 40
+   }
+  },
+  {
+   "name": "Leading=Icon, State=Hover, Tone=Default",
+   "id": "60633:790150",
+   "props": {
+    "Leading": "Icon",
+    "State": "Hover",
+    "Tone": "Default"
+   },
+   "tree": {
+    "w": 280,
+    "h": 40
+   }
+  },
+  {
+   "name": "Leading=Icon, State=Focus, Tone=Default",
+   "id": "60633:790164",
+   "props": {
+    "Leading": "Icon",
+    "State": "Focus",
+    "Tone": "Default"
+   },
+   "tree": {
+    "w": 280,
+    "h": 40
+   }
+  },
+  {
+   "name": "Leading=Icon, State=Disabled, Tone=Default",
+   "id": "60633:790179",
+   "props": {
+    "Leading": "Icon",
+    "State": "Disabled",
+    "Tone": "Default"
+   },
+   "tree": {
+    "w": 280,
+    "h": 40
+   }
+  },
+  {
+   "name": "Leading=Icon, State=Default, Tone=Destructive",
+   "id": "60633:790345",
+   "props": {
+    "Leading": "Icon",
+    "State": "Default",
+    "Tone": "Destructive"
+   },
+   "tree": {
+    "w": 280,
+    "h": 40
+   }
+  },
+  {
+   "name": "Leading=Icon, State=Hover, Tone=Destructive",
+   "id": "60633:790359",
+   "props": {
+    "Leading": "Icon",
+    "State": "Hover",
+    "Tone": "Destructive"
+   },
+   "tree": {
+    "w": 280,
+    "h": 40
+   }
+  },
+  {
+   "name": "Leading=Icon, State=Focus, Tone=Destructive",
+   "id": "60633:790373",
+   "props": {
+    "Leading": "Icon",
+    "State": "Focus",
+    "Tone": "Destructive"
+   },
+   "tree": {
+    "w": 280,
+    "h": 40
+   }
+  },
+  {
+   "name": "Leading=Icon, State=Disabled, Tone=Destructive",
+   "id": "60633:790388",
+   "props": {
+    "Leading": "Icon",
+    "State": "Disabled",
+    "Tone": "Destructive"
+   },
+   "tree": {
+    "w": 280,
+    "h": 40
+   }
+  },
+  {
+   "name": "Leading=None, State=Default, Tone=Default",
+   "id": "60633:790082",
+   "props": {
+    "Leading": "None",
+    "State": "Default",
+    "Tone": "Default"
+   },
+   "tree": {
+    "w": 280,
+    "h": 40
+   }
+  },
+  {
+   "name": "Leading=None, State=Hover, Tone=Default",
+   "id": "60633:790193",
+   "props": {
+    "Leading": "None",
+    "State": "Hover",
+    "Tone": "Default"
+   },
+   "tree": {
+    "w": 280,
+    "h": 40
+   }
+  },
+  {
+   "name": "Leading=None, State=Focus, Tone=Default",
+   "id": "60633:790202",
+   "props": {
+    "Leading": "None",
+    "State": "Focus",
+    "Tone": "Default"
+   },
+   "tree": {
+    "w": 280,
+    "h": 40
+   }
+  },
+  {
+   "name": "Leading=None, State=Disabled, Tone=Default",
+   "id": "60633:790212",
+   "props": {
+    "Leading": "None",
+    "State": "Disabled",
+    "Tone": "Default"
+   },
+   "tree": {
+    "w": 280,
+    "h": 40
+   }
+  },
+  {
+   "name": "Leading=None, State=Default, Tone=Destructive",
+   "id": "60633:790402",
+   "props": {
+    "Leading": "None",
+    "State": "Default",
+    "Tone": "Destructive"
+   },
+   "tree": {
+    "w": 280,
+    "h": 40
+   }
+  },
+  {
+   "name": "Leading=None, State=Hover, Tone=Destructive",
+   "id": "60633:790411",
+   "props": {
+    "Leading": "None",
+    "State": "Hover",
+    "Tone": "Destructive"
+   },
+   "tree": {
+    "w": 280,
+    "h": 40
+   }
+  },
+  {
+   "name": "Leading=None, State=Focus, Tone=Destructive",
+   "id": "60633:790420",
+   "props": {
+    "Leading": "None",
+    "State": "Focus",
+    "Tone": "Destructive"
+   },
+   "tree": {
+    "w": 280,
+    "h": 40
+   }
+  },
+  {
+   "name": "Leading=None, State=Disabled, Tone=Destructive",
+   "id": "60633:790430",
+   "props": {
+    "Leading": "None",
+    "State": "Disabled",
+    "Tone": "Destructive"
+   },
+   "tree": {
+    "w": 280,
+    "h": 40
+   }
+  },
+  {
+   "name": "Leading=Radio, State=Default, Tone=Default",
+   "id": "60633:790094",
+   "props": {
+    "Leading": "Radio",
+    "State": "Default",
+    "Tone": "Default"
+   },
+   "tree": {
+    "w": 280,
+    "h": 44
+   }
+  },
+  {
+   "name": "Leading=Radio, State=Hover, Tone=Default",
+   "id": "60633:790221",
+   "props": {
+    "Leading": "Radio",
+    "State": "Hover",
+    "Tone": "Default"
+   },
+   "tree": {
+    "w": 280,
+    "h": 44
+   }
+  },
+  {
+   "name": "Leading=Radio, State=Focus, Tone=Default",
+   "id": "60633:790232",
+   "props": {
+    "Leading": "Radio",
+    "State": "Focus",
+    "Tone": "Default"
+   },
+   "tree": {
+    "w": 280,
+    "h": 44
+   }
+  },
+  {
+   "name": "Leading=Radio, State=Disabled, Tone=Default",
+   "id": "60633:790244",
+   "props": {
+    "Leading": "Radio",
+    "State": "Disabled",
+    "Tone": "Default"
+   },
+   "tree": {
+    "w": 280,
+    "h": 44
+   }
+  },
+  {
+   "name": "Leading=Checkbox, State=Default, Tone=Default",
+   "id": "60633:790108",
+   "props": {
+    "Leading": "Checkbox",
+    "State": "Default",
+    "Tone": "Default"
+   },
+   "tree": {
+    "w": 280,
+    "h": 52
+   }
+  },
+  {
+   "name": "Leading=Checkbox, State=Hover, Tone=Default",
+   "id": "60633:790256",
+   "props": {
+    "Leading": "Checkbox",
+    "State": "Hover",
+    "Tone": "Default"
+   },
+   "tree": {
+    "w": 280,
+    "h": 52
+   }
+  },
+  {
+   "name": "Leading=Checkbox, State=Focus, Tone=Default",
+   "id": "60633:790268",
+   "props": {
+    "Leading": "Checkbox",
+    "State": "Focus",
+    "Tone": "Default"
+   },
+   "tree": {
+    "w": 280,
+    "h": 52
+   }
+  },
+  {
+   "name": "Leading=Checkbox, State=Disabled, Tone=Default",
+   "id": "60633:790281",
+   "props": {
+    "Leading": "Checkbox",
+    "State": "Disabled",
+    "Tone": "Default"
+   },
+   "tree": {
+    "w": 280,
+    "h": 52
+   }
+  },
+  {
+   "name": "Leading=Tile, State=Default, Tone=Default",
+   "id": "60633:790123",
+   "props": {
+    "Leading": "Tile",
+    "State": "Default",
+    "Tone": "Default"
+   },
+   "tree": {
+    "w": 280,
+    "h": 56
+   }
+  },
+  {
+   "name": "Leading=Tile, State=Hover, Tone=Default",
+   "id": "60633:790295",
+   "props": {
+    "Leading": "Tile",
+    "State": "Hover",
+    "Tone": "Default"
+   },
+   "tree": {
+    "w": 280,
+    "h": 56
+   }
+  },
+  {
+   "name": "Leading=Tile, State=Focus, Tone=Default",
+   "id": "60633:790310",
+   "props": {
+    "Leading": "Tile",
+    "State": "Focus",
+    "Tone": "Default"
+   },
+   "tree": {
+    "w": 280,
+    "h": 56
+   }
+  },
+  {
+   "name": "Leading=Tile, State=Disabled, Tone=Default",
+   "id": "60633:790326",
+   "props": {
+    "Leading": "Tile",
+    "State": "Disabled",
+    "Tone": "Default"
+   },
+   "tree": {
+    "w": 280,
+    "h": 56
+   }
+  }
+ ],
+ "docs": [
+  "80\t1720\tMAIN COMPONENT",
+  "136\t160\tComposed › Context Menu",
+  "144\t1792\tView similar",
+  "144\t2112\tView similar",
+  "144\t2432\tView similar",
+  "144\t2752\tView similar",
+  "147\t1021\tAdd note",
+  "218\t1026\tNew arrivals",
+  "224\t144\tWizMenuItem",
+  "264\t1792\tView similar",
+  "264\t2112\tView similar",
+  "264\t2432\tView similar",
+  "264\t2752\tView similar",
+  "295\t1021\tChandelier",
+  "296\t1305\t4,716",
+  "310\t144\tOne row in a menu: an action, a choice or a filter value. Optional icon, radio, checkbox or tile, description, count and chevron.",
+  "371\t1031\tGenerate with WizPilot",
+  "384\t1760\tView similar",
+  "384\t2080\tView similar",
+  "384\t2400\tView similar",
+  "384\t2720\tView similar",
+  "401\t1031\tAnswer a few questions and WizPilot writes the skill.",
+  "482\t144\tVariants",
+  "482\t248\tUses",
+  "482\t332\tMUI",
+  "482\t447\tUpdated",
+  "491\t1021\tRemove from cart",
+  "504\t144\t28",
+  "504\t248\t6,503",
+  "504\t332\tMenuItem",
+  "504\t447\t27 Nov, 2026",
+  "504\t1760\tView similar",
+  "504\t2080\tView similar",
+  "504\t2400\tView similar",
+  "504\t2720\tView similar",
+  "626\t1796\tView similar",
+  "626\t2116\tView similar",
+  "626\t2436\tView similar",
+  "626\t2756\tView similar",
+  "645\t144\t01",
+  "667\t688\tWizMenuItem is one row in a WizDropdownMenu: an action, an option to pick, a filter to tick or a file format. Every list-style menu is built from it.",
+  "675\t144\tOverview",
+  "750\t1792\tView similar",
+  "750\t2112\tView similar",
+  "750\t2432\tView similar",
+  "750\t2752\tView similar",
+  "863\t727\tView similar",
+  "872\t1800\tView similar",
+  "872\t2120\tView similar",
+  "872\t2440\tView similar",
+  "872\t2760\tView similar",
+  "907\t727\tAdd note",
+  "951\t727\tView variants",
+  "995\t727\tDuplicate line item",
+  "1039\t727\tView product details",
+  "1083\t727\tAdd",
+  "1125\t727\tRemove from cart",
+  "1256\t168\tA WizDropdownMenu (Type=Actions) at 1×: seven WizMenuItems, the second in State=Hover.",
+  "1361\t177\tUse it when",
+  "1361\t845\tDon't use it for",
+  "1409\t205\tBuilding or editing a row inside WizDropdownMenu.",
+  "1409\t873\tA list of records on a page: use WizListItem.",
+  "1453\t205\tA row needs Hover, Focus or Disabled.",
+  "1453\t873\tNavigation between pages: use the side nav.",
+  "1497\t205\tA row is destructive, like Remove or Delete.",
+  "1497\t873\tA standalone checkbox or radio in a form: use WizCheckbox or WizRadio.",
+  "1541\t205\tYou need one more option than the menu shows.",
+  "1541\t873\tA row with its own buttons: use WizListItem.",
+  "1654\t196\tLives inside a menu",
+  "1678\t196\tUse WizMenuItem through WizDropdownMenu. Each menu Type sets the item density for you; don't build menus from loose items.",
+  "1859\t144\t02",
+  "1881\t688\tLeading (None, Icon, Radio, Checkbox, Tile) × State (Default, Hover, Focus, Disabled), plus Tone=Destructive for None and Icon. 28 variants.",
+  "1889\t144\tVariants",
+  "2033\t150\tLeading=Icon",
+  "2033\t470\tLeading=None",
+  "2033\t790\tLeading=Radio",
+  "2033\t1110\tLeading=Checkbox",
+  "2073\t486\tRename cart",
+  "2073\t842\tPrice: low to high",
+  "2075\t198\tAdd note",
+  "2079\t1158\tChandelier",
+  "2080\t1344\t4,926",
+  "2097\t842\tCheapest first",
+  "2157\t150\tLeading=Tile",
+  "2199\t206\tWrite it yourself",
+  "2223\t206\tName and description, then instructions.",
+  "2340\t168\tEach Leading at 1×, with its usual properties on.",
+  "2468\t150\tState=Default",
+  "2468\t470\tState=Hover",
+  "2468\t790\tState=Focus",
+  "2468\t1110\tState=Disabled",
+  "2510\t198\tAdd note",
+  "2510\t518\tAdd note",
+  "2510\t838\tAdd note",
+  "2510\t1158\tAdd note",
+  "2574\t150\tTone=Destructive",
+  "2614\t198\tRemove from cart",
+  "2713\t168\tStates and Tone at 1×. Hover is pointer only. Focus is an inset ring so the menu doesn't clip it.",
+  "2890\t144\t03",
+  "2920\t144\tAnatomy",
+  "2940\t688\tSix parts. Only the label is always there.",
+  "3107\t631\t3",
+  "3107\t982\t5",
+  "3214\t576\tAdd note",
+  "3238\t978\t3",
+  "3247\t409\t2",
+  "3247\t1185\t6",
+  "3262\t576\tVisible to your team",
+  "3371\t684\t4",
+  "3371\t998\t1",
+  "3477\t168\tWizMenuItem at 2×: Leading=Icon with Show description, Show count and Show chevron on.",
+  "3574\t169\tWIZMENUITEM · PARTS",
+  "3610\t205\tItem",
+  "3611\t244\tRequired",
+  "3613\t179\t1",
+  "3634\t205\tFills the menu. Padding 10 / 16; Checkbox 12 / 16; Tile 12. 24 between the text and count or chevron. No fill until Hover.",
+  "3674\t205\tLeading",
+  "3675\t266\tOptional",
+  "3677\t178\t2",
+  "3698\t205\tIcon (20px, icon/secondary), Radio, Checkbox or Tile (32px). None drops it. 12 before the text, 4 for Checkbox.",
+  "3738\t205\tLabel",
+  "3739\t250\tRequired",
+  "3741\t178\t3",
+  "3762\t205\tText/SM/Regular, text/primary. error/main when Tone=Destructive.",
+  "3802\t205\tDescription",
+  "3803\t292\tOptional",
+  "3805\t177\t4",
+  "3826\t205\tShow description. Text/XS/Regular, text/secondary, 4 under the label. Wraps.",
+  "3866\t205\tCount",
+  "3867\t255\tOptional",
+  "3869\t178\t5",
+  "3890\t205\tShow count. Text/XS/Regular, text/secondary. For filters.",
+  "3930\t205\tChevron",
+  "3931\t271\tOptional",
+  "3933\t178\t6",
+  "3954\t205\tShow chevron. Only when the item opens a submenu.",
+  "4144\t144\t04",
+  "4174\t144\tProperties",
+  "4194\t688\tEvery Figma property and what it does. Hover and Focus follow interaction.",
+  "4275\t161\tProperty",
+  "4275\t381\tDefault",
+  "4275\t621\tWhat it does",
+  "4321\t161\tLeading",
+  "4321\t621\tNone, Icon, Radio, Checkbox or Tile. Radio and Checkbox show the selection.",
+  "4322\t389\tIcon",
+  "4372\t161\tLabel",
+  "4372\t621\tThe item text. Keep it to a verb or a value.",
+  "4373\t389\tView similar",
+  "4423\t161\tShow description",
+  "4423\t621\tAdds a second line under the label.",
+  "4424\t389\tOff",
+  "4474\t161\tShow count",
+  "4474\t621\tCount on the right. For filter options.",
+  "4475\t389\tOff",
+  "4525\t161\tShow chevron",
+  "4525\t621\tThe item opens a submenu.",
+  "4526\t389\tOff",
+  "4576\t161\tIcon",
+  "4576\t621\tThe 20px icon when Leading=Icon.",
+  "4577\t389\tEdit",
+  "4627\t161\tTone",
+  "4627\t621\tDestructive for delete and remove.",
+  "4628\t389\tDefault",
+  "4678\t161\tState",
+  "4678\t621\tHover and Focus come from the component. Disabled blocks selection.",
+  "4679\t389\tDefault",
+  "4860\t144\t05",
+  "4890\t144\tSpecs",
+  "4910\t688\tSizes, spacing and colour tokens. The item has no fill until Hover.",
+  "4978\t144\tSize",
+  "5035\t161\tPart",
+  "5035\t401\tSize",
+  "5035\t621\tPadding",
+  "5035\t841\tGap",
+  "5035\t1041\tText",
+  "5078\t401\tFills the menu (280 in the component). Hugs its height: 40, Radio 44, Checkbox 52, Tile 56.",
+  "5098\t621\t10 / 16. Checkbox 12 / 16. Tile 12.",
+  "5108\t161\tItem",
+  "5108\t841\t24 to count and chevron",
+  "5108\t1041\t—",
+  "5183\t401\tIcon 20, Radio 24, Checkbox 28, Tile 32 with a 16 icon",
+  "5183\t841\t12 to the text, 4 for Checkbox",
+  "5193\t161\tLeading",
+  "5193\t621\tTile 8",
+  "5193\t1041\t—",
+  "5248\t401\tLabel line 20. Description wraps.",
+  "5248\t1041\tLabel Text/SM/Regular. Description and Count Text/XS/Regular.",
+  "5258\t161\tText",
+  "5258\t621\t—",
+  "5258\t841\t4 label to description",
+  "5313\t161\tChevron",
+  "5313\t401\t24 × 24",
+  "5313\t621\t—",
+  "5313\t841\t—",
+  "5313\t1041\t—",
+  "5386\t144\tColours",
+  "5443\t161\tPart",
+  "5443\t401\tToken",
+  "5443\t669\tOn",
+  "5443\t937\tRatio",
+  "5443\t1205\tNote",
+  "5486\t161\tLabel",
+  "5486\t417\ttext/primary",
+  "5486\t669\tbackground/surface",
+  "5486\t937\t19.80 : 1",
+  "5486\t1205\t17.36 on Hover",
+  "5531\t161\tLabel, Destructive",
+  "5531\t417\terror/main",
+  "5531\t669\tbackground/surface",
+  "5531\t937\t5.25 : 1",
+  "5531\t1205\t4.61 on Hover",
+  "5576\t161\tDescription, count",
+  "5576\t417\ttext/secondary",
+  "5576\t669\tbackground/surface",
+  "5576\t937\t7.80 : 1",
+  "5576\t1205\t6.84 on Hover",
+  "5621\t1205\t6.84 on Hover. Destructive icons use icon/error.",
+  "5631\t161\tIcon, chevron",
+  "5631\t417\ticon/secondary",
+  "5631\t669\tbackground/surface",
+  "5631\t937\t7.80 : 1",
+  "5686\t1205\tDisabled text is exempt. Icon uses icon/disabled.",
+  "5696\t161\tLabel, Disabled",
+  "5696\t417\ttext/disabled",
+  "5696\t669\tbackground/surface",
+  "5696\t937\t2.08 : 1",
+  "5751\t161\tTile",
+  "5751\t417\tbackground/muted",
+  "5751\t669\tbackground/surface",
+  "5751\t937\t—",
+  "5751\t1205\tBackground behind the 16 icon",
+  "5824\t144\tParts",
+  "5881\t161\tPart",
+  "5881\t421\tSpec",
+  "5924\t161\tHover",
+  "5924\t421\tbackground/hover fill. Pointer only, inside @media (hover: hover).",
+  "5969\t161\tFocus",
+  "5969\t421\t2px border/focus ring inside the item, radius shape/radius/sm. Keyboard only.",
+  "6014\t161\tDisabled",
+  "6014\t421\tLabel text/disabled, icon icon/disabled. Still focusable; can't be selected.",
+  "6059\t161\tDestructive",
+  "6059\t421\tLabel error/main. Set the swapped icon to icon/error.",
+  "6132\t144\tColour tokens",
+  "6192\t205\tbackground/hover",
+  "6192\t537\tborder/focus",
+  "6192\t869\terror/main",
+  "6192\t1201\tbackground/muted",
+  "6214\t205\tHover fill",
+  "6214\t537\tFocus ring",
+  "6214\t869\tDestructive label",
+  "6214\t1201\tTile fill",
+  "6393\t144\t06",
+  "6415\t688\tEvery pair passes AA, checked on Hover where contrast is lowest. Roles and keys follow the WAI-ARIA menu pattern.",
+  "6423\t144\tAccessibility",
+  "6511\t144\tContrast",
+  "6568\t161\tPair",
+  "6568\t473\tForeground",
+  "6568\t693\tBackground",
+  "6568\t913\tRatio",
+  "6568\t1073\tNeeds",
+  "6568\t1233\tResult",
+  "6614\t161\tLabel",
+  "6614\t913\t17.36 : 1",
+  "6614\t1073\t4.5 : 1",
+  "6615\t481\ttext/primary",
+  "6615\t701\tbackground/hover",
+  "6616\t1241\tPass",
+  "6665\t161\tLabel, Destructive",
+  "6665\t913\t4.61 : 1",
+  "6665\t1073\t4.5 : 1",
+  "6666\t481\terror/main",
+  "6666\t701\tbackground/hover",
+  "6667\t1241\tPass",
+  "6716\t161\tDescription, count",
+  "6716\t913\t6.84 : 1",
+  "6716\t1073\t4.5 : 1",
+  "6717\t481\ttext/secondary",
+  "6717\t701\tbackground/hover",
+  "6718\t1241\tPass",
+  "6767\t161\tIcon, chevron",
+  "6767\t913\t6.84 : 1",
+  "6767\t1073\t3 : 1",
+  "6768\t481\ticon/secondary",
+  "6768\t701\tbackground/hover",
+  "6769\t1241\tPass",
+  "6818\t161\tFocus ring",
+  "6818\t913\t6.77 : 1",
+  "6818\t1073\t3 : 1",
+  "6819\t481\tborder/focus",
+  "6819\t701\tbackground/surface",
+  "6820\t1241\tPass",
+  "6894\t144\tTarget size",
+  "6951\t161\tTarget",
+  "6951\t473\tSize",
+  "6951\t733\tNeeds (2.5.8)",
+  "6951\t993\tResult",
+  "6951\t1233\tNote",
+  "6996\t161\tItem",
+  "6996\t473\t280 × 40 at least",
+  "6996\t733\t24 × 24",
+  "6996\t1233\tThe whole item is the target",
+  "6998\t1001\tPass",
+  "7045\t161\tRadio",
+  "7045\t473\t24 × 24",
+  "7045\t733\t24 × 24",
+  "7045\t1233\tThe whole item selects it",
+  "7047\t1001\tPass",
+  "7094\t161\tCheckbox",
+  "7094\t473\t28 × 28",
+  "7094\t733\t24 × 24",
+  "7094\t1233\tThe whole item toggles it",
+  "7096\t1001\tPass",
+  "7169\t144\tScreen readers and keyboard",
+  "7238\t169\tUse menu roles.",
+  "7238\t503\tMove with the keyboard.",
+  "7238\t837\tAnnounce submenus.",
+  "7238\t1171\tKeep disabled items readable.",
+  "7270\t169\tItems are role=\"menuitem\". Radio items are menuitemradio and Checkbox items menuitemcheckbox, with aria-checked.",
+  "7270\t503\tArrow keys move focus, Home and End jump to the ends, typing a letter jumps to the next match. Enter or Space selects.",
+  "7270\t837\tItems with a chevron get aria-haspopup=\"menu\" and aria-expanded. Right opens the submenu, Left closes it.",
+  "7270\t1171\tDisabled items get aria-disabled=\"true\". They can take focus and are read out, but can't be selected.",
+  "7500\t144\t07",
+  "7530\t144\tContent",
+  "7550\t688\tLabels say what happens, in sentence case, on one line.",
+  "7631\t161\tRule",
+  "7631\t479\tDo",
+  "7631\t935\tDon’t",
+  "7685\t496\tDuplicate order",
+  "7685\t952\tOrder duplication",
+  "7701\t161\tLabel: start with a verb",
+  "7724\t507\tSays what the item does.",
+  "7724\t963\tReads like a heading.",
+  "7784\t496\tDownload invoice",
+  "7784\t952\tDownload Invoice",
+  "7800\t161\tCase: sentence case",
+  "7823\t507\tEasy to scan.",
+  "7823\t963\tTitle case is harder to scan.",
+  "7883\t496\tMark as paid",
+  "7883\t952\tMark this order as fully paid by the buyer",
+  "7899\t161\tLength: one line",
+  "7922\t507\tFits the menu.",
+  "7922\t963\tGets cut off.",
+  "8104\t144\t08",
+  "8126\t688\tUse it inside WizDropdownMenu for actions, choices and filters. For one or two actions, use buttons.",
+  "8134\t144\tUsage",
+  "8222\t144\tWhich control",
+  "8279\t161\tSituation",
+  "8279\t641\tUse",
+  "8322\t161\tActions on a row or page that don't fit as buttons",
+  "8322\t641\tWizMenuItem, Leading=Icon or None",
+  "8367\t161\tPicking one value from a short list",
+  "8367\t641\tWizMenuItem, Leading=Radio",
+  "8412\t161\tFiltering by several values",
+  "8412\t641\tWizMenuItem, Leading=Checkbox with Show count",
+  "8457\t161\tChoosing which table columns show",
+  "8457\t641\tWizColumnListItem",
+  "8502\t161\tOne or two actions",
+  "8502\t641\tWizButton",
+  "8575\t144\tDo and don't",
+  "8694\t1061\tView similar",
+  "8700\t393\tAdd note",
+  "8738\t1065\tAdd note",
+  "8744\t393\tDuplicate line item",
+  "8786\t393\tRemove from cart",
+  "8786\t1061\tView variants",
+  "8897\t193\tDo",
+  "8897\t861\tDon't",
+  "8925\t169\tPut destructive items last",
+  "8925\t837\tDon't mix leading types",
+  "8957\t169\tKeep them apart from safe actions.",
+  "8957\t837\tIcons, radios and checkboxes in one menu are hard to scan.",
+  "9077\t363\tWrite it yourself",
+  "9090\t1061\tAdd note",
+  "9101\t363\tName and description, then instructions, then a preview.",
+  "9114\t1061\tOpens the note editor",
+  "9152\t1061\tDuplicate line item",
+  "9165\t363\tGenerate with WizPilot",
+  "9176\t1061\tCopies the line with its options",
+  "9189\t363\tAnswer a few questions and WizPilot writes the skill.",
+  "9296\t193\tDo",
+  "9296\t861\tDon't",
+  "9324\t169\tAdd a description only when needed",
+  "9324\t837\tDon't describe every item",
+  "9356\t169\tFor example, when two items sound alike.",
+  "9356\t837\tDescriptions slow scanning. Most labels say enough.",
+  "9474\t1061\tView similar",
+  "9496\t393\tAdd note",
+  "9518\t1061\tAdd note",
+  "9540\t393\tDuplicate line item",
+  "9562\t1061\tView variants",
+  "9584\t393\tView product details",
+  "9606\t1061\tDuplicate line item",
+  "9695\t193\tDo",
+  "9695\t861\tDon't",
+  "9723\t169\tDisable items that could apply",
+  "9723\t837\tDon't fill a menu with disabled items",
+  "9755\t169\tPeople learn the action exists.",
+  "9755\t837\tHide the ones that never apply here.",
+  "9945\t144\tChangelog",
+  "10002\t161\tDate",
+  "10002\t341\tChange",
+  "10044\t341\tNew. Split out of WizDropdownMenu: Leading (None, Icon, Radio, Checkbox, Tile) × State (Default, Hover, Focus, Disabled) × Tone (Default, Destructive), 28 variants. Show description, Show count and Show chevron replace the menu-level toggles. Every WizDropdownMenu in the file now uses it.",
+  "10054\t161\t27 Nov, 2026"
+ ],
+ "renderOverflow": {}
+}
