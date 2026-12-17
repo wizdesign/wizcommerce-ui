@@ -5518,3 +5518,1227 @@ export const TypeWizPilotSurfaceDefaultSizeLgStateLoadingIconOnlyTrue: StoryObj 
   ),
   name: "Type=WizPilot, Surface=Default, Size=lg, State=Loading, Icon only=True",
 };
+export const TypeTertiaryNeutralSurfaceDefaultSizeSmStateDefaultIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "sm",
+      State: "Default",
+      "Icon only": "False",
+    },
+    { w: 48, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Default, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeSmStateHoverIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "sm",
+      State: "Hover",
+      "Icon only": "False",
+    },
+    { w: 48, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Hover, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeSmStatePressedIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "sm",
+      State: "Pressed",
+      "Icon only": "False",
+    },
+    { w: 48, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Pressed, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeSmStateFocusIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "sm",
+      State: "Focus",
+      "Icon only": "False",
+    },
+    { w: 48, h: 24, outset: { left: 4, top: 4, right: 4, bottom: 4 } },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Focus, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeSmStateDisabledIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "sm",
+      State: "Disabled",
+      "Icon only": "False",
+    },
+    { w: 48, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Disabled, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeSmStateLoadingIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "sm",
+      State: "Loading",
+      "Icon only": "False",
+    },
+    { w: 48, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Loading, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeMdStateDefaultIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "md",
+      State: "Default",
+      "Icon only": "False",
+    },
+    { w: 53, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=md, State=Default, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeMdStateHoverIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "md",
+      State: "Hover",
+      "Icon only": "False",
+    },
+    { w: 53, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=md, State=Hover, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeMdStatePressedIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "md",
+      State: "Pressed",
+      "Icon only": "False",
+    },
+    { w: 53, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=md, State=Pressed, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeMdStateFocusIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "md",
+      State: "Focus",
+      "Icon only": "False",
+    },
+    { w: 53, h: 24, outset: { left: 4, top: 4, right: 4, bottom: 4 } },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=md, State=Focus, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeMdStateDisabledIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "md",
+      State: "Disabled",
+      "Icon only": "False",
+    },
+    { w: 53, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=md, State=Disabled, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeMdStateLoadingIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "md",
+      State: "Loading",
+      "Icon only": "False",
+    },
+    { w: 53, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=md, State=Loading, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeLgStateDefaultIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "lg",
+      State: "Default",
+      "Icon only": "False",
+    },
+    { w: 59, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Default, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeLgStateHoverIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "lg",
+      State: "Hover",
+      "Icon only": "False",
+    },
+    { w: 59, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Hover, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeLgStatePressedIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "lg",
+      State: "Pressed",
+      "Icon only": "False",
+    },
+    { w: 59, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Pressed, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeLgStateFocusIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "lg",
+      State: "Focus",
+      "Icon only": "False",
+    },
+    { w: 59, h: 24, outset: { left: 4, top: 4, right: 4, bottom: 4 } },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Focus, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeLgStateDisabledIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "lg",
+      State: "Disabled",
+      "Icon only": "False",
+    },
+    { w: 59, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Disabled, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeLgStateLoadingIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "lg",
+      State: "Loading",
+      "Icon only": "False",
+    },
+    { w: 59, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Loading, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeSmStateDefaultIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "sm",
+      State: "Default",
+      "Icon only": "True",
+    },
+    { w: 32, h: 32 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Default, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeSmStateHoverIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "sm",
+      State: "Hover",
+      "Icon only": "True",
+    },
+    { w: 32, h: 32 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Hover, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeSmStatePressedIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "sm",
+      State: "Pressed",
+      "Icon only": "True",
+    },
+    { w: 32, h: 32 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Pressed, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeSmStateFocusIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "sm",
+      State: "Focus",
+      "Icon only": "True",
+    },
+    { w: 32, h: 32, outset: { left: 4, top: 4, right: 4, bottom: 4 } },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Focus, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeSmStateDisabledIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "sm",
+      State: "Disabled",
+      "Icon only": "True",
+    },
+    { w: 32, h: 32 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Disabled, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeSmStateLoadingIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "sm",
+      State: "Loading",
+      "Icon only": "True",
+    },
+    { w: 32, h: 32 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Loading, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeMdStateDefaultIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "md",
+      State: "Default",
+      "Icon only": "True",
+    },
+    { w: 40, h: 40 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=md, State=Default, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeMdStateHoverIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "md",
+      State: "Hover",
+      "Icon only": "True",
+    },
+    { w: 40, h: 40 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=md, State=Hover, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeMdStatePressedIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "md",
+      State: "Pressed",
+      "Icon only": "True",
+    },
+    { w: 40, h: 40 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=md, State=Pressed, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeMdStateFocusIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "md",
+      State: "Focus",
+      "Icon only": "True",
+    },
+    { w: 40, h: 40, outset: { left: 4, top: 4, right: 4, bottom: 4 } },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=md, State=Focus, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeMdStateDisabledIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "md",
+      State: "Disabled",
+      "Icon only": "True",
+    },
+    { w: 40, h: 40 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=md, State=Disabled, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeMdStateLoadingIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "md",
+      State: "Loading",
+      "Icon only": "True",
+    },
+    { w: 40, h: 40 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=md, State=Loading, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeLgStateDefaultIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "lg",
+      State: "Default",
+      "Icon only": "True",
+    },
+    { w: 48, h: 48 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Default, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeLgStateHoverIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "lg",
+      State: "Hover",
+      "Icon only": "True",
+    },
+    { w: 48, h: 48 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Hover, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeLgStatePressedIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "lg",
+      State: "Pressed",
+      "Icon only": "True",
+    },
+    { w: 48, h: 48 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Pressed, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeLgStateFocusIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "lg",
+      State: "Focus",
+      "Icon only": "True",
+    },
+    { w: 48, h: 48, outset: { left: 4, top: 4, right: 4, bottom: 4 } },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Focus, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeLgStateDisabledIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "lg",
+      State: "Disabled",
+      "Icon only": "True",
+    },
+    { w: 48, h: 48 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Disabled, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceDefaultSizeLgStateLoadingIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Default",
+      Size: "lg",
+      State: "Loading",
+      "Icon only": "True",
+    },
+    { w: 48, h: 48 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Loading, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeSmStateDefaultIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "sm",
+      State: "Default",
+      "Icon only": "False",
+    },
+    { w: 48, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Default, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeSmStateHoverIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "sm",
+      State: "Hover",
+      "Icon only": "False",
+    },
+    { w: 48, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Hover, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeSmStatePressedIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "sm",
+      State: "Pressed",
+      "Icon only": "False",
+    },
+    { w: 48, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Pressed, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeSmStateFocusIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "sm",
+      State: "Focus",
+      "Icon only": "False",
+    },
+    { w: 48, h: 24, outset: { left: 4, top: 4, right: 4, bottom: 4 } },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Focus, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeSmStateDisabledIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "sm",
+      State: "Disabled",
+      "Icon only": "False",
+    },
+    { w: 48, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Disabled, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeSmStateLoadingIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "sm",
+      State: "Loading",
+      "Icon only": "False",
+    },
+    { w: 48, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Loading, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeMdStateDefaultIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "md",
+      State: "Default",
+      "Icon only": "False",
+    },
+    { w: 53, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Default, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeMdStateHoverIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "md",
+      State: "Hover",
+      "Icon only": "False",
+    },
+    { w: 53, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Hover, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeMdStatePressedIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "md",
+      State: "Pressed",
+      "Icon only": "False",
+    },
+    { w: 53, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Pressed, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeMdStateFocusIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "md",
+      State: "Focus",
+      "Icon only": "False",
+    },
+    { w: 53, h: 24, outset: { left: 4, top: 4, right: 4, bottom: 4 } },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Focus, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeMdStateDisabledIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "md",
+      State: "Disabled",
+      "Icon only": "False",
+    },
+    { w: 53, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Disabled, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeMdStateLoadingIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "md",
+      State: "Loading",
+      "Icon only": "False",
+    },
+    { w: 53, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Loading, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeLgStateDefaultIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "lg",
+      State: "Default",
+      "Icon only": "False",
+    },
+    { w: 59, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Default, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeLgStateHoverIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "lg",
+      State: "Hover",
+      "Icon only": "False",
+    },
+    { w: 59, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Hover, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeLgStatePressedIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "lg",
+      State: "Pressed",
+      "Icon only": "False",
+    },
+    { w: 59, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Pressed, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeLgStateFocusIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "lg",
+      State: "Focus",
+      "Icon only": "False",
+    },
+    { w: 59, h: 24, outset: { left: 4, top: 4, right: 4, bottom: 4 } },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Focus, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeLgStateDisabledIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "lg",
+      State: "Disabled",
+      "Icon only": "False",
+    },
+    { w: 59, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Disabled, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeLgStateLoadingIconOnlyFalse: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "lg",
+      State: "Loading",
+      "Icon only": "False",
+    },
+    { w: 59, h: 24 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Loading, Icon only=False",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeSmStateDefaultIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "sm",
+      State: "Default",
+      "Icon only": "True",
+    },
+    { w: 32, h: 32 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Default, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeSmStateHoverIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "sm",
+      State: "Hover",
+      "Icon only": "True",
+    },
+    { w: 32, h: 32 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Hover, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeSmStatePressedIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "sm",
+      State: "Pressed",
+      "Icon only": "True",
+    },
+    { w: 32, h: 32 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Pressed, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeSmStateFocusIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "sm",
+      State: "Focus",
+      "Icon only": "True",
+    },
+    { w: 32, h: 32, outset: { left: 4, top: 4, right: 4, bottom: 4 } },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Focus, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeSmStateDisabledIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "sm",
+      State: "Disabled",
+      "Icon only": "True",
+    },
+    { w: 32, h: 32 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Disabled, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeSmStateLoadingIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "sm",
+      State: "Loading",
+      "Icon only": "True",
+    },
+    { w: 32, h: 32 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Loading, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeMdStateDefaultIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "md",
+      State: "Default",
+      "Icon only": "True",
+    },
+    { w: 40, h: 40 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Default, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeMdStateHoverIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "md",
+      State: "Hover",
+      "Icon only": "True",
+    },
+    { w: 40, h: 40 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Hover, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeMdStatePressedIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "md",
+      State: "Pressed",
+      "Icon only": "True",
+    },
+    { w: 40, h: 40 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Pressed, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeMdStateFocusIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "md",
+      State: "Focus",
+      "Icon only": "True",
+    },
+    { w: 40, h: 40, outset: { left: 4, top: 4, right: 4, bottom: 4 } },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Focus, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeMdStateDisabledIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "md",
+      State: "Disabled",
+      "Icon only": "True",
+    },
+    { w: 40, h: 40 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Disabled, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeMdStateLoadingIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "md",
+      State: "Loading",
+      "Icon only": "True",
+    },
+    { w: 40, h: 40 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Loading, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeLgStateDefaultIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "lg",
+      State: "Default",
+      "Icon only": "True",
+    },
+    { w: 48, h: 48 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Default, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeLgStateHoverIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "lg",
+      State: "Hover",
+      "Icon only": "True",
+    },
+    { w: 48, h: 48 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Hover, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeLgStatePressedIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "lg",
+      State: "Pressed",
+      "Icon only": "True",
+    },
+    { w: 48, h: 48 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Pressed, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeLgStateFocusIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "lg",
+      State: "Focus",
+      "Icon only": "True",
+    },
+    { w: 48, h: 48, outset: { left: 4, top: 4, right: 4, bottom: 4 } },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Focus, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeLgStateDisabledIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "lg",
+      State: "Disabled",
+      "Icon only": "True",
+    },
+    { w: 48, h: 48 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Disabled, Icon only=True",
+};
+export const TypeTertiaryNeutralSurfaceInverseSizeLgStateLoadingIconOnlyTrue: StoryObj = {
+  ...figmaStory(
+    mapping,
+    {
+      "Icon left": false,
+      "Icon right": false,
+      Label: "Button",
+      Type: "Tertiary Neutral",
+      Surface: "Inverse",
+      Size: "lg",
+      State: "Loading",
+      "Icon only": "True",
+    },
+    { w: 48, h: 48 },
+  ),
+  name: "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Loading, Icon only=True",
+};
