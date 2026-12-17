@@ -10,7 +10,7 @@ const views = [
 ];
 
 const meta: Meta<typeof WizViewToggle> = {
-  title: "Atoms/WizViewToggle",
+  title: "Molecules/WizViewToggle",
   component: WizViewToggle,
   args: { "aria-label": "View", items: views, type: "icon", size: "md" },
   argTypes: { items: { control: false } },

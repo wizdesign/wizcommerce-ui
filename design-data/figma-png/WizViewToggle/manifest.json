@@ -4,7 +4,7 @@
     "nodeId": "52877:30664",
     "file": "type-icon-active-1-size-md.png",
     "story": {
-      "title": "Atoms/WizViewToggle/Figma variants",
+      "title": "Molecules/WizViewToggle/Figma variants",
       "name": "Type=Icon, Active=1, Size=md"
     }
   },
@@ -13,7 +13,7 @@
     "nodeId": "52877:30666",
     "file": "type-icon-active-2-size-md.png",
     "story": {
-      "title": "Atoms/WizViewToggle/Figma variants",
+      "title": "Molecules/WizViewToggle/Figma variants",
       "name": "Type=Icon, Active=2, Size=md"
     }
   },
@@ -22,7 +22,7 @@
     "nodeId": "53907:2456",
     "file": "type-text-active-1-size-md.png",
     "story": {
-      "title": "Atoms/WizViewToggle/Figma variants",
+      "title": "Molecules/WizViewToggle/Figma variants",
       "name": "Type=Text, Active=1, Size=md"
     }
   },
@@ -31,7 +31,7 @@
     "nodeId": "53907:2690",
     "file": "type-text-active-2-size-md.png",
     "story": {
-      "title": "Atoms/WizViewToggle/Figma variants",
+      "title": "Molecules/WizViewToggle/Figma variants",
       "name": "Type=Text, Active=2, Size=md"
     }
   },
@@ -40,7 +40,7 @@
     "nodeId": "53907:2712",
     "file": "type-text-active-3-size-md.png",
     "story": {
-      "title": "Atoms/WizViewToggle/Figma variants",
+      "title": "Molecules/WizViewToggle/Figma variants",
       "name": "Type=Text, Active=3, Size=md"
     }
   },
@@ -49,7 +49,7 @@
     "nodeId": "53907:2723",
     "file": "type-text-active-4-size-md.png",
     "story": {
-      "title": "Atoms/WizViewToggle/Figma variants",
+      "title": "Molecules/WizViewToggle/Figma variants",
       "name": "Type=Text, Active=4, Size=md"
     }
   },
@@ -58,7 +58,7 @@
     "nodeId": "53907:2734",
     "file": "type-text-active-5-size-md.png",
     "story": {
-      "title": "Atoms/WizViewToggle/Figma variants",
+      "title": "Molecules/WizViewToggle/Figma variants",
       "name": "Type=Text, Active=5, Size=md"
     }
   },
@@ -67,7 +67,7 @@
     "nodeId": "59927:560047",
     "file": "type-text-active-1-size-sm.png",
     "story": {
-      "title": "Atoms/WizViewToggle/Figma variants",
+      "title": "Molecules/WizViewToggle/Figma variants",
       "name": "Type=Text, Active=1, Size=sm"
     }
   },
@@ -76,7 +76,7 @@
     "nodeId": "59927:560068",
     "file": "type-text-active-2-size-sm.png",
     "story": {
-      "title": "Atoms/WizViewToggle/Figma variants",
+      "title": "Molecules/WizViewToggle/Figma variants",
       "name": "Type=Text, Active=2, Size=sm"
     }
   },
@@ -85,7 +85,7 @@
     "nodeId": "59927:560089",
     "file": "type-text-active-3-size-sm.png",
     "story": {
-      "title": "Atoms/WizViewToggle/Figma variants",
+      "title": "Molecules/WizViewToggle/Figma variants",
       "name": "Type=Text, Active=3, Size=sm"
     }
   },
@@ -94,7 +94,7 @@
     "nodeId": "59927:560110",
     "file": "type-text-active-4-size-sm.png",
     "story": {
-      "title": "Atoms/WizViewToggle/Figma variants",
+      "title": "Molecules/WizViewToggle/Figma variants",
       "name": "Type=Text, Active=4, Size=sm"
     }
   },
@@ -103,7 +103,7 @@
     "nodeId": "59927:560131",
     "file": "type-text-active-5-size-sm.png",
     "story": {
-      "title": "Atoms/WizViewToggle/Figma variants",
+      "title": "Molecules/WizViewToggle/Figma variants",
       "name": "Type=Text, Active=5, Size=sm"
     }
   },
@@ -112,7 +112,7 @@
     "nodeId": "59795:586672",
     "file": "type-segmented-active-1-size-md.png",
     "story": {
-      "title": "Atoms/WizViewToggle/Figma variants",
+      "title": "Molecules/WizViewToggle/Figma variants",
       "name": "Type=Segmented, Active=1, Size=md"
     }
   },
@@ -121,7 +121,7 @@
     "nodeId": "59795:586677",
     "file": "type-segmented-active-2-size-md.png",
     "story": {
-      "title": "Atoms/WizViewToggle/Figma variants",
+      "title": "Molecules/WizViewToggle/Figma variants",
       "name": "Type=Segmented, Active=2, Size=md"
     }
   },
@@ -130,7 +130,7 @@
     "nodeId": "60727:604958",
     "file": "type-icon-active-1-size-sm.png",
     "story": {
-      "title": "Atoms/WizViewToggle/Figma variants",
+      "title": "Molecules/WizViewToggle/Figma variants",
       "name": "Type=Icon, Active=1, Size=sm"
     }
   },
@@ -139,7 +139,7 @@
     "nodeId": "60727:604965",
     "file": "type-icon-active-2-size-sm.png",
     "story": {
-      "title": "Atoms/WizViewToggle/Figma variants",
+      "title": "Molecules/WizViewToggle/Figma variants",
       "name": "Type=Icon, Active=2, Size=sm"
     }
   },
@@ -148,7 +148,7 @@
     "nodeId": "60727:604972",
     "file": "type-segmented-active-1-size-sm.png",
     "story": {
-      "title": "Atoms/WizViewToggle/Figma variants",
+      "title": "Molecules/WizViewToggle/Figma variants",
       "name": "Type=Segmented, Active=1, Size=sm"
     }
   },
@@ -157,7 +157,7 @@
     "nodeId": "60727:605007",
     "file": "type-segmented-active-2-size-sm.png",
     "story": {
-      "title": "Atoms/WizViewToggle/Figma variants",
+      "title": "Molecules/WizViewToggle/Figma variants",
       "name": "Type=Segmented, Active=2, Size=sm"
     }
   }

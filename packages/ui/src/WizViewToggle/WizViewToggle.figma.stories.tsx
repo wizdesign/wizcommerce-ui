@@ -5,7 +5,7 @@ import { figmaStory } from "../_story/figma";
 import mapping from "./WizViewToggle.figma";
 
 const meta: Meta = {
-  title: "Atoms/WizViewToggle/Figma variants",
+  title: "Molecules/WizViewToggle/Figma variants",
   parameters: { layout: "fullscreen", figma: { set: "52877:30665" } },
 };
 export default meta;
