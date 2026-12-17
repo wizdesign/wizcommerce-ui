@@ -1,0 +1,56 @@
+[
+  {
+    "variant": "State=Expanded, Interaction=Default",
+    "nodeId": "56860:32603",
+    "file": "state-expanded-interaction-default.png",
+    "story": {
+      "title": "Molecules/WizGroupHeader/Figma variants",
+      "name": "State=Expanded, Interaction=Default"
+    }
+  },
+  {
+    "variant": "State=Expanded, Interaction=Hover",
+    "nodeId": "60577:791319",
+    "file": "state-expanded-interaction-hover.png",
+    "story": {
+      "title": "Molecules/WizGroupHeader/Figma variants",
+      "name": "State=Expanded, Interaction=Hover"
+    }
+  },
+  {
+    "variant": "State=Expanded, Interaction=Focus",
+    "nodeId": "60577:791331",
+    "file": "state-expanded-interaction-focus.png",
+    "story": {
+      "title": "Molecules/WizGroupHeader/Figma variants",
+      "name": "State=Expanded, Interaction=Focus"
+    }
+  },
+  {
+    "variant": "State=Collapsed, Interaction=Default",
+    "nodeId": "56860:32602",
+    "file": "state-collapsed-interaction-default.png",
+    "story": {
+      "title": "Molecules/WizGroupHeader/Figma variants",
+      "name": "State=Collapsed, Interaction=Default"
+    }
+  },
+  {
+    "variant": "State=Collapsed, Interaction=Hover",
+    "nodeId": "60577:791294",
+    "file": "state-collapsed-interaction-hover.png",
+    "story": {
+      "title": "Molecules/WizGroupHeader/Figma variants",
+      "name": "State=Collapsed, Interaction=Hover"
+    }
+  },
+  {
+    "variant": "State=Collapsed, Interaction=Focus",
+    "nodeId": "60577:791306",
+    "file": "state-collapsed-interaction-focus.png",
+    "story": {
+      "title": "Molecules/WizGroupHeader/Figma variants",
+      "name": "State=Collapsed, Interaction=Focus"
+    }
+  }
+]
