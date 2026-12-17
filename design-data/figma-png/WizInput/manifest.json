@@ -1,0 +1,110 @@
+[
+  {
+    "variant": "Variant=Outlined, Size=sm, State=Empty, Label placement=Above",
+    "nodeId": "456:43",
+    "file": "variant-outlined-size-sm-state-empty-label-placement-above.png",
+    "story": {
+      "title": "Atoms/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=sm, State=Empty, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=md, State=Has value, Label placement=Above",
+    "nodeId": "456:85",
+    "file": "variant-outlined-size-md-state-has-value-label-placement-above.png",
+    "story": {
+      "title": "Atoms/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=md, State=Has value, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=md, State=Focused, Label placement=Above",
+    "nodeId": "456:92",
+    "file": "variant-outlined-size-md-state-focused-label-placement-above.png",
+    "story": {
+      "title": "Atoms/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=md, State=Focused, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=md, State=Error, Label placement=Above",
+    "nodeId": "456:99",
+    "file": "variant-outlined-size-md-state-error-label-placement-above.png",
+    "story": {
+      "title": "Atoms/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=md, State=Error, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=lg, State=Disabled, Label placement=Above",
+    "nodeId": "456:141",
+    "file": "variant-outlined-size-lg-state-disabled-label-placement-above.png",
+    "story": {
+      "title": "Atoms/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=lg, State=Disabled, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=md, State=Read only, Label placement=Above",
+    "nodeId": "60530:333414",
+    "file": "variant-outlined-size-md-state-read-only-label-placement-above.png",
+    "story": {
+      "title": "Atoms/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=md, State=Read only, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=md, State=Has value, Label placement=Above",
+    "nodeId": "456:190",
+    "file": "variant-filled-size-md-state-has-value-label-placement-above.png",
+    "story": {
+      "title": "Atoms/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=md, State=Has value, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=md, State=Error, Label placement=Above",
+    "nodeId": "456:204",
+    "file": "variant-filled-size-md-state-error-label-placement-above.png",
+    "story": {
+      "title": "Atoms/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=md, State=Error, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=md, State=Has value, Label placement=Inline",
+    "nodeId": "473:227",
+    "file": "variant-outlined-size-md-state-has-value-label-placement-inline.png",
+    "story": {
+      "title": "Atoms/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=md, State=Has value, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=sm, State=Focused, Label placement=Inline",
+    "nodeId": "473:203",
+    "file": "variant-outlined-size-sm-state-focused-label-placement-inline.png",
+    "story": {
+      "title": "Atoms/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=sm, State=Focused, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=md, State=Has value, Label placement=Inline",
+    "nodeId": "473:317",
+    "file": "variant-filled-size-md-state-has-value-label-placement-inline.png",
+    "story": {
+      "title": "Atoms/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=md, State=Has value, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=lg, State=Read only, Label placement=Inline",
+    "nodeId": "60530:333489",
+    "file": "variant-filled-size-lg-state-read-only-label-placement-inline.png",
+    "story": {
+      "title": "Atoms/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=lg, State=Read only, Label placement=Inline"
+    }
+  }
+]

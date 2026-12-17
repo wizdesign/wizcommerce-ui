@@ -16,6 +16,7 @@ export * from "./WizDivider";
 export * from "./WizFilterDropdown";
 export * from "./WizFilterTabItem";
 export * from "./WizGraphLines";
+export * from "./WizInput";
 export * from "./WizKeyValueRow";
 export * from "./WizModeSwitch";
 export * from "./WizNavIconButton";
