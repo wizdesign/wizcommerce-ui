@@ -18,17 +18,32 @@ import {
 } from "../theme";
 import type { WizDropdownMenuLayout, WizDropdownMenuProps } from "./WizDropdownMenu.types";
 
+/** The CSS variable the popup sets to the room left between the trigger and the window's edge. */
+const ROOM = "--wiz-dropdown-room";
+/** Space kept between the panel and the window's edge, and between the panel and the trigger. */
+const EDGE = 8;
+const GAP = 4;
+/** However little room there is, the panel shows at least this much (Popper flips it first). */
+const MIN_ROOM = 120;
+
 const LAYOUTS = ["list", "spaced", "inset"] as const;
 const ITEM = '[role="menuitem"], [role="menuitemradio"], [role="menuitemcheckbox"]';
 
-const Panel = styled("div", { shouldForwardProp: omitProps("layout", "panelWidth") })<{
+const cssLength = (v: number | string) => (typeof v === "number" ? `${v}px` : v);
+
+const Panel = styled("div", {
+  shouldForwardProp: omitProps("layout", "panelWidth", "panelMaxHeight", "filter"),
+})<{
   layout: WizDropdownMenuLayout;
   panelWidth?: number | string;
-}>(({ theme, layout, panelWidth }) => {
+  panelMaxHeight?: number | string;
+  /** The Filter kind (a search or a footer): Figma draws it with radius/xs. */
+  filter: boolean;
+}>(({ theme, layout, panelWidth, panelMaxHeight, filter }) => {
   const stroke = insideStroke(theme, "border/default");
   return {
-    // Figma: palette/background/surface, a 1 px border/default inside stroke, shape/radius/sm and
-    // the elevation/2 effect style.
+    // Figma: palette/background/surface, a 1 px border/default inside stroke, shape/radius/sm
+    // (radius/xs for Filter) and the elevation/2 effect style.
     ...stroke,
     // The stroke sits above the rows, so a hovered row's fill doesn't cover it.
     "&::after": { ...(stroke["&::after"] as CSSObject), zIndex: 1 },
@@ -37,13 +52,16 @@ const Panel = styled("div", { shouldForwardProp: omitProps("layout", "panelWidth
     boxSizing: "border-box",
     width: panelWidth ?? "max-content",
     maxWidth: "100vw",
-    // Figma's Described and Export frames count the 1 px stroke in their layout, so their content
-    // starts 1 px further in than Actions, Choices and Filter.
-    padding: layout === "list" ? `${wizSpace(2)} 0` : layout === "spaced" ? "9px 1px" : "9px",
+    // The popup sets ROOM to the space the window has left; outside a popup there is no limit.
+    maxHeight: panelMaxHeight
+      ? `min(${cssLength(panelMaxHeight)}, var(${ROOM}, ${cssLength(panelMaxHeight)}))`
+      : `var(${ROOM}, none)`,
+    padding: layout === "inset" ? wizSpace(2) : `${wizSpace(2)} 0`,
     background: c(theme, "background/surface"),
-    borderRadius: corner(theme, "sm"),
+    borderRadius: corner(theme, filter ? "xs" : "sm"),
     boxShadow: shadow(theme, "2"),
     overflow: "hidden",
+    "& .header, & .search, & .divider, & .footer": { flexShrink: 0 },
     "& .header": {
       ...textStyle(theme, "Text/XS/Medium"),
       margin: 0,
@@ -58,9 +76,13 @@ const Panel = styled("div", { shouldForwardProp: omitProps("layout", "panelWidth
       margin: 0,
       background: c(theme, "border/default"),
     },
+    // Only the rows scroll; the header, search and footer stay put.
     "& .list": {
       display: "flex",
       flexDirection: "column",
+      flex: "1 1 auto",
+      minHeight: 0,
+      overflowY: "auto",
       gap: layout === "spaced" ? wizSpace(1) : 0,
       padding: 0,
       outline: "none",
@@ -89,8 +111,10 @@ const Panel = styled("div", { shouldForwardProp: omitProps("layout", "panelWidth
 
 interface PanelProps extends Omit<
   WizDropdownMenuProps,
-  "open" | "anchorEl" | "onClose" | "placement" | "disablePortal"
+  "open" | "anchorEl" | "onClose" | "placement" | "disablePortal" | "label" | "header"
 > {
+  label?: string;
+  header?: string;
   /** Move focus into the menu when it mounts: the search field if there is one, else a row. */
   autoFocus?: boolean;
   onKeyDown?: (event: KeyboardEvent<HTMLDivElement>) => void;
@@ -110,6 +134,7 @@ export const DropdownPanel = forwardRef<HTMLDivElement, PanelProps>(function Dro
     footer,
     layout: layoutProp = "list",
     width,
+    maxHeight,
     id,
     className,
     autoFocus = false,
@@ -121,6 +146,10 @@ export const DropdownPanel = forwardRef<HTMLDivElement, PanelProps>(function Dro
   const layout = (LAYOUTS as readonly string[]).includes(layoutProp) ? layoutProp : "list";
   const headerId = useId();
   const searchRef = useRef<HTMLDivElement>(null);
+  // A menu holds only menu items. With a search field or footer actions the popup is a small
+  // dialog with the menu of rows inside it, and the trigger says aria-haspopup="dialog".
+  const dialog = Boolean(search || footer);
+  const name = header ? { "aria-labelledby": headerId } : { "aria-label": label };
 
   // With a search field, focus goes there first, once when the menu opens (MenuList's own
   // autoFocusItem handles the rest). Not on later renders: `search` is a new element each time.
@@ -135,7 +164,10 @@ export const DropdownPanel = forwardRef<HTMLDivElement, PanelProps>(function Dro
       ref={ref}
       layout={layout}
       panelWidth={width}
+      panelMaxHeight={maxHeight}
+      filter={dialog}
       className={className}
+      {...(dialog && { role: "dialog", id, ...name })}
       onKeyDown={onKeyDown}
       onBlur={onBlur}
     >
@@ -165,10 +197,20 @@ export const DropdownPanel = forwardRef<HTMLDivElement, PanelProps>(function Dro
         </>
       ) : null}
       <MenuList
-        id={id}
+        id={dialog ? undefined : id}
         className="list"
-        aria-label={header ? undefined : label}
-        aria-labelledby={header ? headerId : undefined}
+        {...name}
+        onKeyDownCapture={(e) => {
+          // ArrowUp from the first row goes back to the search field instead of wrapping round.
+          if (e.key !== "ArrowUp" || !search) return;
+          const first = e.currentTarget.querySelector<HTMLElement>(ITEM);
+          const input = searchRef.current?.querySelector("input");
+          if (first && input && e.target === first) {
+            e.preventDefault();
+            e.stopPropagation();
+            input.focus();
+          }
+        }}
         autoFocusItem={autoFocus && !search}
         variant="selectedMenu"
         disabledItemsFocusable
@@ -186,14 +228,42 @@ export const DropdownPanel = forwardRef<HTMLDivElement, PanelProps>(function Dro
 });
 
 /**
+ * A Popper modifier that tells the panel how much room the window has on the side it opened to
+ * (after Popper has flipped it), through the ROOM CSS variable.
+ */
+const roomModifier = {
+  name: "wizRoom",
+  enabled: true,
+  phase: "beforeWrite" as const,
+  requires: ["computeStyles"],
+  fn: ({
+    state,
+  }: {
+    state: { placement: string; elements: { reference: unknown; popper: HTMLElement } };
+  }) => {
+    const reference = state.elements.reference as Element;
+    if (typeof reference.getBoundingClientRect !== "function") return;
+    const rect = reference.getBoundingClientRect();
+    const room = state.placement.startsWith("top")
+      ? rect.top - GAP - EDGE
+      : window.innerHeight - rect.bottom - GAP - EDGE;
+    state.elements.popper.style.setProperty(ROOM, `${Math.max(Math.floor(room), MIN_ROOM)}px`);
+  },
+};
+
+/**
  * Figma `WizDropdownMenu`: the panel that opens from a button or field, holding WizMenuItems.
  * Built on MUI's `Popper`, `ClickAwayListener` and `MenuList` (ADR 0001, rule 2): arrow keys move
  * between rows, typing jumps to a row, Escape and Tab close and return focus to the trigger, and a
  * click outside closes. The Figma Date range and Custom range types are not built yet.
  *
- * Controlled: keep `open` in state, set `aria-haspopup="menu"`, `aria-expanded` and
- * `aria-controls` on the trigger, and close from `onClose` (and from a row's `onClick` when
- * picking a row should close the menu).
+ * With a `search` or `footer` the popup is a small dialog (role="dialog", named like the menu)
+ * holding the menu of rows; otherwise it is the menu itself. The panel never grows past the
+ * window: the rows scroll while the header, search and footer stay put.
+ *
+ * Controlled: keep `open` in state; on the trigger set `aria-haspopup` ("dialog" when there's a
+ * search or footer, else "menu"), `aria-expanded` and `aria-controls`; close from `onClose` (and
+ * from a row's `onClick` when picking a row should close the menu).
  */
 export const WizDropdownMenu = forwardRef<HTMLDivElement, WizDropdownMenuProps>(
   function WizDropdownMenu(
@@ -210,7 +280,9 @@ export const WizDropdownMenu = forwardRef<HTMLDivElement, WizDropdownMenuProps>(
         anchorEl={anchorEl}
         placement={placement}
         disablePortal={disablePortal}
-        modifiers={[{ name: "offset", options: { offset: [0, 4] } }]}
+        modifiers={[{ name: "offset", options: { offset: [0, GAP] } }, roomModifier]}
+        // Popper defaults its wrapper to role="tooltip"; the menu or dialog inside is the popup.
+        role="presentation"
         sx={{ zIndex: (theme) => theme.zIndex.modal }}
       >
         <ClickAwayListener

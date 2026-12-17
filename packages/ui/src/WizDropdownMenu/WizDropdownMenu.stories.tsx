@@ -17,13 +17,18 @@ import { WizDropdownMenu } from "./WizDropdownMenu";
 import type { WizDropdownMenuProps } from "./WizDropdownMenu.types";
 
 const meta: Meta<typeof WizDropdownMenu> = {
-  title: "Atoms/WizDropdownMenu",
+  title: "Molecules/WizDropdownMenu",
   component: WizDropdownMenu,
   parameters: { layout: "padded" },
 };
 export default meta;
 
-type MenuProps = Omit<WizDropdownMenuProps, "open" | "anchorEl" | "onClose" | "children">;
+// Omit each member of the props union, so `label` stays required when there's no `header`.
+type MenuProps = WizDropdownMenuProps extends infer P
+  ? P extends unknown
+    ? Omit<P, "open" | "anchorEl" | "onClose" | "children">
+    : never
+  : never;
 
 /**
  * The trigger wiring an app needs: open state, the anchor, and aria-haspopup / aria-expanded /
@@ -44,10 +49,11 @@ function Demo({
   const [open, setOpen] = useState(false);
   const [anchor, setAnchor] = useState<HTMLButtonElement | null>(null);
   const id = useId();
-  const close = () => {
+  const props = typeof menu === "function" ? menu(close) : menu;
+  function close() {
     setOpen(false);
     anchor?.focus();
-  };
+  }
   return (
     <div style={{ display: "inline-block", minHeight: 480 }}>
       <WizButton
@@ -55,13 +61,14 @@ function Demo({
         variant="secondary"
         label={trigger}
         iconLeft={icon}
-        aria-haspopup="menu"
+        // With a search or footer the popup is a dialog holding the menu.
+        aria-haspopup={props.search || props.footer ? "dialog" : "menu"}
         aria-expanded={open}
         aria-controls={open ? id : undefined}
         onClick={() => setOpen((o) => !o)}
       />
       <WizDropdownMenu
-        {...(typeof menu === "function" ? menu(close) : menu)}
+        {...props}
         id={id}
         open={open}
         anchorEl={anchor}
@@ -168,8 +175,9 @@ const categories: [string, string][] = [
 ];
 
 /**
- * Filter: focus starts in the search field; ArrowDown moves into the rows; Space toggles a row
- * and keeps the menu open; Tab reaches Clear and Apply.
+ * Filter: a small dialog holding the search field, the menu of rows and the footer. Focus starts
+ * in the search field; ArrowDown moves into the rows and ArrowUp from the first row back; Space
+ * toggles a row and keeps the popup open; Tab reaches Clear and Apply.
  */
 export const Filter: StoryObj = {
   render: function Render() {
@@ -193,7 +201,11 @@ export const Filter: StoryObj = {
           ),
           footer: (
             <>
-              <WizButton variant="tertiary" label="Clear" onClick={() => setPicked([])} />
+              <WizButton
+                variant="tertiary-neutral"
+                label="Clear"
+                onClick={() => setPicked([])}
+              />
               <WizButton label="Apply" onClick={close} />
             </>
           ),
@@ -219,4 +231,39 @@ export const Filter: StoryObj = {
       </Demo>
     );
   },
+};
+
+const many = Array.from({ length: 40 }, (_, i) => `Category ${i + 1}`);
+
+/**
+ * A long list never runs off the window: the rows scroll while the search and footer stay put.
+ * `maxHeight` caps it lower still.
+ */
+export const LongList: StoryObj = {
+  render: () => (
+    <Demo
+      trigger="Category"
+      icon={FilterIcon}
+      menu={(close) => ({
+        label: "Category",
+        width: 320,
+        maxHeight: 400,
+        search: <WizSearchBar placeholder="Search categories" aria-label="Search categories" />,
+        footer: (
+          <>
+            <WizButton variant="tertiary-neutral" label="Clear" />
+            <WizButton label="Apply" onClick={close} />
+          </>
+        ),
+      })}
+    >
+      {() =>
+        many.map((label) => (
+          <WizMenuItem key={label} leading="checkbox">
+            {label}
+          </WizMenuItem>
+        ))
+      }
+    </Demo>
+  ),
 };

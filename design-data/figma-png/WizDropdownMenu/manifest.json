@@ -4,7 +4,7 @@
     "nodeId": "824:25",
     "file": "type-actions.png",
     "story": {
-      "title": "Atoms/WizDropdownMenu/Figma variants",
+      "title": "Molecules/WizDropdownMenu/Figma variants",
       "name": "Type=Actions"
     }
   },
@@ -13,7 +13,7 @@
     "nodeId": "56416:211980",
     "file": "type-choices.png",
     "story": {
-      "title": "Atoms/WizDropdownMenu/Figma variants",
+      "title": "Molecules/WizDropdownMenu/Figma variants",
       "name": "Type=Choices"
     }
   },
@@ -22,7 +22,7 @@
     "nodeId": "58835:570248",
     "file": "type-described.png",
     "story": {
-      "title": "Atoms/WizDropdownMenu/Figma variants",
+      "title": "Molecules/WizDropdownMenu/Figma variants",
       "name": "Type=Described"
     }
   },
@@ -31,7 +31,7 @@
     "nodeId": "59795:586514",
     "file": "type-export.png",
     "story": {
-      "title": "Atoms/WizDropdownMenu/Figma variants",
+      "title": "Molecules/WizDropdownMenu/Figma variants",
       "name": "Type=Export"
     }
   },
@@ -40,7 +40,7 @@
     "nodeId": "701:2",
     "file": "type-filter.png",
     "story": {
-      "title": "Atoms/WizDropdownMenu/Figma variants",
+      "title": "Molecules/WizDropdownMenu/Figma variants",
       "name": "Type=Filter"
     }
   }

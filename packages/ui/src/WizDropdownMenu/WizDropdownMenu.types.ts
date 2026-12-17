@@ -14,7 +14,21 @@ export type WizDropdownMenuPlacement = "bottom-start" | "bottom-end" | "top-star
 export type WizDropdownMenuCloseReason =
   "escapeKeyDown" | "tabKeyDown" | "focusOut" | "clickAway";
 
-export interface WizDropdownMenuProps {
+/** What names the popup: a visible `header`, or else an invisible `label`. One is required. */
+export type WizDropdownMenuName =
+  | {
+      /** Figma Export `Title`: a small heading above the rows ("Download as"). Names the popup. */
+      header: string;
+      /** Not needed when `header` names the popup. */
+      label?: string;
+    }
+  | {
+      header?: undefined;
+      /** The popup's accessible name, e.g. "Sort by". Required when there's no `header`. */
+      label: string;
+    };
+
+interface WizDropdownMenuBaseProps {
   /** Whether the menu shows. Controlled: change it from `onClose` and the trigger's click. */
   open: boolean;
   /** The trigger the menu opens from. Focus returns to it on Escape. */
@@ -23,11 +37,10 @@ export interface WizDropdownMenuProps {
   onClose: (reason: WizDropdownMenuCloseReason) => void;
   /** The rows: WizMenuItems. */
   children: ReactNode;
-  /** The menu's accessible name, e.g. "Sort by". Use when no `header` names it. */
-  label?: string;
-  /** Figma Export `Title`: a small heading above the rows ("Download as"). Names the menu. */
-  header?: string;
-  /** Figma Filter `Search`: a WizSearchBar above the rows. ArrowDown moves from it to the rows. */
+  /**
+   * Figma Filter `Search`: a WizSearchBar above the rows. ArrowDown moves from it to the rows and
+   * ArrowUp from the first row back to it. With a search or a footer the popup is a dialog.
+   */
   search?: ReactNode;
   /** Figma Filter `Footer`: actions under the rows, e.g. Clear and Apply. */
   footer?: ReactNode;
@@ -35,11 +48,22 @@ export interface WizDropdownMenuProps {
   layout?: WizDropdownMenuLayout;
   /** Panel width (px or any CSS width). Default: fits the rows. */
   width?: number | string;
+  /**
+   * Tallest the panel may get (px or any CSS length). It never grows past the space between the
+   * trigger and the edge of the window either; the rows scroll while the header, search and
+   * footer stay put.
+   */
+  maxHeight?: number | string;
   /** Where the menu opens relative to the trigger. Default `bottom-start`. */
   placement?: WizDropdownMenuPlacement;
   /** Render in place instead of in a portal at the end of `body`. */
   disablePortal?: boolean;
-  /** `id` of the menu (role="menu"); point the trigger's `aria-controls` at it. */
+  /**
+   * `id` of the popup: the dialog when there's a search or footer, else the menu. Point the
+   * trigger's `aria-controls` at it.
+   */
   id?: string;
   className?: string;
 }
+
+export type WizDropdownMenuProps = WizDropdownMenuBaseProps & WizDropdownMenuName;
