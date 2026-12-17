@@ -5,7 +5,7 @@ import { figmaStory } from "../_story/figma";
 import mapping from "./WizMenuItem.figma";
 
 const meta: Meta = {
-  title: "Atoms/WizMenuItem/Figma variants",
+  title: "Molecules/WizMenuItem/Figma variants",
   parameters: { layout: "fullscreen", figma: { set: "60633:790141" } },
 };
 export default meta;

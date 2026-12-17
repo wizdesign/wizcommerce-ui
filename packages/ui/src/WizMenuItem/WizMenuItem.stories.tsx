@@ -8,7 +8,7 @@ import { TrashIcon } from "@wizdesign/icons/TrashIcon";
 import { WizMenuItem } from "./WizMenuItem";
 
 const meta: Meta<typeof WizMenuItem> = {
-  title: "Atoms/WizMenuItem",
+  title: "Molecules/WizMenuItem",
   component: WizMenuItem,
   args: { children: "Rename cart", icon: PencilIcon },
   // MUI's MenuItem needs a MenuList; WizDropdownMenu will provide it in apps.
