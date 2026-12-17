@@ -126,7 +126,8 @@ export const WizMultiCartButton = forwardRef<HTMLDivElement, WizMultiCartButtonP
             type="button"
             className="switch"
             aria-label={switchLabel}
-            aria-haspopup="menu"
+            // With a search or footer the popup is a dialog holding the menu.
+            aria-haspopup={menuProps?.search || menuProps?.footer ? "dialog" : "menu"}
             aria-expanded={open}
             aria-controls={open && hasRows ? (menuProps?.id ?? menuId) : undefined}
             onClick={() => setOpen(!open, "trigger")}

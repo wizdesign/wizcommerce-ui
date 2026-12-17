@@ -93,7 +93,9 @@ export const WizSearchFilter = forwardRef<HTMLDivElement, WizSearchFilterProps>(
             ref={setAnchor}
             icon={filterIcon}
             aria-label={applied ? `Filters, ${filtersApplied} applied` : filterLabel}
-            aria-haspopup={hasRows ? "menu" : undefined}
+            aria-haspopup={
+              hasRows ? (menuProps?.search || menuProps?.footer ? "dialog" : "menu") : undefined
+            }
             aria-expanded={hasRows ? open : undefined}
             aria-controls={open && hasRows ? (menuProps?.id ?? menuId) : undefined}
             {...filterButtonProps}
