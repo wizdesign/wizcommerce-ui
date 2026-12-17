@@ -5,7 +5,7 @@ import { figmaStory } from "../_story/figma";
 import mapping from "./WizSelectionBar.figma";
 
 const meta: Meta = {
-  title: "Atoms/WizSelectionBar/Figma variants",
+  title: "Molecules/WizSelectionBar/Figma variants",
   parameters: { layout: "fullscreen", figma: { set: "55557:352526" } },
 };
 export default meta;

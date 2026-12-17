@@ -4,7 +4,7 @@
     "nodeId": "54503:111881",
     "file": "state-inline.png",
     "story": {
-      "title": "Atoms/WizSelectionBar/Figma variants",
+      "title": "Molecules/WizSelectionBar/Figma variants",
       "name": "State=Inline"
     }
   },
@@ -13,7 +13,7 @@
     "nodeId": "55557:352464",
     "file": "state-web.png",
     "story": {
-      "title": "Atoms/WizSelectionBar/Figma variants",
+      "title": "Molecules/WizSelectionBar/Figma variants",
       "name": "State=Web"
     }
   },
@@ -22,7 +22,7 @@
     "nodeId": "55600:29336",
     "file": "state-mobile.png",
     "story": {
-      "title": "Atoms/WizSelectionBar/Figma variants",
+      "title": "Molecules/WizSelectionBar/Figma variants",
       "name": "State=Mobile"
     }
   }

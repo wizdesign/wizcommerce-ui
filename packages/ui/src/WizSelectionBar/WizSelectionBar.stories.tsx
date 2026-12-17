@@ -5,7 +5,7 @@ import { WizCheckbox } from "../WizCheckbox";
 import { WizSelectionBar } from "./WizSelectionBar";
 
 const meta: Meta<typeof WizSelectionBar> = {
-  title: "Atoms/WizSelectionBar",
+  title: "Molecules/WizSelectionBar",
   component: WizSelectionBar,
   args: { layout: "web", count: 2 },
 };
