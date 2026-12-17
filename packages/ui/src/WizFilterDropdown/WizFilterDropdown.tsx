@@ -1,7 +1,8 @@
 "use client";
 
-import { forwardRef } from "react";
+import { forwardRef, useId, useState } from "react";
 import { styled } from "@mui/material/styles";
+import { useForkRef } from "@mui/material/utils";
 import {
   color as c,
   corner,
@@ -16,7 +17,11 @@ import {
 import type { SpaceToken, TextStyleName } from "../theme";
 import { ChevronDownIcon } from "@wizdesign/icons/ChevronDownIcon";
 import { ChevronUpIcon } from "@wizdesign/icons/ChevronUpIcon";
-import type { WizFilterDropdownProps } from "./WizFilterDropdown.types";
+import { WizDropdownMenu } from "../WizDropdownMenu";
+import type {
+  WizFilterDropdownOpenReason,
+  WizFilterDropdownProps,
+} from "./WizFilterDropdown.types";
 
 type Size = "sm" | "md" | "lg";
 const SIZE: Record<
@@ -111,8 +116,9 @@ const Menu = styled("div")(({ theme }) => ({
 }));
 
 /**
- * A filter trigger for toolbars and filter rows: a button that opens a menu
- * (aria-haspopup="menu", aria-expanded). The applied dot is decorative; name the value in
+ * A filter trigger for toolbars and filter rows: a button that opens a WizDropdownMenu
+ * (aria-haspopup="menu", aria-expanded, aria-controls). Pass the rows as children and the rest
+ * of the menu (search, footer) in `menuProps`. The applied dot is decorative; name the value in
  * aria-label, e.g. "Price: Under $50".
  */
 export const WizFilterDropdown = forwardRef<HTMLButtonElement, WizFilterDropdownProps>(
@@ -125,28 +131,50 @@ export const WizFilterDropdown = forwardRef<HTMLButtonElement, WizFilterDropdown
       size = "sm",
       shape = "square",
       selected = false,
-      open = false,
+      open: openProp,
+      defaultOpen = false,
+      onOpenChange,
+      children,
+      menuProps,
       menu,
       className,
       style,
       type = "button",
+      onClick,
       ...rest
     },
     ref,
   ) {
     const s = SIZE[size] ?? SIZE.sm;
+    const [ownOpen, setOwnOpen] = useState(defaultOpen);
+    const open = openProp ?? ownOpen;
+    const [anchor, setAnchor] = useState<HTMLButtonElement | null>(null);
+    const buttonRef = useForkRef(ref, setAnchor);
+    const menuId = useId();
+    const hasRows = children != null;
+
+    const setOpen = (next: boolean, reason: WizFilterDropdownOpenReason) => {
+      if (openProp === undefined) setOwnOpen(next);
+      onOpenChange?.(next, reason);
+    };
+    const close = () => setOpen(false, "close");
     const TrailingIcon =
       open && trailingIcon === ChevronDownIcon ? ChevronUpIcon : trailingIcon;
     return (
       <Wrap className={className} style={style}>
         <Trigger
-          ref={ref}
+          ref={buttonRef}
           type={type}
           size={size}
           shape={shape}
           isOpen={open}
           aria-haspopup="menu"
           aria-expanded={open}
+          aria-controls={open && hasRows ? (menuProps?.id ?? menuId) : undefined}
+          onClick={(e) => {
+            onClick?.(e);
+            if (!e.defaultPrevented && (hasRows || menu)) setOpen(!open, "trigger");
+          }}
           {...rest}
         >
           {selected ? <i className="dot" aria-hidden /> : null}
@@ -157,7 +185,22 @@ export const WizFilterDropdown = forwardRef<HTMLButtonElement, WizFilterDropdown
           </span>
           {TrailingIcon ? <TrailingIcon size={s.icon} /> : null}
         </Trigger>
-        {open && menu ? <Menu>{menu}</Menu> : null}
+        {hasRows ? (
+          <WizDropdownMenu
+            id={menuId}
+            label={label}
+            {...menuProps}
+            open={open}
+            anchorEl={anchor}
+            // Figma: the menu sits spacing/2 (8 px) below the trigger.
+            offset={8}
+            onClose={(reason) => setOpen(false, reason)}
+          >
+            {typeof children === "function" ? children(close) : children}
+          </WizDropdownMenu>
+        ) : open && menu ? (
+          <Menu>{menu}</Menu>
+        ) : null}
       </Wrap>
     );
   },

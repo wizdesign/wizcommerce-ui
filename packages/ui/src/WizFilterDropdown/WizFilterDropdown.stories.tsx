@@ -1,6 +1,8 @@
 import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/react-vite";
-import { WizCheckbox } from "../WizCheckbox";
+import { WizButton } from "../WizButton";
+import { WizMenuItem } from "../WizMenuItem";
+import { WizSearchBar } from "../WizSearchBar";
 import { WizFilterDropdown } from "./WizFilterDropdown";
 import { choose, hidden, iconChoice, pick } from "../_story/controls";
 import { ChevronDownIcon } from "@wizdesign/icons";
@@ -14,8 +16,10 @@ const meta: Meta<typeof WizFilterDropdown> = {
     leadingIcon: iconChoice,
     trailingIcon: iconChoice,
     menu: hidden,
+    menuProps: hidden,
+    children: hidden,
   },
-  // menu is a slot for a whole menu; the WithMenu story shows it.
+  // The menu's rows and props are whole elements; the WithMenu and SortBy stories show them.
 
   args: {
     label: "Price",
@@ -30,45 +34,105 @@ export default meta;
 
 export const Playground: StoryObj<typeof WizFilterDropdown> = {};
 
-/** Opens a menu below. The real menu is WizDropdownMenu (Phase 3); this stand-in uses WizCheckbox. */
+const categories: [string, string][] = [
+  ["Bath Vanity Light", "30,269"],
+  ["Chandelier", "4,926"],
+  ["Athens", "818"],
+  ["Accessories", "246"],
+  ["Bella", "220"],
+  ["Ballston Urban", "134"],
+];
+
+/**
+ * Figma State=Open: the trigger opens a Filter WizDropdownMenu 8 px below it. Rows toggle;
+ * Apply closes. Escape, Tab or a click outside also close it.
+ */
 export const WithMenu: StoryObj<typeof WizFilterDropdown> = {
   render: function WithMenu() {
     const [open, setOpen] = useState(false);
-    const [on, setOn] = useState<string[]>([]);
-    const options = ["Under $50", "$50–$200", "Over $200"];
+    const [query, setQuery] = useState("");
+    const [picked, setPicked] = useState<string[]>(["Chandelier"]);
+    const shown = categories.filter(([l]) => l.toLowerCase().includes(query.toLowerCase()));
     return (
-      <div style={{ height: 220 }}>
+      <div style={{ height: 520 }}>
         <WizFilterDropdown
-          label="Price"
+          label="Category"
           size="md"
           trailingIcon={ChevronDownIcon}
-          selected={on.length > 0}
+          selected={picked.length > 0}
+          aria-label={picked.length ? `Category: ${picked.join(", ")}` : "Category"}
           open={open}
-          aria-label={on.length ? `Price: ${on.join(", ")}` : "Price"}
-          onClick={() => setOpen(!open)}
-          menu={
-            <div
-              role="group"
-              aria-label="Price"
-              style={{
-                display: "grid",
-                gap: 4,
-                padding: 8,
-                background: "white",
-                boxShadow: "0 4px 16px rgba(0,0,0,.12)",
-              }}
+          onOpenChange={setOpen}
+          menuProps={{
+            width: 425,
+            search: (
+              <WizSearchBar
+                placeholder="Search categories"
+                aria-label="Search categories"
+                value={query}
+                onValueChange={setQuery}
+              />
+            ),
+            footer: (
+              <>
+                <WizButton variant="tertiary" label="Clear" onClick={() => setPicked([])} />
+                <WizButton label="Apply" onClick={() => setOpen(false)} />
+              </>
+            ),
+          }}
+        >
+          {shown.map(([label, count]) => (
+            <WizMenuItem
+              key={label}
+              leading="checkbox"
+              count={count}
+              checked={picked.includes(label)}
+              onClick={() =>
+                setPicked((p) =>
+                  p.includes(label) ? p.filter((x) => x !== label) : [...p, label],
+                )
+              }
             >
-              {options.map((o) => (
-                <WizCheckbox
-                  key={o}
-                  label={o}
-                  checked={on.includes(o)}
-                  onCheckedChange={(v) => setOn(v ? [...on, o] : on.filter((x) => x !== o))}
-                />
-              ))}
-            </div>
+              {label}
+            </WizMenuItem>
+          ))}
+        </WizFilterDropdown>
+      </div>
+    );
+  },
+};
+
+/** A single choice, uncontrolled: picking a row closes the menu through `close`. */
+export const SortBy: StoryObj<typeof WizFilterDropdown> = {
+  render: function SortBy() {
+    const sorts = ["New arrivals", "Name: A to Z", "Price: low to high", "Best sellers"];
+    const [sort, setSort] = useState("New arrivals");
+    return (
+      <div style={{ height: 260 }}>
+        <WizFilterDropdown
+          label={sort}
+          shape="round"
+          size="md"
+          trailingIcon={ChevronDownIcon}
+          aria-label={`Sort by: ${sort}`}
+          menuProps={{ label: "Sort by" }}
+        >
+          {(close) =>
+            sorts.map((s) => (
+              <WizMenuItem
+                key={s}
+                leading="radio"
+                checked={s === sort}
+                onClick={() => {
+                  setSort(s);
+                  close();
+                }}
+              >
+                {s}
+              </WizMenuItem>
+            ))
           }
-        />
+        </WizFilterDropdown>
       </div>
     );
   },

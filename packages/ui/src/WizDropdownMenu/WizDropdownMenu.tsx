@@ -89,7 +89,7 @@ const Panel = styled("div", { shouldForwardProp: omitProps("layout", "panelWidth
 
 interface PanelProps extends Omit<
   WizDropdownMenuProps,
-  "open" | "anchorEl" | "onClose" | "placement" | "disablePortal"
+  "open" | "anchorEl" | "onClose" | "placement" | "offset" | "disablePortal"
 > {
   /** Move focus into the menu when it mounts: the search field if there is one, else a row. */
   autoFocus?: boolean;
@@ -197,20 +197,38 @@ export const DropdownPanel = forwardRef<HTMLDivElement, PanelProps>(function Dro
  */
 export const WizDropdownMenu = forwardRef<HTMLDivElement, WizDropdownMenuProps>(
   function WizDropdownMenu(
-    { open, anchorEl, onClose, placement = "bottom-start", disablePortal = false, ...panel },
+    {
+      open,
+      anchorEl,
+      onClose,
+      placement = "bottom-start",
+      offset = 4,
+      disablePortal = false,
+      ...panel
+    },
     ref,
   ) {
     const close = (reason: "escapeKeyDown" | "tabKeyDown" | "focusOut") => {
       onClose(reason);
       anchorEl?.focus();
     };
+    // A row that closes the menu when picked unmounts with it, dropping focus to <body>. Put
+    // it back on the trigger then (not when a click outside moved it somewhere else).
+    const wasOpen = useRef(open);
+    useEffect(() => {
+      if (wasOpen.current && !open) {
+        const active = document.activeElement;
+        if (!active || active === document.body) anchorEl?.focus();
+      }
+      wasOpen.current = open;
+    }, [open, anchorEl]);
     return (
       <Popper
         open={open && Boolean(anchorEl)}
         anchorEl={anchorEl}
         placement={placement}
         disablePortal={disablePortal}
-        modifiers={[{ name: "offset", options: { offset: [0, 4] } }]}
+        modifiers={[{ name: "offset", options: { offset: [0, offset] } }]}
         sx={{ zIndex: (theme) => theme.zIndex.modal }}
       >
         <ClickAwayListener
