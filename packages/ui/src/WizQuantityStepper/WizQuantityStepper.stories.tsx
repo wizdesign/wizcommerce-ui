@@ -3,7 +3,7 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 import { WizQuantityStepper } from "./WizQuantityStepper";
 
 const meta: Meta<typeof WizQuantityStepper> = {
-  title: "Atoms/WizQuantityStepper",
+  title: "Molecules/WizQuantityStepper",
   component: WizQuantityStepper,
   args: {
     productName: "Sofa set",

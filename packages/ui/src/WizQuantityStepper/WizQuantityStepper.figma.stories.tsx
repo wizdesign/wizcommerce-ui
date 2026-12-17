@@ -5,7 +5,7 @@ import { figmaStory } from "../_story/figma";
 import mapping from "./WizQuantityStepper.figma";
 
 const meta: Meta = {
-  title: "Atoms/WizQuantityStepper/Figma variants",
+  title: "Molecules/WizQuantityStepper/Figma variants",
   parameters: { layout: "fullscreen", figma: { set: "734:31" } },
 };
 export default meta;
