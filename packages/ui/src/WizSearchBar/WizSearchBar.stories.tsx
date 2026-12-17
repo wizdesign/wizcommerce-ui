@@ -3,7 +3,7 @@ import type { Meta, StoryObj } from "@storybook/react-vite";
 import { WizSearchBar } from "./WizSearchBar";
 
 const meta: Meta<typeof WizSearchBar> = {
-  title: "Atoms/WizSearchBar",
+  title: "Molecules/WizSearchBar",
   component: WizSearchBar,
   args: { placeholder: "Search products", size: "md" },
   decorators: [(Story) => <div style={{ width: 340 }}>{Story()}</div>],
