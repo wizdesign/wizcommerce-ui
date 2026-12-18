@@ -3,12 +3,14 @@
 import { render } from "@testing-library/react";
 import type { ReactElement } from "react";
 import {
+  WizAccordion,
   WizActionChip,
   WizAvatar,
   WizBadge,
   WizButton,
   WizCardBrand,
   WizGraphLines,
+  WizGroupHeader,
   WizProgressBar,
   WizStatusIcon,
   WizStepperDot,
@@ -26,6 +28,16 @@ const cases: [string, ReactElement][] = [
   ["WizCardBrand", <WizCardBrand brand={bad} />],
   ["WizGraphLines", <WizGraphLines trend={bad} tone={bad} />],
   ["WizProgressBar", <WizProgressBar value={50} variant={bad} size={bad} aria-label="Done" />],
+  [
+    "WizAccordion",
+    <WizAccordion
+      title="Shipping"
+      device={bad}
+      headingLevel={bad}
+      action={{ label: "Edit", onClick: () => {} }}
+    />,
+  ],
+  ["WizGroupHeader", <WizGroupHeader label="Today" count={bad} headingLevel={bad} />],
   ["WizStatusIcon", <WizStatusIcon state={bad} />],
   ["WizStepperDot", <WizStepperDot state={bad} color={bad} />],
   [

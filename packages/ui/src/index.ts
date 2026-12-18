@@ -4,6 +4,7 @@ export * from "./theme";
 export * from "@wizdesign/icons";
 
 // Atoms
+export * from "./WizAccordion";
 export * from "./WizActionChip";
 export * from "./WizAvatar";
 export * from "./WizBadge";
@@ -16,6 +17,7 @@ export * from "./WizDivider";
 export * from "./WizFilterDropdown";
 export * from "./WizFilterTabItem";
 export * from "./WizGraphLines";
+export * from "./WizGroupHeader";
 export * from "./WizKeyValueRow";
 export * from "./WizModeSwitch";
 export * from "./WizNavIconButton";

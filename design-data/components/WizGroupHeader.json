@@ -1,0 +1,1038 @@
+{
+  "name": "WizGroupHeader",
+  "id": "56860:32604",
+  "page": "1010:2",
+  "docsId": "60103:636535",
+  "description": "WizGroupHeader — collapsible group header (chevron, label, optional count) for grouped rows such as CRM activities.\nState: Expanded (default) / Collapsed. Interaction: Default / Hover / Focus (Hover on pointer devices only).\nText: Label. Boolean: Show count. Nested: Count (WizBadge label, exposed). Min height 32. Set it to Fill in lists so the whole row is clickable.",
+  "defs": {
+    "Label": {
+      "type": "TEXT",
+      "default": "Section title"
+    },
+    "Show count": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "State": {
+      "type": "VARIANT",
+      "default": "Expanded",
+      "options": [
+        "Collapsed",
+        "Expanded"
+      ]
+    },
+    "Interaction": {
+      "type": "VARIANT",
+      "default": "Default",
+      "options": [
+        "Default",
+        "Hover",
+        "Focus"
+      ]
+    }
+  },
+  "variants": [
+    {
+      "name": "State=Expanded, Interaction=Default",
+      "id": "56860:32603",
+      "props": {
+        "State": "Expanded",
+        "Interaction": "Default"
+      },
+      "tree": {
+        "n": "State=Expanded, Interaction=Default",
+        "t": "COMPONENT",
+        "w": 148,
+        "h": 32,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            4,
+            8,
+            4,
+            8
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "minH": 32,
+        "bound": {
+          "paddingTop": "spacing/component/xs",
+          "paddingRight": "spacing/component/sm",
+          "paddingBottom": "spacing/component/xs",
+          "paddingLeft": "spacing/component/sm",
+          "itemSpacing": "spacing/2",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "c": [
+          {
+            "n": "chevron",
+            "t": "INSTANCE",
+            "w": 16,
+            "h": 16,
+            "x": 8,
+            "y": 8,
+            "sizing": "FIXED/FIXED",
+            "main": "chevron-down",
+            "iprops": {}
+          },
+          {
+            "n": "title",
+            "t": "TEXT",
+            "w": 74,
+            "h": 18,
+            "x": 32,
+            "y": 7,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "Section title",
+            "style": "Text/XS/Semibold"
+          },
+          {
+            "n": "Count",
+            "t": "INSTANCE",
+            "w": 26,
+            "h": 24,
+            "x": 114,
+            "y": 4,
+            "props": {
+              "visible": "Show count"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                4,
+                8,
+                4,
+                8
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/FIXED",
+            "bound": {
+              "paddingTop": "spacing/1",
+              "paddingRight": "spacing/2",
+              "paddingBottom": "spacing/1",
+              "paddingLeft": "spacing/2",
+              "itemSpacing": "spacing/1",
+              "topLeftRadius": "shape/radius/full"
+            },
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#f5f5f4",
+                "v": "palette/background/muted"
+              }
+            ],
+            "strokes": [
+              {
+                "c": "#ebebe9",
+                "v": "palette/border/hairline"
+              }
+            ],
+            "stroke": {
+              "w": 1,
+              "align": "INSIDE"
+            },
+            "main": "WizBadge / Type=Filled, Size=sm, Color=Neutral, Shape=Rounded, Icon Position=Trailing",
+            "iprops": {
+              "Dot Icon": false,
+              "Label": "12",
+              "Icon": "872:4657",
+              "Info Icon": false,
+              "Type": "Filled",
+              "Size": "sm",
+              "Color": "Neutral",
+              "Shape": "Rounded",
+              "Icon Position": "Trailing"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Expanded, Interaction=Hover",
+      "id": "60577:791319",
+      "props": {
+        "State": "Expanded",
+        "Interaction": "Hover"
+      },
+      "tree": {
+        "n": "State=Expanded, Interaction=Hover",
+        "t": "COMPONENT",
+        "w": 148,
+        "h": 32,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            4,
+            8,
+            4,
+            8
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "minH": 32,
+        "bound": {
+          "paddingTop": "spacing/component/xs",
+          "paddingRight": "spacing/component/sm",
+          "paddingBottom": "spacing/component/xs",
+          "paddingLeft": "spacing/component/sm",
+          "itemSpacing": "spacing/2",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#f0f0ef",
+            "v": "palette/background/hover"
+          }
+        ],
+        "c": [
+          {
+            "n": "chevron",
+            "t": "INSTANCE",
+            "w": 16,
+            "h": 16,
+            "x": 8,
+            "y": 8,
+            "sizing": "FIXED/FIXED",
+            "main": "chevron-down",
+            "iprops": {}
+          },
+          {
+            "n": "title",
+            "t": "TEXT",
+            "w": 74,
+            "h": 18,
+            "x": 32,
+            "y": 7,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "Section title",
+            "style": "Text/XS/Semibold"
+          },
+          {
+            "n": "Count",
+            "t": "INSTANCE",
+            "w": 26,
+            "h": 24,
+            "x": 114,
+            "y": 4,
+            "props": {
+              "visible": "Show count"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                4,
+                8,
+                4,
+                8
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/FIXED",
+            "bound": {
+              "paddingTop": "spacing/1",
+              "paddingRight": "spacing/2",
+              "paddingBottom": "spacing/1",
+              "paddingLeft": "spacing/2",
+              "itemSpacing": "spacing/1",
+              "topLeftRadius": "shape/radius/full"
+            },
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#f5f5f4",
+                "v": "palette/background/muted"
+              }
+            ],
+            "strokes": [
+              {
+                "c": "#ebebe9",
+                "v": "palette/border/hairline"
+              }
+            ],
+            "stroke": {
+              "w": 1,
+              "align": "INSIDE"
+            },
+            "main": "WizBadge / Type=Filled, Size=sm, Color=Neutral, Shape=Rounded, Icon Position=Trailing",
+            "iprops": {
+              "Dot Icon": false,
+              "Label": "12",
+              "Icon": "872:4657",
+              "Info Icon": false,
+              "Type": "Filled",
+              "Size": "sm",
+              "Color": "Neutral",
+              "Shape": "Rounded",
+              "Icon Position": "Trailing"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Expanded, Interaction=Focus",
+      "id": "60577:791331",
+      "props": {
+        "State": "Expanded",
+        "Interaction": "Focus"
+      },
+      "tree": {
+        "n": "State=Expanded, Interaction=Focus",
+        "t": "COMPONENT",
+        "w": 148,
+        "h": 32,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            4,
+            8,
+            4,
+            8
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "minH": 32,
+        "bound": {
+          "paddingTop": "spacing/component/xs",
+          "paddingRight": "spacing/component/sm",
+          "paddingBottom": "spacing/component/xs",
+          "paddingLeft": "spacing/component/sm",
+          "itemSpacing": "spacing/2",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "c": [
+          {
+            "n": "chevron",
+            "t": "INSTANCE",
+            "w": 16,
+            "h": 16,
+            "x": 8,
+            "y": 8,
+            "sizing": "FIXED/FIXED",
+            "main": "chevron-down",
+            "iprops": {}
+          },
+          {
+            "n": "title",
+            "t": "TEXT",
+            "w": 74,
+            "h": 18,
+            "x": 32,
+            "y": 7,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "Section title",
+            "style": "Text/XS/Semibold"
+          },
+          {
+            "n": "Count",
+            "t": "INSTANCE",
+            "w": 26,
+            "h": 24,
+            "x": 114,
+            "y": 4,
+            "props": {
+              "visible": "Show count"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                4,
+                8,
+                4,
+                8
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/FIXED",
+            "bound": {
+              "paddingTop": "spacing/1",
+              "paddingRight": "spacing/2",
+              "paddingBottom": "spacing/1",
+              "paddingLeft": "spacing/2",
+              "itemSpacing": "spacing/1",
+              "topLeftRadius": "shape/radius/full"
+            },
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#f5f5f4",
+                "v": "palette/background/muted"
+              }
+            ],
+            "strokes": [
+              {
+                "c": "#ebebe9",
+                "v": "palette/border/hairline"
+              }
+            ],
+            "stroke": {
+              "w": 1,
+              "align": "INSIDE"
+            },
+            "main": "WizBadge / Type=Filled, Size=sm, Color=Neutral, Shape=Rounded, Icon Position=Trailing",
+            "iprops": {
+              "Dot Icon": false,
+              "Label": "12",
+              "Icon": "872:4657",
+              "Info Icon": false,
+              "Type": "Filled",
+              "Size": "sm",
+              "Color": "Neutral",
+              "Shape": "Rounded",
+              "Icon Position": "Trailing"
+            }
+          },
+          {
+            "n": "focus-ring",
+            "t": "RECTANGLE",
+            "w": 156,
+            "h": 40,
+            "x": -4,
+            "y": -4,
+            "sizing": "FIXED/FIXED",
+            "bound": {
+              "topLeftRadius": "shape/radius/xs"
+            },
+            "radius": 2,
+            "strokes": [
+              {
+                "c": "#1450d2",
+                "v": "palette/border/focus"
+              }
+            ],
+            "stroke": {
+              "w": 2,
+              "align": "INSIDE"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Collapsed, Interaction=Default",
+      "id": "56860:32602",
+      "props": {
+        "State": "Collapsed",
+        "Interaction": "Default"
+      },
+      "tree": {
+        "n": "State=Collapsed, Interaction=Default",
+        "t": "COMPONENT",
+        "w": 148,
+        "h": 32,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            4,
+            8,
+            4,
+            8
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "minH": 32,
+        "bound": {
+          "paddingTop": "spacing/component/xs",
+          "paddingRight": "spacing/component/sm",
+          "paddingBottom": "spacing/component/xs",
+          "paddingLeft": "spacing/component/sm",
+          "itemSpacing": "spacing/2",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "c": [
+          {
+            "n": "chevron",
+            "t": "INSTANCE",
+            "w": 16,
+            "h": 16,
+            "x": 8,
+            "y": 8,
+            "sizing": "FIXED/FIXED",
+            "main": "chevron-right",
+            "iprops": {}
+          },
+          {
+            "n": "title",
+            "t": "TEXT",
+            "w": 74,
+            "h": 18,
+            "x": 32,
+            "y": 7,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "Section title",
+            "style": "Text/XS/Semibold"
+          },
+          {
+            "n": "Count",
+            "t": "INSTANCE",
+            "w": 26,
+            "h": 24,
+            "x": 114,
+            "y": 4,
+            "props": {
+              "visible": "Show count"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                4,
+                8,
+                4,
+                8
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/FIXED",
+            "bound": {
+              "paddingTop": "spacing/1",
+              "paddingRight": "spacing/2",
+              "paddingBottom": "spacing/1",
+              "paddingLeft": "spacing/2",
+              "itemSpacing": "spacing/1",
+              "topLeftRadius": "shape/radius/full"
+            },
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#f5f5f4",
+                "v": "palette/background/muted"
+              }
+            ],
+            "strokes": [
+              {
+                "c": "#ebebe9",
+                "v": "palette/border/hairline"
+              }
+            ],
+            "stroke": {
+              "w": 1,
+              "align": "INSIDE"
+            },
+            "main": "WizBadge / Type=Filled, Size=sm, Color=Neutral, Shape=Rounded, Icon Position=Trailing",
+            "iprops": {
+              "Dot Icon": false,
+              "Label": "12",
+              "Icon": "872:4657",
+              "Info Icon": false,
+              "Type": "Filled",
+              "Size": "sm",
+              "Color": "Neutral",
+              "Shape": "Rounded",
+              "Icon Position": "Trailing"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Collapsed, Interaction=Hover",
+      "id": "60577:791294",
+      "props": {
+        "State": "Collapsed",
+        "Interaction": "Hover"
+      },
+      "tree": {
+        "n": "State=Collapsed, Interaction=Hover",
+        "t": "COMPONENT",
+        "w": 148,
+        "h": 32,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            4,
+            8,
+            4,
+            8
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "minH": 32,
+        "bound": {
+          "paddingTop": "spacing/component/xs",
+          "paddingRight": "spacing/component/sm",
+          "paddingBottom": "spacing/component/xs",
+          "paddingLeft": "spacing/component/sm",
+          "itemSpacing": "spacing/2",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#f0f0ef",
+            "v": "palette/background/hover"
+          }
+        ],
+        "c": [
+          {
+            "n": "chevron",
+            "t": "INSTANCE",
+            "w": 16,
+            "h": 16,
+            "x": 8,
+            "y": 8,
+            "sizing": "FIXED/FIXED",
+            "main": "chevron-right",
+            "iprops": {}
+          },
+          {
+            "n": "title",
+            "t": "TEXT",
+            "w": 74,
+            "h": 18,
+            "x": 32,
+            "y": 7,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "Section title",
+            "style": "Text/XS/Semibold"
+          },
+          {
+            "n": "Count",
+            "t": "INSTANCE",
+            "w": 26,
+            "h": 24,
+            "x": 114,
+            "y": 4,
+            "props": {
+              "visible": "Show count"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                4,
+                8,
+                4,
+                8
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/FIXED",
+            "bound": {
+              "paddingTop": "spacing/1",
+              "paddingRight": "spacing/2",
+              "paddingBottom": "spacing/1",
+              "paddingLeft": "spacing/2",
+              "itemSpacing": "spacing/1",
+              "topLeftRadius": "shape/radius/full"
+            },
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#f5f5f4",
+                "v": "palette/background/muted"
+              }
+            ],
+            "strokes": [
+              {
+                "c": "#ebebe9",
+                "v": "palette/border/hairline"
+              }
+            ],
+            "stroke": {
+              "w": 1,
+              "align": "INSIDE"
+            },
+            "main": "WizBadge / Type=Filled, Size=sm, Color=Neutral, Shape=Rounded, Icon Position=Trailing",
+            "iprops": {
+              "Dot Icon": false,
+              "Label": "12",
+              "Icon": "872:4657",
+              "Info Icon": false,
+              "Type": "Filled",
+              "Size": "sm",
+              "Color": "Neutral",
+              "Shape": "Rounded",
+              "Icon Position": "Trailing"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Collapsed, Interaction=Focus",
+      "id": "60577:791306",
+      "props": {
+        "State": "Collapsed",
+        "Interaction": "Focus"
+      },
+      "tree": {
+        "n": "State=Collapsed, Interaction=Focus",
+        "t": "COMPONENT",
+        "w": 148,
+        "h": 32,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            4,
+            8,
+            4,
+            8
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "minH": 32,
+        "bound": {
+          "paddingTop": "spacing/component/xs",
+          "paddingRight": "spacing/component/sm",
+          "paddingBottom": "spacing/component/xs",
+          "paddingLeft": "spacing/component/sm",
+          "itemSpacing": "spacing/2",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "c": [
+          {
+            "n": "chevron",
+            "t": "INSTANCE",
+            "w": 16,
+            "h": 16,
+            "x": 8,
+            "y": 8,
+            "sizing": "FIXED/FIXED",
+            "main": "chevron-right",
+            "iprops": {}
+          },
+          {
+            "n": "title",
+            "t": "TEXT",
+            "w": 74,
+            "h": 18,
+            "x": 32,
+            "y": 7,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "Section title",
+            "style": "Text/XS/Semibold"
+          },
+          {
+            "n": "Count",
+            "t": "INSTANCE",
+            "w": 26,
+            "h": 24,
+            "x": 114,
+            "y": 4,
+            "props": {
+              "visible": "Show count"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                4,
+                8,
+                4,
+                8
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/FIXED",
+            "bound": {
+              "paddingTop": "spacing/1",
+              "paddingRight": "spacing/2",
+              "paddingBottom": "spacing/1",
+              "paddingLeft": "spacing/2",
+              "itemSpacing": "spacing/1",
+              "topLeftRadius": "shape/radius/full"
+            },
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#f5f5f4",
+                "v": "palette/background/muted"
+              }
+            ],
+            "strokes": [
+              {
+                "c": "#ebebe9",
+                "v": "palette/border/hairline"
+              }
+            ],
+            "stroke": {
+              "w": 1,
+              "align": "INSIDE"
+            },
+            "main": "WizBadge / Type=Filled, Size=sm, Color=Neutral, Shape=Rounded, Icon Position=Trailing",
+            "iprops": {
+              "Dot Icon": false,
+              "Label": "12",
+              "Icon": "872:4657",
+              "Info Icon": false,
+              "Type": "Filled",
+              "Size": "sm",
+              "Color": "Neutral",
+              "Shape": "Rounded",
+              "Icon Position": "Trailing"
+            }
+          },
+          {
+            "n": "focus-ring",
+            "t": "RECTANGLE",
+            "w": 156,
+            "h": 40,
+            "x": -4,
+            "y": -4,
+            "sizing": "FIXED/FIXED",
+            "bound": {
+              "topLeftRadius": "shape/radius/xs"
+            },
+            "radius": 2,
+            "strokes": [
+              {
+                "c": "#1450d2",
+                "v": "palette/border/focus"
+              }
+            ],
+            "stroke": {
+              "w": 2,
+              "align": "INSIDE"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "docs": [
+    "200\t1840\tMAIN COMPONENT",
+    "256\t280\tComposed › Accordion",
+    "277\t1912\tSection title",
+    "358\t264\tWizGroupHeader",
+    "372\t1255\tDecision maker",
+    "442\t1165\tMaple & Oak Studio",
+    "444\t264\tCollapsible group header with a chevron, label and optional count.",
+    "515\t1109\tNew this month",
+    "624\t445\tListSubheader",
+    "765\t808\tWizGroupHeader labels a group of rows in a list and lets people collapse it: chevron, label and an optional count. Use it inside lists; for page sections with their own content, use WizAccordion.",
+    "1105\t792\tBrightline Retail",
+    "1298\t288\tReal WizGroupHeader instances (1×) set to Fill in a CRM activity list: Today expanded with its rows, Yesterday and Last week collapsed with counts.",
+    "1403\t965\tDon't use it for",
+    "1451\t325\tGrouping rows in a list by date, status or owner.",
+    "1451\t993\tPage sections with their own title bar and content: use WizAccordion.",
+    "1495\t325\tLong lists where people scan group by group.",
+    "1495\t993\tPage or card titles.",
+    "1539\t325\tShowing how many rows each group holds.",
+    "1539\t993\tA list with a single group.",
+    "1583\t325\tLetting people hide groups they don’t need.",
+    "1583\t993\tFiltering: use WizCategoryPill or WizTab.",
+    "1696\t316\tSet it to Fill",
+    "1720\t316\tThe header hugs its label by default. In lists set it to Fill so the hover surface and click area run the full width of the row.",
+    "1923\t808\t2 states × 3 interactions = 6 variants. Default: Expanded · Default. Hover is for pointer devices only; touch screens show Default and Focus.",
+    "2075\t691\tExpanded · Default",
+    "2075\t865\tExpanded · Hover",
+    "2075\t1039\tExpanded · Focus",
+    "2165\t691\tCollapsed · Default",
+    "2165\t865\tCollapsed · Hover",
+    "2165\t1039\tCollapsed · Focus",
+    "2292\t288\tState × Interaction (1×). Expanded points the chevron down, Collapsed right. Hover: background/hover fill. Focus: 2 px border/focus ring 4 px outside.",
+    "2455\t789\tShow count on",
+    "2455\t963\tShow count off",
+    "2617\t288\tShow count (1×). The count is a nested WizBadge (exposed as Count); the header stays 32 px tall either way.",
+    "2844\t808\tA container with a chevron, a label and an optional count. Focus adds a ring.",
+    "3341\t288\tWizGroupHeader Expanded · Focus at 4×.",
+    "3438\t289\tWIZGROUPHEADER · PARTS",
+    "3498\t325\tbackground/surface; padding 4 / 8; gap 8; min height 32; radius none. Hugs by default; set to Fill in lists.",
+    "3562\t325\t16 × 16, icon/secondary. chevron-down when Expanded, chevron-right when Collapsed.",
+    "3626\t325\tText/XS/Semibold, text/primary. The group name.",
+    "3690\t325\tNested WizBadge (Neutral, sm, exposed as Count). Shown by Show count.",
+    "3754\t325\t2 px border/focus, 4 px outside the container, shape/radius/xs.",
+    "3994\t808\tTwo variant properties, one text, one boolean and the exposed Count badge.",
+    "4121\t681\tExpanded shows the group’s rows and points the chevron down; Collapsed hides them and points it right.",
+    "4172\t681\tHover (pointer only) and Focus. Set by the browser, not the product.",
+    "4223\t681\tThe group name, a word or two.",
+    "4274\t681\tShows the Count badge after the label.",
+    "4325\t281\tCount (nested)",
+    "4325\t681\tThe number in the badge. Exposed from the nested WizBadge.",
+    "4556\t808\tMeasured from the component. Padding, gap and colours are bound to tokens.",
+    "4681\t741\tPadding (V / H)",
+    "4730\t281\tExpanded / Collapsed",
+    "4730\t521\thug × 32 (min 32)",
+    "4781\t521\tChevron 16; label Text/XS/Semibold (18); count WizBadge sm (24)",
+    "4866\t264\tColours by interaction",
+    "4966\t537\tbackground/surface",
+    "4966\t1073\ticon/secondary",
+    "5011\t281\tHover (pointer only)",
+    "5011\t537\tbackground/hover",
+    "5056\t1341\tborder/focus (2 px, 4 px out)",
+    "5229\t541\tWizBadge Filled, sm, Neutral, Rounded: background/muted fill, border/hairline edge, text/primary label.",
+    "5274\t541\tshape/radius/none on the container; the focus ring uses shape/radius/xs.",
+    "5319\t541\tHugs by default. Set to Fill in lists so the hover surface and click area span the row.",
+    "5392\t264\tColour tokens",
+    "5474\t657\tContainer, Hover",
+    "5540\t657\tbackground/muted",
+    "5562\t657\tCount badge fill",
+    "5763\t808\tLabel and count pass 4.5 : 1; the chevron and focus ring pass 3 : 1. The header is 32 px tall. Built as a disclosure: a heading with a button that has aria-expanded.",
+    "5771\t264\tAccessibility",
+    "6011\t281\tLabel on Hover",
+    "6289\t853\tNeeds (2.5.8)",
+    "6334\t593\trow width × 32",
+    "6334\t1353\tSet to Fill in lists",
+    "6381\t1353\tWorks, but only the label area is clickable",
+    "6391\t281\tHugging header",
+    "6391\t593\tlabel width × 32",
+    "6458\t264\tScreen readers and keyboard",
+    "6527\t289\tIt’s a disclosure.",
+    "6527\t623\tRead the count.",
+    "6527\t1291\tKeep it on screen.",
+    "6559\t289\tA heading containing a button with aria-expanded and aria-controls pointing at the group’s rows.",
+    "6559\t623\tThe count is part of the button name, e.g. “Today, 3 activities”, not a separate stop.",
+    "6559\t957\tTab reaches the header; Enter or Space toggles. Focus shows the border/focus ring.",
+    "6559\t1291\tCollapsing hides the rows from screen readers too (hidden). Don’t collapse a group that holds the item in focus.",
+    "6839\t808\tThe label names the group in a word or two; the count says how many rows it holds.",
+    "6985\t281\tName the group",
+    "7003\t709\tWhat the rows have in common.",
+    "7003\t1165\tGeneric names say nothing.",
+    "7059\t1169\tActivities scheduled for this week",
+    "7074\t281\tKeep it short",
+    "7092\t709\tOne or two words.",
+    "7092\t1165\tLong labels push the count away.",
+    "7163\t281\tSentence case",
+    "7181\t709\tCapitalise the first word only.",
+    "7181\t1165\tAll caps reads as shouting.",
+    "7252\t281\tCount in the badge",
+    "7270\t709\tShow count holds the number.",
+    "7270\t1165\tA typed count can’t update or be styled.",
+    "7474\t808\tUse group headers to split one long list into groups people can scan and collapse. Fill the row, show counts, and don’t mix with accordions.",
+    "7570\t264\tWhich control",
+    "7670\t281\tSplit one list into collapsible groups",
+    "7715\t281\tShow or hide a page section with its own content",
+    "7760\t281\tSwitch between views of the same list",
+    "7805\t281\tFilter a list",
+    "7805\t761\tWizCategoryPill or WizFilterTabItem",
+    "8228\t289\tSet it to Fill.",
+    "8228\t957\tDon’t leave it hugging in a list.",
+    "8260\t289\tHover and click span the whole row.",
+    "8260\t957\tOnly the label is clickable and the hover looks cut off.",
+    "8627\t289\tShow counts on collapsed groups.",
+    "8627\t957\tDon’t hide the count when collapsed.",
+    "8659\t289\tPeople see what’s inside before opening.",
+    "8659\t957\tClosed groups give no clue about their size.",
+    "8808\t1106\tAll activities",
+    "9026\t289\tUse it for two or more groups.",
+    "9026\t957\tDon’t group a single set.",
+    "9058\t289\tGrouping helps when there’s more than one.",
+    "9058\t957\tOne header over one list adds a click for nothing.",
+    "9425\t289\tKeep one kind of header per list.",
+    "9425\t957\tDon’t mix with WizAccordion.",
+    "9457\t289\tRows read as one grouped list.",
+    "9457\t957\tTwo header styles look like two different lists.",
+    "9746\t461\tComponent fixes: Hover (pointer only) and Focus added (Interaction property, 6 variants); nested count badge exposed as Count with default 12; min height 32 so Show count off no longer drops to 26; 27 list instances set to Fill; description updated.",
+    "9811\t461\tDocs v2 created."
+  ],
+  "renderOverflow": {
+    "State=Expanded, Interaction=Focus": {
+      "dx": -4,
+      "dy": -4,
+      "w": 156,
+      "h": 40
+    },
+    "State=Collapsed, Interaction=Focus": {
+      "dx": -4,
+      "dy": -4,
+      "w": 156,
+      "h": 40
+    }
+  }
+}
