@@ -1,0 +1,3790 @@
+{
+ "name": "WizViewToggle",
+ "id": "52877:30665",
+ "description": "WizViewToggle \u2014 segmented control that switches a view (icon list/grid, text tabs, segments).\nType: Icon / Text / Segmented \u00b7 Active: 1\u20135 \u00b7 Size: md / sm (all types).\nItems are exposed WizTab Segment instances \u2014 set Label, Count and notifications per item without detaching.\nActive item carries a border/default edge.",
+ "defs": {
+  "Type": {
+   "type": "VARIANT",
+   "default": "Icon",
+   "options": [
+    "Icon",
+    "Text",
+    "Segmented"
+   ]
+  },
+  "Active": {
+   "type": "VARIANT",
+   "default": "1",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  "Size": {
+   "type": "VARIANT",
+   "default": "md",
+   "options": [
+    "md",
+    "sm"
+   ]
+  }
+ },
+ "variants": [
+  {
+   "name": "Type=Icon, Active=1, Size=md",
+   "id": "52877:30664",
+   "props": {
+    "Type": "Icon",
+    "Active": "1",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Type=Icon, Active=1, Size=md",
+    "t": "COMPONENT",
+    "w": 80,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Item 1",
+      "t": "INSTANCE",
+      "w": 36,
+      "h": 32,
+      "x": 4,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/background/surface"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "effects": [],
+      "main": "WizTab / Type=Segment - icon, State=Active",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Label": "Grid view",
+       "Type": "Segment - icon",
+       "State": "Active"
+      }
+     },
+     {
+      "n": "Item 2",
+      "t": "INSTANCE",
+      "w": 36,
+      "h": 32,
+      "x": 40,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment - icon, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Label": "List view",
+       "Type": "Segment - icon",
+       "State": "Inactive"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Icon, Active=2, Size=md",
+   "id": "52877:30666",
+   "props": {
+    "Type": "Icon",
+    "Active": "2",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Type=Icon, Active=2, Size=md",
+    "t": "COMPONENT",
+    "w": 80,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Item 1",
+      "t": "INSTANCE",
+      "w": 36,
+      "h": 32,
+      "x": 4,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment - icon, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Label": "Grid view",
+       "Type": "Segment - icon",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 2",
+      "t": "INSTANCE",
+      "w": 36,
+      "h": 32,
+      "x": 40,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/background/surface"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "effects": [],
+      "main": "WizTab / Type=Segment - icon, State=Active",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Label": "List view",
+       "Type": "Segment - icon",
+       "State": "Active"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Text, Active=1, Size=md",
+   "id": "53907:2456",
+   "props": {
+    "Type": "Text",
+    "Active": "1",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Type=Text, Active=1, Size=md",
+    "t": "COMPONENT",
+    "w": 305,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Item 1",
+      "t": "INSTANCE",
+      "w": 48,
+      "h": 32,
+      "x": 4,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/background/surface"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "effects": [],
+      "main": "WizTab / Type=Segment, State=Active",
+      "props": {
+       "Count": "3",
+       "Red Notification": false,
+       "Label": "All",
+       "Grey Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Active"
+      }
+     },
+     {
+      "n": "Item 2",
+      "t": "INSTANCE",
+      "w": 52,
+      "h": 32,
+      "x": 52,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Label": "Open",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 3",
+      "t": "INSTANCE",
+      "w": 64,
+      "h": 32,
+      "x": 104,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Label": "Packed",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 4",
+      "t": "INSTANCE",
+      "w": 70,
+      "h": 32,
+      "x": 168,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Label": "Shipped",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 5",
+      "t": "INSTANCE",
+      "w": 63,
+      "h": 32,
+      "x": 238,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Label": "Closed",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Inactive"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Text, Active=2, Size=md",
+   "id": "53907:2690",
+   "props": {
+    "Type": "Text",
+    "Active": "2",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Type=Text, Active=2, Size=md",
+    "t": "COMPONENT",
+    "w": 305,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Item 1",
+      "t": "INSTANCE",
+      "w": 48,
+      "h": 32,
+      "x": 4,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Label": "All",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 2",
+      "t": "INSTANCE",
+      "w": 52,
+      "h": 32,
+      "x": 52,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/background/surface"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "effects": [],
+      "main": "WizTab / Type=Segment, State=Active",
+      "props": {
+       "Count": "3",
+       "Red Notification": false,
+       "Label": "Open",
+       "Grey Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Active"
+      }
+     },
+     {
+      "n": "Item 3",
+      "t": "INSTANCE",
+      "w": 64,
+      "h": 32,
+      "x": 104,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Label": "Packed",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 4",
+      "t": "INSTANCE",
+      "w": 70,
+      "h": 32,
+      "x": 168,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Label": "Shipped",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 5",
+      "t": "INSTANCE",
+      "w": 63,
+      "h": 32,
+      "x": 238,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Label": "Closed",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Inactive"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Text, Active=3, Size=md",
+   "id": "53907:2712",
+   "props": {
+    "Type": "Text",
+    "Active": "3",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Type=Text, Active=3, Size=md",
+    "t": "COMPONENT",
+    "w": 305,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Item 1",
+      "t": "INSTANCE",
+      "w": 48,
+      "h": 32,
+      "x": 4,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Label": "All",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 2",
+      "t": "INSTANCE",
+      "w": 52,
+      "h": 32,
+      "x": 52,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Label": "Open",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 3",
+      "t": "INSTANCE",
+      "w": 64,
+      "h": 32,
+      "x": 104,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/background/surface"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "effects": [],
+      "main": "WizTab / Type=Segment, State=Active",
+      "props": {
+       "Count": "3",
+       "Red Notification": false,
+       "Label": "Packed",
+       "Grey Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Active"
+      }
+     },
+     {
+      "n": "Item 4",
+      "t": "INSTANCE",
+      "w": 70,
+      "h": 32,
+      "x": 168,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Label": "Shipped",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 5",
+      "t": "INSTANCE",
+      "w": 63,
+      "h": 32,
+      "x": 238,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Label": "Closed",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Inactive"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Text, Active=4, Size=md",
+   "id": "53907:2723",
+   "props": {
+    "Type": "Text",
+    "Active": "4",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Type=Text, Active=4, Size=md",
+    "t": "COMPONENT",
+    "w": 305,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Item 1",
+      "t": "INSTANCE",
+      "w": 48,
+      "h": 32,
+      "x": 4,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Label": "All",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 2",
+      "t": "INSTANCE",
+      "w": 52,
+      "h": 32,
+      "x": 52,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Label": "Open",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 3",
+      "t": "INSTANCE",
+      "w": 64,
+      "h": 32,
+      "x": 104,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Label": "Packed",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 4",
+      "t": "INSTANCE",
+      "w": 70,
+      "h": 32,
+      "x": 168,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/background/surface"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "effects": [],
+      "main": "WizTab / Type=Segment, State=Active",
+      "props": {
+       "Count": "3",
+       "Red Notification": false,
+       "Label": "Shipped",
+       "Grey Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Active"
+      }
+     },
+     {
+      "n": "Item 5",
+      "t": "INSTANCE",
+      "w": 63,
+      "h": 32,
+      "x": 238,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Label": "Closed",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Inactive"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Text, Active=5, Size=md",
+   "id": "53907:2734",
+   "props": {
+    "Type": "Text",
+    "Active": "5",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Type=Text, Active=5, Size=md",
+    "t": "COMPONENT",
+    "w": 305,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Item 1",
+      "t": "INSTANCE",
+      "w": 48,
+      "h": 32,
+      "x": 4,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Label": "All",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 2",
+      "t": "INSTANCE",
+      "w": 52,
+      "h": 32,
+      "x": 52,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Label": "Open",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 3",
+      "t": "INSTANCE",
+      "w": 64,
+      "h": 32,
+      "x": 104,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Label": "Packed",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 4",
+      "t": "INSTANCE",
+      "w": 70,
+      "h": 32,
+      "x": 168,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Label": "Shipped",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 5",
+      "t": "INSTANCE",
+      "w": 63,
+      "h": 32,
+      "x": 238,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/background/surface"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "effects": [],
+      "main": "WizTab / Type=Segment, State=Active",
+      "props": {
+       "Count": "3",
+       "Red Notification": false,
+       "Label": "Closed",
+       "Grey Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Active"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Text, Active=1, Size=sm",
+   "id": "59927:560047",
+   "props": {
+    "Type": "Text",
+    "Active": "1",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Type=Text, Active=1, Size=sm",
+    "t": "COMPONENT",
+    "w": 307,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Item 1",
+      "t": "INSTANCE",
+      "w": 40,
+      "h": 24,
+      "x": 4,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/background/surface"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "main": "WizTab / Type=Segment - small, State=Active",
+      "props": {
+       "Label": "All",
+       "Grey Notification": false,
+       "Count": "3",
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Active"
+      }
+     },
+     {
+      "n": "Item 2",
+      "t": "INSTANCE",
+      "w": 56,
+      "h": 24,
+      "x": 44,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "main": "WizTab / Type=Segment - small, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Label": "Open",
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 3",
+      "t": "INSTANCE",
+      "w": 66,
+      "h": 24,
+      "x": 100,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "main": "WizTab / Type=Segment - small, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Label": "Packed",
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 4",
+      "t": "INSTANCE",
+      "w": 72,
+      "h": 24,
+      "x": 166,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "main": "WizTab / Type=Segment - small, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Label": "Shipped",
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 5",
+      "t": "INSTANCE",
+      "w": 65,
+      "h": 24,
+      "x": 238,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "main": "WizTab / Type=Segment - small, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Label": "Closed",
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Inactive"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Text, Active=2, Size=sm",
+   "id": "59927:560068",
+   "props": {
+    "Type": "Text",
+    "Active": "2",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Type=Text, Active=2, Size=sm",
+    "t": "COMPONENT",
+    "w": 307,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Item 1",
+      "t": "INSTANCE",
+      "w": 40,
+      "h": 24,
+      "x": 4,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "main": "WizTab / Type=Segment - small, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Label": "All",
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 2",
+      "t": "INSTANCE",
+      "w": 56,
+      "h": 24,
+      "x": 44,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/background/surface"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "main": "WizTab / Type=Segment - small, State=Active",
+      "props": {
+       "Label": "Open",
+       "Grey Notification": false,
+       "Count": "3",
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Active"
+      }
+     },
+     {
+      "n": "Item 3",
+      "t": "INSTANCE",
+      "w": 66,
+      "h": 24,
+      "x": 100,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "main": "WizTab / Type=Segment - small, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Label": "Packed",
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 4",
+      "t": "INSTANCE",
+      "w": 72,
+      "h": 24,
+      "x": 166,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "main": "WizTab / Type=Segment - small, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Label": "Shipped",
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 5",
+      "t": "INSTANCE",
+      "w": 65,
+      "h": 24,
+      "x": 238,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "main": "WizTab / Type=Segment - small, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Label": "Closed",
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Inactive"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Text, Active=3, Size=sm",
+   "id": "59927:560089",
+   "props": {
+    "Type": "Text",
+    "Active": "3",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Type=Text, Active=3, Size=sm",
+    "t": "COMPONENT",
+    "w": 307,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Item 1",
+      "t": "INSTANCE",
+      "w": 40,
+      "h": 24,
+      "x": 4,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "main": "WizTab / Type=Segment - small, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Label": "All",
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 2",
+      "t": "INSTANCE",
+      "w": 56,
+      "h": 24,
+      "x": 44,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "main": "WizTab / Type=Segment - small, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Label": "Open",
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 3",
+      "t": "INSTANCE",
+      "w": 66,
+      "h": 24,
+      "x": 100,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/background/surface"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "main": "WizTab / Type=Segment - small, State=Active",
+      "props": {
+       "Label": "Packed",
+       "Grey Notification": false,
+       "Count": "3",
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Active"
+      }
+     },
+     {
+      "n": "Item 4",
+      "t": "INSTANCE",
+      "w": 72,
+      "h": 24,
+      "x": 166,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "main": "WizTab / Type=Segment - small, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Label": "Shipped",
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 5",
+      "t": "INSTANCE",
+      "w": 65,
+      "h": 24,
+      "x": 238,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "main": "WizTab / Type=Segment - small, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Label": "Closed",
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Inactive"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Text, Active=4, Size=sm",
+   "id": "59927:560110",
+   "props": {
+    "Type": "Text",
+    "Active": "4",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Type=Text, Active=4, Size=sm",
+    "t": "COMPONENT",
+    "w": 307,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Item 1",
+      "t": "INSTANCE",
+      "w": 40,
+      "h": 24,
+      "x": 4,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "main": "WizTab / Type=Segment - small, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Label": "All",
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 2",
+      "t": "INSTANCE",
+      "w": 56,
+      "h": 24,
+      "x": 44,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "main": "WizTab / Type=Segment - small, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Label": "Open",
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 3",
+      "t": "INSTANCE",
+      "w": 66,
+      "h": 24,
+      "x": 100,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "main": "WizTab / Type=Segment - small, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Label": "Packed",
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 4",
+      "t": "INSTANCE",
+      "w": 72,
+      "h": 24,
+      "x": 166,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/background/surface"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "main": "WizTab / Type=Segment - small, State=Active",
+      "props": {
+       "Label": "Shipped",
+       "Grey Notification": false,
+       "Count": "3",
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Active"
+      }
+     },
+     {
+      "n": "Item 5",
+      "t": "INSTANCE",
+      "w": 65,
+      "h": 24,
+      "x": 238,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "main": "WizTab / Type=Segment - small, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Label": "Closed",
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Inactive"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Text, Active=5, Size=sm",
+   "id": "59927:560131",
+   "props": {
+    "Type": "Text",
+    "Active": "5",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Type=Text, Active=5, Size=sm",
+    "t": "COMPONENT",
+    "w": 307,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Item 1",
+      "t": "INSTANCE",
+      "w": 40,
+      "h": 24,
+      "x": 4,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "main": "WizTab / Type=Segment - small, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Label": "All",
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 2",
+      "t": "INSTANCE",
+      "w": 56,
+      "h": 24,
+      "x": 44,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "main": "WizTab / Type=Segment - small, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Label": "Open",
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 3",
+      "t": "INSTANCE",
+      "w": 66,
+      "h": 24,
+      "x": 100,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "main": "WizTab / Type=Segment - small, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Label": "Packed",
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 4",
+      "t": "INSTANCE",
+      "w": 72,
+      "h": 24,
+      "x": 166,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "main": "WizTab / Type=Segment - small, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Label": "Shipped",
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 5",
+      "t": "INSTANCE",
+      "w": 65,
+      "h": 24,
+      "x": 238,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/background/surface"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "main": "WizTab / Type=Segment - small, State=Active",
+      "props": {
+       "Label": "Closed",
+       "Grey Notification": false,
+       "Count": "3",
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Active"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Segmented, Active=1, Size=md",
+   "id": "59795:586672",
+   "props": {
+    "Type": "Segmented",
+    "Active": "1",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Type=Segmented, Active=1, Size=md",
+    "t": "COMPONENT",
+    "w": 175,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 4,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/xs",
+     "topLeftRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/background/selected"
+     }
+    ],
+    "c": [
+     {
+      "n": "Item 1",
+      "t": "INSTANCE",
+      "w": 86,
+      "h": 32,
+      "x": 4,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/background/surface"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "effects": [],
+      "main": "WizTab / Type=Segment, State=Active",
+      "props": {
+       "Count": "3",
+       "Red Notification": false,
+       "Label": "Scheduled",
+       "Grey Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Active"
+      }
+     },
+     {
+      "n": "Item 2",
+      "t": "INSTANCE",
+      "w": 77,
+      "h": 32,
+      "x": 94,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Label": "Test runs",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Inactive"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Segmented, Active=2, Size=md",
+   "id": "59795:586677",
+   "props": {
+    "Type": "Segmented",
+    "Active": "2",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Type=Segmented, Active=2, Size=md",
+    "t": "COMPONENT",
+    "w": 175,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 4,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/xs",
+     "topLeftRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/background/selected"
+     }
+    ],
+    "c": [
+     {
+      "n": "Item 1",
+      "t": "INSTANCE",
+      "w": 86,
+      "h": 32,
+      "x": 4,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Label": "Scheduled",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 2",
+      "t": "INSTANCE",
+      "w": 77,
+      "h": 32,
+      "x": 94,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        8,
+        0,
+        8
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/component/sm",
+       "paddingLeft": "spacing/component/sm",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/background/surface"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "effects": [],
+      "main": "WizTab / Type=Segment, State=Active",
+      "props": {
+       "Count": "3",
+       "Red Notification": false,
+       "Label": "Test runs",
+       "Grey Notification": false,
+       "Chevron": false,
+       "Type": "Segment",
+       "State": "Active"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Icon, Active=1, Size=sm",
+   "id": "60727:604958",
+   "props": {
+    "Type": "Icon",
+    "Active": "1",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Type=Icon, Active=1, Size=sm",
+    "t": "COMPONENT",
+    "w": 72,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Item 1",
+      "t": "INSTANCE",
+      "w": 32,
+      "h": 24,
+      "x": 4,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/background/surface"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "effects": [],
+      "main": "WizTab / Type=Segment - icon, State=Active",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Label": "Grid view",
+       "Type": "Segment - icon",
+       "State": "Active"
+      }
+     },
+     {
+      "n": "Item 2",
+      "t": "INSTANCE",
+      "w": 32,
+      "h": 24,
+      "x": 36,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment - icon, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Label": "List view",
+       "Type": "Segment - icon",
+       "State": "Inactive"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Icon, Active=2, Size=sm",
+   "id": "60727:604965",
+   "props": {
+    "Type": "Icon",
+    "Active": "2",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Type=Icon, Active=2, Size=sm",
+    "t": "COMPONENT",
+    "w": 72,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Item 1",
+      "t": "INSTANCE",
+      "w": 32,
+      "h": 24,
+      "x": 4,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "main": "WizTab / Type=Segment - icon, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Label": "Grid view",
+       "Type": "Segment - icon",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 2",
+      "t": "INSTANCE",
+      "w": 32,
+      "h": 24,
+      "x": 36,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "topLeftRadius": "shape/radius/xs"
+      },
+      "radius": 2,
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/background/surface"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "effects": [],
+      "main": "WizTab / Type=Segment - icon, State=Active",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Chevron": false,
+       "Label": "List view",
+       "Type": "Segment - icon",
+       "State": "Active"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Segmented, Active=1, Size=sm",
+   "id": "60727:604972",
+   "props": {
+    "Type": "Segmented",
+    "Active": "1",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Type=Segmented, Active=1, Size=sm",
+    "t": "COMPONENT",
+    "w": 176,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 4,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/xs",
+     "topLeftRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/background/selected"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Item 1",
+      "t": "INSTANCE",
+      "w": 86,
+      "h": 24,
+      "x": 4,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/background/surface"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "main": "WizTab / Type=Segment - small, State=Active",
+      "props": {
+       "Label": "Scheduled",
+       "Grey Notification": false,
+       "Count": "3",
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Active"
+      }
+     },
+     {
+      "n": "Item 2",
+      "t": "INSTANCE",
+      "w": 78,
+      "h": 24,
+      "x": 94,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "main": "WizTab / Type=Segment - small, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Label": "Test runs",
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Inactive"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Segmented, Active=2, Size=sm",
+   "id": "60727:605007",
+   "props": {
+    "Type": "Segmented",
+    "Active": "2",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Type=Segmented, Active=2, Size=sm",
+    "t": "COMPONENT",
+    "w": 176,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 4,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/xs",
+     "topLeftRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/background/selected"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Item 1",
+      "t": "INSTANCE",
+      "w": 86,
+      "h": 24,
+      "x": 4,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "main": "WizTab / Type=Segment - small, State=Inactive",
+      "props": {
+       "Count": "3",
+       "Grey Notification": false,
+       "Red Notification": false,
+       "Label": "Scheduled",
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Inactive"
+      }
+     },
+     {
+      "n": "Item 2",
+      "t": "INSTANCE",
+      "w": 78,
+      "h": 24,
+      "x": 94,
+      "y": 4,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        12,
+        0,
+        12
+       ],
+       "gap": 4,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/FIXED",
+      "bound": {
+       "paddingRight": "spacing/3",
+       "paddingLeft": "spacing/3",
+       "itemSpacing": "spacing/component/xs",
+       "topLeftRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "fills": [
+       {
+        "c": "#ffffff",
+        "v": "palette/background/surface"
+       }
+      ],
+      "strokes": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "stroke": {
+       "w": 1,
+       "align": "INSIDE"
+      },
+      "main": "WizTab / Type=Segment - small, State=Active",
+      "props": {
+       "Label": "Test runs",
+       "Grey Notification": false,
+       "Count": "3",
+       "Red Notification": false,
+       "Chevron": false,
+       "Type": "Segment - small",
+       "State": "Active"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
