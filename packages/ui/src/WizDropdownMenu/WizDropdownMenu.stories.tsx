@@ -154,6 +154,7 @@ export const Export: StoryObj = {
           <WizMenuItem
             key={label}
             leading="tile"
+            tileBackground={false}
             icon={fileIcon(type)}
             description={size}
             onClick={close}

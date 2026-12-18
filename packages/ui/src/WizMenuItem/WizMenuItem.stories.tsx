@@ -87,3 +87,22 @@ export const Filters: StoryObj<typeof WizMenuItem> = {
     );
   },
 };
+
+/** Tiles: the muted square by default; `tileBackground={false}` for coloured file icons. */
+export const Tiles: StoryObj<typeof WizMenuItem> = {
+  render: () => (
+    <>
+      <WizMenuItem leading="tile" icon={FileExportIcon} description="Spreadsheet of every line">
+        Export as CSV
+      </WizMenuItem>
+      <WizMenuItem
+        leading="tile"
+        icon={FileExportIcon}
+        tileBackground={false}
+        description="Without the tile background"
+      >
+        Export as PDF
+      </WizMenuItem>
+    </>
+  ),
+};
