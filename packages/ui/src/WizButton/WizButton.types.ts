@@ -5,6 +5,7 @@ export type WizButtonVariant =
   | "primary"
   | "secondary"
   | "tertiary"
+  | "tertiary-neutral"
   | "error"
   | "wizpilot"
   | "wizpilot-ask"
@@ -22,12 +23,16 @@ export interface WizButtonProps extends Omit<
   /**
    * Figma `Type` (named `variant` here because `type` is the HTML button type).
    * primary: main action · secondary: alternatives · tertiary: low-emphasis text action ·
+   * tertiary-neutral: the same in grey, for actions that shouldn't draw the eye (a filter's Clear) ·
    * error: destructive · wizpilot*: WizPilot entry points only. Default primary.
    */
   variant?: WizButtonVariant;
-  /** Figma `Surface`. inverse is for dark surfaces; primary, secondary and tertiary only. */
+  /**
+   * Figma `Surface`. inverse is for dark surfaces; primary, secondary and both tertiaries only
+   * (tertiary-neutral on inverse looks the same as tertiary).
+   */
   surface?: "default" | "inverse";
-  /** Figma `Size`: 32 / 40 / 48 px (tertiary and wizpilot are 24 px at every size). Default sm. */
+  /** Figma `Size`: 32 / 40 / 48 px (the tertiaries and wizpilot are 24 px at every size). Default sm. */
   size?: "sm" | "md" | "lg";
   /**
    * Figma `Icon left` + `Left icon`: the icon before the label, as a component, e.g.
