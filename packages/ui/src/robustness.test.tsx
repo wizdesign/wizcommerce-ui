@@ -8,6 +8,7 @@ import {
   WizBadge,
   WizButton,
   WizCardBrand,
+  WizFilterTree,
   WizGraphLines,
   WizProgressBar,
   WizStatusIcon,
@@ -24,6 +25,13 @@ const cases: [string, ReactElement][] = [
   ["WizAvatar", <WizAvatar name="Tanya Thomas" size={bad} color={bad} />],
   ["WizActionChip", <WizActionChip action={bad} size={bad} />],
   ["WizCardBrand", <WizCardBrand brand={bad} />],
+  [
+    "WizFilterTree",
+    <WizFilterTree
+      label="Category"
+      items={[{ id: "a", label: "A", count: bad, children: bad }]}
+    />,
+  ],
   ["WizGraphLines", <WizGraphLines trend={bad} tone={bad} />],
   ["WizProgressBar", <WizProgressBar value={50} variant={bad} size={bad} aria-label="Done" />],
   ["WizStatusIcon", <WizStatusIcon state={bad} />],
