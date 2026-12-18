@@ -82,13 +82,28 @@ const byType: Record<string, () => ReactNode> = {
   ),
   Export: () => (
     <DropdownPanel header="Download as" layout="inset" width={256}>
-      <WizMenuItem leading="tile" icon={fileIcon("csv")} description="CSV · 88 KB">
+      <WizMenuItem
+        leading="tile"
+        tileBackground={false}
+        icon={fileIcon("csv")}
+        description="CSV · 88 KB"
+      >
         CSV
       </WizMenuItem>
-      <WizMenuItem leading="tile" icon={fileIcon("pdf")} description="PDF · 1.2 MB">
+      <WizMenuItem
+        leading="tile"
+        tileBackground={false}
+        icon={fileIcon("pdf")}
+        description="PDF · 1.2 MB"
+      >
         PDF
       </WizMenuItem>
-      <WizMenuItem leading="tile" icon={fileIcon("png")} description="PNG · 240 KB">
+      <WizMenuItem
+        leading="tile"
+        tileBackground={false}
+        icon={fileIcon("png")}
+        description="PNG · 240 KB"
+      >
         PNG
       </WizMenuItem>
     </DropdownPanel>

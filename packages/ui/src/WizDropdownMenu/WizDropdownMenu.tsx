@@ -87,8 +87,8 @@ const Panel = styled("div", {
       padding: 0,
       outline: "none",
     },
-    // Figma Export: rows sit inside the panel's 8 px padding with 8 px padding and md corners.
-    // Figma Export: compact rows (12 px text, 16 px file icon on a bare 32 px tile).
+    // Export only: rows sit inside the panel's 8 px padding with 8 px padding and md corners,
+    // with 12 px labels. The bare tile is WizMenuItem's own tileBackground={false}.
     ...(layout === "inset" && {
       "& .list > .MuiMenuItem-root": {
         padding: wizSpace(2),
@@ -97,7 +97,6 @@ const Panel = styled("div", {
       "& .list .content": { gap: wizSpace(2) },
       "& .list .text": { gap: 0 },
       "& .list .label": textStyle(theme, "Text/XS/Medium"),
-      "& .list .tile": { background: "transparent" },
     }),
     "& .footer": {
       display: "flex",
