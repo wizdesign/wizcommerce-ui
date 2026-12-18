@@ -20,6 +20,7 @@ export * from "./WizKeyValueRow";
 export * from "./WizModeSwitch";
 export * from "./WizNavIconButton";
 export * from "./WizProgressBar";
+export * from "./WizQuantityStepper";
 export * from "./WizRadio";
 export * from "./WizSizePill";
 export * from "./WizStatusIcon";
