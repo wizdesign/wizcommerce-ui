@@ -1,6 +1,6 @@
 # WizButton: Figma vs Storybook
 
-262/324 variants match (pixelmatch threshold 0.1, anti-aliasing ignored, max 0.1% differing pixels).
+321/396 variants match (pixelmatch threshold 0.1, anti-aliasing ignored, max 0.1% differing pixels).
 
 | Variant | Result | Differing pixels | Figma size | Story size |
 |---|---|---|---|---|
@@ -328,3 +328,75 @@
 | Type=WizPilot, Surface=Default, Size=lg, State=Focus, Icon only=True | ✅ match | 0 (0%) | 112×112 | 112×112 |
 | Type=WizPilot, Surface=Default, Size=lg, State=Disabled, Icon only=True | ✅ match | 0 (0%) | 96×96 | 96×96 |
 | Type=WizPilot, Surface=Default, Size=lg, State=Loading, Icon only=True | ✅ match | 0 (0%) | 96×96 | 96×96 |
+| Type=Tertiary Neutral, Surface=Default, Size=sm, State=Default, Icon only=False | ❌ differs | 69 (1.497%) | 96×48 | 96×48 |
+| Type=Tertiary Neutral, Surface=Default, Size=sm, State=Hover, Icon only=False | ❌ differs | 69 (1.497%) | 96×48 | 96×48 |
+| Type=Tertiary Neutral, Surface=Default, Size=sm, State=Pressed, Icon only=False | ❌ differs | 69 (1.497%) | 96×48 | 96×48 |
+| Type=Tertiary Neutral, Surface=Default, Size=sm, State=Focus, Icon only=False | ❌ differs | 69 (0.963%) | 112×64 | 112×64 |
+| Type=Tertiary Neutral, Surface=Default, Size=sm, State=Disabled, Icon only=False | ❌ differs | 36 (0.781%) | 96×48 | 96×48 |
+| Type=Tertiary Neutral, Surface=Default, Size=sm, State=Loading, Icon only=False | ✅ match | 0 (0%) | 96×48 | 96×48 |
+| Type=Tertiary Neutral, Surface=Default, Size=md, State=Default, Icon only=False | ❌ differs | 15 (0.295%) | 106×48 | 106×48 |
+| Type=Tertiary Neutral, Surface=Default, Size=md, State=Hover, Icon only=False | ❌ differs | 14 (0.275%) | 106×48 | 106×48 |
+| Type=Tertiary Neutral, Surface=Default, Size=md, State=Pressed, Icon only=False | ❌ differs | 14 (0.275%) | 106×48 | 106×48 |
+| Type=Tertiary Neutral, Surface=Default, Size=md, State=Focus, Icon only=False | ❌ differs | 247 (3.163%) | 122×64 | 122×64 |
+| Type=Tertiary Neutral, Surface=Default, Size=md, State=Disabled, Icon only=False | ❌ differs | 8 (0.157%) | 106×48 | 106×48 |
+| Type=Tertiary Neutral, Surface=Default, Size=md, State=Loading, Icon only=False | ❌ differs | 8 (0.157%) | 106×48 | 106×48 |
+| Type=Tertiary Neutral, Surface=Default, Size=lg, State=Default, Icon only=False | ✅ match | 2 (0.035%) | 118×48 | 118×48 |
+| Type=Tertiary Neutral, Surface=Default, Size=lg, State=Hover, Icon only=False | ✅ match | 2 (0.035%) | 118×48 | 118×48 |
+| Type=Tertiary Neutral, Surface=Default, Size=lg, State=Pressed, Icon only=False | ✅ match | 2 (0.035%) | 118×48 | 118×48 |
+| Type=Tertiary Neutral, Surface=Default, Size=lg, State=Focus, Icon only=False | ✅ match | 2 (0.023%) | 134×64 | 134×64 |
+| Type=Tertiary Neutral, Surface=Default, Size=lg, State=Disabled, Icon only=False | ✅ match | 0 (0%) | 118×48 | 118×48 |
+| Type=Tertiary Neutral, Surface=Default, Size=lg, State=Loading, Icon only=False | ❌ differs | 8 (0.141%) | 118×48 | 118×48 |
+| Type=Tertiary Neutral, Surface=Default, Size=sm, State=Default, Icon only=True | ✅ match | 0 (0%) | 64×64 | 64×64 |
+| Type=Tertiary Neutral, Surface=Default, Size=sm, State=Hover, Icon only=True | ✅ match | 0 (0%) | 64×64 | 64×64 |
+| Type=Tertiary Neutral, Surface=Default, Size=sm, State=Pressed, Icon only=True | ✅ match | 0 (0%) | 64×64 | 64×64 |
+| Type=Tertiary Neutral, Surface=Default, Size=sm, State=Focus, Icon only=True | ✅ match | 0 (0%) | 80×80 | 80×80 |
+| Type=Tertiary Neutral, Surface=Default, Size=sm, State=Disabled, Icon only=True | ✅ match | 0 (0%) | 64×64 | 64×64 |
+| Type=Tertiary Neutral, Surface=Default, Size=sm, State=Loading, Icon only=True | ✅ match | 0 (0%) | 64×64 | 64×64 |
+| Type=Tertiary Neutral, Surface=Default, Size=md, State=Default, Icon only=True | ✅ match | 0 (0%) | 80×80 | 80×80 |
+| Type=Tertiary Neutral, Surface=Default, Size=md, State=Hover, Icon only=True | ✅ match | 0 (0%) | 80×80 | 80×80 |
+| Type=Tertiary Neutral, Surface=Default, Size=md, State=Pressed, Icon only=True | ✅ match | 0 (0%) | 80×80 | 80×80 |
+| Type=Tertiary Neutral, Surface=Default, Size=md, State=Focus, Icon only=True | ✅ match | 0 (0%) | 96×96 | 96×96 |
+| Type=Tertiary Neutral, Surface=Default, Size=md, State=Disabled, Icon only=True | ✅ match | 0 (0%) | 80×80 | 80×80 |
+| Type=Tertiary Neutral, Surface=Default, Size=md, State=Loading, Icon only=True | ✅ match | 0 (0%) | 80×80 | 80×80 |
+| Type=Tertiary Neutral, Surface=Default, Size=lg, State=Default, Icon only=True | ✅ match | 0 (0%) | 96×96 | 96×96 |
+| Type=Tertiary Neutral, Surface=Default, Size=lg, State=Hover, Icon only=True | ✅ match | 0 (0%) | 96×96 | 96×96 |
+| Type=Tertiary Neutral, Surface=Default, Size=lg, State=Pressed, Icon only=True | ✅ match | 0 (0%) | 96×96 | 96×96 |
+| Type=Tertiary Neutral, Surface=Default, Size=lg, State=Focus, Icon only=True | ✅ match | 0 (0%) | 112×112 | 112×112 |
+| Type=Tertiary Neutral, Surface=Default, Size=lg, State=Disabled, Icon only=True | ✅ match | 0 (0%) | 96×96 | 96×96 |
+| Type=Tertiary Neutral, Surface=Default, Size=lg, State=Loading, Icon only=True | ✅ match | 0 (0%) | 96×96 | 96×96 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Default, Icon only=False | ✅ match | 0 (0%) | 96×48 | 96×48 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Hover, Icon only=False | ✅ match | 0 (0%) | 96×48 | 96×48 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Pressed, Icon only=False | ✅ match | 0 (0%) | 96×48 | 96×48 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Focus, Icon only=False | ✅ match | 0 (0%) | 112×64 | 112×64 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Disabled, Icon only=False | ✅ match | 0 (0%) | 96×48 | 96×48 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Loading, Icon only=False | ✅ match | 0 (0%) | 96×48 | 96×48 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Default, Icon only=False | ✅ match | 0 (0%) | 106×48 | 106×48 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Hover, Icon only=False | ✅ match | 0 (0%) | 106×48 | 106×48 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Pressed, Icon only=False | ✅ match | 0 (0%) | 106×48 | 106×48 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Focus, Icon only=False | ❌ differs | 232 (2.971%) | 122×64 | 122×64 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Disabled, Icon only=False | ✅ match | 0 (0%) | 106×48 | 106×48 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Loading, Icon only=False | ✅ match | 0 (0%) | 106×48 | 106×48 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Default, Icon only=False | ✅ match | 0 (0%) | 118×48 | 118×48 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Hover, Icon only=False | ✅ match | 0 (0%) | 118×48 | 118×48 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Pressed, Icon only=False | ✅ match | 0 (0%) | 118×48 | 118×48 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Focus, Icon only=False | ✅ match | 0 (0%) | 134×64 | 134×64 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Disabled, Icon only=False | ✅ match | 0 (0%) | 118×48 | 118×48 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Loading, Icon only=False | ✅ match | 0 (0%) | 118×48 | 118×48 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Default, Icon only=True | ✅ match | 0 (0%) | 64×64 | 64×64 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Hover, Icon only=True | ✅ match | 0 (0%) | 64×64 | 64×64 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Pressed, Icon only=True | ✅ match | 0 (0%) | 64×64 | 64×64 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Focus, Icon only=True | ✅ match | 0 (0%) | 80×80 | 80×80 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Disabled, Icon only=True | ✅ match | 0 (0%) | 64×64 | 64×64 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Loading, Icon only=True | ✅ match | 0 (0%) | 64×64 | 64×64 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Default, Icon only=True | ✅ match | 0 (0%) | 80×80 | 80×80 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Hover, Icon only=True | ✅ match | 0 (0%) | 80×80 | 80×80 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Pressed, Icon only=True | ✅ match | 0 (0%) | 80×80 | 80×80 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Focus, Icon only=True | ✅ match | 0 (0%) | 96×96 | 96×96 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Disabled, Icon only=True | ✅ match | 0 (0%) | 80×80 | 80×80 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Loading, Icon only=True | ✅ match | 0 (0%) | 80×80 | 80×80 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Default, Icon only=True | ✅ match | 0 (0%) | 96×96 | 96×96 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Hover, Icon only=True | ✅ match | 0 (0%) | 96×96 | 96×96 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Pressed, Icon only=True | ✅ match | 0 (0%) | 96×96 | 96×96 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Focus, Icon only=True | ✅ match | 0 (0%) | 112×112 | 112×112 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Disabled, Icon only=True | ✅ match | 0 (0%) | 96×96 | 96×96 |
+| Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Loading, Icon only=True | ✅ match | 0 (0%) | 96×96 | 96×96 |
