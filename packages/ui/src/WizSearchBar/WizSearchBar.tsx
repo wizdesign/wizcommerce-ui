@@ -36,7 +36,8 @@ const Root = styled("div", { shouldForwardProp: omitProps("size", "off") })<{
     padding: `0 ${space(theme, "desktop", md ? "component/lg" : "component/sm")}`,
     borderRadius: corner(theme, "xs"),
     background: c(theme, off ? "background/canvas" : "background/surface"),
-    boxShadow: stroke(off ? "border/disabled" : "border/default", 1),
+    // Figma: border/strong at rest, hover and filled (3.37:1 on surface, same as WizInput).
+    boxShadow: stroke(off ? "border/disabled" : "border/strong", 1),
     cursor: off ? "default" : "text",
     transition: ease(theme, "background-color", "box-shadow"),
     ...(off
@@ -180,7 +181,8 @@ export const WizSearchBar = forwardRef<HTMLInputElement, WizSearchBarProps>(
             onKeyDown={(e) => {
               onKeyDown?.(e);
               if (e.defaultPrevented) return;
-              if (e.key === "Enter") onSearch?.(value);
+              // Enter that confirms an IME composition (Japanese, Chinese…) is not a search.
+              if (e.key === "Enter" && !e.nativeEvent.isComposing) onSearch?.(value);
               else if (e.key === "Escape" && value) {
                 e.preventDefault();
                 clear();

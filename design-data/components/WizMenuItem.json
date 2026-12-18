@@ -1,7 +1,9 @@
 {
  "name": "WizMenuItem",
  "id": "60633:790141",
- "description": "One row in a WizDropdownMenu. Leading picks what sits on the left; Tone=Destructive for actions that remove or delete.",
+ "page": "937:6",
+ "docsId": "60633:879417",
+ "description": "One row in a WizDropdownMenu. Leading picks what sits on the left; Tone=Destructive for actions that remove or delete.\nTile background: turn off for coloured file icons or thumbnails (e.g. the Export menu). Code: tileBackground={false}.",
  "defs": {
   "Label": {
    "type": "TEXT",
@@ -29,7 +31,13 @@
   },
   "Icon": {
    "type": "INSTANCE_SWAP",
-   "default": "743:3759"
+   "default": "743:3759",
+   "defaultName": "cards",
+   "preferred": 0
+  },
+  "Tile background": {
+   "type": "BOOLEAN",
+   "default": true
   },
   "Leading": {
    "type": "VARIANT",
@@ -71,8 +79,186 @@
     "Tone": "Default"
    },
    "tree": {
+    "n": "Leading=Icon, State=Default, Tone=Default",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 40
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 20,
+      "x": 16,
+      "y": 8,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Icon",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 16,
+        "y": 8,
+        "props": {
+         "mainComponent": "Icon"
+        },
+        "sizing": "FIXED/FIXED",
+        "main": "cards"
+       },
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 216,
+        "h": 20,
+        "x": 48,
+        "y": 8,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 48,
+          "y": 8,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 131,
+          "h": 18,
+          "x": 48,
+          "y": 32,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     }
+    ]
    }
   },
   {
@@ -84,8 +270,192 @@
     "Tone": "Default"
    },
    "tree": {
+    "n": "Leading=Icon, State=Hover, Tone=Default",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 40
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "fills": [
+     {
+      "c": "#f0f0ef",
+      "v": "palette/background/hover"
+     }
+    ],
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 20,
+      "x": 16,
+      "y": 8,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Icon",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 16,
+        "y": 8,
+        "props": {
+         "mainComponent": "Icon"
+        },
+        "sizing": "FIXED/FIXED",
+        "main": "cards"
+       },
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 216,
+        "h": 20,
+        "x": 48,
+        "y": 8,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 48,
+          "y": 8,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 131,
+          "h": 18,
+          "x": 48,
+          "y": 32,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     }
+    ]
    }
   },
   {
@@ -97,8 +467,213 @@
     "Tone": "Default"
    },
    "tree": {
+    "n": "Leading=Icon, State=Focus, Tone=Default",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 40
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 20,
+      "x": 16,
+      "y": 8,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Icon",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 16,
+        "y": 8,
+        "props": {
+         "mainComponent": "Icon"
+        },
+        "sizing": "FIXED/FIXED",
+        "main": "cards"
+       },
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 216,
+        "h": 20,
+        "x": 48,
+        "y": 8,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 48,
+          "y": 8,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 131,
+          "h": 18,
+          "x": 48,
+          "y": 32,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     },
+     {
+      "n": "focus-ring",
+      "t": "RECTANGLE",
+      "w": 280,
+      "h": 36,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/sm",
+       "topRightRadius": "shape/radius/sm",
+       "bottomLeftRadius": "shape/radius/sm",
+       "bottomRightRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     }
+    ]
    }
   },
   {
@@ -110,8 +685,186 @@
     "Tone": "Default"
    },
    "tree": {
+    "n": "Leading=Icon, State=Disabled, Tone=Default",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 40
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 20,
+      "x": 16,
+      "y": 8,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Icon",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 16,
+        "y": 8,
+        "props": {
+         "mainComponent": "Icon"
+        },
+        "sizing": "FIXED/FIXED",
+        "main": "cards"
+       },
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 216,
+        "h": 20,
+        "x": 48,
+        "y": 8,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 48,
+          "y": 8,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#b4b4b2",
+            "v": "palette/text/disabled"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 131,
+          "h": 18,
+          "x": 48,
+          "y": 32,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#b4b4b2",
+            "v": "palette/text/disabled"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     }
+    ]
    }
   },
   {
@@ -123,8 +876,186 @@
     "Tone": "Destructive"
    },
    "tree": {
+    "n": "Leading=Icon, State=Default, Tone=Destructive",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 40
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 20,
+      "x": 16,
+      "y": 8,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Icon",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 16,
+        "y": 8,
+        "props": {
+         "mainComponent": "Icon"
+        },
+        "sizing": "FIXED/FIXED",
+        "main": "cards"
+       },
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 216,
+        "h": 20,
+        "x": 48,
+        "y": 8,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 48,
+          "y": 8,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#d32020",
+            "v": "palette/error/main"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 131,
+          "h": 18,
+          "x": 48,
+          "y": 32,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     }
+    ]
    }
   },
   {
@@ -136,8 +1067,192 @@
     "Tone": "Destructive"
    },
    "tree": {
+    "n": "Leading=Icon, State=Hover, Tone=Destructive",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 40
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "fills": [
+     {
+      "c": "#f0f0ef",
+      "v": "palette/background/hover"
+     }
+    ],
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 20,
+      "x": 16,
+      "y": 8,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Icon",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 16,
+        "y": 8,
+        "props": {
+         "mainComponent": "Icon"
+        },
+        "sizing": "FIXED/FIXED",
+        "main": "cards"
+       },
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 216,
+        "h": 20,
+        "x": 48,
+        "y": 8,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 48,
+          "y": 8,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#d32020",
+            "v": "palette/error/main"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 131,
+          "h": 18,
+          "x": 48,
+          "y": 32,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     }
+    ]
    }
   },
   {
@@ -149,8 +1264,213 @@
     "Tone": "Destructive"
    },
    "tree": {
+    "n": "Leading=Icon, State=Focus, Tone=Destructive",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 40
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 20,
+      "x": 16,
+      "y": 8,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Icon",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 16,
+        "y": 8,
+        "props": {
+         "mainComponent": "Icon"
+        },
+        "sizing": "FIXED/FIXED",
+        "main": "cards"
+       },
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 216,
+        "h": 20,
+        "x": 48,
+        "y": 8,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 48,
+          "y": 8,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#d32020",
+            "v": "palette/error/main"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 131,
+          "h": 18,
+          "x": 48,
+          "y": 32,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     },
+     {
+      "n": "focus-ring",
+      "t": "RECTANGLE",
+      "w": 280,
+      "h": 36,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/sm",
+       "topRightRadius": "shape/radius/sm",
+       "bottomLeftRadius": "shape/radius/sm",
+       "bottomRightRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     }
+    ]
    }
   },
   {
@@ -162,8 +1482,186 @@
     "Tone": "Destructive"
    },
    "tree": {
+    "n": "Leading=Icon, State=Disabled, Tone=Destructive",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 40
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 20,
+      "x": 16,
+      "y": 8,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Icon",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 16,
+        "y": 8,
+        "props": {
+         "mainComponent": "Icon"
+        },
+        "sizing": "FIXED/FIXED",
+        "main": "cards"
+       },
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 216,
+        "h": 20,
+        "x": 48,
+        "y": 8,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 48,
+          "y": 8,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#b4b4b2",
+            "v": "palette/text/disabled"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 131,
+          "h": 18,
+          "x": 48,
+          "y": 32,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#b4b4b2",
+            "v": "palette/text/disabled"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     }
+    ]
    }
   },
   {
@@ -175,8 +1673,173 @@
     "Tone": "Default"
    },
    "tree": {
+    "n": "Leading=None, State=Default, Tone=Default",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 40
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 20,
+      "x": 16,
+      "y": 8,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 248,
+        "h": 20,
+        "x": 16,
+        "y": 8,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 16,
+          "y": 8,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 163,
+          "h": 18,
+          "x": 16,
+          "y": 32,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     }
+    ]
    }
   },
   {
@@ -188,8 +1851,179 @@
     "Tone": "Default"
    },
    "tree": {
+    "n": "Leading=None, State=Hover, Tone=Default",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 40
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "fills": [
+     {
+      "c": "#f0f0ef",
+      "v": "palette/background/hover"
+     }
+    ],
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 20,
+      "x": 16,
+      "y": 8,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 248,
+        "h": 20,
+        "x": 16,
+        "y": 8,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 16,
+          "y": 8,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 163,
+          "h": 18,
+          "x": 16,
+          "y": 32,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     }
+    ]
    }
   },
   {
@@ -201,8 +2035,200 @@
     "Tone": "Default"
    },
    "tree": {
+    "n": "Leading=None, State=Focus, Tone=Default",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 40
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 20,
+      "x": 16,
+      "y": 8,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 248,
+        "h": 20,
+        "x": 16,
+        "y": 8,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 16,
+          "y": 8,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 163,
+          "h": 18,
+          "x": 16,
+          "y": 32,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     },
+     {
+      "n": "focus-ring",
+      "t": "RECTANGLE",
+      "w": 280,
+      "h": 36,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/sm",
+       "topRightRadius": "shape/radius/sm",
+       "bottomLeftRadius": "shape/radius/sm",
+       "bottomRightRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     }
+    ]
    }
   },
   {
@@ -214,8 +2240,173 @@
     "Tone": "Default"
    },
    "tree": {
+    "n": "Leading=None, State=Disabled, Tone=Default",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 40
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 20,
+      "x": 16,
+      "y": 8,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 248,
+        "h": 20,
+        "x": 16,
+        "y": 8,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 16,
+          "y": 8,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#b4b4b2",
+            "v": "palette/text/disabled"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 163,
+          "h": 18,
+          "x": 16,
+          "y": 32,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#b4b4b2",
+            "v": "palette/text/disabled"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     }
+    ]
    }
   },
   {
@@ -227,8 +2418,173 @@
     "Tone": "Destructive"
    },
    "tree": {
+    "n": "Leading=None, State=Default, Tone=Destructive",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 40
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 20,
+      "x": 16,
+      "y": 8,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 248,
+        "h": 20,
+        "x": 16,
+        "y": 8,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 16,
+          "y": 8,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#d32020",
+            "v": "palette/error/main"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 163,
+          "h": 18,
+          "x": 16,
+          "y": 32,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     }
+    ]
    }
   },
   {
@@ -240,8 +2596,179 @@
     "Tone": "Destructive"
    },
    "tree": {
+    "n": "Leading=None, State=Hover, Tone=Destructive",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 40
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "fills": [
+     {
+      "c": "#f0f0ef",
+      "v": "palette/background/hover"
+     }
+    ],
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 20,
+      "x": 16,
+      "y": 8,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 248,
+        "h": 20,
+        "x": 16,
+        "y": 8,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 16,
+          "y": 8,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#d32020",
+            "v": "palette/error/main"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 163,
+          "h": 18,
+          "x": 16,
+          "y": 32,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     }
+    ]
    }
   },
   {
@@ -253,8 +2780,200 @@
     "Tone": "Destructive"
    },
    "tree": {
+    "n": "Leading=None, State=Focus, Tone=Destructive",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 40
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 20,
+      "x": 16,
+      "y": 8,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 248,
+        "h": 20,
+        "x": 16,
+        "y": 8,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 16,
+          "y": 8,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#d32020",
+            "v": "palette/error/main"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 163,
+          "h": 18,
+          "x": 16,
+          "y": 32,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     },
+     {
+      "n": "focus-ring",
+      "t": "RECTANGLE",
+      "w": 280,
+      "h": 36,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/sm",
+       "topRightRadius": "shape/radius/sm",
+       "bottomLeftRadius": "shape/radius/sm",
+       "bottomRightRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     }
+    ]
    }
   },
   {
@@ -266,8 +2985,173 @@
     "Tone": "Destructive"
    },
    "tree": {
+    "n": "Leading=None, State=Disabled, Tone=Destructive",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 40
+    "h": 36,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 20,
+      "x": 16,
+      "y": 8,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 248,
+        "h": 20,
+        "x": 16,
+        "y": 8,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 16,
+          "y": 8,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#b4b4b2",
+            "v": "palette/text/disabled"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 163,
+          "h": 18,
+          "x": 16,
+          "y": 32,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#b4b4b2",
+            "v": "palette/text/disabled"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     }
+    ]
    }
   },
   {
@@ -279,8 +3163,216 @@
     "Tone": "Default"
    },
    "tree": {
+    "n": "Leading=Radio, State=Default, Tone=Default",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 44
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 24,
+      "x": 16,
+      "y": 8,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Radio",
+        "t": "INSTANCE",
+        "w": 24,
+        "h": 24,
+        "x": 16,
+        "y": 8,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          4,
+          4,
+          4,
+          4
+         ],
+         "gap": 8,
+         "main": "MIN",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "main": "WizRadio / Selected=Unselected, State=Default, Label=false",
+        "c": [
+         {
+          "n": "ring",
+          "t": "ELLIPSE",
+          "w": 16,
+          "h": 16,
+          "x": 20,
+          "y": 12,
+          "sizing": "FIXED/FIXED",
+          "strokes": [
+           {
+            "c": "#8c8c8a",
+            "v": "palette/border/strong"
+           }
+          ],
+          "stroke": {
+           "w": 1.5,
+           "align": "INSIDE"
+          }
+         }
+        ]
+       },
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 212,
+        "h": 20,
+        "x": 52,
+        "y": 10,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 52,
+          "y": 10,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 127,
+          "h": 18,
+          "x": 52,
+          "y": 34,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     }
+    ]
    }
   },
   {
@@ -292,8 +3384,222 @@
     "Tone": "Default"
    },
    "tree": {
+    "n": "Leading=Radio, State=Hover, Tone=Default",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 44
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "fills": [
+     {
+      "c": "#f0f0ef",
+      "v": "palette/background/hover"
+     }
+    ],
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 24,
+      "x": 16,
+      "y": 8,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Radio",
+        "t": "INSTANCE",
+        "w": 24,
+        "h": 24,
+        "x": 16,
+        "y": 8,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          4,
+          4,
+          4,
+          4
+         ],
+         "gap": 8,
+         "main": "MIN",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "main": "WizRadio / Selected=Unselected, State=Default, Label=false",
+        "c": [
+         {
+          "n": "ring",
+          "t": "ELLIPSE",
+          "w": 16,
+          "h": 16,
+          "x": 20,
+          "y": 12,
+          "sizing": "FIXED/FIXED",
+          "strokes": [
+           {
+            "c": "#8c8c8a",
+            "v": "palette/border/strong"
+           }
+          ],
+          "stroke": {
+           "w": 1.5,
+           "align": "INSIDE"
+          }
+         }
+        ]
+       },
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 212,
+        "h": 20,
+        "x": 52,
+        "y": 10,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 52,
+          "y": 10,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 127,
+          "h": 18,
+          "x": 52,
+          "y": 34,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     }
+    ]
    }
   },
   {
@@ -305,8 +3611,243 @@
     "Tone": "Default"
    },
    "tree": {
+    "n": "Leading=Radio, State=Focus, Tone=Default",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 44
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 24,
+      "x": 16,
+      "y": 8,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Radio",
+        "t": "INSTANCE",
+        "w": 24,
+        "h": 24,
+        "x": 16,
+        "y": 8,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          4,
+          4,
+          4,
+          4
+         ],
+         "gap": 8,
+         "main": "MIN",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "main": "WizRadio / Selected=Unselected, State=Default, Label=false",
+        "c": [
+         {
+          "n": "ring",
+          "t": "ELLIPSE",
+          "w": 16,
+          "h": 16,
+          "x": 20,
+          "y": 12,
+          "sizing": "FIXED/FIXED",
+          "strokes": [
+           {
+            "c": "#8c8c8a",
+            "v": "palette/border/strong"
+           }
+          ],
+          "stroke": {
+           "w": 1.5,
+           "align": "INSIDE"
+          }
+         }
+        ]
+       },
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 212,
+        "h": 20,
+        "x": 52,
+        "y": 10,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 52,
+          "y": 10,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 127,
+          "h": 18,
+          "x": 52,
+          "y": 34,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     },
+     {
+      "n": "focus-ring",
+      "t": "RECTANGLE",
+      "w": 280,
+      "h": 40,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/sm",
+       "topRightRadius": "shape/radius/sm",
+       "bottomLeftRadius": "shape/radius/sm",
+       "bottomRightRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     }
+    ]
    }
   },
   {
@@ -318,8 +3859,217 @@
     "Tone": "Default"
    },
    "tree": {
+    "n": "Leading=Radio, State=Disabled, Tone=Default",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 44
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      8,
+      16,
+      8,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/2",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/2",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 24,
+      "x": 16,
+      "y": 8,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Radio",
+        "t": "INSTANCE",
+        "w": 24,
+        "h": 24,
+        "x": 16,
+        "y": 8,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          4,
+          4,
+          4,
+          4
+         ],
+         "gap": 8,
+         "main": "MIN",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "main": "WizRadio / Selected=Unselected, State=Disabled, Label=false",
+        "c": [
+         {
+          "n": "ring",
+          "t": "ELLIPSE",
+          "w": 16,
+          "h": 16,
+          "x": 20,
+          "y": 12,
+          "opacity": 0.5,
+          "sizing": "FIXED/FIXED",
+          "strokes": [
+           {
+            "c": "#e2e2e0",
+            "v": "palette/border/disabled"
+           }
+          ],
+          "stroke": {
+           "w": 1.5,
+           "align": "INSIDE"
+          }
+         }
+        ]
+       },
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 212,
+        "h": 20,
+        "x": 52,
+        "y": 10,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 52,
+          "y": 10,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#b4b4b2",
+            "v": "palette/text/disabled"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 127,
+          "h": 18,
+          "x": 52,
+          "y": 34,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#b4b4b2",
+            "v": "palette/text/disabled"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     }
+    ]
    }
   },
   {
@@ -331,8 +4081,248 @@
     "Tone": "Default"
    },
    "tree": {
+    "n": "Leading=Checkbox, State=Default, Tone=Default",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 52
+    "h": 52,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      12,
+      16,
+      12,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/3",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/3",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 28,
+      "x": 16,
+      "y": 12,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 4,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Checkbox",
+        "t": "INSTANCE",
+        "w": 28,
+        "h": 28,
+        "x": 16,
+        "y": 12,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          4,
+          4,
+          4,
+          4
+         ],
+         "gap": 8,
+         "main": "MIN",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "bound": {
+         "paddingTop": "spacing/1",
+         "paddingRight": "spacing/1",
+         "paddingBottom": "spacing/1",
+         "paddingLeft": "spacing/1",
+         "itemSpacing": "spacing/2"
+        },
+        "main": "WizCheckbox / Checked=Unchecked, State=Default, Label=false, Color=Orange",
+        "c": [
+         {
+          "n": "box",
+          "t": "FRAME",
+          "w": 20,
+          "h": 20,
+          "x": 20,
+          "y": 16,
+          "layout": {
+           "mode": "HORIZONTAL",
+           "pad": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "gap": 0,
+           "main": "CENTER",
+           "cross": "CENTER"
+          },
+          "sizing": "FIXED/FIXED",
+          "bound": {
+           "topLeftRadius": "shape/radius/sm",
+           "topRightRadius": "shape/radius/sm",
+           "bottomLeftRadius": "shape/radius/sm",
+           "bottomRightRadius": "shape/radius/sm"
+          },
+          "radius": 4,
+          "fills": [
+           {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+           }
+          ],
+          "strokes": [
+           {
+            "c": "#535251",
+            "v": "palette/icon/secondary"
+           }
+          ],
+          "stroke": {
+           "w": 1.5,
+           "align": "INSIDE"
+          }
+         }
+        ]
+       },
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 216,
+        "h": 20,
+        "x": 48,
+        "y": 16,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 48,
+          "y": 16,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 131,
+          "h": 18,
+          "x": 48,
+          "y": 40,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     }
+    ]
    }
   },
   {
@@ -344,8 +4334,254 @@
     "Tone": "Default"
    },
    "tree": {
+    "n": "Leading=Checkbox, State=Hover, Tone=Default",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 52
+    "h": 52,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      12,
+      16,
+      12,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/3",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/3",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "fills": [
+     {
+      "c": "#f0f0ef",
+      "v": "palette/background/hover"
+     }
+    ],
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 28,
+      "x": 16,
+      "y": 12,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 4,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Checkbox",
+        "t": "INSTANCE",
+        "w": 28,
+        "h": 28,
+        "x": 16,
+        "y": 12,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          4,
+          4,
+          4,
+          4
+         ],
+         "gap": 8,
+         "main": "MIN",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "bound": {
+         "paddingTop": "spacing/1",
+         "paddingRight": "spacing/1",
+         "paddingBottom": "spacing/1",
+         "paddingLeft": "spacing/1",
+         "itemSpacing": "spacing/2"
+        },
+        "main": "WizCheckbox / Checked=Unchecked, State=Default, Label=false, Color=Orange",
+        "c": [
+         {
+          "n": "box",
+          "t": "FRAME",
+          "w": 20,
+          "h": 20,
+          "x": 20,
+          "y": 16,
+          "layout": {
+           "mode": "HORIZONTAL",
+           "pad": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "gap": 0,
+           "main": "CENTER",
+           "cross": "CENTER"
+          },
+          "sizing": "FIXED/FIXED",
+          "bound": {
+           "topLeftRadius": "shape/radius/sm",
+           "topRightRadius": "shape/radius/sm",
+           "bottomLeftRadius": "shape/radius/sm",
+           "bottomRightRadius": "shape/radius/sm"
+          },
+          "radius": 4,
+          "fills": [
+           {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+           }
+          ],
+          "strokes": [
+           {
+            "c": "#535251",
+            "v": "palette/icon/secondary"
+           }
+          ],
+          "stroke": {
+           "w": 1.5,
+           "align": "INSIDE"
+          }
+         }
+        ]
+       },
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 216,
+        "h": 20,
+        "x": 48,
+        "y": 16,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 48,
+          "y": 16,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 131,
+          "h": 18,
+          "x": 48,
+          "y": 40,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     }
+    ]
    }
   },
   {
@@ -357,8 +4593,275 @@
     "Tone": "Default"
    },
    "tree": {
+    "n": "Leading=Checkbox, State=Focus, Tone=Default",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 52
+    "h": 52,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      12,
+      16,
+      12,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/3",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/3",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 28,
+      "x": 16,
+      "y": 12,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 4,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Checkbox",
+        "t": "INSTANCE",
+        "w": 28,
+        "h": 28,
+        "x": 16,
+        "y": 12,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          4,
+          4,
+          4,
+          4
+         ],
+         "gap": 8,
+         "main": "MIN",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "bound": {
+         "paddingTop": "spacing/1",
+         "paddingRight": "spacing/1",
+         "paddingBottom": "spacing/1",
+         "paddingLeft": "spacing/1",
+         "itemSpacing": "spacing/2"
+        },
+        "main": "WizCheckbox / Checked=Unchecked, State=Default, Label=false, Color=Orange",
+        "c": [
+         {
+          "n": "box",
+          "t": "FRAME",
+          "w": 20,
+          "h": 20,
+          "x": 20,
+          "y": 16,
+          "layout": {
+           "mode": "HORIZONTAL",
+           "pad": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "gap": 0,
+           "main": "CENTER",
+           "cross": "CENTER"
+          },
+          "sizing": "FIXED/FIXED",
+          "bound": {
+           "topLeftRadius": "shape/radius/sm",
+           "topRightRadius": "shape/radius/sm",
+           "bottomLeftRadius": "shape/radius/sm",
+           "bottomRightRadius": "shape/radius/sm"
+          },
+          "radius": 4,
+          "fills": [
+           {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+           }
+          ],
+          "strokes": [
+           {
+            "c": "#535251",
+            "v": "palette/icon/secondary"
+           }
+          ],
+          "stroke": {
+           "w": 1.5,
+           "align": "INSIDE"
+          }
+         }
+        ]
+       },
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 216,
+        "h": 20,
+        "x": 48,
+        "y": 16,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 48,
+          "y": 16,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 131,
+          "h": 18,
+          "x": 48,
+          "y": 40,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     },
+     {
+      "n": "focus-ring",
+      "t": "RECTANGLE",
+      "w": 280,
+      "h": 52,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/sm",
+       "topRightRadius": "shape/radius/sm",
+       "bottomLeftRadius": "shape/radius/sm",
+       "bottomRightRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     }
+    ]
    }
   },
   {
@@ -370,8 +4873,248 @@
     "Tone": "Default"
    },
    "tree": {
+    "n": "Leading=Checkbox, State=Disabled, Tone=Default",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 52
+    "h": 52,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      12,
+      16,
+      12,
+      16
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/3",
+     "paddingRight": "spacing/4",
+     "paddingBottom": "spacing/3",
+     "paddingLeft": "spacing/4",
+     "itemSpacing": "spacing/6"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 248,
+      "h": 28,
+      "x": 16,
+      "y": 12,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 4,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/1"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Checkbox",
+        "t": "INSTANCE",
+        "w": 28,
+        "h": 28,
+        "x": 16,
+        "y": 12,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          4,
+          4,
+          4,
+          4
+         ],
+         "gap": 8,
+         "main": "MIN",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "bound": {
+         "paddingTop": "spacing/1",
+         "paddingRight": "spacing/1",
+         "paddingBottom": "spacing/1",
+         "paddingLeft": "spacing/1",
+         "itemSpacing": "spacing/2"
+        },
+        "main": "WizCheckbox / Checked=Unchecked, State=Disabled, Label=false, Color=Orange",
+        "c": [
+         {
+          "n": "box",
+          "t": "FRAME",
+          "w": 20,
+          "h": 20,
+          "x": 20,
+          "y": 16,
+          "layout": {
+           "mode": "HORIZONTAL",
+           "pad": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "gap": 0,
+           "main": "CENTER",
+           "cross": "CENTER"
+          },
+          "sizing": "FIXED/FIXED",
+          "bound": {
+           "topLeftRadius": "shape/radius/sm",
+           "topRightRadius": "shape/radius/sm",
+           "bottomLeftRadius": "shape/radius/sm",
+           "bottomRightRadius": "shape/radius/sm"
+          },
+          "radius": 4,
+          "fills": [
+           {
+            "c": "#f5f5f4",
+            "v": "palette/background/muted"
+           }
+          ],
+          "strokes": [
+           {
+            "c": "#e2e2e0",
+            "v": "palette/border/disabled"
+           }
+          ],
+          "stroke": {
+           "w": 1.5,
+           "align": "INSIDE"
+          }
+         }
+        ]
+       },
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 216,
+        "h": 20,
+        "x": 48,
+        "y": 16,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 48,
+          "y": 16,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#b4b4b2",
+            "v": "palette/text/disabled"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 131,
+          "h": 18,
+          "x": 48,
+          "y": 40,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#b4b4b2",
+            "v": "palette/text/disabled"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 203,
+      "y": 13,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 240,
+      "y": 10,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     }
+    ]
    }
   },
   {
@@ -383,8 +5126,263 @@
     "Tone": "Default"
    },
    "tree": {
+    "n": "Leading=Tile, State=Default, Tone=Default",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 56
+    "h": 56,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      12,
+      12,
+      12,
+      12
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "MIN"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/3",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/3",
+     "paddingLeft": "spacing/3",
+     "itemSpacing": "spacing/6"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 256,
+      "h": 32,
+      "x": 12,
+      "y": 12,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Tile",
+        "t": "FRAME",
+        "w": 32,
+        "h": 32,
+        "x": 12,
+        "y": 12,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          8,
+          8,
+          8,
+          8
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "paddingTop": "spacing/2",
+         "paddingRight": "spacing/2",
+         "paddingBottom": "spacing/2",
+         "paddingLeft": "spacing/2",
+         "topLeftRadius": "shape/radius/md",
+         "topRightRadius": "shape/radius/md",
+         "bottomLeftRadius": "shape/radius/md",
+         "bottomRightRadius": "shape/radius/md"
+        },
+        "radius": 8,
+        "clip": true,
+        "c": [
+         {
+          "n": "Tile background",
+          "t": "RECTANGLE",
+          "w": 32,
+          "h": 32,
+          "x": 12,
+          "y": 12,
+          "props": {
+           "visible": "Tile background"
+          },
+          "sizing": "FIXED/FIXED",
+          "abs": true,
+          "bound": {
+           "topLeftRadius": "shape/radius/md",
+           "topRightRadius": "shape/radius/md",
+           "bottomLeftRadius": "shape/radius/md",
+           "bottomRightRadius": "shape/radius/md"
+          },
+          "radius": 8,
+          "fills": [
+           {
+            "c": "#f5f5f4",
+            "v": "palette/background/muted"
+           }
+          ]
+         },
+         {
+          "n": "Icon",
+          "t": "INSTANCE",
+          "w": 16,
+          "h": 16,
+          "x": 20,
+          "y": 20,
+          "props": {
+           "mainComponent": "Icon"
+          },
+          "sizing": "FIXED/FIXED",
+          "main": "cards"
+         },
+         {
+          "n": "Image",
+          "t": "RECTANGLE",
+          "hidden": true,
+          "w": 16,
+          "h": 16,
+          "x": 28,
+          "y": 20.5,
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "image": true,
+            "scale": "FILL"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 212,
+        "h": 20,
+        "x": 56,
+        "y": 18,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 56,
+          "y": 18,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 127,
+          "h": 18,
+          "x": 56,
+          "y": 42,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 207,
+      "y": 12,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 244,
+      "y": 12,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     }
+    ]
    }
   },
   {
@@ -396,8 +5394,269 @@
     "Tone": "Default"
    },
    "tree": {
+    "n": "Leading=Tile, State=Hover, Tone=Default",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 56
+    "h": 56,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      12,
+      12,
+      12,
+      12
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "MIN"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/3",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/3",
+     "paddingLeft": "spacing/3",
+     "itemSpacing": "spacing/6"
+    },
+    "fills": [
+     {
+      "c": "#f0f0ef",
+      "v": "palette/background/hover"
+     }
+    ],
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 256,
+      "h": 32,
+      "x": 12,
+      "y": 12,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Tile",
+        "t": "FRAME",
+        "w": 32,
+        "h": 32,
+        "x": 12,
+        "y": 12,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          8,
+          8,
+          8,
+          8
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "paddingTop": "spacing/2",
+         "paddingRight": "spacing/2",
+         "paddingBottom": "spacing/2",
+         "paddingLeft": "spacing/2",
+         "topLeftRadius": "shape/radius/md",
+         "topRightRadius": "shape/radius/md",
+         "bottomLeftRadius": "shape/radius/md",
+         "bottomRightRadius": "shape/radius/md"
+        },
+        "radius": 8,
+        "clip": true,
+        "c": [
+         {
+          "n": "Tile background",
+          "t": "RECTANGLE",
+          "w": 32,
+          "h": 32,
+          "x": 12,
+          "y": 12,
+          "props": {
+           "visible": "Tile background"
+          },
+          "sizing": "FIXED/FIXED",
+          "abs": true,
+          "bound": {
+           "topLeftRadius": "shape/radius/md",
+           "topRightRadius": "shape/radius/md",
+           "bottomLeftRadius": "shape/radius/md",
+           "bottomRightRadius": "shape/radius/md"
+          },
+          "radius": 8,
+          "fills": [
+           {
+            "c": "#f5f5f4",
+            "v": "palette/background/muted"
+           }
+          ]
+         },
+         {
+          "n": "Icon",
+          "t": "INSTANCE",
+          "w": 16,
+          "h": 16,
+          "x": 20,
+          "y": 20,
+          "props": {
+           "mainComponent": "Icon"
+          },
+          "sizing": "FIXED/FIXED",
+          "main": "cards"
+         },
+         {
+          "n": "Image",
+          "t": "RECTANGLE",
+          "hidden": true,
+          "w": 16,
+          "h": 16,
+          "x": 28,
+          "y": 20.5,
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "image": true,
+            "scale": "FILL"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 212,
+        "h": 20,
+        "x": 56,
+        "y": 18,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 56,
+          "y": 18,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 127,
+          "h": 18,
+          "x": 56,
+          "y": 42,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 207,
+      "y": 12,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 244,
+      "y": 12,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     }
+    ]
    }
   },
   {
@@ -409,8 +5668,290 @@
     "Tone": "Default"
    },
    "tree": {
+    "n": "Leading=Tile, State=Focus, Tone=Default",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 56
+    "h": 56,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      12,
+      12,
+      12,
+      12
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "MIN"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/3",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/3",
+     "paddingLeft": "spacing/3",
+     "itemSpacing": "spacing/6"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 256,
+      "h": 32,
+      "x": 12,
+      "y": 12,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Tile",
+        "t": "FRAME",
+        "w": 32,
+        "h": 32,
+        "x": 12,
+        "y": 12,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          8,
+          8,
+          8,
+          8
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "paddingTop": "spacing/2",
+         "paddingRight": "spacing/2",
+         "paddingBottom": "spacing/2",
+         "paddingLeft": "spacing/2",
+         "topLeftRadius": "shape/radius/md",
+         "topRightRadius": "shape/radius/md",
+         "bottomLeftRadius": "shape/radius/md",
+         "bottomRightRadius": "shape/radius/md"
+        },
+        "radius": 8,
+        "clip": true,
+        "c": [
+         {
+          "n": "Tile background",
+          "t": "RECTANGLE",
+          "w": 32,
+          "h": 32,
+          "x": 12,
+          "y": 12,
+          "props": {
+           "visible": "Tile background"
+          },
+          "sizing": "FIXED/FIXED",
+          "abs": true,
+          "bound": {
+           "topLeftRadius": "shape/radius/md",
+           "topRightRadius": "shape/radius/md",
+           "bottomLeftRadius": "shape/radius/md",
+           "bottomRightRadius": "shape/radius/md"
+          },
+          "radius": 8,
+          "fills": [
+           {
+            "c": "#f5f5f4",
+            "v": "palette/background/muted"
+           }
+          ]
+         },
+         {
+          "n": "Icon",
+          "t": "INSTANCE",
+          "w": 16,
+          "h": 16,
+          "x": 20,
+          "y": 20,
+          "props": {
+           "mainComponent": "Icon"
+          },
+          "sizing": "FIXED/FIXED",
+          "main": "cards"
+         },
+         {
+          "n": "Image",
+          "t": "RECTANGLE",
+          "hidden": true,
+          "w": 16,
+          "h": 16,
+          "x": 28,
+          "y": 20.5,
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "image": true,
+            "scale": "FILL"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 212,
+        "h": 20,
+        "x": 56,
+        "y": 18,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 56,
+          "y": 18,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 127,
+          "h": 18,
+          "x": 56,
+          "y": 42,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 207,
+      "y": 12,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#535251",
+        "v": "palette/text/secondary"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 244,
+      "y": 12,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     },
+     {
+      "n": "focus-ring",
+      "t": "RECTANGLE",
+      "w": 280,
+      "h": 56,
+      "x": 0,
+      "y": 0,
+      "sizing": "FIXED/FIXED",
+      "abs": true,
+      "bound": {
+       "topLeftRadius": "shape/radius/sm",
+       "topRightRadius": "shape/radius/sm",
+       "bottomLeftRadius": "shape/radius/sm",
+       "bottomRightRadius": "shape/radius/sm"
+      },
+      "radius": 4,
+      "strokes": [
+       {
+        "c": "#1450d2",
+        "v": "palette/border/focus"
+       }
+      ],
+      "stroke": {
+       "w": 2,
+       "align": "INSIDE"
+      }
+     }
+    ]
    }
   },
   {
@@ -422,415 +5963,611 @@
     "Tone": "Default"
    },
    "tree": {
+    "n": "Leading=Tile, State=Disabled, Tone=Default",
+    "t": "COMPONENT",
     "w": 280,
-    "h": 56
+    "h": 56,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      12,
+      12,
+      12,
+      12
+     ],
+     "gap": 24,
+     "main": "MIN",
+     "cross": "MIN"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/3",
+     "paddingRight": "spacing/3",
+     "paddingBottom": "spacing/3",
+     "paddingLeft": "spacing/3",
+     "itemSpacing": "spacing/6"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 256,
+      "h": 32,
+      "x": 12,
+      "y": 12,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Tile",
+        "t": "FRAME",
+        "w": 32,
+        "h": 32,
+        "x": 12,
+        "y": 12,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          8,
+          8,
+          8,
+          8
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "paddingTop": "spacing/2",
+         "paddingRight": "spacing/2",
+         "paddingBottom": "spacing/2",
+         "paddingLeft": "spacing/2",
+         "topLeftRadius": "shape/radius/md",
+         "topRightRadius": "shape/radius/md",
+         "bottomLeftRadius": "shape/radius/md",
+         "bottomRightRadius": "shape/radius/md"
+        },
+        "radius": 8,
+        "clip": true,
+        "c": [
+         {
+          "n": "Tile background",
+          "t": "RECTANGLE",
+          "w": 32,
+          "h": 32,
+          "x": 12,
+          "y": 12,
+          "props": {
+           "visible": "Tile background"
+          },
+          "sizing": "FIXED/FIXED",
+          "abs": true,
+          "bound": {
+           "topLeftRadius": "shape/radius/md",
+           "topRightRadius": "shape/radius/md",
+           "bottomLeftRadius": "shape/radius/md",
+           "bottomRightRadius": "shape/radius/md"
+          },
+          "radius": 8,
+          "fills": [
+           {
+            "c": "#f5f5f4",
+            "v": "palette/background/muted"
+           }
+          ]
+         },
+         {
+          "n": "Icon",
+          "t": "INSTANCE",
+          "w": 16,
+          "h": 16,
+          "x": 20,
+          "y": 20,
+          "props": {
+           "mainComponent": "Icon"
+          },
+          "sizing": "FIXED/FIXED",
+          "main": "cards"
+         },
+         {
+          "n": "Image",
+          "t": "RECTANGLE",
+          "hidden": true,
+          "w": 16,
+          "h": 16,
+          "x": 28,
+          "y": 20.5,
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "image": true,
+            "scale": "FILL"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "n": "Text",
+        "t": "FRAME",
+        "w": 212,
+        "h": 20,
+        "x": 56,
+        "y": 18,
+        "layout": {
+         "mode": "VERTICAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "bound": {
+         "itemSpacing": "spacing/1"
+        },
+        "clip": true,
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 76,
+          "h": 20,
+          "x": 56,
+          "y": 18,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#b4b4b2",
+            "v": "palette/text/disabled"
+           }
+          ],
+          "text": "View similar",
+          "style": "Text/SM/Regular",
+          "align": "LEFT",
+          "resize": "WIDTH_AND_HEIGHT"
+         },
+         {
+          "n": "Description",
+          "t": "TEXT",
+          "hidden": true,
+          "w": 127,
+          "h": 18,
+          "x": 56,
+          "y": 42,
+          "props": {
+           "visible": "Show description",
+           "characters": "Description"
+          },
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#b4b4b2",
+            "v": "palette/text/disabled"
+           }
+          ],
+          "text": "Description",
+          "style": "Text/XS/Regular",
+          "align": "LEFT",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Count",
+      "t": "TEXT",
+      "hidden": true,
+      "w": 13,
+      "h": 18,
+      "x": 207,
+      "y": 12,
+      "props": {
+       "visible": "Show count",
+       "characters": "Count"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#b4b4b2",
+        "v": "palette/text/disabled"
+       }
+      ],
+      "text": "24",
+      "style": "Text/XS/Regular",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "hidden": true,
+      "w": 24,
+      "h": 24,
+      "x": 244,
+      "y": 12,
+      "props": {
+       "visible": "Show chevron"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "chevron-right"
+     }
+    ]
    }
   }
  ],
  "docs": [
-  "80\t1720\tMAIN COMPONENT",
-  "136\t160\tComposed › Context Menu",
-  "144\t1792\tView similar",
-  "144\t2112\tView similar",
-  "144\t2432\tView similar",
-  "144\t2752\tView similar",
-  "147\t1021\tAdd note",
-  "218\t1026\tNew arrivals",
-  "224\t144\tWizMenuItem",
-  "264\t1792\tView similar",
-  "264\t2112\tView similar",
-  "264\t2432\tView similar",
-  "264\t2752\tView similar",
-  "295\t1021\tChandelier",
-  "296\t1305\t4,716",
-  "310\t144\tOne row in a menu: an action, a choice or a filter value. Optional icon, radio, checkbox or tile, description, count and chevron.",
-  "371\t1031\tGenerate with WizPilot",
-  "384\t1760\tView similar",
-  "384\t2080\tView similar",
-  "384\t2400\tView similar",
-  "384\t2720\tView similar",
-  "401\t1031\tAnswer a few questions and WizPilot writes the skill.",
-  "482\t144\tVariants",
-  "482\t248\tUses",
-  "482\t332\tMUI",
-  "482\t447\tUpdated",
-  "491\t1021\tRemove from cart",
-  "504\t144\t28",
-  "504\t248\t6,503",
-  "504\t332\tMenuItem",
-  "504\t447\t27 Nov, 2026",
-  "504\t1760\tView similar",
-  "504\t2080\tView similar",
-  "504\t2400\tView similar",
-  "504\t2720\tView similar",
-  "626\t1796\tView similar",
-  "626\t2116\tView similar",
-  "626\t2436\tView similar",
-  "626\t2756\tView similar",
-  "645\t144\t01",
-  "667\t688\tWizMenuItem is one row in a WizDropdownMenu: an action, an option to pick, a filter to tick or a file format. Every list-style menu is built from it.",
-  "675\t144\tOverview",
-  "750\t1792\tView similar",
-  "750\t2112\tView similar",
-  "750\t2432\tView similar",
-  "750\t2752\tView similar",
-  "863\t727\tView similar",
-  "872\t1800\tView similar",
-  "872\t2120\tView similar",
-  "872\t2440\tView similar",
-  "872\t2760\tView similar",
-  "907\t727\tAdd note",
-  "951\t727\tView variants",
-  "995\t727\tDuplicate line item",
-  "1039\t727\tView product details",
-  "1083\t727\tAdd",
-  "1125\t727\tRemove from cart",
-  "1256\t168\tA WizDropdownMenu (Type=Actions) at 1×: seven WizMenuItems, the second in State=Hover.",
-  "1361\t177\tUse it when",
-  "1361\t845\tDon't use it for",
-  "1409\t205\tBuilding or editing a row inside WizDropdownMenu.",
-  "1409\t873\tA list of records on a page: use WizListItem.",
-  "1453\t205\tA row needs Hover, Focus or Disabled.",
-  "1453\t873\tNavigation between pages: use the side nav.",
-  "1497\t205\tA row is destructive, like Remove or Delete.",
-  "1497\t873\tA standalone checkbox or radio in a form: use WizCheckbox or WizRadio.",
-  "1541\t205\tYou need one more option than the menu shows.",
-  "1541\t873\tA row with its own buttons: use WizListItem.",
-  "1654\t196\tLives inside a menu",
-  "1678\t196\tUse WizMenuItem through WizDropdownMenu. Each menu Type sets the item density for you; don't build menus from loose items.",
-  "1859\t144\t02",
-  "1881\t688\tLeading (None, Icon, Radio, Checkbox, Tile) × State (Default, Hover, Focus, Disabled), plus Tone=Destructive for None and Icon. 28 variants.",
-  "1889\t144\tVariants",
-  "2033\t150\tLeading=Icon",
-  "2033\t470\tLeading=None",
-  "2033\t790\tLeading=Radio",
-  "2033\t1110\tLeading=Checkbox",
-  "2073\t486\tRename cart",
-  "2073\t842\tPrice: low to high",
-  "2075\t198\tAdd note",
-  "2079\t1158\tChandelier",
-  "2080\t1344\t4,926",
-  "2097\t842\tCheapest first",
-  "2157\t150\tLeading=Tile",
-  "2199\t206\tWrite it yourself",
-  "2223\t206\tName and description, then instructions.",
-  "2340\t168\tEach Leading at 1×, with its usual properties on.",
-  "2468\t150\tState=Default",
-  "2468\t470\tState=Hover",
-  "2468\t790\tState=Focus",
-  "2468\t1110\tState=Disabled",
-  "2510\t198\tAdd note",
-  "2510\t518\tAdd note",
-  "2510\t838\tAdd note",
-  "2510\t1158\tAdd note",
-  "2574\t150\tTone=Destructive",
-  "2614\t198\tRemove from cart",
-  "2713\t168\tStates and Tone at 1×. Hover is pointer only. Focus is an inset ring so the menu doesn't clip it.",
-  "2890\t144\t03",
-  "2920\t144\tAnatomy",
-  "2940\t688\tSix parts. Only the label is always there.",
-  "3107\t631\t3",
-  "3107\t982\t5",
-  "3214\t576\tAdd note",
-  "3238\t978\t3",
-  "3247\t409\t2",
-  "3247\t1185\t6",
-  "3262\t576\tVisible to your team",
-  "3371\t684\t4",
-  "3371\t998\t1",
-  "3477\t168\tWizMenuItem at 2×: Leading=Icon with Show description, Show count and Show chevron on.",
-  "3574\t169\tWIZMENUITEM · PARTS",
-  "3610\t205\tItem",
-  "3611\t244\tRequired",
-  "3613\t179\t1",
-  "3634\t205\tFills the menu. Padding 10 / 16; Checkbox 12 / 16; Tile 12. 24 between the text and count or chevron. No fill until Hover.",
-  "3674\t205\tLeading",
-  "3675\t266\tOptional",
-  "3677\t178\t2",
-  "3698\t205\tIcon (20px, icon/secondary), Radio, Checkbox or Tile (32px). None drops it. 12 before the text, 4 for Checkbox.",
-  "3738\t205\tLabel",
-  "3739\t250\tRequired",
-  "3741\t178\t3",
-  "3762\t205\tText/SM/Regular, text/primary. error/main when Tone=Destructive.",
-  "3802\t205\tDescription",
-  "3803\t292\tOptional",
-  "3805\t177\t4",
-  "3826\t205\tShow description. Text/XS/Regular, text/secondary, 4 under the label. Wraps.",
-  "3866\t205\tCount",
-  "3867\t255\tOptional",
-  "3869\t178\t5",
-  "3890\t205\tShow count. Text/XS/Regular, text/secondary. For filters.",
-  "3930\t205\tChevron",
-  "3931\t271\tOptional",
-  "3933\t178\t6",
-  "3954\t205\tShow chevron. Only when the item opens a submenu.",
-  "4144\t144\t04",
-  "4174\t144\tProperties",
-  "4194\t688\tEvery Figma property and what it does. Hover and Focus follow interaction.",
-  "4275\t161\tProperty",
-  "4275\t381\tDefault",
-  "4275\t621\tWhat it does",
-  "4321\t161\tLeading",
-  "4321\t621\tNone, Icon, Radio, Checkbox or Tile. Radio and Checkbox show the selection.",
-  "4322\t389\tIcon",
-  "4372\t161\tLabel",
-  "4372\t621\tThe item text. Keep it to a verb or a value.",
-  "4373\t389\tView similar",
-  "4423\t161\tShow description",
-  "4423\t621\tAdds a second line under the label.",
-  "4424\t389\tOff",
-  "4474\t161\tShow count",
-  "4474\t621\tCount on the right. For filter options.",
-  "4475\t389\tOff",
-  "4525\t161\tShow chevron",
-  "4525\t621\tThe item opens a submenu.",
-  "4526\t389\tOff",
-  "4576\t161\tIcon",
-  "4576\t621\tThe 20px icon when Leading=Icon.",
-  "4577\t389\tEdit",
-  "4627\t161\tTone",
-  "4627\t621\tDestructive for delete and remove.",
-  "4628\t389\tDefault",
-  "4678\t161\tState",
-  "4678\t621\tHover and Focus come from the component. Disabled blocks selection.",
-  "4679\t389\tDefault",
-  "4860\t144\t05",
-  "4890\t144\tSpecs",
-  "4910\t688\tSizes, spacing and colour tokens. The item has no fill until Hover.",
-  "4978\t144\tSize",
-  "5035\t161\tPart",
-  "5035\t401\tSize",
-  "5035\t621\tPadding",
-  "5035\t841\tGap",
-  "5035\t1041\tText",
-  "5078\t401\tFills the menu (280 in the component). Hugs its height: 40, Radio 44, Checkbox 52, Tile 56.",
-  "5098\t621\t10 / 16. Checkbox 12 / 16. Tile 12.",
-  "5108\t161\tItem",
-  "5108\t841\t24 to count and chevron",
-  "5108\t1041\t—",
-  "5183\t401\tIcon 20, Radio 24, Checkbox 28, Tile 32 with a 16 icon",
-  "5183\t841\t12 to the text, 4 for Checkbox",
-  "5193\t161\tLeading",
-  "5193\t621\tTile 8",
-  "5193\t1041\t—",
-  "5248\t401\tLabel line 20. Description wraps.",
-  "5248\t1041\tLabel Text/SM/Regular. Description and Count Text/XS/Regular.",
-  "5258\t161\tText",
-  "5258\t621\t—",
-  "5258\t841\t4 label to description",
-  "5313\t161\tChevron",
-  "5313\t401\t24 × 24",
-  "5313\t621\t—",
-  "5313\t841\t—",
-  "5313\t1041\t—",
-  "5386\t144\tColours",
-  "5443\t161\tPart",
-  "5443\t401\tToken",
-  "5443\t669\tOn",
-  "5443\t937\tRatio",
-  "5443\t1205\tNote",
-  "5486\t161\tLabel",
-  "5486\t417\ttext/primary",
-  "5486\t669\tbackground/surface",
-  "5486\t937\t19.80 : 1",
-  "5486\t1205\t17.36 on Hover",
-  "5531\t161\tLabel, Destructive",
-  "5531\t417\terror/main",
-  "5531\t669\tbackground/surface",
-  "5531\t937\t5.25 : 1",
-  "5531\t1205\t4.61 on Hover",
-  "5576\t161\tDescription, count",
-  "5576\t417\ttext/secondary",
-  "5576\t669\tbackground/surface",
-  "5576\t937\t7.80 : 1",
-  "5576\t1205\t6.84 on Hover",
-  "5621\t1205\t6.84 on Hover. Destructive icons use icon/error.",
-  "5631\t161\tIcon, chevron",
-  "5631\t417\ticon/secondary",
-  "5631\t669\tbackground/surface",
-  "5631\t937\t7.80 : 1",
-  "5686\t1205\tDisabled text is exempt. Icon uses icon/disabled.",
-  "5696\t161\tLabel, Disabled",
-  "5696\t417\ttext/disabled",
-  "5696\t669\tbackground/surface",
-  "5696\t937\t2.08 : 1",
-  "5751\t161\tTile",
-  "5751\t417\tbackground/muted",
-  "5751\t669\tbackground/surface",
-  "5751\t937\t—",
-  "5751\t1205\tBackground behind the 16 icon",
-  "5824\t144\tParts",
-  "5881\t161\tPart",
-  "5881\t421\tSpec",
-  "5924\t161\tHover",
-  "5924\t421\tbackground/hover fill. Pointer only, inside @media (hover: hover).",
-  "5969\t161\tFocus",
-  "5969\t421\t2px border/focus ring inside the item, radius shape/radius/sm. Keyboard only.",
-  "6014\t161\tDisabled",
-  "6014\t421\tLabel text/disabled, icon icon/disabled. Still focusable; can't be selected.",
-  "6059\t161\tDestructive",
-  "6059\t421\tLabel error/main. Set the swapped icon to icon/error.",
-  "6132\t144\tColour tokens",
-  "6192\t205\tbackground/hover",
-  "6192\t537\tborder/focus",
-  "6192\t869\terror/main",
-  "6192\t1201\tbackground/muted",
-  "6214\t205\tHover fill",
-  "6214\t537\tFocus ring",
-  "6214\t869\tDestructive label",
-  "6214\t1201\tTile fill",
-  "6393\t144\t06",
-  "6415\t688\tEvery pair passes AA, checked on Hover where contrast is lowest. Roles and keys follow the WAI-ARIA menu pattern.",
-  "6423\t144\tAccessibility",
-  "6511\t144\tContrast",
-  "6568\t161\tPair",
-  "6568\t473\tForeground",
-  "6568\t693\tBackground",
-  "6568\t913\tRatio",
-  "6568\t1073\tNeeds",
-  "6568\t1233\tResult",
-  "6614\t161\tLabel",
-  "6614\t913\t17.36 : 1",
-  "6614\t1073\t4.5 : 1",
-  "6615\t481\ttext/primary",
-  "6615\t701\tbackground/hover",
-  "6616\t1241\tPass",
-  "6665\t161\tLabel, Destructive",
-  "6665\t913\t4.61 : 1",
-  "6665\t1073\t4.5 : 1",
-  "6666\t481\terror/main",
-  "6666\t701\tbackground/hover",
-  "6667\t1241\tPass",
-  "6716\t161\tDescription, count",
-  "6716\t913\t6.84 : 1",
-  "6716\t1073\t4.5 : 1",
-  "6717\t481\ttext/secondary",
-  "6717\t701\tbackground/hover",
-  "6718\t1241\tPass",
-  "6767\t161\tIcon, chevron",
-  "6767\t913\t6.84 : 1",
-  "6767\t1073\t3 : 1",
-  "6768\t481\ticon/secondary",
-  "6768\t701\tbackground/hover",
-  "6769\t1241\tPass",
-  "6818\t161\tFocus ring",
-  "6818\t913\t6.77 : 1",
-  "6818\t1073\t3 : 1",
-  "6819\t481\tborder/focus",
-  "6819\t701\tbackground/surface",
-  "6820\t1241\tPass",
-  "6894\t144\tTarget size",
-  "6951\t161\tTarget",
-  "6951\t473\tSize",
-  "6951\t733\tNeeds (2.5.8)",
-  "6951\t993\tResult",
-  "6951\t1233\tNote",
-  "6996\t161\tItem",
-  "6996\t473\t280 × 40 at least",
-  "6996\t733\t24 × 24",
-  "6996\t1233\tThe whole item is the target",
-  "6998\t1001\tPass",
-  "7045\t161\tRadio",
-  "7045\t473\t24 × 24",
-  "7045\t733\t24 × 24",
-  "7045\t1233\tThe whole item selects it",
-  "7047\t1001\tPass",
-  "7094\t161\tCheckbox",
-  "7094\t473\t28 × 28",
-  "7094\t733\t24 × 24",
-  "7094\t1233\tThe whole item toggles it",
-  "7096\t1001\tPass",
-  "7169\t144\tScreen readers and keyboard",
-  "7238\t169\tUse menu roles.",
-  "7238\t503\tMove with the keyboard.",
-  "7238\t837\tAnnounce submenus.",
-  "7238\t1171\tKeep disabled items readable.",
-  "7270\t169\tItems are role=\"menuitem\". Radio items are menuitemradio and Checkbox items menuitemcheckbox, with aria-checked.",
-  "7270\t503\tArrow keys move focus, Home and End jump to the ends, typing a letter jumps to the next match. Enter or Space selects.",
-  "7270\t837\tItems with a chevron get aria-haspopup=\"menu\" and aria-expanded. Right opens the submenu, Left closes it.",
-  "7270\t1171\tDisabled items get aria-disabled=\"true\". They can take focus and are read out, but can't be selected.",
-  "7500\t144\t07",
-  "7530\t144\tContent",
-  "7550\t688\tLabels say what happens, in sentence case, on one line.",
-  "7631\t161\tRule",
-  "7631\t479\tDo",
-  "7631\t935\tDon’t",
-  "7685\t496\tDuplicate order",
-  "7685\t952\tOrder duplication",
-  "7701\t161\tLabel: start with a verb",
-  "7724\t507\tSays what the item does.",
-  "7724\t963\tReads like a heading.",
-  "7784\t496\tDownload invoice",
-  "7784\t952\tDownload Invoice",
-  "7800\t161\tCase: sentence case",
-  "7823\t507\tEasy to scan.",
-  "7823\t963\tTitle case is harder to scan.",
-  "7883\t496\tMark as paid",
-  "7883\t952\tMark this order as fully paid by the buyer",
-  "7899\t161\tLength: one line",
-  "7922\t507\tFits the menu.",
-  "7922\t963\tGets cut off.",
-  "8104\t144\t08",
-  "8126\t688\tUse it inside WizDropdownMenu for actions, choices and filters. For one or two actions, use buttons.",
-  "8134\t144\tUsage",
-  "8222\t144\tWhich control",
-  "8279\t161\tSituation",
-  "8279\t641\tUse",
-  "8322\t161\tActions on a row or page that don't fit as buttons",
-  "8322\t641\tWizMenuItem, Leading=Icon or None",
-  "8367\t161\tPicking one value from a short list",
-  "8367\t641\tWizMenuItem, Leading=Radio",
-  "8412\t161\tFiltering by several values",
-  "8412\t641\tWizMenuItem, Leading=Checkbox with Show count",
-  "8457\t161\tChoosing which table columns show",
-  "8457\t641\tWizColumnListItem",
-  "8502\t161\tOne or two actions",
-  "8502\t641\tWizButton",
-  "8575\t144\tDo and don't",
-  "8694\t1061\tView similar",
-  "8700\t393\tAdd note",
-  "8738\t1065\tAdd note",
-  "8744\t393\tDuplicate line item",
-  "8786\t393\tRemove from cart",
-  "8786\t1061\tView variants",
-  "8897\t193\tDo",
-  "8897\t861\tDon't",
-  "8925\t169\tPut destructive items last",
-  "8925\t837\tDon't mix leading types",
-  "8957\t169\tKeep them apart from safe actions.",
-  "8957\t837\tIcons, radios and checkboxes in one menu are hard to scan.",
-  "9077\t363\tWrite it yourself",
-  "9090\t1061\tAdd note",
-  "9101\t363\tName and description, then instructions, then a preview.",
-  "9114\t1061\tOpens the note editor",
-  "9152\t1061\tDuplicate line item",
-  "9165\t363\tGenerate with WizPilot",
-  "9176\t1061\tCopies the line with its options",
-  "9189\t363\tAnswer a few questions and WizPilot writes the skill.",
-  "9296\t193\tDo",
-  "9296\t861\tDon't",
-  "9324\t169\tAdd a description only when needed",
-  "9324\t837\tDon't describe every item",
-  "9356\t169\tFor example, when two items sound alike.",
-  "9356\t837\tDescriptions slow scanning. Most labels say enough.",
-  "9474\t1061\tView similar",
-  "9496\t393\tAdd note",
-  "9518\t1061\tAdd note",
-  "9540\t393\tDuplicate line item",
-  "9562\t1061\tView variants",
-  "9584\t393\tView product details",
-  "9606\t1061\tDuplicate line item",
-  "9695\t193\tDo",
-  "9695\t861\tDon't",
-  "9723\t169\tDisable items that could apply",
-  "9723\t837\tDon't fill a menu with disabled items",
-  "9755\t169\tPeople learn the action exists.",
-  "9755\t837\tHide the ones that never apply here.",
-  "9945\t144\tChangelog",
-  "10002\t161\tDate",
-  "10002\t341\tChange",
-  "10044\t341\tNew. Split out of WizDropdownMenu: Leading (None, Icon, Radio, Checkbox, Tile) × State (Default, Hover, Focus, Disabled) × Tone (Default, Destructive), 28 variants. Show description, Show count and Show chevron replace the menu-level toggles. Every WizDropdownMenu in the file now uses it.",
-  "10054\t161\t27 Nov, 2026"
+  "56\t80\tComposed › Context Menu",
+  "65\t941\tAdd note",
+  "136\t946\tNew arrivals",
+  "144\t64\tWizMenuItem",
+  "215\t941\tChandelier",
+  "216\t1225\t4,716",
+  "230\t64\tOne row in a menu: an action, a choice or a filter value. Optional icon, radio, checkbox or tile, description, count and chevron.",
+  "291\t951\tGenerate with WizPilot",
+  "321\t951\tAnswer a few questions and WizPilot writes the skill.",
+  "402\t64\tVariants",
+  "402\t168\tUses",
+  "402\t252\tMUI",
+  "402\t367\tUpdated",
+  "408\t941\tRemove from cart",
+  "424\t168\t6,503",
+  "424\t252\tMenuItem",
+  "424\t367\t27 Nov, 2026",
+  "587\t608\tWizMenuItem is one row in a WizDropdownMenu: an action, an option to pick, a filter to tick or a file format. Every list-style menu is built from it.",
+  "595\t64\tOverview",
+  "781\t647\tView similar",
+  "821\t647\tAdd note",
+  "861\t647\tView variants",
+  "901\t647\tDuplicate line item",
+  "941\t647\tView product details",
+  "981\t647\tAdd",
+  "1019\t647\tRemove from cart",
+  "1148\t88\tA WizDropdownMenu (Type=Actions) at 1×: seven WizMenuItems, the second in State=Hover.",
+  "1253\t97\tUse it when",
+  "1253\t765\tDon't use it for",
+  "1301\t125\tBuilding or editing a row inside WizDropdownMenu.",
+  "1301\t793\tA list of records on a page: use WizListItem.",
+  "1345\t125\tA row needs Hover, Focus or Disabled.",
+  "1345\t793\tNavigation between pages: use the side nav.",
+  "1389\t125\tA row is destructive, like Remove or Delete.",
+  "1389\t793\tA standalone checkbox or radio in a form: use WizCheckbox or WizRadio.",
+  "1433\t125\tYou need one more option than the menu shows.",
+  "1433\t793\tA row with its own buttons: use WizListItem.",
+  "1546\t116\tLives inside a menu",
+  "1570\t116\tUse WizMenuItem through WizDropdownMenu. Each menu Type sets the item density for you; don't build menus from loose items.",
+  "1773\t608\tLeading (None, Icon, Radio, Checkbox, Tile) × State (Default, Hover, Focus, Disabled), plus Tone=Destructive for None and Icon. 28 variants.",
+  "1781\t64\tVariants",
+  "1925\t70\tLeading=Icon",
+  "1925\t390\tLeading=None",
+  "1925\t710\tLeading=Radio",
+  "1925\t1030\tLeading=Checkbox",
+  "1963\t406\tRename cart",
+  "1963\t762\tPrice: low to high",
+  "1965\t118\tAdd note",
+  "1971\t1078\tChandelier",
+  "1972\t1264\t4,926",
+  "1987\t762\tCheapest first",
+  "2045\t70\tLeading=Tile",
+  "2087\t126\tWrite it yourself",
+  "2111\t126\tName and description, then instructions.",
+  "2228\t88\tEach Leading at 1×, with its usual properties on.",
+  "2356\t70\tState=Default",
+  "2356\t390\tState=Hover",
+  "2356\t710\tState=Focus",
+  "2356\t1030\tState=Disabled",
+  "2396\t118\tAdd note",
+  "2396\t438\tAdd note",
+  "2396\t758\tAdd note",
+  "2396\t1078\tAdd note",
+  "2458\t70\tTone=Destructive",
+  "2496\t118\tRemove from cart",
+  "2593\t88\tStates and Tone at 1×. Hover is pointer only. Focus is an inset ring so the menu doesn't clip it.",
+  "2800\t64\tAnatomy",
+  "2820\t608\tSix parts. Only the label is always there.",
+  "3090\t496\tAdd note",
+  "3138\t496\tVisible to your team",
+  "3357\t88\tWizMenuItem at 2×: Leading=Icon with Show description, Show count and Show chevron on.",
+  "3454\t89\tWIZMENUITEM · PARTS",
+  "3490\t125\tItem",
+  "3491\t164\tRequired",
+  "3514\t125\tFills the menu. Padding 8 / 16; Checkbox 12 / 16; Tile 12. 24 between the text and count or chevron. No fill until Hover.",
+  "3554\t125\tLeading",
+  "3555\t186\tOptional",
+  "3578\t125\tIcon (20px, icon/secondary), Radio, Checkbox or Tile (32px). None drops it. 12 before the text, 4 for Checkbox.",
+  "3618\t125\tLabel",
+  "3619\t170\tRequired",
+  "3642\t125\tText/SM/Regular, text/primary. error/main when Tone=Destructive.",
+  "3682\t125\tDescription",
+  "3683\t212\tOptional",
+  "3706\t125\tShow description. Text/XS/Regular, text/secondary, 4 under the label. Wraps.",
+  "3746\t125\tCount",
+  "3747\t175\tOptional",
+  "3770\t125\tShow count. Text/XS/Regular, text/secondary. For filters.",
+  "3810\t125\tChevron",
+  "3811\t191\tOptional",
+  "3834\t125\tShow chevron. Only when the item opens a submenu.",
+  "4054\t64\tProperties",
+  "4074\t608\tEvery Figma property and what it does. Hover and Focus follow interaction.",
+  "4155\t81\tProperty",
+  "4155\t301\tDefault",
+  "4155\t541\tWhat it does",
+  "4198\t541\tNone, Icon, Radio, Checkbox or Tile. Radio and Checkbox show the selection. Menu checkboxes stay Orange on purpose; the standalone WizCheckbox default is Black.",
+  "4208\t81\tLeading",
+  "4209\t309\tIcon",
+  "4266\t81\tLabel",
+  "4266\t541\tThe item text. Keep it to a verb or a value.",
+  "4267\t309\tView similar",
+  "4317\t81\tShow description",
+  "4317\t541\tAdds a second line under the label.",
+  "4318\t309\tOff",
+  "4368\t81\tShow count",
+  "4368\t541\tCount on the right. For filter options.",
+  "4369\t309\tOff",
+  "4419\t81\tShow chevron",
+  "4419\t541\tThe item opens a submenu.",
+  "4420\t309\tOff",
+  "4470\t81\tTile background",
+  "4470\t541\tLeading=Tile only. The grey square behind the tile; turn it off for coloured file icons or thumbnails (Export menu).",
+  "4521\t81\tIcon",
+  "4521\t541\tThe 20px icon when Leading=Icon.",
+  "4522\t309\tEdit",
+  "4572\t81\tTone",
+  "4572\t541\tDestructive for delete and remove.",
+  "4573\t309\tDefault",
+  "4623\t81\tState",
+  "4623\t541\tHover and Focus come from the component. Disabled blocks selection.",
+  "4624\t309\tDefault",
+  "4835\t64\tSpecs",
+  "4855\t608\tSizes, spacing and colour tokens. The item has no fill until Hover.",
+  "4923\t64\tSize",
+  "4980\t81\tPart",
+  "4980\t321\tSize",
+  "4980\t541\tPadding",
+  "4980\t761\tGap",
+  "4980\t961\tText",
+  "5023\t321\tFills the menu (280 in the component). Hugs its height: 36, Radio 40, Checkbox 52, Tile 56.",
+  "5043\t541\t8 / 16 (spacing/2 · spacing/4). Checkbox 12 / 16. Tile 12.",
+  "5053\t81\tItem",
+  "5053\t761\t24 to count and chevron",
+  "5128\t321\tIcon 20, Radio 24, Checkbox 28, Tile 32 with a 16 icon",
+  "5128\t761\t12 to the text, 4 for Checkbox",
+  "5138\t81\tLeading",
+  "5138\t541\tTile 8",
+  "5193\t321\tLabel line 20. Description wraps.",
+  "5193\t961\tLabel Text/SM/Regular. Description and Count Text/XS/Regular.",
+  "5203\t81\tText",
+  "5203\t761\t4 label to description",
+  "5258\t81\tChevron",
+  "5258\t321\t24 × 24",
+  "5331\t64\tColours",
+  "5388\t81\tPart",
+  "5388\t321\tToken",
+  "5388\t857\tRatio",
+  "5388\t1125\tNote",
+  "5431\t81\tLabel",
+  "5431\t337\ttext/primary",
+  "5431\t589\tbackground/surface",
+  "5431\t857\t19.80 : 1",
+  "5431\t1125\t17.36 on Hover",
+  "5476\t81\tLabel, Destructive",
+  "5476\t337\terror/main",
+  "5476\t589\tbackground/surface",
+  "5476\t857\t5.25 : 1",
+  "5476\t1125\t4.61 on Hover",
+  "5521\t81\tDescription, count",
+  "5521\t337\ttext/secondary",
+  "5521\t589\tbackground/surface",
+  "5521\t857\t7.80 : 1",
+  "5521\t1125\t6.84 on Hover",
+  "5566\t1125\t6.84 on Hover. Destructive icons use icon/error.",
+  "5576\t81\tIcon, chevron",
+  "5576\t337\ticon/secondary",
+  "5576\t589\tbackground/surface",
+  "5576\t857\t7.80 : 1",
+  "5631\t1125\tDisabled text is exempt. Icon uses icon/disabled.",
+  "5641\t81\tLabel, Disabled",
+  "5641\t337\ttext/disabled",
+  "5641\t589\tbackground/surface",
+  "5641\t857\t2.08 : 1",
+  "5696\t81\tTile",
+  "5696\t337\tbackground/muted",
+  "5696\t589\tbackground/surface",
+  "5696\t1125\tBackground behind the 16 icon",
+  "5769\t64\tParts",
+  "5826\t81\tPart",
+  "5826\t341\tSpec",
+  "5869\t81\tHover",
+  "5869\t341\tbackground/hover fill. Pointer only, inside @media (hover: hover).",
+  "5914\t81\tFocus",
+  "5914\t341\t2px border/focus ring inside the item, radius shape/radius/sm. Keyboard only.",
+  "5959\t81\tDisabled",
+  "5959\t341\tLabel text/disabled, icon icon/disabled. Still focusable; can't be selected.",
+  "6004\t81\tDestructive",
+  "6004\t341\tLabel error/main. Set the swapped icon to icon/error.",
+  "6077\t64\tColour tokens",
+  "6137\t125\tbackground/hover",
+  "6137\t457\tborder/focus",
+  "6137\t789\terror/main",
+  "6137\t1121\tbackground/muted",
+  "6159\t125\tHover fill",
+  "6159\t457\tFocus ring",
+  "6159\t789\tDestructive label",
+  "6159\t1121\tTile fill (when Tile background is on)",
+  "6360\t608\tEvery pair passes AA, checked on Hover where contrast is lowest. Roles and keys follow the WAI-ARIA menu pattern.",
+  "6368\t64\tAccessibility",
+  "6456\t64\tContrast",
+  "6513\t81\tPair",
+  "6513\t393\tForeground",
+  "6513\t613\tBackground",
+  "6513\t833\tRatio",
+  "6513\t993\tNeeds",
+  "6513\t1153\tResult",
+  "6559\t81\tLabel",
+  "6559\t833\t17.36 : 1",
+  "6559\t993\t4.5 : 1",
+  "6560\t401\ttext/primary",
+  "6560\t621\tbackground/hover",
+  "6561\t1161\tPass",
+  "6610\t81\tLabel, Destructive",
+  "6610\t833\t4.61 : 1",
+  "6610\t993\t4.5 : 1",
+  "6611\t401\terror/main",
+  "6611\t621\tbackground/hover",
+  "6612\t1161\tPass",
+  "6661\t81\tDescription, count",
+  "6661\t833\t6.84 : 1",
+  "6661\t993\t4.5 : 1",
+  "6662\t401\ttext/secondary",
+  "6662\t621\tbackground/hover",
+  "6663\t1161\tPass",
+  "6712\t81\tIcon, chevron",
+  "6712\t833\t6.84 : 1",
+  "6712\t993\t3 : 1",
+  "6713\t401\ticon/secondary",
+  "6713\t621\tbackground/hover",
+  "6714\t1161\tPass",
+  "6763\t81\tFocus ring",
+  "6763\t833\t6.77 : 1",
+  "6763\t993\t3 : 1",
+  "6764\t401\tborder/focus",
+  "6764\t621\tbackground/surface",
+  "6765\t1161\tPass",
+  "6839\t64\tTarget size",
+  "6896\t81\tTarget",
+  "6896\t393\tSize",
+  "6896\t653\tNeeds (2.5.8)",
+  "6896\t913\tResult",
+  "6896\t1153\tNote",
+  "6941\t81\tItem",
+  "6941\t393\t280 × 36 at least",
+  "6941\t653\t24 × 24",
+  "6941\t1153\tThe whole item is the target",
+  "6943\t921\tPass",
+  "6990\t81\tRadio",
+  "6990\t393\t24 × 24",
+  "6990\t653\t24 × 24",
+  "6990\t1153\tThe whole item selects it",
+  "6992\t921\tPass",
+  "7039\t81\tCheckbox",
+  "7039\t393\t28 × 28",
+  "7039\t653\t24 × 24",
+  "7039\t1153\tThe whole item toggles it",
+  "7041\t921\tPass",
+  "7114\t64\tScreen readers and keyboard",
+  "7183\t89\tUse menu roles.",
+  "7183\t423\tMove with the keyboard.",
+  "7183\t757\tAnnounce submenus.",
+  "7183\t1091\tKeep disabled items readable.",
+  "7215\t89\tItems are role=\"menuitem\". Radio items are menuitemradio and Checkbox items menuitemcheckbox, with aria-checked.",
+  "7215\t423\tArrow keys move focus, Home and End jump to the ends, typing a letter jumps to the next match. Enter or Space selects.",
+  "7215\t757\tItems with a chevron get aria-haspopup=\"menu\" and aria-expanded. Right opens the submenu, Left closes it.",
+  "7215\t1091\tDisabled items get aria-disabled=\"true\". They can take focus and are read out, but can't be selected.",
+  "7475\t64\tContent",
+  "7495\t608\tLabels say what happens, in sentence case, on one line.",
+  "7576\t81\tRule",
+  "7576\t855\tDon’t",
+  "7628\t416\tDuplicate order",
+  "7628\t872\tOrder duplication",
+  "7644\t81\tLabel: start with a verb",
+  "7665\t427\tSays what the item does.",
+  "7665\t883\tReads like a heading.",
+  "7723\t416\tDownload invoice",
+  "7723\t872\tDownload Invoice",
+  "7739\t81\tCase: sentence case",
+  "7760\t427\tEasy to scan.",
+  "7760\t883\tTitle case is harder to scan.",
+  "7818\t416\tMark as paid",
+  "7818\t872\tMark this order as fully paid by the buyer",
+  "7834\t81\tLength: one line",
+  "7855\t427\tFits the menu.",
+  "7855\t883\tGets cut off.",
+  "8059\t608\tUse it inside WizDropdownMenu for actions, choices and filters. For one or two actions, use buttons.",
+  "8067\t64\tUsage",
+  "8155\t64\tWhich control",
+  "8212\t81\tSituation",
+  "8212\t561\tUse",
+  "8255\t81\tActions on a row or page that don't fit as buttons",
+  "8255\t561\tWizMenuItem, Leading=Icon or None",
+  "8300\t81\tPicking one value from a short list",
+  "8300\t561\tWizMenuItem, Leading=Radio",
+  "8345\t81\tFiltering by several values",
+  "8345\t561\tWizMenuItem, Leading=Checkbox with Show count",
+  "8390\t81\tChoosing which table columns show",
+  "8390\t561\tWizColumnListItem",
+  "8435\t81\tOne or two actions",
+  "8435\t561\tWizButton",
+  "8508\t64\tDo and don't",
+  "8629\t981\tView similar",
+  "8637\t313\tAdd note",
+  "8669\t985\tAdd note",
+  "8677\t313\tDuplicate line item",
+  "8715\t313\tRemove from cart",
+  "8715\t981\tView variants",
+  "8830\t781\tDon't",
+  "8858\t89\tPut destructive items last",
+  "8858\t757\tDon't mix leading types",
+  "8890\t89\tKeep them apart from safe actions.",
+  "8890\t757\tIcons, radios and checkboxes in one menu are hard to scan.",
+  "9010\t282\tWrite it yourself",
+  "9025\t981\tAdd note",
+  "9034\t282\tName and description, then instructions, then a preview.",
+  "9049\t981\tOpens the note editor",
+  "9083\t981\tDuplicate line item",
+  "9098\t282\tGenerate with WizPilot",
+  "9107\t981\tCopies the line with its options",
+  "9122\t282\tAnswer a few questions and WizPilot writes the skill.",
+  "9229\t781\tDon't",
+  "9257\t89\tAdd a description only when needed",
+  "9257\t757\tDon't describe every item",
+  "9289\t89\tFor example, when two items sound alike.",
+  "9289\t757\tDescriptions slow scanning. Most labels say enough.",
+  "9413\t981\tView similar",
+  "9433\t313\tAdd note",
+  "9453\t981\tAdd note",
+  "9473\t313\tDuplicate line item",
+  "9493\t981\tView variants",
+  "9513\t313\tView product details",
+  "9533\t981\tDuplicate line item",
+  "9628\t781\tDon't",
+  "9656\t89\tDisable items that could apply",
+  "9656\t757\tDon't fill a menu with disabled items",
+  "9688\t89\tPeople learn the action exists.",
+  "9688\t757\tHide the ones that never apply here.",
+  "9878\t64\tChangelog",
+  "9935\t81\tDate",
+  "9935\t261\tChange",
+  "9977\t81\t18 Dec, 2026",
+  "9977\t261\tIcon, None and Radio padding 10 → 8 (spacing/2): rows 36, Radio 40. New Tile background boolean (default on). Menu checkboxes confirmed Orange.",
+  "10021\t261\tNew. Split out of WizDropdownMenu: Leading (None, Icon, Radio, Checkbox, Tile) × State (Default, Hover, Focus, Disabled) × Tone (Default, Destructive), 28 variants. Show description, Show count and Show chevron replace the menu-level toggles. Every WizDropdownMenu in the file now uses it.",
+  "10031\t81\t27 Nov, 2026"
  ],
  "renderOverflow": {}
 }

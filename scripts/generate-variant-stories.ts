@@ -16,6 +16,8 @@ const DATA = resolve(root, "design-data/components");
 interface Def {
   type: "VARIANT" | "TEXT" | "BOOLEAN" | "INSTANCE_SWAP";
   default: string | boolean;
+  /** INSTANCE_SWAP: the default component's name, e.g. "search". */
+  defaultName?: string;
 }
 interface Data {
   name: string;
@@ -60,8 +62,11 @@ for (const name of names) {
   const data = JSON.parse(readFileSync(file, "utf8")) as Data;
   const defaults = Object.fromEntries(
     Object.entries(data.defs)
-      .filter(([, d]) => d.type === "TEXT" || d.type === "BOOLEAN")
-      .map(([k, d]) => [k, d.default]),
+      .filter(
+        ([, d]) => d.type === "TEXT" || d.type === "BOOLEAN" || d.type === "INSTANCE_SWAP",
+      )
+      // An instance swap is passed as its default component's name (an icon name, say).
+      .map(([k, d]) => [k, d.type === "INSTANCE_SWAP" ? (d.defaultName ?? "") : d.default]),
   );
   const used = new Set<string>();
   const stories = data.variants.map((v) => {
