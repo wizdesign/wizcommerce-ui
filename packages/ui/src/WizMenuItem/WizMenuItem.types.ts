@@ -21,6 +21,11 @@ export interface WizMenuItemProps extends Omit<
   icon?: WizIconComponent;
   /** Leading=Tile only: an image for the tile instead of an icon, e.g. a product thumbnail. */
   image?: string;
+  /**
+   * Figma `Tile background` (Leading=Tile only): the background/muted square behind the tile.
+   * Turn it off for coloured file icons and thumbnails. Default true.
+   */
+  tileBackground?: boolean;
   /** Leading=Radio or Checkbox: whether the option is picked. */
   checked?: boolean;
   /** Figma `Show description`: a second, smaller line under the label. Use only when needed. */
