@@ -16,6 +16,7 @@ const mapping: FigmaMapping = {
         description={p["Show description"] === true ? String(p.Description) : undefined}
         count={p["Show count"] === true ? String(p.Count) : undefined}
         submenu={p["Show chevron"] === true}
+        tileBackground={p["Tile background"] !== false}
       >
         {String(p.Label)}
       </WizMenuItem>

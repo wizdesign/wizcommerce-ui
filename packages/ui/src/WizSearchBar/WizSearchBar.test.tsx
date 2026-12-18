@@ -1,4 +1,4 @@
-import { render, screen } from "@testing-library/react";
+import { fireEvent, render, screen } from "@testing-library/react";
 import userEvent from "@testing-library/user-event";
 import { useState } from "react";
 import { WizSearchBar } from "./WizSearchBar";
@@ -38,6 +38,22 @@ describe("WizSearchBar", () => {
     expect(onSearch).toHaveBeenCalledWith("lamp");
     await user.keyboard("{Escape}");
     expect(box).toHaveValue("");
+  });
+
+  it("ignores the Enter that confirms an IME composition", () => {
+    const onSearch = vi.fn();
+    render(
+      <WizSearchBar
+        placeholder="Search products"
+        defaultValue="とうきょう"
+        onSearch={onSearch}
+      />,
+    );
+    const box = screen.getByRole("searchbox");
+    fireEvent.keyDown(box, { key: "Enter", isComposing: true });
+    expect(onSearch).not.toHaveBeenCalled();
+    fireEvent.keyDown(box, { key: "Enter" });
+    expect(onSearch).toHaveBeenCalledWith("とうきょう");
   });
 
   it("works controlled", async () => {

@@ -9,6 +9,51 @@
     }
   },
   {
+    "variant": "Variant=Outlined, Size=sm, State=Has value, Label placement=Above",
+    "nodeId": "456:50",
+    "file": "variant-outlined-size-sm-state-has-value-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=sm, State=Has value, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=sm, State=Focused, Label placement=Above",
+    "nodeId": "456:57",
+    "file": "variant-outlined-size-sm-state-focused-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=sm, State=Focused, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=sm, State=Error, Label placement=Above",
+    "nodeId": "456:64",
+    "file": "variant-outlined-size-sm-state-error-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=sm, State=Error, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=sm, State=Disabled, Label placement=Above",
+    "nodeId": "456:71",
+    "file": "variant-outlined-size-sm-state-disabled-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=sm, State=Disabled, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=md, State=Empty, Label placement=Above",
+    "nodeId": "456:78",
+    "file": "variant-outlined-size-md-state-empty-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=md, State=Empty, Label placement=Above"
+    }
+  },
+  {
     "variant": "Variant=Outlined, Size=md, State=Has value, Label placement=Above",
     "nodeId": "456:85",
     "file": "variant-outlined-size-md-state-has-value-label-placement-above.png",
@@ -36,6 +81,51 @@
     }
   },
   {
+    "variant": "Variant=Outlined, Size=md, State=Disabled, Label placement=Above",
+    "nodeId": "456:106",
+    "file": "variant-outlined-size-md-state-disabled-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=md, State=Disabled, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=lg, State=Empty, Label placement=Above",
+    "nodeId": "456:113",
+    "file": "variant-outlined-size-lg-state-empty-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=lg, State=Empty, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=lg, State=Has value, Label placement=Above",
+    "nodeId": "456:120",
+    "file": "variant-outlined-size-lg-state-has-value-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=lg, State=Has value, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=lg, State=Focused, Label placement=Above",
+    "nodeId": "456:127",
+    "file": "variant-outlined-size-lg-state-focused-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=lg, State=Focused, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=lg, State=Error, Label placement=Above",
+    "nodeId": "456:134",
+    "file": "variant-outlined-size-lg-state-error-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=lg, State=Error, Label placement=Above"
+    }
+  },
+  {
     "variant": "Variant=Outlined, Size=lg, State=Disabled, Label placement=Above",
     "nodeId": "456:141",
     "file": "variant-outlined-size-lg-state-disabled-label-placement-above.png",
@@ -45,12 +135,57 @@
     }
   },
   {
-    "variant": "Variant=Outlined, Size=md, State=Read only, Label placement=Above",
-    "nodeId": "60530:333414",
-    "file": "variant-outlined-size-md-state-read-only-label-placement-above.png",
+    "variant": "Variant=Filled, Size=sm, State=Empty, Label placement=Above",
+    "nodeId": "456:148",
+    "file": "variant-filled-size-sm-state-empty-label-placement-above.png",
     "story": {
       "title": "Molecules/WizInput/Figma variants",
-      "name": "Variant=Outlined, Size=md, State=Read only, Label placement=Above"
+      "name": "Variant=Filled, Size=sm, State=Empty, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=sm, State=Has value, Label placement=Above",
+    "nodeId": "456:155",
+    "file": "variant-filled-size-sm-state-has-value-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=sm, State=Has value, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=sm, State=Focused, Label placement=Above",
+    "nodeId": "456:162",
+    "file": "variant-filled-size-sm-state-focused-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=sm, State=Focused, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=sm, State=Error, Label placement=Above",
+    "nodeId": "456:169",
+    "file": "variant-filled-size-sm-state-error-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=sm, State=Error, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=sm, State=Disabled, Label placement=Above",
+    "nodeId": "456:176",
+    "file": "variant-filled-size-sm-state-disabled-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=sm, State=Disabled, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=md, State=Empty, Label placement=Above",
+    "nodeId": "456:183",
+    "file": "variant-filled-size-md-state-empty-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=md, State=Empty, Label placement=Above"
     }
   },
   {
@@ -63,6 +198,15 @@
     }
   },
   {
+    "variant": "Variant=Filled, Size=md, State=Focused, Label placement=Above",
+    "nodeId": "456:197",
+    "file": "variant-filled-size-md-state-focused-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=md, State=Focused, Label placement=Above"
+    }
+  },
+  {
     "variant": "Variant=Filled, Size=md, State=Error, Label placement=Above",
     "nodeId": "456:204",
     "file": "variant-filled-size-md-state-error-label-placement-above.png",
@@ -72,12 +216,75 @@
     }
   },
   {
-    "variant": "Variant=Outlined, Size=md, State=Has value, Label placement=Inline",
-    "nodeId": "473:227",
-    "file": "variant-outlined-size-md-state-has-value-label-placement-inline.png",
+    "variant": "Variant=Filled, Size=md, State=Disabled, Label placement=Above",
+    "nodeId": "456:211",
+    "file": "variant-filled-size-md-state-disabled-label-placement-above.png",
     "story": {
       "title": "Molecules/WizInput/Figma variants",
-      "name": "Variant=Outlined, Size=md, State=Has value, Label placement=Inline"
+      "name": "Variant=Filled, Size=md, State=Disabled, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=lg, State=Empty, Label placement=Above",
+    "nodeId": "456:218",
+    "file": "variant-filled-size-lg-state-empty-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=lg, State=Empty, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=lg, State=Has value, Label placement=Above",
+    "nodeId": "456:225",
+    "file": "variant-filled-size-lg-state-has-value-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=lg, State=Has value, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=lg, State=Focused, Label placement=Above",
+    "nodeId": "456:232",
+    "file": "variant-filled-size-lg-state-focused-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=lg, State=Focused, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=lg, State=Error, Label placement=Above",
+    "nodeId": "456:239",
+    "file": "variant-filled-size-lg-state-error-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=lg, State=Error, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=lg, State=Disabled, Label placement=Above",
+    "nodeId": "456:246",
+    "file": "variant-filled-size-lg-state-disabled-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=lg, State=Disabled, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=sm, State=Empty, Label placement=Inline",
+    "nodeId": "473:191",
+    "file": "variant-outlined-size-sm-state-empty-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=sm, State=Empty, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=sm, State=Has value, Label placement=Inline",
+    "nodeId": "473:197",
+    "file": "variant-outlined-size-sm-state-has-value-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=sm, State=Has value, Label placement=Inline"
     }
   },
   {
@@ -90,12 +297,345 @@
     }
   },
   {
+    "variant": "Variant=Outlined, Size=sm, State=Error, Label placement=Inline",
+    "nodeId": "473:209",
+    "file": "variant-outlined-size-sm-state-error-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=sm, State=Error, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=sm, State=Disabled, Label placement=Inline",
+    "nodeId": "473:215",
+    "file": "variant-outlined-size-sm-state-disabled-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=sm, State=Disabled, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=md, State=Empty, Label placement=Inline",
+    "nodeId": "473:221",
+    "file": "variant-outlined-size-md-state-empty-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=md, State=Empty, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=md, State=Has value, Label placement=Inline",
+    "nodeId": "473:227",
+    "file": "variant-outlined-size-md-state-has-value-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=md, State=Has value, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=md, State=Focused, Label placement=Inline",
+    "nodeId": "473:233",
+    "file": "variant-outlined-size-md-state-focused-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=md, State=Focused, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=md, State=Error, Label placement=Inline",
+    "nodeId": "473:239",
+    "file": "variant-outlined-size-md-state-error-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=md, State=Error, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=md, State=Disabled, Label placement=Inline",
+    "nodeId": "473:245",
+    "file": "variant-outlined-size-md-state-disabled-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=md, State=Disabled, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=lg, State=Empty, Label placement=Inline",
+    "nodeId": "473:251",
+    "file": "variant-outlined-size-lg-state-empty-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=lg, State=Empty, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=lg, State=Has value, Label placement=Inline",
+    "nodeId": "473:257",
+    "file": "variant-outlined-size-lg-state-has-value-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=lg, State=Has value, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=lg, State=Focused, Label placement=Inline",
+    "nodeId": "473:263",
+    "file": "variant-outlined-size-lg-state-focused-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=lg, State=Focused, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=lg, State=Error, Label placement=Inline",
+    "nodeId": "473:269",
+    "file": "variant-outlined-size-lg-state-error-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=lg, State=Error, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=lg, State=Disabled, Label placement=Inline",
+    "nodeId": "473:275",
+    "file": "variant-outlined-size-lg-state-disabled-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=lg, State=Disabled, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=sm, State=Empty, Label placement=Inline",
+    "nodeId": "473:281",
+    "file": "variant-filled-size-sm-state-empty-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=sm, State=Empty, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=sm, State=Has value, Label placement=Inline",
+    "nodeId": "473:287",
+    "file": "variant-filled-size-sm-state-has-value-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=sm, State=Has value, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=sm, State=Focused, Label placement=Inline",
+    "nodeId": "473:293",
+    "file": "variant-filled-size-sm-state-focused-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=sm, State=Focused, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=sm, State=Error, Label placement=Inline",
+    "nodeId": "473:299",
+    "file": "variant-filled-size-sm-state-error-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=sm, State=Error, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=sm, State=Disabled, Label placement=Inline",
+    "nodeId": "473:305",
+    "file": "variant-filled-size-sm-state-disabled-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=sm, State=Disabled, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=md, State=Empty, Label placement=Inline",
+    "nodeId": "473:311",
+    "file": "variant-filled-size-md-state-empty-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=md, State=Empty, Label placement=Inline"
+    }
+  },
+  {
     "variant": "Variant=Filled, Size=md, State=Has value, Label placement=Inline",
     "nodeId": "473:317",
     "file": "variant-filled-size-md-state-has-value-label-placement-inline.png",
     "story": {
       "title": "Molecules/WizInput/Figma variants",
       "name": "Variant=Filled, Size=md, State=Has value, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=md, State=Focused, Label placement=Inline",
+    "nodeId": "473:323",
+    "file": "variant-filled-size-md-state-focused-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=md, State=Focused, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=md, State=Error, Label placement=Inline",
+    "nodeId": "473:329",
+    "file": "variant-filled-size-md-state-error-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=md, State=Error, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=md, State=Disabled, Label placement=Inline",
+    "nodeId": "473:335",
+    "file": "variant-filled-size-md-state-disabled-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=md, State=Disabled, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=lg, State=Empty, Label placement=Inline",
+    "nodeId": "473:341",
+    "file": "variant-filled-size-lg-state-empty-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=lg, State=Empty, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=lg, State=Has value, Label placement=Inline",
+    "nodeId": "473:347",
+    "file": "variant-filled-size-lg-state-has-value-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=lg, State=Has value, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=lg, State=Focused, Label placement=Inline",
+    "nodeId": "473:353",
+    "file": "variant-filled-size-lg-state-focused-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=lg, State=Focused, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=lg, State=Error, Label placement=Inline",
+    "nodeId": "473:359",
+    "file": "variant-filled-size-lg-state-error-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=lg, State=Error, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=lg, State=Disabled, Label placement=Inline",
+    "nodeId": "473:365",
+    "file": "variant-filled-size-lg-state-disabled-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=lg, State=Disabled, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=sm, State=Read only, Label placement=Above",
+    "nodeId": "60530:333407",
+    "file": "variant-outlined-size-sm-state-read-only-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=sm, State=Read only, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=md, State=Read only, Label placement=Above",
+    "nodeId": "60530:333414",
+    "file": "variant-outlined-size-md-state-read-only-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=md, State=Read only, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=lg, State=Read only, Label placement=Above",
+    "nodeId": "60530:333421",
+    "file": "variant-outlined-size-lg-state-read-only-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=lg, State=Read only, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=sm, State=Read only, Label placement=Above",
+    "nodeId": "60530:333428",
+    "file": "variant-filled-size-sm-state-read-only-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=sm, State=Read only, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=md, State=Read only, Label placement=Above",
+    "nodeId": "60530:333435",
+    "file": "variant-filled-size-md-state-read-only-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=md, State=Read only, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=lg, State=Read only, Label placement=Above",
+    "nodeId": "60530:333442",
+    "file": "variant-filled-size-lg-state-read-only-label-placement-above.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=lg, State=Read only, Label placement=Above"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=sm, State=Read only, Label placement=Inline",
+    "nodeId": "60530:333449",
+    "file": "variant-outlined-size-sm-state-read-only-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=sm, State=Read only, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=md, State=Read only, Label placement=Inline",
+    "nodeId": "60530:333457",
+    "file": "variant-outlined-size-md-state-read-only-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=md, State=Read only, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Outlined, Size=lg, State=Read only, Label placement=Inline",
+    "nodeId": "60530:333465",
+    "file": "variant-outlined-size-lg-state-read-only-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Outlined, Size=lg, State=Read only, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=sm, State=Read only, Label placement=Inline",
+    "nodeId": "60530:333473",
+    "file": "variant-filled-size-sm-state-read-only-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=sm, State=Read only, Label placement=Inline"
+    }
+  },
+  {
+    "variant": "Variant=Filled, Size=md, State=Read only, Label placement=Inline",
+    "nodeId": "60530:333481",
+    "file": "variant-filled-size-md-state-read-only-label-placement-inline.png",
+    "story": {
+      "title": "Molecules/WizInput/Figma variants",
+      "name": "Variant=Filled, Size=md, State=Read only, Label placement=Inline"
     }
   },
   {

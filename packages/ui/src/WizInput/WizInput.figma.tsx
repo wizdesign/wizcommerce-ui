@@ -1,7 +1,13 @@
 import type { FigmaMapping } from "../_story/figma";
 import { SearchIcon } from "@wizdesign/icons/SearchIcon";
 import { EyeIcon } from "@wizdesign/icons/EyeIcon";
+import type { WizIconComponent } from "@wizdesign/icons";
 import { WizInput } from "./WizInput";
+
+// Figma's Leading / Trailing icon swap, by icon name. Defaults: search, eye.
+const SWAP: Record<string, WizIconComponent> = { search: SearchIcon, eye: EyeIcon };
+const swap = (name: string | boolean | undefined, fallback: WizIconComponent) =>
+  SWAP[String(name)] ?? fallback;
 
 const mapping: FigmaMapping = {
   render: (p) => {
@@ -24,8 +30,12 @@ const mapping: FigmaMapping = {
         error={error}
         disabled={p.State === "Disabled"}
         readOnly={p.State === "Read only"}
-        iconLeft={p["Leading icon"] === true ? SearchIcon : undefined}
-        iconRight={p["Trailing icon"] === true ? EyeIcon : undefined}
+        iconLeft={
+          p["Leading icon"] === true ? swap(p["Leading icon swap"], SearchIcon) : undefined
+        }
+        iconRight={
+          p["Trailing icon"] === true ? swap(p["Trailing icon swap"], EyeIcon) : undefined
+        }
       />
     );
   },
