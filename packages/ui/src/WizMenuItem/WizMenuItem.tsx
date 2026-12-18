@@ -34,7 +34,7 @@ const Root = styled(MenuItem, { shouldForwardProp: omitProps("leading", "tone") 
     width: "100%",
     padding: tile
       ? wizSpace(3)
-      : `${leading === "checkbox" ? wizSpace(3) : "10px"} ${wizSpace(4)}`,
+      : `${leading === "checkbox" ? wizSpace(3) : wizSpace(2)} ${wizSpace(4)}`,
     background: "transparent",
     color: tok(danger ? "error/main" : "text/primary"),
     whiteSpace: "normal",

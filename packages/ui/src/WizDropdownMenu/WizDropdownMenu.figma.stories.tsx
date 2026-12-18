@@ -14,7 +14,7 @@ export const TypeActions: StoryObj = {
   ...figmaStory(
     mapping,
     { "Show breakdown": true, "Show CSV": true, Type: "Actions" },
-    { w: 242, h: 320 },
+    { w: 242, h: 292 },
   ),
   name: "Type=Actions",
 };
@@ -22,7 +22,7 @@ export const TypeChoices: StoryObj = {
   ...figmaStory(
     mapping,
     { "Show breakdown": true, "Show CSV": true, Type: "Choices" },
-    { w: 381, h: 388 },
+    { w: 381, h: 364 },
   ),
   name: "Type=Choices",
 };
@@ -54,7 +54,7 @@ export const TypeDateRange: StoryObj = {
   ...figmaStory(
     mapping,
     { "Show breakdown": true, "Show CSV": true, Type: "Date range" },
-    { w: 320, h: 496 },
+    { w: 320, h: 476 },
   ),
   name: "Type=Date range",
 };

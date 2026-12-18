@@ -79,16 +79,11 @@ const Root = styled("div", {
         ? "border/default"
         : "border/strong";
   const label: PaletteToken = off ? "text/disabled" : invalid ? "error/main" : "text/secondary";
-  // Empty and Focused use border/default; Has value border/strong (Figma).
+  // Empty, Has value and Focused all use border/strong (Figma); focus turns the label text/primary.
   const quiet: CSSObject =
     off || invalid || locked
       ? {}
-      : {
-          "& .field:has(input:placeholder-shown), & .field:focus-within": {
-            boxShadow: stroke("border/default", 1),
-          },
-          "&:focus-within .label": { color: c(theme, "primary/main") },
-        };
+      : { "&:focus-within .label": { color: c(theme, "text/primary") } };
 
   return {
     position: "relative",
