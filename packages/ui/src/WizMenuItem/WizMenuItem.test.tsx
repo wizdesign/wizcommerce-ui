@@ -96,4 +96,24 @@ describe("WizMenuItem", () => {
     expect(item).toHaveAttribute("aria-haspopup", "menu");
     expect(item).toHaveAttribute("aria-expanded", "false");
   });
+
+  it("draws the tile background unless tileBackground is false", () => {
+    menu(
+      <>
+        <WizMenuItem leading="tile" icon={PencilIcon}>
+          With
+        </WizMenuItem>
+        <WizMenuItem leading="tile" icon={PencilIcon} tileBackground={false}>
+          Without
+        </WizMenuItem>
+      </>,
+    );
+    const tile = (name: string) =>
+      screen.getByRole("menuitem", { name }).querySelector(".tile") as HTMLElement;
+    expect(getComputedStyle(tile("With")).backgroundColor).not.toBe("");
+    expect(getComputedStyle(tile("With")).backgroundColor).not.toBe("rgba(0, 0, 0, 0)");
+    expect(getComputedStyle(tile("Without")).backgroundColor).toMatch(
+      /^$|rgba\(0, 0, 0, 0\)|transparent/,
+    );
+  });
 });
