@@ -30,8 +30,6 @@ export interface WizQuantityStepperProps extends Omit<
   shape?: "square" | "round";
   /** Figma State=Read-only: shows "QTY 12", e.g. on a placed order. Drawn at sm square only. */
   readOnly?: boolean;
-  /** Figma `Variants added` (md square): a chip under the value, e.g. "2/8 added". */
-  variantsAdded?: string;
   /** Formats the number. Default: the locale's grouping, e.g. 1,200. */
   formatValue?: (value: number) => string;
 }

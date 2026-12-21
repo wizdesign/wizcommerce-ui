@@ -56,7 +56,10 @@ describe("WizQuantityStepper", () => {
     expect(spin).toHaveAttribute("aria-valuenow", "7");
     await user.keyboard("{ArrowUp}");
     expect(spin).toHaveAttribute("aria-valuenow", "9"); // capped at max
-    expect(screen.getByRole("button", { name: "Increase quantity of Lamp" })).toBeDisabled();
+    expect(screen.getByRole("button", { name: "Increase quantity of Lamp" })).toHaveAttribute(
+      "aria-disabled",
+      "true",
+    );
     await user.keyboard("{Home}");
     expect(spin).toHaveAttribute("aria-valuenow", "2");
     await user.keyboard("{ArrowDown}");
@@ -96,20 +99,26 @@ describe("WizQuantityStepper", () => {
     expect(screen.queryByRole("button")).not.toBeInTheDocument();
   });
 
-  it("shows the variants chip on md square only", () => {
-    const { rerender } = render(
-      <WizQuantityStepper productName="Sofa" value={2} size="md" variantsAdded="2/8 added" />,
-    );
-    expect(screen.getByText("2/8 added")).toBeInTheDocument();
-    rerender(
+  it("keeps focus on + when it reaches max, and ignores further presses", async () => {
+    const user = userEvent.setup();
+    const onValueChange = vi.fn();
+    render(
       <WizQuantityStepper
-        productName="Sofa"
-        value={2}
-        size="md"
-        shape="round"
-        variantsAdded="2/8 added"
+        productName="Lamp"
+        defaultValue={2}
+        max={3}
+        onValueChange={onValueChange}
       />,
     );
-    expect(screen.queryByText("2/8 added")).not.toBeInTheDocument();
+    const plus = screen.getByRole("button", { name: "Increase quantity of Lamp" });
+    await user.click(plus);
+    expect(onValueChange).toHaveBeenLastCalledWith(3);
+    expect(plus).toHaveAttribute("aria-disabled", "true");
+    expect(plus).not.toBeDisabled();
+    expect(plus).toHaveFocus();
+    await user.click(plus);
+    await user.keyboard("{Enter}");
+    expect(onValueChange).toHaveBeenCalledTimes(1);
+    expect(screen.getByRole("spinbutton")).toHaveAttribute("aria-valuenow", "3");
   });
 });

@@ -60,11 +60,6 @@ export const Round: StoryObj<typeof WizQuantityStepper> = {
   args: { shape: "round", defaultValue: 24 },
 };
 
-/** Show variants added (md Square). */
-export const VariantsAdded: StoryObj<typeof WizQuantityStepper> = {
-  args: { defaultValue: 24, variantsAdded: "2/8 added" },
-};
-
 /** State=Read-only, e.g. on a placed order. */
 export const ReadOnly: StoryObj<typeof WizQuantityStepper> = {
   args: { readOnly: true, defaultValue: 24, size: "sm" },

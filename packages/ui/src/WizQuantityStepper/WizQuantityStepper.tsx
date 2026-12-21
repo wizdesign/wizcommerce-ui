@@ -74,33 +74,34 @@ const Root = styled("div", { shouldForwardProp: omitProps("size", "shape") })<{
     "&.stepper:not(.round) .step:last-of-type": {
       borderRadius: `0 ${corner(theme, "xs")} ${corner(theme, "xs")} 0`,
     },
+    // Focus: the grey square buttons sit flush against the value, so their 2px ring is drawn
+    // inside the edge. Bold (Add, round +) and outlined (round −) keep the outer ring.
+    "&.stepper:not(.round) .step:not(.bold):focus-visible::before": {
+      inset: 0,
+      borderRadius: "inherit",
+    },
+    // No hover or pressed state on any stepper button (Figma WizQuantityStepper/Button).
     // Round: − / delete is an outlined white circle, + a black one.
     // A real border, not insideStroke's inset shadow: it anti-aliases like Figma's on a circle.
     "&.round .step.down": {
       border: `1px solid ${c(theme, "border/bold")}`,
       boxSizing: "border-box",
       background: c(theme, "background/surface"),
-      "@media (hover: hover)": {
-        "&:hover": { background: c(theme, "background/hover") },
-      },
     },
     "& .step.up.bold": {
       color: c(theme, "icon/inverse"),
       background: c(theme, "background/bold"),
-      "@media (hover: hover)": {
-        "&:hover:not(:disabled)": { background: c(theme, "background/bold-hover") },
-      },
-      "&:active:not(:disabled)": { background: c(theme, "background/bold-pressed") },
     },
     "&.stepper.round .step.up": {
       border: `1px solid ${c(theme, "border/bold")}`,
       boxSizing: "border-box",
     },
-    "& .step:disabled": {
+    // + at max is aria-disabled, not disabled, so it keeps focus.
+    "& .step[aria-disabled='true']": {
       cursor: "default",
       color: c(theme, "icon/disabled"),
     },
-    "& .step.bold:disabled": { background: c(theme, "background/bold-disabled") },
+    "& .step.bold[aria-disabled='true']": { background: c(theme, "background/bold-disabled") },
     "& .value": {
       ...focusRing(theme, { radius: "xs" }),
       flex: round ? 1 : "none",
@@ -116,16 +117,6 @@ const Root = styled("div", { shouldForwardProp: omitProps("size", "shape") })<{
       fontVariantNumeric: "tabular-nums",
       cursor: "default",
     },
-    // Figma draws the chip at y 30 in a 40 px group that clips, so half of it is cut off.
-    // Here it sits under the value, inside the group.
-    "& .added": {
-      ...textStyle(theme, "Text/2XS/Regular"),
-      color: c(theme, "text/tertiary"),
-      background: c(theme, "background/surface"),
-      borderRadius: corner(theme, "full"),
-      padding: `0 ${wizSpace(2)}`,
-      whiteSpace: "nowrap",
-    },
     "& .live": visuallyHidden,
   };
 });
@@ -137,8 +128,7 @@ const ReadOnly = styled("div")(({ theme }) => ({
   boxSizing: "border-box",
   height: 32,
   padding: `0 ${wizSpace(6)}`,
-  // Figma: 6, not bound to a radius variable (radius/sm is 4, md 8).
-  borderRadius: 6,
+  borderRadius: corner(theme, "xs"),
   background: c(theme, "background/muted"),
   verticalAlign: "middle",
   "& .label": { ...textStyle(theme, "Text/XS/Medium"), color: c(theme, "text/tertiary") },
@@ -171,7 +161,6 @@ export const WizQuantityStepper = forwardRef<HTMLDivElement, WizQuantityStepperP
       size: sizeProp = "sm",
       shape: shapeProp = "square",
       readOnly = false,
-      variantsAdded,
       formatValue = defaultFormat,
       className,
       ...rest
@@ -292,9 +281,6 @@ export const WizQuantityStepper = forwardRef<HTMLDivElement, WizQuantityStepperP
             onKeyDown={onKeyDown}
           >
             <span>{formatValue(value)}</span>
-            {variantsAdded && size === "md" && shape === "square" ? (
-              <span className="added">{variantsAdded}</span>
-            ) : null}
           </div>
         )}
         {/* The same element in every state, so focus stays on it when Add becomes +. */}
@@ -305,8 +291,10 @@ export const WizQuantityStepper = forwardRef<HTMLDivElement, WizQuantityStepperP
           aria-label={
             state === "add" ? `Add ${productName}` : `Increase quantity of ${productName}`
           }
-          disabled={atMax}
-          onClick={() => set(state === "add" ? min : value + step)}
+          aria-disabled={atMax || undefined}
+          onClick={() => {
+            if (!atMax) set(state === "add" ? min : value + step);
+          }}
         >
           <PlusIcon size={state === "add" ? 20 : iconSize} />
         </button>
