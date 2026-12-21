@@ -2,6 +2,7 @@ import { useState } from "react";
 import type { Meta, StoryObj } from "@storybook/react-vite";
 import { WizBadge } from "../WizBadge";
 import { WizKeyValueRow } from "../WizKeyValueRow";
+import { WizSearchBar } from "../WizSearchBar";
 import { choose, hidden, pick } from "../_story/controls";
 import { WizAccordion } from "./WizAccordion";
 
@@ -81,6 +82,52 @@ export const Sections: Story = {
     );
   },
 };
+
+const products: [string, string][] = [
+  ["Bath Vanity Light", "SKU 10293"],
+  ["Chandelier", "SKU 20814"],
+  ["Pendant Lamp", "SKU 31177"],
+  ["Wall Sconce", "SKU 40562"],
+];
+
+/** A section the person can search, e.g. the products in an order. Typing filters the rows. */
+function ProductsSection({ device }: { device: "web" | "mobile" }) {
+  const [query, setQuery] = useState("");
+  const shown = products.filter(([name]) => name.toLowerCase().includes(query.toLowerCase()));
+  return (
+    <div style={{ width: device === "mobile" ? 375 : 560 }}>
+      <WizAccordion
+        title="Products"
+        badge={<WizBadge label={`${products.length} items`} color="neutral" />}
+        device={device}
+        defaultExpanded
+        search={
+          <WizSearchBar
+            size="md"
+            placeholder="Search products"
+            value={query}
+            onValueChange={setQuery}
+          />
+        }
+      >
+        <div style={{ display: "flex", flexDirection: "column", gap: 8 }}>
+          {shown.map(([name, sku]) => (
+            <WizKeyValueRow key={name} label={name} value={sku} />
+          ))}
+        </div>
+      </WizAccordion>
+    </div>
+  );
+}
+
+/**
+ * Figma `Search`: a WizSearchBar (md) beside the title on Web. It shows only while the section
+ * is open, and typing in it doesn't toggle the section.
+ */
+export const WithSearch: Story = { render: () => <ProductsSection device="web" /> };
+
+/** On Mobile the search moves under the title. */
+export const WithSearchMobile: Story = { render: () => <ProductsSection device="mobile" /> };
 
 /** Mobile: no hover fill; a search (when given) moves under the title. */
 export const Mobile: Story = {
