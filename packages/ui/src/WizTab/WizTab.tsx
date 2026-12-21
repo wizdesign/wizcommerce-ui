@@ -69,7 +69,7 @@ const LOOK: Record<WizTabVariant, Look> = {
     padX: "component/sm",
     r: "xs",
     ring: "sm",
-    on: ["background/surface", "border/hairline", "text/primary"],
+    on: ["background/surface", "border/default", "text/primary"],
   },
   "segment-icon": {
     h: 32,
@@ -77,7 +77,7 @@ const LOOK: Record<WizTabVariant, Look> = {
     padX: 0,
     r: "xs",
     ring: "sm",
-    on: ["background/surface", "border/hairline", "text/primary"],
+    on: ["background/surface", "border/default", "text/primary"],
   },
   "segment-small": {
     h: 24,
@@ -85,7 +85,7 @@ const LOOK: Record<WizTabVariant, Look> = {
     padX: "component/md",
     r: "sm",
     ring: "md",
-    on: ["background/surface", null, "text/primary"],
+    on: ["background/surface", "border/default", "text/primary"],
   },
 };
 

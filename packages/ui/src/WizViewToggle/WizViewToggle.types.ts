@@ -19,7 +19,7 @@ export interface WizViewToggleProps extends Omit<
   HTMLAttributes<HTMLDivElement>,
   "defaultValue" | "onChange" | "children"
 > {
-  /** The views, left to right. Figma draws 2 (Icon, Segmented) to 5 (Text). */
+  /** The views, left to right: 2 or more. Add views while every label fits on one line; past that, use a dropdown. */
   items: WizViewToggleItem[];
   /** The pressed item's `value`. Leave it out to let the toggle keep its own. */
   value?: string;

@@ -33,14 +33,7 @@ const Root = styled("div", { shouldForwardProp: omitProps("kind", "size") })<{
     padding: wizSpace(1),
     gap: segmented ? wizSpace(1) : 0,
     borderRadius: corner(theme, "xs"),
-    background: c(theme, segmented ? "background/selected" : "background/muted"),
-    // The pressed item's edge is border/default here (WizTab alone uses hairline, or none
-    // on Segment - small).
-    "& > [aria-pressed='true']": { "--wiz-stroke": c(theme, "border/default") },
-    // Figma draws both icons in icon/primary; the pressed one is marked by its chip alone.
-    ...(kind === "icon"
-      ? { "& > button:not(:disabled)": { color: c(theme, "icon/primary") } }
-      : {}),
+    background: c(theme, "background/muted"),
     // Icon sm: 32 × 24 items. WizTab's Segment - icon is 36 × 32.
     ...(kind === "icon" && size === "sm"
       ? { "& > button": { width: 32, minWidth: 32, height: 24 } }

@@ -10,75 +10,27 @@ const meta: Meta = {
 };
 export default meta;
 
-export const TypeIconActive1SizeMd: StoryObj = {
-  ...figmaStory(mapping, { Type: "Icon", Active: "1", Size: "md" }, { w: 80, h: 40 }),
-  name: "Type=Icon, Active=1, Size=md",
+export const TypeIconSizeMd: StoryObj = {
+  ...figmaStory(mapping, { Type: "Icon", Size: "md" }, { w: 80, h: 40 }),
+  name: "Type=Icon, Size=md",
 };
-export const TypeIconActive2SizeMd: StoryObj = {
-  ...figmaStory(mapping, { Type: "Icon", Active: "2", Size: "md" }, { w: 80, h: 40 }),
-  name: "Type=Icon, Active=2, Size=md",
+export const TypeTextSizeMd: StoryObj = {
+  ...figmaStory(mapping, { Type: "Text", Size: "md" }, { w: 305, h: 40 }),
+  name: "Type=Text, Size=md",
 };
-export const TypeTextActive1SizeMd: StoryObj = {
-  ...figmaStory(mapping, { Type: "Text", Active: "1", Size: "md" }, { w: 305, h: 40 }),
-  name: "Type=Text, Active=1, Size=md",
+export const TypeTextSizeSm: StoryObj = {
+  ...figmaStory(mapping, { Type: "Text", Size: "sm" }, { w: 307, h: 32 }),
+  name: "Type=Text, Size=sm",
 };
-export const TypeTextActive2SizeMd: StoryObj = {
-  ...figmaStory(mapping, { Type: "Text", Active: "2", Size: "md" }, { w: 305, h: 40 }),
-  name: "Type=Text, Active=2, Size=md",
+export const TypeSegmentedSizeMd: StoryObj = {
+  ...figmaStory(mapping, { Type: "Segmented", Size: "md" }, { w: 175, h: 40 }),
+  name: "Type=Segmented, Size=md",
 };
-export const TypeTextActive3SizeMd: StoryObj = {
-  ...figmaStory(mapping, { Type: "Text", Active: "3", Size: "md" }, { w: 305, h: 40 }),
-  name: "Type=Text, Active=3, Size=md",
+export const TypeIconSizeSm: StoryObj = {
+  ...figmaStory(mapping, { Type: "Icon", Size: "sm" }, { w: 72, h: 32 }),
+  name: "Type=Icon, Size=sm",
 };
-export const TypeTextActive4SizeMd: StoryObj = {
-  ...figmaStory(mapping, { Type: "Text", Active: "4", Size: "md" }, { w: 305, h: 40 }),
-  name: "Type=Text, Active=4, Size=md",
-};
-export const TypeTextActive5SizeMd: StoryObj = {
-  ...figmaStory(mapping, { Type: "Text", Active: "5", Size: "md" }, { w: 305, h: 40 }),
-  name: "Type=Text, Active=5, Size=md",
-};
-export const TypeTextActive1SizeSm: StoryObj = {
-  ...figmaStory(mapping, { Type: "Text", Active: "1", Size: "sm" }, { w: 307, h: 32 }),
-  name: "Type=Text, Active=1, Size=sm",
-};
-export const TypeTextActive2SizeSm: StoryObj = {
-  ...figmaStory(mapping, { Type: "Text", Active: "2", Size: "sm" }, { w: 307, h: 32 }),
-  name: "Type=Text, Active=2, Size=sm",
-};
-export const TypeTextActive3SizeSm: StoryObj = {
-  ...figmaStory(mapping, { Type: "Text", Active: "3", Size: "sm" }, { w: 307, h: 32 }),
-  name: "Type=Text, Active=3, Size=sm",
-};
-export const TypeTextActive4SizeSm: StoryObj = {
-  ...figmaStory(mapping, { Type: "Text", Active: "4", Size: "sm" }, { w: 307, h: 32 }),
-  name: "Type=Text, Active=4, Size=sm",
-};
-export const TypeTextActive5SizeSm: StoryObj = {
-  ...figmaStory(mapping, { Type: "Text", Active: "5", Size: "sm" }, { w: 307, h: 32 }),
-  name: "Type=Text, Active=5, Size=sm",
-};
-export const TypeSegmentedActive1SizeMd: StoryObj = {
-  ...figmaStory(mapping, { Type: "Segmented", Active: "1", Size: "md" }, { w: 175, h: 40 }),
-  name: "Type=Segmented, Active=1, Size=md",
-};
-export const TypeSegmentedActive2SizeMd: StoryObj = {
-  ...figmaStory(mapping, { Type: "Segmented", Active: "2", Size: "md" }, { w: 175, h: 40 }),
-  name: "Type=Segmented, Active=2, Size=md",
-};
-export const TypeIconActive1SizeSm: StoryObj = {
-  ...figmaStory(mapping, { Type: "Icon", Active: "1", Size: "sm" }, { w: 72, h: 32 }),
-  name: "Type=Icon, Active=1, Size=sm",
-};
-export const TypeIconActive2SizeSm: StoryObj = {
-  ...figmaStory(mapping, { Type: "Icon", Active: "2", Size: "sm" }, { w: 72, h: 32 }),
-  name: "Type=Icon, Active=2, Size=sm",
-};
-export const TypeSegmentedActive1SizeSm: StoryObj = {
-  ...figmaStory(mapping, { Type: "Segmented", Active: "1", Size: "sm" }, { w: 176, h: 32 }),
-  name: "Type=Segmented, Active=1, Size=sm",
-};
-export const TypeSegmentedActive2SizeSm: StoryObj = {
-  ...figmaStory(mapping, { Type: "Segmented", Active: "2", Size: "sm" }, { w: 176, h: 32 }),
-  name: "Type=Segmented, Active=2, Size=sm",
+export const TypeSegmentedSizeSm: StoryObj = {
+  ...figmaStory(mapping, { Type: "Segmented", Size: "sm" }, { w: 176, h: 32 }),
+  name: "Type=Segmented, Size=sm",
 };

@@ -23,7 +23,8 @@ const mapping: FigmaMapping = {
         type={String(p.Type).toLowerCase() as "icon" | "text" | "segmented"}
         size={p.Size as "md" | "sm"}
         items={items}
-        value={items[Number(p.Active) - 1]?.value}
+        // Every variant's default Items slot presses the first item.
+        value={items[0]?.value}
       />
     );
   },

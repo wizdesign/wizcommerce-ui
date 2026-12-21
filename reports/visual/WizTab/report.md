@@ -35,13 +35,13 @@
 | Type=Segment, State=Focus | ✅ match | 1 (0.011%) | 112×80 | 112×80 |
 | Type=Segment, State=Disabled | ✅ match | 0 (0%) | 96×64 | 96×64 |
 | Type=Segment - icon, State=Inactive | ❌ differs | 16 (0.347%) | 72×64 | 72×64 |
-| Type=Segment - icon, State=Active | ❌ differs | 356 (7.726%) | 72×64 | 72×64 |
+| Type=Segment - icon, State=Active | ❌ differs | 293 (6.359%) | 72×64 | 72×64 |
 | Type=Segment - icon, State=Hover | ❌ differs | 16 (0.347%) | 72×64 | 72×64 |
 | Type=Segment - icon, State=Pressed | ❌ differs | 16 (0.347%) | 72×64 | 72×64 |
 | Type=Segment - icon, State=Focus | ❌ differs | 16 (0.227%) | 88×80 | 88×80 |
 | Type=Segment - icon, State=Disabled | ❌ differs | 60 (1.302%) | 72×64 | 72×64 |
 | Type=Segment - small, State=Inactive | ❌ differs | 32 (0.667%) | 100×48 | 100×48 |
-| Type=Segment - small, State=Active | ❌ differs | 37 (0.771%) | 100×48 | 100×48 |
+| Type=Segment - small, State=Active | ❌ differs | 188 (3.917%) | 100×48 | 100×48 |
 | Type=Segment - small, State=Hover | ❌ differs | 32 (0.667%) | 100×48 | 100×48 |
 | Type=Segment - small, State=Pressed | ❌ differs | 32 (0.667%) | 100×48 | 100×48 |
 | Type=Segment - small, State=Focus | ❌ differs | 203 (2.734%) | 116×64 | 116×64 |
