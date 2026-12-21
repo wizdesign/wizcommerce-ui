@@ -1,0 +1,786 @@
+{
+ "name": "WizTimelineStep",
+ "id": "1326:217",
+ "page": "1452:2",
+ "docsId": "60103:665765",
+ "description": "Single step in a tracking or activity timeline. Stack instances vertically with zero gap to form a continuous timeline. Position=first is the latest event (filled dot + ring, semibold); middle/last are history. One Label text prop per position.",
+ "defs": {
+  "Label · First": {
+   "type": "TEXT",
+   "default": "Delivered on 10/01/2023"
+  },
+  "Label · Middle": {
+   "type": "TEXT",
+   "default": "Out for delivery on 09/30/2023"
+  },
+  "Label · Last": {
+   "type": "TEXT",
+   "default": "Tracking number added on 09/27/2023"
+  },
+  "Position": {
+   "type": "VARIANT",
+   "default": "first",
+   "options": [
+    "first",
+    "middle",
+    "last"
+   ]
+  }
+ },
+ "variants": [
+  {
+   "name": "Position=first",
+   "id": "1326:199",
+   "props": {
+    "Position": "first"
+   },
+   "tree": {
+    "n": "Position=first",
+    "t": "COMPONENT",
+    "w": 600,
+    "h": 34,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 12,
+     "main": "MIN",
+     "cross": "MIN"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/md"
+    },
+    "c": [
+     {
+      "n": "indicator",
+      "t": "FRAME",
+      "w": 20,
+      "h": 34,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "VERTICAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 4,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/xs"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "line-top",
+        "t": "FRAME",
+        "w": 2,
+        "h": 1,
+        "x": 9,
+        "y": 0,
+        "sizing": "FIXED/FILL",
+        "grow": 1,
+        "clip": true
+       },
+       {
+        "n": "dot",
+        "t": "FRAME",
+        "w": 10,
+        "h": 10,
+        "x": 5,
+        "y": 5,
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "clip": true,
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ]
+       },
+       {
+        "n": "line-bottom",
+        "t": "FRAME",
+        "w": 2,
+        "h": 16,
+        "x": 9,
+        "y": 19,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "fills": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ]
+       },
+       {
+        "n": "ring",
+        "t": "FRAME",
+        "w": 16,
+        "h": 16,
+        "x": 2,
+        "y": 3,
+        "sizing": "FIXED/FIXED",
+        "abs": true,
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "clip": true,
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        }
+       }
+      ]
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 568,
+      "h": 20,
+      "x": 32,
+      "y": 0,
+      "props": {
+       "characters": "Label · First"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Delivered on 10/01/2023",
+      "style": "Text/SM/Semibold",
+      "align": "LEFT",
+      "resize": "HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Position=middle",
+   "id": "1326:205",
+   "props": {
+    "Position": "middle"
+   },
+   "tree": {
+    "n": "Position=middle",
+    "t": "COMPONENT",
+    "w": 600,
+    "h": 34,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 12,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/md"
+    },
+    "c": [
+     {
+      "n": "indicator",
+      "t": "FRAME",
+      "w": 20,
+      "h": 34,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "VERTICAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FILL",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/none"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "line-top",
+        "t": "FRAME",
+        "w": 2,
+        "h": 12,
+        "x": 9,
+        "y": 0,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "fills": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ]
+       },
+       {
+        "n": "dot",
+        "t": "FRAME",
+        "w": 10,
+        "h": 10,
+        "x": 5,
+        "y": 12,
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "clip": true,
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        }
+       },
+       {
+        "n": "line-bottom",
+        "t": "FRAME",
+        "w": 2,
+        "h": 12,
+        "x": 9,
+        "y": 22,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "fills": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ]
+       }
+      ]
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 568,
+      "h": 20,
+      "x": 32,
+      "y": 7,
+      "props": {
+       "characters": "Label · Middle"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Out for delivery on 09/30/2023",
+      "style": "Text/SM/Regular",
+      "align": "LEFT",
+      "resize": "HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Position=last",
+   "id": "1326:211",
+   "props": {
+    "Position": "last"
+   },
+   "tree": {
+    "n": "Position=last",
+    "t": "COMPONENT",
+    "w": 600,
+    "h": 34,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 12,
+     "main": "MIN",
+     "cross": "MAX"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/md"
+    },
+    "c": [
+     {
+      "n": "indicator",
+      "t": "FRAME",
+      "w": 20,
+      "h": 34,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "VERTICAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/FIXED",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/none"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "line-top",
+        "t": "FRAME",
+        "w": 2,
+        "h": 16,
+        "x": 9,
+        "y": 0,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "fills": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ]
+       },
+       {
+        "n": "dot",
+        "t": "FRAME",
+        "w": 10,
+        "h": 10,
+        "x": 5,
+        "y": 16,
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "clip": true,
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        }
+       },
+       {
+        "n": "line-bottom",
+        "t": "FRAME",
+        "w": 2,
+        "h": 8,
+        "x": 9,
+        "y": 26,
+        "sizing": "FIXED/FILL",
+        "grow": 1,
+        "clip": true
+       }
+      ]
+     },
+     {
+      "n": "Label",
+      "t": "TEXT",
+      "w": 568,
+      "h": 20,
+      "x": 32,
+      "y": 14,
+      "props": {
+       "characters": "Label · Last"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Tracking number added on 09/27/2023",
+      "style": "Text/SM/Regular",
+      "align": "LEFT",
+      "resize": "HEIGHT"
+     }
+    ]
+   }
+  }
+ ],
+ "docs": [
+  "200\t1840\tMAIN COMPONENT",
+  "230\t1872\tDelivered on 10/01/2023",
+  "256\t280\tComposed › Timeline",
+  "285\t1872\tOut for delivery on 09/30/2023",
+  "330\t264\tWizTimelineStep",
+  "332\t1070\tOrder #WZ-20418",
+  "340\t1872\tTracking number added on 09/27/2023",
+  "364\t1070\tHollis Home · 12 items · $4,820",
+  "398\t1070\tOrder history",
+  "416\t264\tOne event in a vertical timeline: a dot-and-line indicator beside a label. Stack steps with zero gap — first is the latest event with a ringed dot and semibold label; middle and last carry the history.",
+  "432\t1102\tDelivered on 12/01/2026",
+  "473\t1102\tOut for delivery on 11/30/2026",
+  "507\t1102\tShipped from Atlanta on 11/28/2026",
+  "548\t1102\tOrder confirmed on 11/26/2026",
+  "602\t264\tVariants",
+  "602\t368\tUses",
+  "602\t445\tMUI",
+  "602\t549\tUpdated",
+  "624\t445\tTimeline",
+  "624\t549\t2 Dec, 2026",
+  "787\t808\tWizTimelineStep is one event in a vertical history — order tracking, shipment status, activity feeds. Steps stack with zero gap so the lines join into one rail; the first step is the latest event.",
+  "795\t264\tOverview",
+  "952\t652\tDelivered on 10/01/2023",
+  "993\t652\tOut for delivery on 09/30/2023",
+  "1034\t652\tTracking number added on 09/27/2023",
+  "1136\t288\tThree steps stacked with zero gap — the rail joins automatically.",
+  "1241\t297\tUse it when",
+  "1241\t965\tDon't use it for",
+  "1289\t325\tChronological histories: order events, shipment tracking, CRM activity.",
+  "1289\t993\tProgress through future steps: use WizStepper or WizPipelineStepper.",
+  "1333\t325\tNewest first — Position=first is the latest event and reads semibold.",
+  "1333\t993\tA single event with no history — plain text needs no rail.",
+  "1377\t325\tStacked with zero gap so the rail is continuous.",
+  "1377\t993\tInteractive navigation — steps are a record, not buttons.",
+  "1421\t325\tWith real dates in every label — the label is the record.",
+  "1421\t993\tHorizontal layouts: this component is vertical only.",
+  "1534\t316\tZero gap or the rail breaks",
+  "1558\t316\tThe connecting lines live inside each step. Any gap between stacked instances cuts the rail — keep the stack’s item spacing at 0.",
+  "1761\t808\tOne Position property, one Label text prop per position. First carries the ring and semibold label.",
+  "1769\t264\tVariants",
+  "1913\t652\tDelivered on 10/01/2023",
+  "1978\t652\tOut for delivery on 09/30/2023",
+  "2043\t652\tTracking number added on 09/27/2023",
+  "2132\t288\tPosition = first · middle · last — the three rail caps.",
+  "2260\t652\tQuote approved today",
+  "2301\t652\tQuote Sent on 11/28/2026",
+  "2335\t652\tFollow-up call on 11/26/2026",
+  "2369\t652\tSamples shipped on 11/21/2026",
+  "2410\t652\tDeal created on 11/14/2026",
+  "2499\t288\tA longer feed — middles repeat between first and last.",
+  "2698\t808\tThe indicator column and the label. Lines hide at the rail’s ends: first has no top line, last has no bottom line.",
+  "2706\t264\tAnatomy",
+  "3009\t811\tDelivered on 10/01/2023",
+  "3075\t811\tOut for delivery on 09/30/2023",
+  "3140\t811\tTracking number added on 09/27/2023",
+  "3339\t288\tA three-step stack at 160 %. Position = first carries the ring and the semibold label.",
+  "3436\t289\tWIZTIMELINESTEP · PARTS",
+  "3472\t325\tDot",
+  "3473\t358\tRequired",
+  "3496\t325\t10 px; filled text/primary on first, border/strong outline on history",
+  "3536\t325\tLines",
+  "3537\t369\tPosition-driven",
+  "3560\t325\t2 px border/strong; top hides on first, bottom hides on last",
+  "3600\t325\tLabel",
+  "3601\t370\tRequired",
+  "3624\t325\tText/SM — Semibold on first, Regular elsewhere; one prop per position",
+  "3664\t325\tRing",
+  "3665\t364\tFirst only",
+  "3688\t325\t16 px border/strong outline, absolute around the dot",
+  "3900\t808\tOne Position variant and a Label text prop per position — the panel shows only the active position’s label.",
+  "3908\t264\tProperties",
+  "4009\t281\tProperty",
+  "4009\t501\tDefault",
+  "4009\t681\tWhat it does",
+  "4055\t281\tPosition",
+  "4055\t681\tCaps the rail — first drops the top line and adds the ring",
+  "4056\t509\tfirst · middle · last",
+  "4106\t281\tLabel · First",
+  "4106\t681\tLatest event — semibold",
+  "4107\t509\tDelivered on 10/01/2023",
+  "4157\t281\tLabel · Middle",
+  "4157\t681\tHistory rows between the caps",
+  "4158\t509\tOut for delivery on 09/30/2023",
+  "4208\t281\tLabel · Last",
+  "4208\t681\tOldest event — closes the rail",
+  "4209\t509\tTracking number added on 09/27/2023",
+  "4412\t808\tMeasured from the main components. The step stretches — the label grows, the indicator column stays 20 px.",
+  "4420\t264\tSpecs",
+  "4508\t264\tSize",
+  "4565\t281\tPosition",
+  "4565\t481\tHeight · width",
+  "4565\t601\tIndicator",
+  "4565\t781\tGap",
+  "4565\t881\tDot",
+  "4565\t1161\tLabel style",
+  "4565\t1361\tPreview",
+  "4608\t481\t34 · 600 — stretches",
+  "4618\t281\tfirst",
+  "4618\t601\t20 px column",
+  "4618\t881\t10 px filled + 16 px ring",
+  "4618\t1161\tText/SM/Semibold",
+  "4673\t481\t34 · 600 — stretches",
+  "4683\t281\tmiddle",
+  "4683\t601\t20 px column",
+  "4683\t881\t10 px outline",
+  "4683\t1161\tText/SM/Regular",
+  "4738\t481\t34 · 600 — stretches",
+  "4748\t281\tlast",
+  "4748\t601\t20 px column",
+  "4748\t881\t10 px outline",
+  "4748\t1161\tText/SM/Regular",
+  "4832\t264\tColours by state",
+  "4889\t281\tPart",
+  "4889\t521\tPreview",
+  "4889\t753\tFill",
+  "4889\t1033\tStroke",
+  "4889\t1313\tNotes",
+  "4932\t281\tDot (first)",
+  "4932\t753\ttext/primary",
+  "4932\t1313\tlatest event",
+  "4977\t281\tDot (history)",
+  "4977\t753\tnone",
+  "4977\t1033\tborder/strong",
+  "4977\t1313\tmiddle and last",
+  "5022\t281\tLines + ring",
+  "5022\t753\tborder/strong",
+  "5022\t1033\tborder/strong",
+  "5022\t1313\t2 px lines, 16 px ring",
+  "5096\t264\tStates",
+  "5153\t281\tState",
+  "5153\t521\tPreview",
+  "5153\t753\tIndicator",
+  "5153\t1033\tLabel",
+  "5153\t1313\tNotes",
+  "5196\t281\tLatest (first)",
+  "5196\t753\tfilled + ring",
+  "5196\t1033\ttext/primary semibold",
+  "5196\t1313\ttop line hidden",
+  "5241\t281\tHistory (middle)",
+  "5241\t753\toutline dot",
+  "5241\t1033\ttext/primary regular",
+  "5241\t1313\tboth lines",
+  "5286\t281\tOldest (last)",
+  "5286\t753\toutline dot",
+  "5286\t1033\ttext/primary regular",
+  "5286\t1313\tbottom line hidden",
+  "5335\t264\tNo hover, focus or disabled — the step is a record, not a control.",
+  "5395\t264\tColour tokens",
+  "5455\t325\ttext/primary",
+  "5455\t657\tborder/strong",
+  "5477\t325\tLabels · first dot",
+  "5477\t657\tHistory dots · lines · ring",
+  "5678\t808\tComputed from the file tokens. Labels and the rail both pass — the rail moved to border/strong in this review.",
+  "5686\t264\tAccessibility",
+  "5774\t264\tContrast",
+  "5831\t281\tPair",
+  "5831\t593\tForeground",
+  "5831\t813\tBackground",
+  "5831\t1033\tRatio",
+  "5831\t1193\tNeeds",
+  "5831\t1353\tResult",
+  "5877\t281\tLabels",
+  "5877\t1033\t19.80 : 1",
+  "5877\t1193\t4.5 : 1",
+  "5878\t601\ttext/primary",
+  "5878\t821\tbackground/surface",
+  "5879\t1361\tPass",
+  "5928\t281\tDots · lines · ring",
+  "5928\t1033\t3.37 : 1",
+  "5928\t1193\t3 : 1 (non-text)",
+  "5929\t601\tborder/strong",
+  "5929\t821\tbackground/surface",
+  "5930\t1361\tPass",
+  "5981\t264\tBoth pairs pass. The rail moved to border/strong so it meets 1.4.11 on its own; screen readers skip it because the dated labels carry the chronology.",
+  "6041\t264\tTarget size",
+  "6098\t281\tType",
+  "6098\t593\tSize",
+  "6098\t853\tNeeds (2.5.8)",
+  "6098\t1113\tResult",
+  "6098\t1353\tNote",
+  "6143\t281\tWhole step",
+  "6143\t593\tnot interactive",
+  "6143\t1353\ta record, not a control",
+  "6145\t1121\tPass",
+  "6219\t264\tScreen readers and keyboard",
+  "6288\t289\tIt’s a list.",
+  "6288\t623\tDates inside the label.",
+  "6288\t957\tLatest is stated, not styled.",
+  "6288\t1291\tLive feeds announce politely.",
+  "6320\t289\tRender the timeline as an <ol> — one <li> per step, newest first. The dots and lines are aria-hidden decoration.",
+  "6320\t623\t\"Delivered on 10/01/2023\" reads as one sentence — never split the date into a separate unlabeled node.",
+  "6320\t957\tThe semibold first step needs words too — \"Delivered\" IS the status; don’t rely on the ring to say \"current\".",
+  "6320\t1291\tWhen a new event lands on top, use aria-live=\"polite\" on the list so the update is heard without stealing focus.",
+  "6572\t808\tEach label is a full sentence: what happened, then when. Consistent verbs and one date format down the rail.",
+  "6580\t264\tContent",
+  "6681\t281\tRule",
+  "6681\t1137\tDon’t",
+  "6724\t709\tDelivered on 10/01/2023",
+  "6724\t1165\t10/01/2023 — Delivered",
+  "6726\t281\tEvent, then date",
+  "6773\t709\tTracking number added",
+  "6773\t1165\tAdd tracking number",
+  "6775\t281\tPast tense for done events",
+  "6822\t709\t09/30/2023 · 09/27/2023",
+  "6822\t1165\tSep 30 · 27/09/2023",
+  "6824\t281\tOne date format per rail",
+  "6871\t709\tOut for delivery on 09/30/2023",
+  "6871\t1165\tOut For Delivery.",
+  "6873\t281\tSentence case, no trailing period",
+  "7084\t264\tUsage",
+  "7104\t808\tThe timeline against its neighbours, and ten rules from order and CRM screens.",
+  "7172\t264\tWhich control",
+  "7229\t281\tYou need to",
+  "7229\t761\tUse",
+  "7272\t281\tShow what already happened, newest first",
+  "7272\t761\tWizTimelineStep stack",
+  "7317\t281\tShow progress through future steps",
+  "7317\t761\tWizStepper",
+  "7362\t281\tShow a deal’s stage in a fixed pipeline",
+  "7362\t761\tWizPipelineStepper",
+  "7407\t281\tShow one status, no history",
+  "7407\t761\tWizBadge",
+  "7481\t264\tDo and don't",
+  "7607\t438\tDelivered on 10/01/2023",
+  "7607\t1106\tTracking number added on 09/27/2023",
+  "7648\t438\tOut for delivery on 09/30/2023",
+  "7648\t1106\tOut for delivery on 09/30/2023",
+  "7689\t438\tTracking number added on 09/27/2023",
+  "7689\t1106\tDelivered on 10/01/2023",
+  "7803\t981\tDon't",
+  "7831\t289\tNewest event first",
+  "7831\t957\tDon’t put the oldest on top",
+  "7863\t289\tPosition=first is the latest event — semibold with the ringed dot.",
+  "7863\t957\tReversed order puts the ring on history; users read the top line as current.",
+  "7994\t1106\tDelivered on 10/01/2023",
+  "8006\t438\tDelivered on 10/01/2023",
+  "8047\t438\tOut for delivery on 09/30/2023",
+  "8047\t1106\tOut for delivery on 09/30/2023",
+  "8088\t438\tTracking number added on 09/27/2023",
+  "8100\t1106\tTracking number added on 09/27/2023",
+  "8202\t981\tDon't",
+  "8230\t289\tStack with zero gap",
+  "8230\t957\tDon’t add spacing between steps",
+  "8262\t289\tThe lines join into one rail.",
+  "8262\t957\tAny gap cuts the rail into fragments.",
+  "8405\t438\tDelivered on 10/01/2023",
+  "8405\t1106\tDelivered on Oct 1",
+  "8446\t438\tOut for delivery on 09/30/2023",
+  "8446\t1106\tOut for delivery on 09/30/2023",
+  "8487\t438\tTracking number added on 09/27/2023",
+  "8487\t1106\tTracking added 27-09-23",
+  "8601\t981\tDon't",
+  "8629\t289\tEvent, then date",
+  "8629\t957\tDon’t mix date formats",
+  "8661\t289\t\"Delivered on 10/01/2023\" — scannable verb first.",
+  "8661\t957\tOne format per rail, matching the product locale.",
+  "8804\t438\tDelivered on 10/01/2023",
+  "8804\t1106\tDelivered on 10/01/2023",
+  "8838\t1106\tOut for delivery on 09/30/2023",
+  "8845\t438\tOut for delivery on 09/30/2023",
+  "8886\t438\tTracking number added on 09/27/2023",
+  "8886\t1106\tTracking number added on 09/27/2023",
+  "9000\t981\tDon't",
+  "9028\t289\tCap both ends",
+  "9028\t957\tDon’t use first twice",
+  "9060\t289\tfirst on top, last on the bottom, middles in between.",
+  "9060\t957\tTwo rings means two \"latest\" events.",
+  "9203\t1106\tShip order (upcoming)",
+  "9220\t438\tOrder placed today",
+  "9244\t1106\tPack order (upcoming)",
+  "9268\t438\tQuote created on 11/28/2026",
+  "9285\t1106\tOrder confirmed on 12/01/2026",
+  "9399\t981\tDon't",
+  "9427\t289\tTwo steps is fine",
+  "9427\t957\tDon’t use it for future steps",
+  "9459\t289\tfirst + last with no middle still makes a clean rail.",
+  "9459\t957\tUpcoming steps belong to WizStepper — a timeline only records.",
+  "9679\t264\tKnown issues",
+  "9699\t808\tFound in the 2 Dec, 2026 review — all fixed. Details live in the changelog.",
+  "9783\t316\tNo open issues",
+  "9807\t316\tEvery finding from the review was fixed in the component — see the changelog below.",
+  "9883\t264\tChangelog",
+  "9940\t281\tDate",
+  "9940\t461\tChange",
+  "9982\t281\t2 Dec, 2026",
+  "9982\t461\tRail lines, history dots and the first-step ring moved border/default → border/strong (1.30 → 3.37 : 1) — the rail now passes 1.4.11.",
+  "10027\t281\t2 Dec, 2026",
+  "10027\t461\tLabel text props added per position (Label · First / Middle / Last) — 22 of 40 instances already overrode the text.",
+  "10072\t281\t2 Dec, 2026",
+  "10072\t461\tPosition=last height 31 → 34 so every step matches; duplicate “dot” layer renamed ring; labels renamed Label.",
+  "10116\t281\t2 Dec, 2026",
+  "10116\t461\tDescription extended; doc rebuilt as Docs v2.",
+  "10161\t461\t04 split into API (props contract + usage — what product teams write) and Source (packages/ui/src/WizTimelineStep/WizTimelineStep.tsx — React + MUI v5 + TypeScript, built from DS atoms + theme tokens, type-checked strict).",
+  "10171\t281\t2 Dec, 2026"
+ ]
+}
