@@ -2,6 +2,7 @@
    instead of crashing the page. */
 import { render } from "@testing-library/react";
 import type { ReactElement } from "react";
+import MenuList from "@mui/material/MenuList";
 import {
   WizActionChip,
   WizAvatar,
@@ -10,6 +11,7 @@ import {
   WizCardBrand,
   WizGraphLines,
   WizInput,
+  WizMenuItem,
   WizProgressBar,
   WizSearchBar,
   WizStatusIcon,
@@ -28,6 +30,14 @@ const cases: [string, ReactElement][] = [
   ["WizCardBrand", <WizCardBrand brand={bad} />],
   ["WizGraphLines", <WizGraphLines trend={bad} tone={bad} />],
   ["WizInput", <WizInput label="Company" variant={bad} size={bad} labelPlacement={bad} />],
+  [
+    "WizMenuItem",
+    <MenuList>
+      <WizMenuItem leading={bad} tone={bad}>
+        Rename
+      </WizMenuItem>
+    </MenuList>,
+  ],
   ["WizProgressBar", <WizProgressBar value={50} variant={bad} size={bad} aria-label="Done" />],
   ["WizSearchBar", <WizSearchBar placeholder="Search" size={bad} />],
   ["WizStatusIcon", <WizStatusIcon state={bad} />],
