@@ -33,6 +33,7 @@ export * from "./WizTab";
 export * from "./WizTooltip";
 export * from "./WizTreeNode";
 export * from "./WizUsageMeter";
+export * from "./WizVariantBar";
 export * from "./WizVariantSwatch";
 export * from "./WizWaveform";
 export * from "./WizWeekDay";

@@ -1,0 +1,678 @@
+{
+  "page": "1028:2",
+  "docsId": "60103:666533",
+  "name": "WizVariantBar",
+  "id": "56067:395314",
+  "description": "Variant-progress banner on PDPs: counts configured variants (“0/3 variants added”). Layout=Web (full bar, underlined Add variants link) / Mobile (compact pill; whole bar taps). Status=In progress / Complete (check + “All variants added”, no link — show briefly, then remove). Count + Link label text props; Show link boolean.",
+  "defs": {
+    "Count": {
+      "type": "TEXT",
+      "default": "0/3 variants added"
+    },
+    "Link label": {
+      "type": "TEXT",
+      "default": "Add variants"
+    },
+    "Show link": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "Layout": {
+      "type": "VARIANT",
+      "default": "Web",
+      "options": [
+        "Web",
+        "Mobile"
+      ]
+    },
+    "Status": {
+      "type": "VARIANT",
+      "default": "In progress",
+      "options": [
+        "In progress",
+        "Complete"
+      ]
+    }
+  },
+  "variants": [
+    {
+      "name": "Layout=Web, Status=In progress",
+      "id": "1029:2",
+      "props": {
+        "Layout": "Web",
+        "Status": "In progress"
+      },
+      "tree": {
+        "n": "Layout=Web, Status=In progress",
+        "t": "COMPONENT",
+        "w": 560,
+        "h": 48,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            12,
+            16,
+            12,
+            16
+          ],
+          "gap": 0,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/md",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/md",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/none",
+          "topLeftRadius": "shape/radius/none",
+          "topRightRadius": "shape/radius/none",
+          "bottomLeftRadius": "shape/radius/none",
+          "bottomRightRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#b9e3d2",
+            "v": "palette/success/bg"
+          }
+        ],
+        "c": [
+          {
+            "n": "count",
+            "t": "TEXT",
+            "w": 426,
+            "h": 20,
+            "x": 16,
+            "y": 14,
+            "props": {
+              "characters": "Count"
+            },
+            "sizing": "FILL/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "0/3 variants added",
+            "style": "Text/SM/Medium",
+            "align": "LEFT",
+            "resize": "HEIGHT"
+          },
+          {
+            "n": "link",
+            "t": "FRAME",
+            "w": 102,
+            "h": 20,
+            "x": 442,
+            "y": 14,
+            "props": {
+              "visible": "Show link"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "paddingTop": "spacing/component/none",
+              "paddingRight": "spacing/component/none",
+              "paddingBottom": "spacing/component/none",
+              "paddingLeft": "spacing/component/none",
+              "itemSpacing": "spacing/component/xs"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "link-text",
+                "t": "TEXT",
+                "w": 82,
+                "h": 20,
+                "x": 442,
+                "y": 14,
+                "props": {
+                  "characters": "Link label"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#0a0a0a",
+                    "v": "palette/text/primary"
+                  }
+                ],
+                "text": "Add variants",
+                "style": "Text/SM/Medium",
+                "align": "LEFT",
+                "resize": "WIDTH_AND_HEIGHT",
+                "decoration": "UNDERLINE"
+              },
+              {
+                "n": "chevron",
+                "t": "INSTANCE",
+                "w": 16,
+                "h": 16,
+                "x": 528,
+                "y": 16,
+                "sizing": "FIXED/FIXED",
+                "clip": true,
+                "main": "chevron-right"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Layout=Mobile, Status=In progress",
+      "id": "56067:395315",
+      "props": {
+        "Layout": "Mobile",
+        "Status": "In progress"
+      },
+      "tree": {
+        "n": "Layout=Mobile, Status=In progress",
+        "t": "COMPONENT",
+        "w": 153,
+        "h": 36,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            8,
+            16,
+            8,
+            16
+          ],
+          "gap": 0,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/sm",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/sm",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/none",
+          "topLeftRadius": "shape/radius/none",
+          "topRightRadius": "shape/radius/none",
+          "bottomLeftRadius": "shape/radius/none",
+          "bottomRightRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#b9e3d2",
+            "v": "palette/success/bg"
+          }
+        ],
+        "c": [
+          {
+            "n": "count",
+            "t": "TEXT",
+            "w": 121,
+            "h": 20,
+            "x": 16,
+            "y": 8,
+            "props": {
+              "characters": "Count"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "0/3 variants added",
+            "style": "Text/SM/Medium",
+            "align": "LEFT",
+            "resize": "WIDTH_AND_HEIGHT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Layout=Web, Status=Complete",
+      "id": "60727:604894",
+      "props": {
+        "Layout": "Web",
+        "Status": "Complete"
+      },
+      "tree": {
+        "n": "Layout=Web, Status=Complete",
+        "t": "COMPONENT",
+        "w": 560,
+        "h": 48,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            12,
+            16,
+            12,
+            16
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/md",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/md",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none",
+          "topRightRadius": "shape/radius/none",
+          "bottomLeftRadius": "shape/radius/none",
+          "bottomRightRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#b9e3d2",
+            "v": "palette/success/bg"
+          }
+        ],
+        "c": [
+          {
+            "n": "check",
+            "t": "INSTANCE",
+            "w": 16,
+            "h": 16,
+            "x": 16,
+            "y": 16,
+            "sizing": "FIXED/FIXED",
+            "clip": true,
+            "main": "check"
+          },
+          {
+            "n": "count",
+            "t": "TEXT",
+            "w": 504,
+            "h": 20,
+            "x": 40,
+            "y": 14,
+            "sizing": "FILL/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "All variants added",
+            "style": "Text/SM/Medium",
+            "align": "LEFT",
+            "resize": "HEIGHT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Layout=Mobile, Status=Complete",
+      "id": "60727:604902",
+      "props": {
+        "Layout": "Mobile",
+        "Status": "Complete"
+      },
+      "tree": {
+        "n": "Layout=Mobile, Status=Complete",
+        "t": "COMPONENT",
+        "w": 172,
+        "h": 36,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            8,
+            16,
+            8,
+            16
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/sm",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/sm",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none",
+          "topRightRadius": "shape/radius/none",
+          "bottomLeftRadius": "shape/radius/none",
+          "bottomRightRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#b9e3d2",
+            "v": "palette/success/bg"
+          }
+        ],
+        "c": [
+          {
+            "n": "check",
+            "t": "INSTANCE",
+            "w": 16,
+            "h": 16,
+            "x": 16,
+            "y": 10,
+            "sizing": "FIXED/FIXED",
+            "clip": true,
+            "main": "check"
+          },
+          {
+            "n": "count",
+            "t": "TEXT",
+            "w": 116,
+            "h": 20,
+            "x": 40,
+            "y": 8,
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "All variants added",
+            "style": "Text/SM/Medium",
+            "align": "LEFT",
+            "resize": "WIDTH_AND_HEIGHT"
+          }
+        ]
+      }
+    }
+  ],
+  "docs": [
+    "200\t1840\tMAIN COMPONENT",
+    "256\t280\tComposed › PDP",
+    "271\t1883\t0/3 variants added",
+    "271\t2309\tAdd variants",
+    "330\t264\tWizVariantBar",
+    "336\t1209\tBrass Orbit Table Lamp",
+    "337\t1883\t0/3 variants added",
+    "370\t1209\tSKU LMP-2041 · Lighting",
+    "405\t1141\tVariants",
+    "416\t264\tProgress banner for product variants on PDPs: a success-tinted bar counting configured variants, with an underlined Add variants link on web, a tap-through pill on mobile, and a Complete state that confirms before the bar is removed.",
+    "419\t1907\tAll variants added",
+    "453\t1157\t1/3 variants added",
+    "453\t1301\tAdd variants",
+    "485\t1907\tAll variants added",
+    "602\t264\tVariants",
+    "602\t368\tUses",
+    "602\t445\tMUI",
+    "602\t514\tUpdated",
+    "624\t514\t2 Dec, 2026",
+    "787\t808\tWizVariantBar sits on the PDP under the variant section: a quiet success-tinted banner that counts configured variants and links to the variant table. It is a status + shortcut, not an alert.",
+    "795\t264\tOverview",
+    "993\t656\t0/3 variants added",
+    "993\t1082\tAdd variants",
+    "1136\t288\tLayout = Web — count left, Add variants link right.",
+    "1241\t297\tUse it when",
+    "1241\t965\tDon't use it for",
+    "1289\t325\tOn PDPs where variants exist but aren’t fully configured.",
+    "1289\t993\tErrors or blockers: use WizAlert — this bar is a nudge, not a warning.",
+    "1333\t325\tAs the shortcut into the variant table — the link on web, the whole bar on mobile.",
+    "1333\t993\tCounting anything other than variants (cart, lists): use WizBadge.",
+    "1377\t993\tBuyer-facing variant choice: use WizVariantSwatch.",
+    "1401\t325\tWith a live count — 0/3 moves to 3/3 as variants are saved.",
+    "1421\t993\tKeeping it at 3/3 — remove the bar once the job is done.",
+    "1445\t325\tOne bar per product section, directly under the section it reports on.",
+    "1558\t316\tThe count is live data",
+    "1582\t316\t“0/3 variants added” comes from the product record. Keep the Count prop in sync with the variant table — never hard-code it in a screen.",
+    "1785\t808\tLayout × Status. Web is a full-width bar with a link, Mobile a compact pill; Complete swaps the count for a check and “All variants added”.",
+    "1793\t264\tVariants",
+    "1991\t656\t0/3 variants added",
+    "1991\t1082\tAdd variants",
+    "2134\t288\tLayout = Web — stretches; the count grows, the link stays pinned right.",
+    "2284\t656\t0/3 variants added",
+    "2342\t680\tAll variants added",
+    "2459\t288\tStatus = Complete — confirm the finish, then remove the bar.",
+    "2666\t264\tAnatomy",
+    "2686\t808\tThree parts on web; mobile keeps only the container and count.",
+    "3010\t656\t0/3 variants added",
+    "3010\t1082\tAdd variants",
+    "3299\t288\tLayout = Web, 560 px at rest. The count grows; the link hugs.",
+    "3396\t289\tWIZVARIANTBAR · PARTS",
+    "3432\t325\tContainer",
+    "3433\t401\tRequired",
+    "3456\t325\tsuccess/bg fill, 12/16 padding (web), radius from the bar",
+    "3496\t325\tCount",
+    "3497\t375\tRequired",
+    "3520\t325\tText/SM/Medium, text/primary — bound to the Count prop",
+    "3560\t325\tLink",
+    "3561\t362\tWeb only",
+    "3584\t325\t“Add variants” + chevron; Show link boolean; whole bar taps on mobile",
+    "3804\t264\tProperties",
+    "3824\t808\tTwo variant axes (Layout, Status), two text props and a Show link boolean.",
+    "3905\t281\tProperty",
+    "3905\t501\tDefault",
+    "3905\t681\tWhat it does",
+    "3951\t281\tLayout",
+    "3951\t681\tFull bar with link, or compact pill (whole bar taps)",
+    "3952\t509\tWeb · Mobile",
+    "4002\t281\tStatus",
+    "4002\t681\tComplete = check + “All variants added”, no link",
+    "4003\t509\tIn progress · Complete",
+    "4053\t281\tCount",
+    "4053\t681\tLive progress from the product record",
+    "4054\t509\t0/3 variants added",
+    "4104\t281\tLink label",
+    "4104\t681\tThe web shortcut into the variant table",
+    "4105\t509\tAdd variants",
+    "4155\t281\tShow link",
+    "4155\t681\tHide the link when the table is already on screen",
+    "4359\t808\tMeasured from the main components. One success-tinted look — the bar has no hover or pressed styling of its own.",
+    "4367\t264\tSpecs",
+    "4455\t264\tSize",
+    "4512\t281\tLayout",
+    "4512\t481\tHeight · width",
+    "4512\t601\tPadding (V / H)",
+    "4512\t781\tGap",
+    "4512\t881\tRadius",
+    "4512\t1161\tText style",
+    "4512\t1361\tPreview",
+    "4555\t481\t48 · 560 — stretches",
+    "4565\t281\tWeb",
+    "4565\t601\t12 / 16",
+    "4565\t1161\tText/SM/Medium",
+    "4620\t481\t36 · hugs count",
+    "4630\t281\tMobile",
+    "4630\t601\t8 / 16",
+    "4630\t1161\tText/SM/Medium",
+    "4714\t264\tColours by state",
+    "4771\t281\tLayout",
+    "4771\t521\tPreview",
+    "4771\t753\tFill",
+    "4771\t1033\tText",
+    "4771\t1313\tLink",
+    "4814\t281\tWeb · In progress",
+    "4814\t753\tsuccess/bg",
+    "4814\t1033\ttext/primary",
+    "4814\t1313\tlink underlined + chevron",
+    "4859\t281\tMobile · In progress",
+    "4859\t753\tsuccess/bg",
+    "4859\t1033\ttext/primary",
+    "4859\t1313\t— (whole bar taps)",
+    "4904\t281\tComplete (both)",
+    "4904\t753\tsuccess/bg",
+    "4904\t1033\ttext/primary",
+    "4904\t1313\tcheck icon/primary, no link",
+    "4978\t264\tStates",
+    "5035\t281\tState",
+    "5035\t521\tPreview",
+    "5035\t753\tFill",
+    "5035\t1033\tText",
+    "5035\t1313\tNotes",
+    "5078\t281\tIn progress",
+    "5078\t753\tsuccess/bg",
+    "5078\t1033\ttext/primary",
+    "5078\t1313\tcount + link",
+    "5123\t281\tComplete",
+    "5123\t753\tsuccess/bg",
+    "5123\t1033\ttext/primary",
+    "5123\t1313\tcheck + “All variants added”",
+    "5173\t264\tStatus is a variant now. The link is underlined at rest.",
+    "5233\t264\tColour tokens",
+    "5293\t325\tsuccess/bg",
+    "5293\t657\ttext/primary",
+    "5293\t989\ticon/primary",
+    "5315\t325\tBar fill",
+    "5315\t657\tCount · link",
+    "5315\t989\tChevron",
+    "5516\t808\tComputed from the file tokens. The web link is the one real control — name it well and give it a visible focus.",
+    "5524\t264\tAccessibility",
+    "5612\t264\tContrast",
+    "5669\t281\tPair",
+    "5669\t593\tForeground",
+    "5669\t813\tBackground",
+    "5669\t1033\tRatio",
+    "5669\t1193\tNeeds",
+    "5669\t1353\tResult",
+    "5715\t281\tCount · link",
+    "5715\t1033\t14.12 : 1",
+    "5715\t1193\t4.5 : 1",
+    "5716\t601\ttext/primary",
+    "5716\t821\tsuccess/bg",
+    "5717\t1361\tPass",
+    "5766\t281\tChevron",
+    "5766\t1033\t≥ 4.5 : 1",
+    "5766\t1193\t3 : 1 (icon)",
+    "5767\t601\ticon/primary",
+    "5767\t821\tsuccess/bg",
+    "5768\t1361\tPass",
+    "5817\t281\tBar edge vs page",
+    "5817\t1033\t1.40 : 1",
+    "5817\t1193\t3 : 1 (non-text)",
+    "5818\t601\tsuccess/bg",
+    "5818\t821\tbackground/surface",
+    "5819\t1361\tExempt",
+    "5869\t264\tThe bar edge is advisory — the count text identifies the region, so 1.4.11 is met by the copy, not the tint.",
+    "5929\t264\tTarget size",
+    "5986\t281\tType",
+    "5986\t593\tSize",
+    "5986\t853\tNeeds (2.5.8)",
+    "5986\t1113\tResult",
+    "5986\t1353\tNote",
+    "6031\t281\tLink (web)",
+    "6031\t593\t102 × 20 text + padding",
+    "6031\t853\t24 × 24",
+    "6031\t1353\tmet by the 48 px bar row",
+    "6033\t1121\tPass",
+    "6080\t281\tWhole bar (mobile)",
+    "6080\t593\t36 × full width",
+    "6080\t853\t24 × 24",
+    "6080\t1353\tentire pill is the target",
+    "6082\t1121\tPass",
+    "6156\t264\tScreen readers and keyboard",
+    "6225\t289\tIt’s a status + link.",
+    "6225\t623\tAnnounce the count.",
+    "6225\t957\tName the link by destination.",
+    "6225\t1291\tVisible focus.",
+    "6257\t289\tThe bar is text with one link (web) or one button (mobile). Don’t give the container a role on web — the link carries it.",
+    "6257\t623\tWhen the count changes, update an aria-live=\"polite\" region so “1/3 variants added” is heard without refocus.",
+    "6257\t957\t“Add variants” — not “click here”. On mobile the whole bar is the accessible button with that name plus the count.",
+    "6257\t1291\tThe link needs the standard 2 px focus ring on success/bg.",
+    "6517\t264\tContent",
+    "6537\t808\tThe count is the content. Keep it in the n/total pattern so progress is scannable.",
+    "6618\t281\tRule",
+    "6618\t1137\tDon’t",
+    "6661\t709\t0/3 variants added",
+    "6661\t1165\tVariants: 0 of 3",
+    "6663\t281\tn/total + noun",
+    "6710\t709\t0/3 variants added",
+    "6710\t1165\t0/3 Variant Added",
+    "6712\t281\tLowercase noun",
+    "6759\t709\tAdd variants",
+    "6759\t1165\tClick here",
+    "6761\t281\tLink names the action",
+    "6808\t709\t1/3 variants added",
+    "6808\t1165\t1/3 variant added",
+    "6810\t281\tPlural even at 1 target",
+    "7021\t264\tUsage",
+    "7041\t808\tWhere the bar earns its place, and ten rules from the PDP screens.",
+    "7109\t264\tWhich control",
+    "7166\t281\tYou need to",
+    "7166\t761\tUse",
+    "7209\t281\tNudge variant setup on a PDP",
+    "7209\t761\tWizVariantBar",
+    "7254\t281\tBlock saving until variants exist",
+    "7254\t761\tWizAlert · error",
+    "7299\t281\tShow variant options to buyers",
+    "7299\t761\tWizVariantSwatch",
+    "7344\t281\tCount items elsewhere (cart, lists)",
+    "7344\t761\tWizBadge",
+    "7418\t264\tDo and don't",
+    "7585\t322\t0/3 variants added",
+    "7585\t748\tAdd variants",
+    "7585\t990\t0/3 variants added",
+    "7585\t1416\tAdd variants",
+    "7740\t981\tDon't",
+    "7768\t289\tUnder the variant section",
+    "7768\t957\tDon’t float it at page top",
+    "7800\t289\tIt sits directly below the section it reports on — context does the explaining.",
+    "7800\t957\tAt the top it reads as a system alert. It belongs with the variant table.",
+    "7984\t322\t2/3 variants added",
+    "7984\t748\tAdd variants",
+    "7984\t1014\tAll variants added",
+    "8139\t981\tDon't",
+    "8167\t289\tUpdate the count live",
+    "8167\t957\tDon’t leave Complete on screen",
+    "8199\t289\tEach saved variant moves the count — 1/3, 2/3 — until the bar disappears at 3/3.",
+    "8199\t957\tAt n/n switch to Status=Complete for a moment, then remove the bar — it is a confirmation, not a resting state.",
+    "8403\t526\t0/3 variants added",
+    "8403\t990\t0/3 variants added",
+    "8403\t1416\tAdd variants",
+    "8558\t981\tDon't",
+    "8586\t289\tMobile: the bar is the button",
+    "8586\t957\tDon’t add a second CTA",
+    "8618\t289\tNo link on mobile — the whole pill opens the variant sheet.",
+    "8618\t957\tOne destination. A second button in the bar competes with the link.",
+    "8802\t322\t1/3 variants added",
+    "8802\t748\tAdd variants",
+    "8802\t990\t0/3 variants added",
+    "8802\t1416\tAdd variants",
+    "8957\t981\tDon't",
+    "8985\t289\tHide the link in context",
+    "8985\t957\tDon’t recolour it",
+    "9017\t289\tShow link off when the variant table is already on screen.",
+    "9017\t957\tsuccess/bg is the identity. Red would make it an error — that is WizAlert’s job.",
+    "9201\t322\t0/3 variants added",
+    "9201\t748\tAdd variants",
+    "9201\t1090\t0/3 variants added",
+    "9201\t1316\tAdd variants",
+    "9356\t981\tDon't",
+    "9384\t289\tLet it stretch",
+    "9384\t957\tDon’t squeeze below the copy",
+    "9416\t289\tThe count grows, the link stays pinned — the bar fills the PDP column.",
+    "9416\t957\tUnder ~360 px the count and the link collide; switch to Layout=Mobile.",
+    "9636\t264\tKnown issues",
+    "9656\t808\tFound in the 2 Dec, 2026 review — all fixed. Details live in the changelog.",
+    "9740\t316\tNo open issues",
+    "9764\t316\tEvery finding from the review was fixed in the component — see the changelog below.",
+    "9840\t264\tChangelog",
+    "9897\t281\tDate",
+    "9897\t461\tChange",
+    "9939\t281\t2 Dec, 2026",
+    "9939\t461\tVariant axis renamed Property 1 → Layout (Web/Mobile); description added.",
+    "9984\t281\t2 Dec, 2026",
+    "9984\t461\tCopy fixed “0/3 Variant added” → “0/3 variants added” in both layouts.",
+    "10029\t281\t2 Dec, 2026",
+    "10029\t461\tCount + Link label text props and Show link boolean added; doc rebuilt as Docs v2.",
+    "10073\t281\t2 Dec, 2026",
+    "10073\t461\tStatus axis added (In progress / Complete): Complete shows a check (icon/primary, 14.1 : 1) and “All variants added”, no link — the bar now has a finish state.",
+    "10117\t281\t2 Dec, 2026",
+    "10117\t461\tWeb link text underlined at rest — affordance no longer relies on the chevron alone.",
+    "10161\t461\t04 split into API (props contract + usage — what product teams write) and Source (packages/ui/src/WizVariantBar/WizVariantBar.tsx — React + MUI v5 + TypeScript, built from DS atoms + theme tokens, type-checked strict).",
+    "10171\t281\t2 Dec, 2026"
+  ]
+}
