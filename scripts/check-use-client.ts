@@ -94,7 +94,12 @@ if (!createWizTheme("dark").wiz?.palette?.["text/primary"]) {
   problems.push("createWizTheme didn't return the tokens on the server");
 }
 
-for (const folder of readdirSync(dist).filter((name) => name.startsWith("Wiz"))) {
+// Component folders only: shared declaration chunks (e.g. WizDropdownMenu.types-<hash>.d.ts)
+// also start with "Wiz" when one component's types import another's.
+const folders = readdirSync(dist, { withFileTypes: true })
+  .filter((entry) => entry.isDirectory() && entry.name.startsWith("Wiz"))
+  .map((entry) => entry.name);
+for (const folder of folders) {
   const mod = await load(`${folder}/index.js`);
   if (!isReference(mod[folder])) {
     problems.push(

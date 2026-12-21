@@ -37,6 +37,26 @@ export const Actions: StoryObj<typeof WizButton> = {
   ),
 };
 
+/**
+ * Tertiary Neutral is the grey text button, for actions that shouldn't draw the eye, such as a
+ * filter's Clear next to its brand-coloured Apply.
+ */
+export const TertiaryNeutral: StoryObj<typeof WizButton> = {
+  render: () => (
+    <div style={{ display: "flex", gap: 12, alignItems: "center" }}>
+      <WizButton variant="tertiary-neutral" size="md" label="Clear" />
+      <WizButton variant="tertiary" size="md" label="Apply" />
+      <WizButton
+        variant="tertiary-neutral"
+        size="md"
+        iconOnly
+        iconLeft={PlusIcon}
+        aria-label="Add filter"
+      />
+    </div>
+  ),
+};
+
 export const Loading: StoryObj<typeof WizButton> = {
   args: { loading: true, label: "Placing order" },
 };
