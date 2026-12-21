@@ -56,6 +56,8 @@ interface WizDropdownMenuBaseProps {
   maxHeight?: number | string;
   /** Where the menu opens relative to the trigger. Default `bottom-start`. */
   placement?: WizDropdownMenuPlacement;
+  /** Gap between the trigger and the menu, in px. Default 4. */
+  offset?: number;
   /** Render in place instead of in a portal at the end of `body`. */
   disablePortal?: boolean;
   /**

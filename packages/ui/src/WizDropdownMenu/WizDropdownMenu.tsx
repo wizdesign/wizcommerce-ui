@@ -20,9 +20,8 @@ import type { WizDropdownMenuLayout, WizDropdownMenuProps } from "./WizDropdownM
 
 /** The CSS variable the popup sets to the room left between the trigger and the window's edge. */
 const ROOM = "--wiz-dropdown-room";
-/** Space kept between the panel and the window's edge, and between the panel and the trigger. */
+/** Space kept between the panel and the window's edge. */
 const EDGE = 8;
-const GAP = 4;
 /** However little room there is, the panel shows at least this much (Popper flips it first). */
 const MIN_ROOM = 120;
 
@@ -110,7 +109,14 @@ const Panel = styled("div", {
 
 interface PanelProps extends Omit<
   WizDropdownMenuProps,
-  "open" | "anchorEl" | "onClose" | "placement" | "disablePortal" | "label" | "header"
+  | "open"
+  | "anchorEl"
+  | "onClose"
+  | "placement"
+  | "offset"
+  | "disablePortal"
+  | "label"
+  | "header"
 > {
   label?: string;
   header?: string;
@@ -230,7 +236,7 @@ export const DropdownPanel = forwardRef<HTMLDivElement, PanelProps>(function Dro
  * A Popper modifier that tells the panel how much room the window has on the side it opened to
  * (after Popper has flipped it), through the ROOM CSS variable.
  */
-const roomModifier = {
+const roomModifier = (gap: number) => ({
   name: "wizRoom",
   enabled: true,
   phase: "beforeWrite" as const,
@@ -244,11 +250,11 @@ const roomModifier = {
     if (typeof reference.getBoundingClientRect !== "function") return;
     const rect = reference.getBoundingClientRect();
     const room = state.placement.startsWith("top")
-      ? rect.top - GAP - EDGE
-      : window.innerHeight - rect.bottom - GAP - EDGE;
+      ? rect.top - gap - EDGE
+      : window.innerHeight - rect.bottom - gap - EDGE;
     state.elements.popper.style.setProperty(ROOM, `${Math.max(Math.floor(room), MIN_ROOM)}px`);
   },
-};
+});
 
 /**
  * Figma `WizDropdownMenu`: the panel that opens from a button or field, holding WizMenuItems.
@@ -266,20 +272,38 @@ const roomModifier = {
  */
 export const WizDropdownMenu = forwardRef<HTMLDivElement, WizDropdownMenuProps>(
   function WizDropdownMenu(
-    { open, anchorEl, onClose, placement = "bottom-start", disablePortal = false, ...panel },
+    {
+      open,
+      anchorEl,
+      onClose,
+      placement = "bottom-start",
+      offset = 4,
+      disablePortal = false,
+      ...panel
+    },
     ref,
   ) {
     const close = (reason: "escapeKeyDown" | "tabKeyDown" | "focusOut") => {
       onClose(reason);
       anchorEl?.focus();
     };
+    // A row that closes the menu when picked unmounts with it, dropping focus to <body>. Put
+    // it back on the trigger then (not when a click outside moved it somewhere else).
+    const wasOpen = useRef(open);
+    useEffect(() => {
+      if (wasOpen.current && !open) {
+        const active = document.activeElement;
+        if (!active || active === document.body) anchorEl?.focus();
+      }
+      wasOpen.current = open;
+    }, [open, anchorEl]);
     return (
       <Popper
         open={open && Boolean(anchorEl)}
         anchorEl={anchorEl}
         placement={placement}
         disablePortal={disablePortal}
-        modifiers={[{ name: "offset", options: { offset: [0, GAP] } }, roomModifier]}
+        modifiers={[{ name: "offset", options: { offset: [0, offset] } }, roomModifier(offset)]}
         // Popper defaults its wrapper to role="tooltip"; the menu or dialog inside is the popup.
         role="presentation"
         sx={{ zIndex: (theme) => theme.zIndex.modal }}
