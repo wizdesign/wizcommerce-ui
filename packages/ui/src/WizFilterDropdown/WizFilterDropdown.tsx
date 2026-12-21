@@ -17,6 +17,7 @@ import {
 import type { SpaceToken, TextStyleName } from "../theme";
 import { ChevronDownIcon } from "@wizdesign/icons/ChevronDownIcon";
 import { ChevronUpIcon } from "@wizdesign/icons/ChevronUpIcon";
+import { baseSpacing } from "@wizdesign/tokens";
 import { WizDropdownMenu } from "../WizDropdownMenu";
 import type {
   WizFilterDropdownOpenReason,
@@ -50,6 +51,10 @@ const SIZE: Record<
     icon: 20,
   },
 };
+
+// Figma: the menu sits spacing/2 (8 px) below the trigger. Read from the token so the gap
+// follows it if spacing/2 changes.
+const MENU_GAP = baseSpacing.desktop[2] ?? 8;
 
 const Wrap = styled("span")({ position: "relative", display: "inline-flex", flexShrink: 0 });
 const Trigger = styled("button", { shouldForwardProp: omitProps("size", "shape", "isOpen") })<{
@@ -195,8 +200,7 @@ export const WizFilterDropdown = forwardRef<HTMLButtonElement, WizFilterDropdown
             {...menuProps}
             open={open}
             anchorEl={anchor}
-            // Figma: the menu sits spacing/2 (8 px) below the trigger.
-            offset={8}
+            offset={MENU_GAP}
             onClose={(reason) => setOpen(false, reason)}
           >
             {typeof children === "function" ? children(close) : children}
