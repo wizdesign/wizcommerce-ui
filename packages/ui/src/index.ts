@@ -22,6 +22,8 @@ export * from "./WizKeyValueRow";
 export * from "./WizMenuItem";
 export * from "./WizModeSwitch";
 export * from "./WizNavIconButton";
+export * from "./WizPricingTable";
+export * from "./WizPricingTier";
 export * from "./WizProgressBar";
 export * from "./WizRadio";
 export * from "./WizSearchBar";
