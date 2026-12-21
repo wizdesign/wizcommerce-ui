@@ -105,6 +105,9 @@ const Bar = styled("div", { shouldForwardProp: omitProps("hoverable") })<{
     background: "none",
     color: c(theme, "icon/primary"),
     cursor: "pointer",
+    // A 24 × 24 hit area around the 20 px icon (WCAG 2.5.8): it sits on the bar's click layer,
+    // so the spacing exception doesn't apply. ::before is the focus ring.
+    "&::after": { content: '""', position: "absolute", inset: -2 },
   },
   "& .chevron": {
     display: "flex",
