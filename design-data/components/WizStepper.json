@@ -1,0 +1,2852 @@
+{
+ "name": "WizStepper",
+ "id": "56202:106983",
+ "page": "53579:577403",
+ "docsId": "60103:665425",
+ "description": "Linear step indicator for multi-step flows. Steps (2/4) × Current variants; per-step label text props; Step 4 boolean. Dividers stretch when the instance is resized wider.",
+ "defs": {
+  "Step 4": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Step 1 label": {
+   "type": "TEXT",
+   "default": "Card Details"
+  },
+  "Step 2 label": {
+   "type": "TEXT",
+   "default": "Address"
+  },
+  "Step 1 label · 4 steps": {
+   "type": "TEXT",
+   "default": "Details"
+  },
+  "Step 2 label · 4 steps": {
+   "type": "TEXT",
+   "default": "Instructions"
+  },
+  "Step 3 label · 4 steps": {
+   "type": "TEXT",
+   "default": "Review"
+  },
+  "Step 4 label · 4 steps": {
+   "type": "TEXT",
+   "default": "Preview"
+  },
+  "Steps": {
+   "type": "VARIANT",
+   "default": "2",
+   "options": [
+    "2",
+    "4"
+   ]
+  },
+  "Current": {
+   "type": "VARIANT",
+   "default": "1",
+   "options": [
+    "1",
+    "2",
+    "3",
+    "4"
+   ]
+  }
+ },
+ "variants": [
+  {
+   "name": "Steps=2, Current=1",
+   "id": "56202:106878",
+   "props": {
+    "Steps": "2",
+    "Current": "1"
+   },
+   "tree": {
+    "n": "Steps=2, Current=1",
+    "t": "COMPONENT",
+    "w": 308,
+    "h": 20,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 12,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/md"
+    },
+    "c": [
+     {
+      "n": "Step 1",
+      "t": "FRAME",
+      "w": 111,
+      "h": 20,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "WizStepperDot",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 0,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ],
+        "stroke": {
+         "w": 3,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Active, Color=Success"
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 83,
+        "h": 20,
+        "x": 28,
+        "y": 0,
+        "props": {
+         "characters": "Step 1 label"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "Card Details",
+        "style": "Text/SM/Semibold",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Divider",
+      "t": "INSTANCE",
+      "w": 60,
+      "h": 1,
+      "x": 123,
+      "y": 9.5,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "sizing": "FILL/FIXED",
+      "grow": 1,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "main": "WizDivider / Orientation=Horizontal"
+     },
+     {
+      "n": "Step 2",
+      "t": "FRAME",
+      "w": 113,
+      "h": 20,
+      "x": 195,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "WizStepperDot",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 195,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Upcoming, Color=Success"
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 55,
+        "h": 20,
+        "x": 223,
+        "y": 0,
+        "props": {
+         "characters": "Step 2 label"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "Address",
+        "style": "Text/SM/Medium",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Steps=2, Current=2",
+   "id": "56202:106984",
+   "props": {
+    "Steps": "2",
+    "Current": "2"
+   },
+   "tree": {
+    "n": "Steps=2, Current=2",
+    "t": "COMPONENT",
+    "w": 306,
+    "h": 20,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 12,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/md"
+    },
+    "c": [
+     {
+      "n": "Step 1",
+      "t": "FRAME",
+      "w": 109,
+      "h": 20,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "WizStepperDot",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 0,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Success"
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 81,
+        "h": 20,
+        "x": 28,
+        "y": 0,
+        "props": {
+         "characters": "Step 1 label"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "Card Details",
+        "style": "Text/SM/Medium",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Divider",
+      "t": "INSTANCE",
+      "w": 60,
+      "h": 1,
+      "x": 121,
+      "y": 9.5,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "sizing": "FILL/FIXED",
+      "grow": 1,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "main": "WizDivider / Orientation=Horizontal"
+     },
+     {
+      "n": "Step 2",
+      "t": "FRAME",
+      "w": 113,
+      "h": 20,
+      "x": 193,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FIXED/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "WizStepperDot",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 193,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ],
+        "stroke": {
+         "w": 3,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Active, Color=Success"
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 57,
+        "h": 20,
+        "x": 221,
+        "y": 0,
+        "props": {
+         "characters": "Step 2 label"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "Address",
+        "style": "Text/SM/Semibold",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Steps=4, Current=1",
+   "id": "58845:570249",
+   "props": {
+    "Steps": "4",
+    "Current": "1"
+   },
+   "tree": {
+    "n": "Steps=4, Current=1",
+    "t": "COMPONENT",
+    "w": 587,
+    "h": 20,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 12,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/md"
+    },
+    "c": [
+     {
+      "n": "Step 1",
+      "t": "FRAME",
+      "w": 75,
+      "h": 20,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "WizStepperDot",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 0,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ],
+        "stroke": {
+         "w": 3,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Active, Color=Success"
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 47,
+        "h": 20,
+        "x": 28,
+        "y": 0,
+        "props": {
+         "characters": "Step 1 label · 4 steps"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "Details",
+        "style": "Text/SM/Semibold",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Divider",
+      "t": "INSTANCE",
+      "w": 60,
+      "h": 1,
+      "x": 87,
+      "y": 9.5,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "sizing": "FILL/FIXED",
+      "grow": 1,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "main": "WizDivider / Orientation=Horizontal"
+     },
+     {
+      "n": "Step 2",
+      "t": "FRAME",
+      "w": 107,
+      "h": 20,
+      "x": 159,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "WizStepperDot",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 159,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Upcoming, Color=Success"
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 79,
+        "h": 20,
+        "x": 187,
+        "y": 0,
+        "props": {
+         "characters": "Step 2 label · 4 steps"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "Instructions",
+        "style": "Text/SM/Medium",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Divider",
+      "t": "INSTANCE",
+      "w": 60,
+      "h": 1,
+      "x": 278,
+      "y": 9.5,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "sizing": "FILL/FIXED",
+      "grow": 1,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "main": "WizDivider / Orientation=Horizontal"
+     },
+     {
+      "n": "Step 3",
+      "t": "FRAME",
+      "w": 74,
+      "h": 20,
+      "x": 350,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "WizStepperDot",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 350,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Upcoming, Color=Success"
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 46,
+        "h": 20,
+        "x": 378,
+        "y": 0,
+        "props": {
+         "characters": "Step 3 label · 4 steps"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "Review",
+        "style": "Text/SM/Medium",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Divider",
+      "t": "INSTANCE",
+      "w": 60,
+      "h": 1,
+      "x": 436,
+      "y": 9.5,
+      "props": {
+       "visible": "Step 4"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "sizing": "FILL/FIXED",
+      "grow": 1,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "main": "WizDivider / Orientation=Horizontal"
+     },
+     {
+      "n": "Step 4",
+      "t": "FRAME",
+      "w": 79,
+      "h": 20,
+      "x": 508,
+      "y": 0,
+      "props": {
+       "visible": "Step 4"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "WizStepperDot",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 508,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Upcoming, Color=Success"
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 51,
+        "h": 20,
+        "x": 536,
+        "y": 0,
+        "props": {
+         "characters": "Step 4 label · 4 steps"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "Preview",
+        "style": "Text/SM/Medium",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Steps=4, Current=2",
+   "id": "58845:570273",
+   "props": {
+    "Steps": "4",
+    "Current": "2"
+   },
+   "tree": {
+    "n": "Steps=4, Current=2",
+    "t": "COMPONENT",
+    "w": 589,
+    "h": 20,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 12,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/md"
+    },
+    "c": [
+     {
+      "n": "Step 1",
+      "t": "FRAME",
+      "w": 74,
+      "h": 20,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "WizStepperDot",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 0,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Success"
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 46,
+        "h": 20,
+        "x": 28,
+        "y": 0,
+        "props": {
+         "characters": "Step 1 label · 4 steps"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "Details",
+        "style": "Text/SM/Medium",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Divider",
+      "t": "INSTANCE",
+      "w": 60,
+      "h": 1,
+      "x": 86,
+      "y": 9.5,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "sizing": "FILL/FIXED",
+      "grow": 1,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "main": "WizDivider / Orientation=Horizontal"
+     },
+     {
+      "n": "Step 2",
+      "t": "FRAME",
+      "w": 110,
+      "h": 20,
+      "x": 158,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "WizStepperDot",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 158,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ],
+        "stroke": {
+         "w": 3,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Active, Color=Success"
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 82,
+        "h": 20,
+        "x": 186,
+        "y": 0,
+        "props": {
+         "characters": "Step 2 label · 4 steps"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "Instructions",
+        "style": "Text/SM/Semibold",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Divider",
+      "t": "INSTANCE",
+      "w": 60,
+      "h": 1,
+      "x": 280,
+      "y": 9.5,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "sizing": "FILL/FIXED",
+      "grow": 1,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "main": "WizDivider / Orientation=Horizontal"
+     },
+     {
+      "n": "Step 3",
+      "t": "FRAME",
+      "w": 74,
+      "h": 20,
+      "x": 352,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "WizStepperDot",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 352,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Upcoming, Color=Success"
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 46,
+        "h": 20,
+        "x": 380,
+        "y": 0,
+        "props": {
+         "characters": "Step 3 label · 4 steps"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "Review",
+        "style": "Text/SM/Medium",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Divider",
+      "t": "INSTANCE",
+      "w": 60,
+      "h": 1,
+      "x": 438,
+      "y": 9.5,
+      "props": {
+       "visible": "Step 4"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "sizing": "FILL/FIXED",
+      "grow": 1,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "main": "WizDivider / Orientation=Horizontal"
+     },
+     {
+      "n": "Step 4",
+      "t": "FRAME",
+      "w": 79,
+      "h": 20,
+      "x": 510,
+      "y": 0,
+      "props": {
+       "visible": "Step 4"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "WizStepperDot",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 510,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Upcoming, Color=Success"
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 51,
+        "h": 20,
+        "x": 538,
+        "y": 0,
+        "props": {
+         "characters": "Step 4 label · 4 steps"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "Preview",
+        "style": "Text/SM/Medium",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Steps=4, Current=3",
+   "id": "58845:570326",
+   "props": {
+    "Steps": "4",
+    "Current": "3"
+   },
+   "tree": {
+    "n": "Steps=4, Current=3",
+    "t": "COMPONENT",
+    "w": 588,
+    "h": 20,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 12,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/md"
+    },
+    "c": [
+     {
+      "n": "Step 1",
+      "t": "FRAME",
+      "w": 74,
+      "h": 20,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "WizStepperDot",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 0,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Success"
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 46,
+        "h": 20,
+        "x": 28,
+        "y": 0,
+        "props": {
+         "characters": "Step 1 label · 4 steps"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "Details",
+        "style": "Text/SM/Medium",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Divider",
+      "t": "INSTANCE",
+      "w": 60,
+      "h": 1,
+      "x": 86,
+      "y": 9.5,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "sizing": "FILL/FIXED",
+      "grow": 1,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "main": "WizDivider / Orientation=Horizontal"
+     },
+     {
+      "n": "Step 2",
+      "t": "FRAME",
+      "w": 107,
+      "h": 20,
+      "x": 158,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "WizStepperDot",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 158,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Success"
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 79,
+        "h": 20,
+        "x": 186,
+        "y": 0,
+        "props": {
+         "characters": "Step 2 label · 4 steps"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "Instructions",
+        "style": "Text/SM/Medium",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Divider",
+      "t": "INSTANCE",
+      "w": 60,
+      "h": 1,
+      "x": 277,
+      "y": 9.5,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "sizing": "FILL/FIXED",
+      "grow": 1,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "main": "WizDivider / Orientation=Horizontal"
+     },
+     {
+      "n": "Step 3",
+      "t": "FRAME",
+      "w": 76,
+      "h": 20,
+      "x": 349,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "WizStepperDot",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 349,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ],
+        "stroke": {
+         "w": 3,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Active, Color=Success"
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 48,
+        "h": 20,
+        "x": 377,
+        "y": 0,
+        "props": {
+         "characters": "Step 3 label · 4 steps"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "Review",
+        "style": "Text/SM/Semibold",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Divider",
+      "t": "INSTANCE",
+      "w": 60,
+      "h": 1,
+      "x": 437,
+      "y": 9.5,
+      "props": {
+       "visible": "Step 4"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "sizing": "FILL/FIXED",
+      "grow": 1,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "main": "WizDivider / Orientation=Horizontal"
+     },
+     {
+      "n": "Step 4",
+      "t": "FRAME",
+      "w": 79,
+      "h": 20,
+      "x": 509,
+      "y": 0,
+      "props": {
+       "visible": "Step 4"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "WizStepperDot",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 509,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Upcoming, Color=Success"
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 51,
+        "h": 20,
+        "x": 537,
+        "y": 0,
+        "props": {
+         "characters": "Step 4 label · 4 steps"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "Preview",
+        "style": "Text/SM/Medium",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Steps=4, Current=4",
+   "id": "58845:570356",
+   "props": {
+    "Steps": "4",
+    "Current": "4"
+   },
+   "tree": {
+    "n": "Steps=4, Current=4",
+    "t": "COMPONENT",
+    "w": 589,
+    "h": 20,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 12,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/md"
+    },
+    "c": [
+     {
+      "n": "Step 1",
+      "t": "FRAME",
+      "w": 74,
+      "h": 20,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "WizStepperDot",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 0,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Success"
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 46,
+        "h": 20,
+        "x": 28,
+        "y": 0,
+        "props": {
+         "characters": "Step 1 label · 4 steps"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "Details",
+        "style": "Text/SM/Medium",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Divider",
+      "t": "INSTANCE",
+      "w": 60,
+      "h": 1,
+      "x": 86,
+      "y": 9.5,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "sizing": "FILL/FIXED",
+      "grow": 1,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "main": "WizDivider / Orientation=Horizontal"
+     },
+     {
+      "n": "Step 2",
+      "t": "FRAME",
+      "w": 107,
+      "h": 20,
+      "x": 158,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "WizStepperDot",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 158,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Success"
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 79,
+        "h": 20,
+        "x": 186,
+        "y": 0,
+        "props": {
+         "characters": "Step 2 label · 4 steps"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "Instructions",
+        "style": "Text/SM/Medium",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Divider",
+      "t": "INSTANCE",
+      "w": 60,
+      "h": 1,
+      "x": 277,
+      "y": 9.5,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "sizing": "FILL/FIXED",
+      "grow": 1,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "main": "WizDivider / Orientation=Horizontal"
+     },
+     {
+      "n": "Step 3",
+      "t": "FRAME",
+      "w": 74,
+      "h": 20,
+      "x": 349,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "WizStepperDot",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 349,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Success"
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 46,
+        "h": 20,
+        "x": 377,
+        "y": 0,
+        "props": {
+         "characters": "Step 3 label · 4 steps"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#535251",
+          "v": "palette/text/secondary"
+         }
+        ],
+        "text": "Review",
+        "style": "Text/SM/Medium",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     },
+     {
+      "n": "Divider",
+      "t": "INSTANCE",
+      "w": 60,
+      "h": 1,
+      "x": 435,
+      "y": 9.5,
+      "props": {
+       "visible": "Step 4"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "sizing": "FILL/FIXED",
+      "grow": 1,
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "main": "WizDivider / Orientation=Horizontal"
+     },
+     {
+      "n": "Step 4",
+      "t": "FRAME",
+      "w": 82,
+      "h": 20,
+      "x": 507,
+      "y": 0,
+      "props": {
+       "visible": "Step 4"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 8,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/sm"
+      },
+      "c": [
+       {
+        "n": "WizStepperDot",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 507,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ],
+        "stroke": {
+         "w": 3,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Active, Color=Success"
+       },
+       {
+        "n": "Label",
+        "t": "TEXT",
+        "w": 54,
+        "h": 20,
+        "x": 535,
+        "y": 0,
+        "props": {
+         "characters": "Step 4 label · 4 steps"
+        },
+        "sizing": "HUG/HUG",
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "Preview",
+        "style": "Text/SM/Semibold",
+        "resize": "WIDTH_AND_HEIGHT"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "docs": [
+  "200\t1840\tMAIN COMPONENT",
+  "250\t1888\tCard Details",
+  "250\t2083\tAddress",
+  "256\t280\tComposed › Stepper",
+  "294\t1888\tCard Details",
+  "294\t2081\tAddress",
+  "332\t1088\tCard Details",
+  "332\t1281\tAddress",
+  "338\t1888\tDetails",
+  "338\t2047\tInstructions",
+  "338\t2238\tReview",
+  "338\t2396\tPreview",
+  "344\t264\tWizStepper",
+  "381\t1060\tStreet address",
+  "382\t1888\tDetails",
+  "382\t2046\tInstructions",
+  "382\t2240\tReview",
+  "382\t2398\tPreview",
+  "426\t1888\tDetails",
+  "426\t2046\tInstructions",
+  "426\t2237\tReview",
+  "426\t2397\tPreview",
+  "430\t264\tHorizontal form stepper built from WizStepperDot and labels. Two or four steps; the current step is bold, completed steps show the check.",
+  "455\t1060\tCity",
+  "470\t1888\tDetails",
+  "470\t2046\tInstructions",
+  "470\t2237\tReview",
+  "470\t2395\tPreview",
+  "540\t1428\tContinue",
+  "602\t264\tVariants",
+  "602\t368\tUses",
+  "602\t445\tMUI",
+  "602\t546\tUpdated",
+  "624\t445\tStepper",
+  "624\t546\t2 Dec, 2026",
+  "765\t808\tWizStepper shows where the user is in a short linear flow — checkout, setup, a multi-step form. Done steps get the green check, the current step is bold, upcoming steps are quiet. For deal stages on a record use WizPipelineStepper instead.",
+  "801\t264\tOverview",
+  "945\t654\tCard Details",
+  "945\t847\tAddress",
+  "981\t626\t2 steps · step 2 current",
+  "1039\t654\tDetails",
+  "1039\t812\tInstructions",
+  "1039\t1006\tReview",
+  "1039\t1164\tPreview",
+  "1075\t626\t4 steps · step 2 current",
+  "1162\t288\tReal WizStepper instances (1×): two-step checkout and the four-step flow.",
+  "1267\t297\tUse it when",
+  "1267\t965\tDon't use it for",
+  "1315\t325\tLinear flows of 2–4 named steps: checkout, import, agent setup.",
+  "1315\t993\tDeal or pipeline stages on a record: WizPipelineStepper.",
+  "1359\t325\tShowing progress at the top of the form, above the fields.",
+  "1359\t993\tMore than 4 steps — split the flow or use a progress bar.",
+  "1403\t325\tMarking done steps with the check so users trust what’s saved.",
+  "1403\t993\tNavigation between unrelated pages: use tabs or links.",
+  "1516\t316\tOne current step, always",
+  "1540\t316\tExactly one step is bold. Everything before it shows the check, everything after stays quiet — the Current variant handles all of this.",
+  "1743\t808\tSteps (2 / 4) × Current (1–4), plus a Step 4 boolean to run the 4-step version with three steps. Labels are text properties.",
+  "1751\t264\tVariants",
+  "1895\t794\tCard Details",
+  "1895\t989\tAddress",
+  "1931\t766\tcurrent = 1",
+  "1989\t794\tCard Details",
+  "1989\t987\tAddress",
+  "2025\t766\tcurrent = 2 · step 1 done",
+  "2112\t288\tSteps = 2: the checkout pair.",
+  "2240\t654\tDetails",
+  "2240\t813\tInstructions",
+  "2240\t1004\tReview",
+  "2240\t1162\tPreview",
+  "2276\t626\tcurrent = 1",
+  "2334\t654\tDetails",
+  "2334\t812\tInstructions",
+  "2334\t1003\tReview",
+  "2334\t1163\tPreview",
+  "2370\t626\tcurrent = 3 · two done",
+  "2428\t654\tDetails",
+  "2428\t812\tInstructions",
+  "2428\t1006\tReview",
+  "2464\t626\tStep 4 = false — three steps",
+  "2551\t288\tSteps = 4: the full ladder. Step 4 = false drops the last step.",
+  "2758\t264\tAnatomy",
+  "2778\t808\tShown as Steps = 2, Current = 2 at 2× — one done step, one current.",
+  "3092\t670\tCard Details",
+  "3092\t1055\tAddress",
+  "3391\t288\tSteps 2 · Current 2 — 2×",
+  "3488\t289\tWIZSTEPPER · PARTS",
+  "3524\t325\tDone dot",
+  "3525\t394\tWizStepperDot · Completed",
+  "3548\t325\tsuccess/main fill with the 12 px check",
+  "3588\t325\tDone label",
+  "3589\t403\tText/SM/Medium · text/secondary",
+  "3612\t325\tquiet once the step is saved",
+  "3652\t325\tDivider",
+  "3653\t381\tWizDivider · 60 px · border/hairline",
+  "3676\t325\t60 px at rest · grows when the stepper is stretched",
+  "3716\t325\tCurrent dot",
+  "3717\t412\tWizStepperDot · Active",
+  "3740\t325\tsurface fill, 10 px success/main inner dot",
+  "3780\t325\tCurrent label",
+  "3781\t421\tText/SM/Semibold · text/primary",
+  "3804\t325\texactly one per stepper",
+  "4024\t264\tProperties",
+  "4044\t808\tTwo variant properties, one boolean, and one text property per step label.",
+  "4125\t281\tProperty",
+  "4125\t501\tDefault",
+  "4125\t681\tWhat it does",
+  "4171\t281\tSteps",
+  "4171\t681\tHow many steps the flow has",
+  "4172\t509\t2 · 4",
+  "4222\t281\tCurrent",
+  "4222\t681\tThe active step; everything before it shows the check",
+  "4223\t509\t1 · 2 · 3 · 4",
+  "4273\t281\tStep 4",
+  "4273\t681\tOn Steps = 4 only: hides the last step for 3-step flows",
+  "4274\t509\ttrue · false",
+  "4324\t281\tStep 1–4 label",
+  "4324\t681\tOne text property per step label",
+  "4325\t509\tCard Details · Address · …",
+  "4528\t808\tMeasured from the main components. The dots come from WizStepperDot; only the labels and divider live here.",
+  "4536\t264\tSpecs",
+  "4624\t264\tSize",
+  "4681\t281\tSteps",
+  "4681\t481\tHeight",
+  "4681\t601\tDot",
+  "4681\t781\tDivider",
+  "4681\t881\tGap",
+  "4681\t1161\tText",
+  "4681\t1361\tPreview",
+  "4724\t601\t20 px",
+  "4724\t781\t60 × 1",
+  "4724\t1161\tText/SM · 14",
+  "4729\t1375\tCard Details",
+  "4729\t1473\tAddress",
+  "4769\t601\t20 px",
+  "4769\t781\t60 × 1",
+  "4769\t1161\tText/SM · 14",
+  "4776\t1371\tDetails",
+  "4776\t1427\tInstructions",
+  "4776\t1494\tReview",
+  "4776\t1550\tPreview",
+  "4843\t264\tColours by step state",
+  "4900\t281\tStep state",
+  "4900\t521\tPreview",
+  "4900\t753\tDot",
+  "4900\t1033\tLabel",
+  "4900\t1313\tDivider",
+  "4943\t281\tDone",
+  "4943\t753\tsuccess/main",
+  "4943\t1049\ttext/secondary",
+  "4943\t1313\tborder/hairline",
+  "4949\t532\tCard Details",
+  "4949\t610\tAddress",
+  "4988\t281\tCurrent",
+  "4988\t753\tsuccess/main",
+  "4988\t1049\ttext/primary",
+  "4988\t1313\tborder/hairline",
+  "4994\t532\tCard Details",
+  "4994\t611\tAddress",
+  "5033\t281\tUpcoming",
+  "5033\t753\tbackground/surface",
+  "5033\t1049\ttext/secondary",
+  "5033\t1313\tborder/hairline",
+  "5040\t529\tDetails",
+  "5040\t578\tInstructions",
+  "5040\t636\tReview",
+  "5040\t683\tPreview",
+  "5107\t264\tParts that come and go",
+  "5164\t281\tPart",
+  "5164\t521\tPreview",
+  "5164\t753\tWhen it shows",
+  "5164\t1033\tSpec",
+  "5164\t1313\tToken",
+  "5207\t281\tCheck mark",
+  "5207\t753\tSteps before Current",
+  "5207\t1033\t12 px inside the dot",
+  "5207\t1313\tsuccess/main",
+  "5213\t532\tCard Details",
+  "5213\t610\tAddress",
+  "5252\t281\tStep 4",
+  "5252\t753\tStep 4 = true on Steps = 4",
+  "5252\t1033\twhole step + divider",
+  "5259\t529\tDetails",
+  "5259\t578\tInstructions",
+  "5259\t636\tReview",
+  "5259\t683\tPreview",
+  "5302\t264\tThe dots themselves are WizStepperDot instances — their states are documented on the Stepper Dot page.",
+  "5362\t264\tColour tokens",
+  "5422\t325\tsuccess/main",
+  "5422\t657\tbackground/surface",
+  "5422\t989\ttext/primary",
+  "5422\t1321\ttext/secondary",
+  "5444\t325\tDone dot fill · current inner dot",
+  "5444\t657\tUpcoming dot fill",
+  "5444\t989\tCurrent label",
+  "5444\t1321\tDone + upcoming labels",
+  "5510\t325\tborder/hairline",
+  "5532\t325\tDividers",
+  "5733\t808\tChecked against WCAG 2.2 AA in light mode after the 2 Dec contrast fix (labels moved from text/tertiary to text/secondary).",
+  "5741\t264\tAccessibility",
+  "5829\t264\tContrast",
+  "5886\t281\tPair",
+  "5886\t593\tForeground",
+  "5886\t813\tBackground",
+  "5886\t1033\tRatio",
+  "5886\t1193\tNeeds",
+  "5886\t1353\tResult",
+  "5932\t281\tCurrent label",
+  "5932\t1033\t19.80:1",
+  "5932\t1193\t4.5:1",
+  "5933\t601\ttext/primary",
+  "5933\t821\tbackground/surface",
+  "5934\t1361\tPass",
+  "5983\t281\tDone / upcoming labels",
+  "5983\t1033\t7.80:1",
+  "5983\t1193\t4.5:1",
+  "5984\t601\ttext/secondary",
+  "5984\t821\tbackground/surface",
+  "5985\t1361\tPass",
+  "6034\t281\tDone dot + check",
+  "6034\t1033\t3.06:1",
+  "6034\t1193\t3:1",
+  "6035\t601\tsuccess/main",
+  "6035\t821\tbackground/surface",
+  "6036\t1361\tPass",
+  "6085\t281\tDivider",
+  "6085\t1033\t1.19:1",
+  "6085\t1193\t3:1",
+  "6086\t601\tborder/hairline",
+  "6086\t821\tbackground/surface",
+  "6087\t1361\tAdvisory",
+  "6138\t264\tDividers are advisory: the dots and labels carry each step; the hairline only joins them visually.",
+  "6198\t264\tTarget size",
+  "6255\t281\tType",
+  "6255\t593\tSize",
+  "6255\t853\tNeeds (2.5.8)",
+  "6255\t1113\tResult",
+  "6255\t1353\tNote",
+  "6298\t1353\tDisplay-only — fine unless steps become clickable",
+  "6308\t281\tStepper row",
+  "6308\t593\t308–589 × 20",
+  "6308\t853\t24 × 24",
+  "6310\t1121\tAdvisory",
+  "6363\t1353\tIf steps get clicks, give each a 24 px hit area",
+  "6373\t281\tDot",
+  "6373\t593\t20 × 20",
+  "6373\t853\t24 × 24",
+  "6375\t1121\tAdvisory",
+  "6457\t264\tScreen readers and keyboard",
+  "6526\t289\tIt’s a list, not buttons.",
+  "6526\t623\tSay the position.",
+  "6526\t957\tMark the states.",
+  "6526\t1291\tDon’t rely on colour alone.",
+  "6558\t289\tRender as <ol> with <li> per step. Steps aren’t clickable here — don’t make them focusable.",
+  "6558\t623\taria-label on the list: \"Checkout, step 2 of 2: Address\". Update it when the step changes.",
+  "6558\t957\taria-current=\"step\" on the active item; done steps add visually hidden \"completed\".",
+  "6558\t1291\tDone is the check, current is bold — both carry the state without green.",
+  "6818\t264\tContent",
+  "6838\t808\tStep labels: one or two words naming the outcome of the step.",
+  "6919\t281\tRule",
+  "6919\t1137\tDon’t",
+  "6962\t709\tAddress",
+  "6962\t1165\tStep 2",
+  "6964\t281\tName the outcome",
+  "7011\t709\tCard Details",
+  "7011\t1165\tEnter Your Card Details Below",
+  "7013\t281\tOne or two words",
+  "7060\t709\tCard Details",
+  "7060\t1165\tcard details",
+  "7062\t281\tTitle case",
+  "7109\t709\tDetails · Review · Preview",
+  "7109\t1165\tDetails · Reviewing · Go to preview",
+  "7111\t281\tParallel wording",
+  "7322\t264\tUsage",
+  "7342\t808\tWhere the form stepper fits, and what belongs to its siblings.",
+  "7410\t264\tWhich control",
+  "7467\t281\tYou need to",
+  "7467\t761\tUse",
+  "7510\t281\tProgress through a 2–4 step form or flow",
+  "7510\t761\tWizStepper",
+  "7555\t281\tDeal stages on a CRM record",
+  "7555\t761\tWizPipelineStepper",
+  "7600\t281\tA single dot for one step",
+  "7600\t761\tWizStepperDot",
+  "7645\t281\tPercent-style progress (upload, import)",
+  "7645\t761\tWizProgressBar",
+  "7690\t281\tSwitching views, not progressing",
+  "7690\t761\tWizTab",
+  "7764\t264\tDo and don't",
+  "7931\t460\tCard Details",
+  "7931\t655\tAddress",
+  "7931\t989\tDetails",
+  "7931\t1148\tInstructions",
+  "7931\t1339\tReview",
+  "7931\t1497\tPreview",
+  "8086\t981\tDon't",
+  "8114\t289\tPut it above the form, under the title",
+  "8114\t957\tDon’t go past four steps",
+  "8146\t289\tUsers read progress before the fields.",
+  "8146\t957\tLonger flows need splitting, not a longer stepper.",
+  "8330\t461\tCard Details",
+  "8330\t654\tAddress",
+  "8330\t1129\tCard Details",
+  "8330\t1322\tAddress",
+  "8485\t981\tDon't",
+  "8513\t289\tAdvance only on save",
+  "8513\t957\tDon’t mark unsaved steps as done",
+  "8545\t289\tCurrent moves when the step’s data is stored — the check means “saved”.",
+  "8545\t957\tA check on an unsaved step breaks trust in the whole flow.",
+  "8729\t320\tDetails",
+  "8729\t478\tInstructions",
+  "8729\t669\tReview",
+  "8729\t829\tPreview",
+  "8729\t988\tDetails",
+  "8729\t1146\tInstructions",
+  "8729\t1340\tReview",
+  "8729\t1498\tPreview",
+  "8884\t981\tDon't",
+  "8912\t289\tKeep exactly one current step",
+  "8912\t957\tDon’t use it for pipeline stages",
+  "8944\t289\tOne bold label; everything else is done or upcoming.",
+  "8944\t957\tDeal stages live on records — that is WizPipelineStepper.",
+  "9128\t401\tDetails",
+  "9128\t559\tInstructions",
+  "9128\t753\tReview",
+  "9128\t1140\tPayment",
+  "9128\t1312\tAddress",
+  "9283\t981\tDon't",
+  "9311\t289\tUse Step 4 = false for three-step flows",
+  "9311\t957\tDon’t detach to change a label",
+  "9343\t289\tSame component, one step hidden — no detaching.",
+  "9343\t957\tLabels are text properties now — set them in the panel.",
+  "9527\t469\tCompany",
+  "9527\t646\tBilling",
+  "9527\t1128\tCard Details",
+  "9527\t1323\tAddress",
+  "9682\t981\tDon't",
+  "9710\t289\tSet labels through the properties",
+  "9710\t957\tDon’t squeeze it below its hug width",
+  "9742\t289\tEach step has its own text property.",
+  "9742\t957\tDividers grow when you stretch the stepper wider; squeezing it narrower clips the labels.",
+  "9962\t264\tKnown issues",
+  "9982\t808\tFound in the 2 Dec, 2026 review — all fixed. Details live in the changelog.",
+  "10066\t316\tNo open issues",
+  "10090\t316\tEvery finding from the review was fixed in the component — see the changelog below.",
+  "10166\t264\tChangelog",
+  "10223\t281\tDate",
+  "10223\t461\tChange",
+  "10265\t281\t2 Dec, 2026",
+  "10265\t461\tVariants renamed Property 1=Default / Variant2 / 4 Steps · Step N → Steps (2/4) × Current (1–4); instances unaffected.",
+  "10310\t281\t2 Dec, 2026",
+  "10310\t461\tQuiet labels moved text/tertiary → text/secondary (2.8:1 → 7.8:1). Frame 2147… layers renamed Step 1 / Step 2; dividers renamed.",
+  "10355\t281\t2 Dec, 2026",
+  "10355\t461\tSix step-label text properties added with matching defaults; description added; doc rebuilt as Docs v2.",
+  "10400\t281\t2 Dec, 2026",
+  "10400\t461\tDividers set to grow and variants fixed-width — instances now stretch to fill their container. Step 4 boolean kept.",
+  "10445\t461\t04 split into API (props contract + usage — what product teams write) and Source (packages/ui/src/WizStepper/WizStepper.tsx — React + MUI v5 + TypeScript, built from DS atoms + theme tokens, type-checked strict).",
+  "10455\t281\t2 Dec, 2026"
+ ]
+}

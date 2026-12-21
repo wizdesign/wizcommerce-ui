@@ -11,6 +11,7 @@ import {
   WizCardBrand,
   WizGraphLines,
   WizInput,
+  WizStepper,
   WizDropdownMenu,
   WizMenuItem,
   WizProgressBar,
@@ -30,6 +31,7 @@ const cases: [string, ReactElement][] = [
   ["WizActionChip", <WizActionChip action={bad} size={bad} />],
   ["WizCardBrand", <WizCardBrand brand={bad} />],
   ["WizGraphLines", <WizGraphLines trend={bad} tone={bad} />],
+  ["WizStepper", <WizStepper label="Checkout" steps={["Details", "Review"]} current={bad} />],
   ["WizInput", <WizInput label="Company" variant={bad} size={bad} labelPlacement={bad} />],
   [
     "WizDropdownMenu",
