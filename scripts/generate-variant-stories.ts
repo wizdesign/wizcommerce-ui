@@ -16,6 +16,8 @@ const DATA = resolve(root, "design-data/components");
 interface Def {
   type: "VARIANT" | "TEXT" | "BOOLEAN" | "INSTANCE_SWAP";
   default: string | boolean;
+  /** INSTANCE_SWAP: the default component's name, e.g. "search". */
+  defaultName?: string;
 }
 interface Data {
   name: string;
@@ -45,14 +47,26 @@ const names = readdirSync(SRC).filter(
     existsSync(resolve(SRC, d, `${d}.figma.tsx`)) && (!wanted.length || wanted.includes(d)),
 );
 
+/** The Storybook section a component's own stories use ("Atoms", "Molecules"…); default Atoms. */
+const section = (name: string) => {
+  const stories = resolve(SRC, name, `${name}.stories.tsx`);
+  const m = existsSync(stories)
+    ? new RegExp(`title: "([^"/]+)/${name}"`).exec(readFileSync(stories, "utf8"))
+    : null;
+  return m?.[1] ?? "Atoms";
+};
+
 for (const name of names) {
   const file = resolve(DATA, `${name}.json`);
   if (!existsSync(file)) throw new Error(`${name}: no design-data/components/${name}.json`);
   const data = JSON.parse(readFileSync(file, "utf8")) as Data;
   const defaults = Object.fromEntries(
     Object.entries(data.defs)
-      .filter(([, d]) => d.type === "TEXT" || d.type === "BOOLEAN")
-      .map(([k, d]) => [k, d.default]),
+      .filter(
+        ([, d]) => d.type === "TEXT" || d.type === "BOOLEAN" || d.type === "INSTANCE_SWAP",
+      )
+      // An instance swap is passed as its default component's name (an icon name, say).
+      .map(([k, d]) => [k, d.type === "INSTANCE_SWAP" ? (d.defaultName ?? "") : d.default]),
   );
   const used = new Set<string>();
   const stories = data.variants.map((v) => {
@@ -75,7 +89,7 @@ import { figmaStory } from "../_story/figma";
 import mapping from "./${name}.figma";
 
 const meta: Meta = {
-  title: "Atoms/${name}/Figma variants",
+  title: "${section(name)}/${name}/Figma variants",
   parameters: { layout: "fullscreen", figma: { set: "${data.id}" } },
 };
 export default meta;

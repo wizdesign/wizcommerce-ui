@@ -2,6 +2,7 @@
    instead of crashing the page. */
 import { render } from "@testing-library/react";
 import type { ReactElement } from "react";
+import MenuList from "@mui/material/MenuList";
 import {
   WizActionChip,
   WizAvatar,
@@ -9,8 +10,12 @@ import {
   WizButton,
   WizCardBrand,
   WizGraphLines,
+  WizInput,
+  WizDropdownMenu,
+  WizMenuItem,
   WizProgressBar,
   WizSelectionBar,
+  WizSearchBar,
   WizStatusIcon,
   WizStepperDot,
   WizTooltip,
@@ -26,8 +31,24 @@ const cases: [string, ReactElement][] = [
   ["WizActionChip", <WizActionChip action={bad} size={bad} />],
   ["WizCardBrand", <WizCardBrand brand={bad} />],
   ["WizGraphLines", <WizGraphLines trend={bad} tone={bad} />],
+  ["WizInput", <WizInput label="Company" variant={bad} size={bad} labelPlacement={bad} />],
+  [
+    "WizDropdownMenu",
+    <WizDropdownMenu open anchorEl={document.body} onClose={() => {}} label="Menu" layout={bad}>
+      <WizMenuItem>Rename</WizMenuItem>
+    </WizDropdownMenu>,
+  ],
+  [
+    "WizMenuItem",
+    <MenuList>
+      <WizMenuItem leading={bad} tone={bad}>
+        Rename
+      </WizMenuItem>
+    </MenuList>,
+  ],
   ["WizProgressBar", <WizProgressBar value={50} variant={bad} size={bad} aria-label="Done" />],
   ["WizSelectionBar", <WizSelectionBar layout={bad} count={Number.NaN} />],
+  ["WizSearchBar", <WizSearchBar placeholder="Search" size={bad} />],
   ["WizStatusIcon", <WizStatusIcon state={bad} />],
   ["WizStepperDot", <WizStepperDot state={bad} color={bad} />],
   [
