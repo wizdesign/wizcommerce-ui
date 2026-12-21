@@ -1,0 +1,4046 @@
+{
+ "name": "WizPipelineStepper",
+ "id": "58272:543171",
+ "page": "53579:577403",
+ "docsId": "60103:664769",
+ "description": "Sales pipeline progress. Type=Linear/Stage Skip × Won=True/False. Current stage label text prop; Stage 6 / Stage 7 booleans trim the pipeline to 5–7 stages (turn off from the end; connectors hide with their stage). Connectors stretch when resized.",
+ "defs": {
+  "Current Stage Label": {
+   "type": "TEXT",
+   "default": "Current stage: Won"
+  },
+  "Stage 6": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Stage 7": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Type": {
+   "type": "VARIANT",
+   "default": "Linear",
+   "options": [
+    "Stage Skip",
+    "Linear",
+    "Compact"
+   ]
+  },
+  "Won": {
+   "type": "VARIANT",
+   "default": "True",
+   "options": [
+    "True",
+    "False",
+    "Lost"
+   ]
+  }
+ },
+ "variants": [
+  {
+   "name": "Type=Linear, Won=True",
+   "id": "53579:577404",
+   "props": {
+    "Type": "Linear",
+    "Won": "True"
+   },
+   "tree": {
+    "n": "Type=Linear, Won=True",
+    "t": "COMPONENT",
+    "w": 440,
+    "h": 54,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/sm"
+    },
+    "c": [
+     {
+      "n": "Dot Row",
+      "t": "FRAME",
+      "w": 440,
+      "h": 26,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/FIXED",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/none"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Stage 1",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 0,
+        "y": 3,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Brand",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 4,
+          "y": 7,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 50,
+        "h": 3,
+        "x": 20,
+        "y": 11.5,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 2",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 70,
+        "y": 3,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Brand",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 74,
+          "y": 7,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 50,
+        "h": 3,
+        "x": 90,
+        "y": 11.5,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 3",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 140,
+        "y": 3,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Brand",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 144,
+          "y": 7,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 50,
+        "h": 3,
+        "x": 160,
+        "y": 11.5,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 4",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 210,
+        "y": 3,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Brand",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 214,
+          "y": 7,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 50,
+        "h": 3,
+        "x": 230,
+        "y": 11.5,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 5",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 280,
+        "y": 3,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Brand",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 284,
+          "y": 7,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 50,
+        "h": 3,
+        "x": 300,
+        "y": 11.5,
+        "props": {
+         "visible": "Stage 6"
+        },
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 6",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 350,
+        "y": 3,
+        "props": {
+         "visible": "Stage 6"
+        },
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "stroke": {
+         "w": 3,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Active, Color=Brand",
+        "c": [
+         {
+          "n": "Inner Dot",
+          "t": "ELLIPSE",
+          "w": 10,
+          "h": 10,
+          "x": 355,
+          "y": 8,
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#fd691f",
+            "v": "palette/primary/main"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 50,
+        "h": 3,
+        "x": 370,
+        "y": 11.5,
+        "props": {
+         "visible": "Stage 7"
+        },
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#e2e2e0",
+          "v": "palette/background/bold-disabled"
+         }
+        ]
+       },
+       {
+        "n": "Stage 7",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 420,
+        "y": 3,
+        "props": {
+         "visible": "Stage 7"
+        },
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Upcoming, Color=Success"
+       }
+      ]
+     },
+     {
+      "n": "Current stage label",
+      "t": "TEXT",
+      "w": 130,
+      "h": 20,
+      "x": 155,
+      "y": 34,
+      "props": {
+       "characters": "Current Stage Label"
+      },
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#146a47",
+        "v": "palette/success/text"
+       }
+      ],
+      "text": "Current stage: Won",
+      "style": "Text/SM/Semibold",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Stage Skip, Won=True",
+   "id": "58272:543170",
+   "props": {
+    "Type": "Stage Skip",
+    "Won": "True"
+   },
+   "tree": {
+    "n": "Type=Stage Skip, Won=True",
+    "t": "COMPONENT",
+    "w": 440,
+    "h": 54,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/sm"
+    },
+    "c": [
+     {
+      "n": "Dot Row",
+      "t": "FRAME",
+      "w": 440,
+      "h": 26,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/FIXED",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/none"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Stage 1",
+        "t": "INSTANCE",
+        "w": 18,
+        "h": 18,
+        "x": 0,
+        "y": 4,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Brand",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 3,
+          "y": 7,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 58,
+        "h": 3,
+        "x": 18,
+        "y": 11.5,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 2",
+        "t": "INSTANCE",
+        "w": 10,
+        "h": 10,
+        "x": 76,
+        "y": 8,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Brand",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 75,
+          "y": 7,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 58,
+        "h": 3,
+        "x": 86,
+        "y": 11.5,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 3",
+        "t": "INSTANCE",
+        "w": 10,
+        "h": 10,
+        "x": 144,
+        "y": 8,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Brand",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 143,
+          "y": 7,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 58,
+        "h": 3,
+        "x": 154,
+        "y": 11.5,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 4",
+        "t": "INSTANCE",
+        "w": 10,
+        "h": 10,
+        "x": 212,
+        "y": 8,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Brand",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 211,
+          "y": 7,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 58,
+        "h": 3,
+        "x": 222,
+        "y": 11.5,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 5",
+        "t": "INSTANCE",
+        "w": 10,
+        "h": 10,
+        "x": 280,
+        "y": 8,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Brand",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 279,
+          "y": 7,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 58,
+        "h": 3,
+        "x": 290,
+        "y": 11.5,
+        "props": {
+         "visible": "Stage 6"
+        },
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 6",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 348,
+        "y": 3,
+        "props": {
+         "visible": "Stage 6"
+        },
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "stroke": {
+         "w": 3,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Active, Color=Brand",
+        "c": [
+         {
+          "n": "Inner Dot",
+          "t": "ELLIPSE",
+          "w": 10,
+          "h": 10,
+          "x": 353,
+          "y": 8,
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#fd691f",
+            "v": "palette/primary/main"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 58,
+        "h": 3,
+        "x": 368,
+        "y": 11.5,
+        "props": {
+         "visible": "Stage 7"
+        },
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#e2e2e0",
+          "v": "palette/background/bold-disabled"
+         }
+        ]
+       },
+       {
+        "n": "Stage 7",
+        "t": "INSTANCE",
+        "w": 14,
+        "h": 14,
+        "x": 426,
+        "y": 6,
+        "props": {
+         "visible": "Stage 7"
+        },
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Upcoming, Color=Success"
+       }
+      ]
+     },
+     {
+      "n": "Current stage label",
+      "t": "TEXT",
+      "w": 130,
+      "h": 20,
+      "x": 155,
+      "y": 34,
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#146a47",
+        "v": "palette/success/text"
+       }
+      ],
+      "text": "Current stage: Won",
+      "style": "Text/SM/Semibold",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Linear, Won=False",
+   "id": "60722:28730",
+   "props": {
+    "Type": "Linear",
+    "Won": "False"
+   },
+   "tree": {
+    "n": "Type=Linear, Won=False",
+    "t": "COMPONENT",
+    "w": 440,
+    "h": 54,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/sm"
+    },
+    "c": [
+     {
+      "n": "Dot Row",
+      "t": "FRAME",
+      "w": 440,
+      "h": 26,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/FIXED",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/none"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Stage 1",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 0,
+        "y": 3,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Brand",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 4,
+          "y": 7,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 50,
+        "h": 3,
+        "x": 20,
+        "y": 11.5,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 2",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 70,
+        "y": 3,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Brand",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 74,
+          "y": 7,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 50,
+        "h": 3,
+        "x": 90,
+        "y": 11.5,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 3",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 140,
+        "y": 3,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Brand",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 144,
+          "y": 7,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 50,
+        "h": 3,
+        "x": 160,
+        "y": 11.5,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 4",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 210,
+        "y": 3,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "stroke": {
+         "w": 3,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Active, Color=Brand",
+        "c": [
+         {
+          "n": "Inner Dot",
+          "t": "ELLIPSE",
+          "w": 10,
+          "h": 10,
+          "x": 215,
+          "y": 8,
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#fd691f",
+            "v": "palette/primary/main"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 50,
+        "h": 3,
+        "x": 230,
+        "y": 11.5,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#e2e2e0",
+          "v": "palette/background/bold-disabled"
+         }
+        ]
+       },
+       {
+        "n": "Stage 5",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 280,
+        "y": 3,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Upcoming, Color=Brand"
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 50,
+        "h": 3,
+        "x": 300,
+        "y": 11.5,
+        "props": {
+         "visible": "Stage 6"
+        },
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#e2e2e0",
+          "v": "palette/background/bold-disabled"
+         }
+        ]
+       },
+       {
+        "n": "Stage 6",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 350,
+        "y": 3,
+        "props": {
+         "visible": "Stage 6"
+        },
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Upcoming, Color=Brand"
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 50,
+        "h": 3,
+        "x": 370,
+        "y": 11.5,
+        "props": {
+         "visible": "Stage 7"
+        },
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#e2e2e0",
+          "v": "palette/background/bold-disabled"
+         }
+        ]
+       },
+       {
+        "n": "Stage 7",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 420,
+        "y": 3,
+        "props": {
+         "visible": "Stage 7"
+        },
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Upcoming, Color=Brand"
+       }
+      ]
+     },
+     {
+      "n": "Current stage label",
+      "t": "TEXT",
+      "w": 177,
+      "h": 20,
+      "x": 131.5,
+      "y": 34,
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Current stage: Quote Sent",
+      "style": "Text/SM/Semibold",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Stage Skip, Won=False",
+   "id": "60722:28762",
+   "props": {
+    "Type": "Stage Skip",
+    "Won": "False"
+   },
+   "tree": {
+    "n": "Type=Stage Skip, Won=False",
+    "t": "COMPONENT",
+    "w": 440,
+    "h": 54,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/sm"
+    },
+    "c": [
+     {
+      "n": "Dot Row",
+      "t": "FRAME",
+      "w": 440,
+      "h": 26,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/FIXED",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/none"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Stage 1",
+        "t": "INSTANCE",
+        "w": 18,
+        "h": 18,
+        "x": 0,
+        "y": 4,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Brand",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 3,
+          "y": 7,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 58,
+        "h": 3,
+        "x": 18,
+        "y": 11.5,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 2",
+        "t": "INSTANCE",
+        "w": 10,
+        "h": 10,
+        "x": 76,
+        "y": 8,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Upcoming, Color=Brand"
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 58,
+        "h": 3,
+        "x": 86,
+        "y": 11.5,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 3",
+        "t": "INSTANCE",
+        "w": 10,
+        "h": 10,
+        "x": 144,
+        "y": 8,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Brand",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 143,
+          "y": 7,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 58,
+        "h": 3,
+        "x": 154,
+        "y": 11.5,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 4",
+        "t": "INSTANCE",
+        "w": 10,
+        "h": 10,
+        "x": 212,
+        "y": 8,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "stroke": {
+         "w": 3,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Active, Color=Brand",
+        "c": [
+         {
+          "n": "Inner Dot",
+          "t": "ELLIPSE",
+          "w": 10,
+          "h": 10,
+          "x": 212,
+          "y": 8,
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#fd691f",
+            "v": "palette/primary/main"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 58,
+        "h": 3,
+        "x": 222,
+        "y": 11.5,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#e2e2e0",
+          "v": "palette/background/bold-disabled"
+         }
+        ]
+       },
+       {
+        "n": "Stage 5",
+        "t": "INSTANCE",
+        "w": 10,
+        "h": 10,
+        "x": 280,
+        "y": 8,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Upcoming, Color=Brand"
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 58,
+        "h": 3,
+        "x": 290,
+        "y": 11.5,
+        "props": {
+         "visible": "Stage 6"
+        },
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#e2e2e0",
+          "v": "palette/background/bold-disabled"
+         }
+        ]
+       },
+       {
+        "n": "Stage 6",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 348,
+        "y": 3,
+        "props": {
+         "visible": "Stage 6"
+        },
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Upcoming, Color=Brand"
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 58,
+        "h": 3,
+        "x": 368,
+        "y": 11.5,
+        "props": {
+         "visible": "Stage 7"
+        },
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#e2e2e0",
+          "v": "palette/background/bold-disabled"
+         }
+        ]
+       },
+       {
+        "n": "Stage 7",
+        "t": "INSTANCE",
+        "w": 14,
+        "h": 14,
+        "x": 426,
+        "y": 6,
+        "props": {
+         "visible": "Stage 7"
+        },
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Upcoming, Color=Brand"
+       }
+      ]
+     },
+     {
+      "n": "Current stage label",
+      "t": "TEXT",
+      "w": 177,
+      "h": 20,
+      "x": 131.5,
+      "y": 34,
+      "sizing": "HUG/HUG",
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/text/primary"
+       }
+      ],
+      "text": "Current stage: Quote Sent",
+      "style": "Text/SM/Semibold",
+      "align": "LEFT",
+      "resize": "WIDTH_AND_HEIGHT"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Compact, Won=False",
+   "id": "60815:809964",
+   "props": {
+    "Type": "Compact",
+    "Won": "False"
+   },
+   "tree": {
+    "n": "Type=Compact, Won=False",
+    "t": "COMPONENT",
+    "w": 440,
+    "h": 16,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none"
+    },
+    "c": [
+     {
+      "n": "Dot Row",
+      "t": "FRAME",
+      "w": 440,
+      "h": 16,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/FIXED",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/none"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Stage 1",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 0,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Brand",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 2,
+          "y": 2,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 54.67,
+        "h": 2,
+        "x": 16,
+        "y": 7,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 2",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 70.67,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Brand",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 72.67,
+          "y": 2,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 54.67,
+        "h": 2,
+        "x": 86.67,
+        "y": 7,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 3",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 141.33,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Brand",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 143.33,
+          "y": 2,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 54.67,
+        "h": 2,
+        "x": 157.33,
+        "y": 7,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 4",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 212,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "stroke": {
+         "w": 3,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Active, Color=Brand",
+        "c": [
+         {
+          "n": "Inner Dot",
+          "t": "ELLIPSE",
+          "w": 10,
+          "h": 10,
+          "x": 215,
+          "y": 3,
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#fd691f",
+            "v": "palette/primary/main"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 54.67,
+        "h": 2,
+        "x": 228,
+        "y": 7,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#e2e2e0",
+          "v": "palette/background/bold-disabled"
+         }
+        ]
+       },
+       {
+        "n": "Stage 5",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 282.67,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Upcoming, Color=Brand"
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 54.67,
+        "h": 2,
+        "x": 298.67,
+        "y": 7,
+        "props": {
+         "visible": "Stage 6"
+        },
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#e2e2e0",
+          "v": "palette/background/bold-disabled"
+         }
+        ]
+       },
+       {
+        "n": "Stage 6",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 353.33,
+        "y": 0,
+        "props": {
+         "visible": "Stage 6"
+        },
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Upcoming, Color=Brand"
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 54.67,
+        "h": 2,
+        "x": 369.33,
+        "y": 7,
+        "props": {
+         "visible": "Stage 7"
+        },
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#e2e2e0",
+          "v": "palette/background/bold-disabled"
+         }
+        ]
+       },
+       {
+        "n": "Stage 7",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 424,
+        "y": 0,
+        "props": {
+         "visible": "Stage 7"
+        },
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Upcoming, Color=Brand"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Compact, Won=True",
+   "id": "60815:809990",
+   "props": {
+    "Type": "Compact",
+    "Won": "True"
+   },
+   "tree": {
+    "n": "Type=Compact, Won=True",
+    "t": "COMPONENT",
+    "w": 440,
+    "h": 16,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none"
+    },
+    "c": [
+     {
+      "n": "Dot Row",
+      "t": "FRAME",
+      "w": 440,
+      "h": 16,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/FIXED",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/none"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Stage 1",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 0,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Success",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 2,
+          "y": 2,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 54.67,
+        "h": 2,
+        "x": 16,
+        "y": 7,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 2",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 70.67,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Success",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 72.67,
+          "y": 2,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 54.67,
+        "h": 2,
+        "x": 86.67,
+        "y": 7,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 3",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 141.33,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Success",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 143.33,
+          "y": 2,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 54.67,
+        "h": 2,
+        "x": 157.33,
+        "y": 7,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 4",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 212,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Success",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 214,
+          "y": 2,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 54.67,
+        "h": 2,
+        "x": 228,
+        "y": 7,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 5",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 282.67,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Success",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 284.67,
+          "y": 2,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 54.67,
+        "h": 2,
+        "x": 298.67,
+        "y": 7,
+        "props": {
+         "visible": "Stage 6"
+        },
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 6",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 353.33,
+        "y": 0,
+        "props": {
+         "visible": "Stage 6"
+        },
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Success",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 355.33,
+          "y": 2,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 54.67,
+        "h": 2,
+        "x": 369.33,
+        "y": 7,
+        "props": {
+         "visible": "Stage 7"
+        },
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 7",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 424,
+        "y": 0,
+        "props": {
+         "visible": "Stage 7"
+        },
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#49a479",
+          "v": "palette/success/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Success",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 426,
+          "y": 2,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Compact, Won=Lost",
+   "id": "60815:810037",
+   "props": {
+    "Type": "Compact",
+    "Won": "Lost"
+   },
+   "tree": {
+    "n": "Type=Compact, Won=Lost",
+    "t": "COMPONENT",
+    "w": 440,
+    "h": 16,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none"
+    },
+    "c": [
+     {
+      "n": "Dot Row",
+      "t": "FRAME",
+      "w": 440,
+      "h": 16,
+      "x": 0,
+      "y": 0,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/FIXED",
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/component/none"
+      },
+      "clip": true,
+      "c": [
+       {
+        "n": "Stage 1",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 0,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Brand",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 2,
+          "y": 2,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 54.67,
+        "h": 2,
+        "x": 16,
+        "y": 7,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 2",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 70.67,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ],
+        "main": "WizStepperDot / State=Completed, Color=Brand",
+        "c": [
+         {
+          "n": "Check",
+          "t": "INSTANCE",
+          "w": 12,
+          "h": 12,
+          "x": 72.67,
+          "y": 2,
+          "sizing": "FIXED/FIXED",
+          "clip": true,
+          "main": "check"
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 54.67,
+        "h": 2,
+        "x": 86.67,
+        "y": 7,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#fd691f",
+          "v": "palette/primary/main"
+         }
+        ]
+       },
+       {
+        "n": "Stage 3",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 141.33,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#d32020",
+          "v": "palette/error/main"
+         }
+        ],
+        "stroke": {
+         "w": 3,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Active, Color=Brand",
+        "c": [
+         {
+          "n": "Inner Dot",
+          "t": "ELLIPSE",
+          "w": 10,
+          "h": 10,
+          "x": 144.33,
+          "y": 3,
+          "sizing": "FIXED/FIXED",
+          "fills": [
+           {
+            "c": "#d32020",
+            "v": "palette/error/main"
+           }
+          ]
+         }
+        ]
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 54.67,
+        "h": 2,
+        "x": 157.33,
+        "y": 7,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#e2e2e0",
+          "v": "palette/background/bold-disabled"
+         }
+        ]
+       },
+       {
+        "n": "Stage 4",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 212,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Upcoming, Color=Brand"
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 54.67,
+        "h": 2,
+        "x": 228,
+        "y": 7,
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#e2e2e0",
+          "v": "palette/background/bold-disabled"
+         }
+        ]
+       },
+       {
+        "n": "Stage 5",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 282.67,
+        "y": 0,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Upcoming, Color=Brand"
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 54.67,
+        "h": 2,
+        "x": 298.67,
+        "y": 7,
+        "props": {
+         "visible": "Stage 6"
+        },
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#e2e2e0",
+          "v": "palette/background/bold-disabled"
+         }
+        ]
+       },
+       {
+        "n": "Stage 6",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 353.33,
+        "y": 0,
+        "props": {
+         "visible": "Stage 6"
+        },
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Upcoming, Color=Brand"
+       },
+       {
+        "n": "Connector",
+        "t": "RECTANGLE",
+        "w": 54.67,
+        "h": 2,
+        "x": 369.33,
+        "y": 7,
+        "props": {
+         "visible": "Stage 7"
+        },
+        "sizing": "FILL/FIXED",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#e2e2e0",
+          "v": "palette/background/bold-disabled"
+         }
+        ]
+       },
+       {
+        "n": "Stage 7",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 424,
+        "y": 0,
+        "props": {
+         "visible": "Stage 7"
+        },
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/full",
+         "topRightRadius": "shape/radius/full",
+         "bottomLeftRadius": "shape/radius/full",
+         "bottomRightRadius": "shape/radius/full"
+        },
+        "radius": 999,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#8c8c8a",
+          "v": "palette/border/strong"
+         }
+        ],
+        "stroke": {
+         "w": 2,
+         "align": "INSIDE"
+        },
+        "main": "WizStepperDot / State=Upcoming, Color=Brand"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "docs": [
+  "200\t1840\tMAIN COMPONENT",
+  "256\t280\tComposed › Stepper",
+  "291\t2022\tCurrent stage: Won",
+  "344\t264\tWizPipelineStepper",
+  "385\t1082\tHollis Home",
+  "385\t2022\tCurrent stage: Won",
+  "398\t1482\tWon",
+  "411\t1082\tDeal · $48,200",
+  "430\t264\tDeal-stage progress on CRM records: five to seven stages joined by connectors, with the current-stage label underneath.",
+  "479\t1999\tCurrent stage: Quote Sent",
+  "495\t1215\tCurrent stage: Won",
+  "573\t1999\tCurrent stage: Quote Sent",
+  "602\t264\tVariants",
+  "602\t368\tUses",
+  "602\t445\tMUI",
+  "602\t514\tUpdated",
+  "624\t514\t2 Dec, 2026",
+  "765\t808\tWizPipelineStepper shows where a deal sits in the pipeline, on the record header. Passed stages are filled, the current stage is ringed, and the label underneath names it. Linear is the normal path; Stage Skip is for deals that jumped stages (passed-over stages show as plain dots, not checks).",
+  "829\t264\tOverview",
+  "1007\t855\tCurrent stage: Won",
+  "1043\t700\tLinear — every stage completed in order",
+  "1143\t855\tCurrent stage: Won",
+  "1179\t700\tStage Skip — jumped ahead; skipped stages are dots",
+  "1266\t288\tLinear and Stage Skip at 1× — same deal, two different journeys to Won.",
+  "1371\t297\tUse it when",
+  "1371\t965\tDon't use it for",
+  "1419\t325\tDeal or order stage on a CRM record header.",
+  "1419\t993\tMulti-step forms: use WizStepper.",
+  "1463\t325\tShowing how the deal got here — completed vs skipped stages.",
+  "1463\t993\tA whole pipeline as columns: that is the Kanban board.",
+  "1507\t325\tPairing the dots with the Current Stage Label so no one guesses.",
+  "1507\t993\tPercent progress (imports, uploads): WizProgressBar.",
+  "1620\t316\tChecks mean completed, dots mean skipped",
+  "1644\t316\tIn Stage Skip, a filled dot without a check is a stage the deal passed over. Don’t re-colour them — the shape difference is the information.",
+  "1825\t808\tThree types × Won, plus Stage 6 / Stage 7 booleans that shorten the pipeline. Compact drops the label for feed cards and adds Won=Lost. The stages themselves are nested WizStepperDot instances.",
+  "1861\t264\tVariants",
+  "2039\t855\tCurrent stage: Won",
+  "2075\t700\tLinear",
+  "2175\t855\tCurrent stage: Won",
+  "2211\t700\tStage Skip",
+  "2298\t288\tType = Linear and Stage Skip (1×).",
+  "2460\t832\tCurrent stage: Quote Sent",
+  "2496\t700\t“Current stage: Negotiation”",
+  "2596\t855\tCurrent stage: Won",
+  "2632\t700\t“Current stage: Won”",
+  "2719\t288\tWon=False keeps the label neutral; Won=True turns it success.",
+  "2879\t700\t“In progress · Negotiation”",
+  "2977\t700\t“Won”",
+  "3075\t700\t“Lost at Proposal”",
+  "3162\t288\tType=Compact — for feed cards and dense rows. No label, uniform 16px dots (so any stage can be set as current from the instance), 2px connectors that flex to fill the width. Won=True turns every dot success; Won=Lost rings the stopped stage in error.",
+  "3381\t808\tShown as Stage Skip at 1.5× — it has every part: completed, skipped, current and upcoming stages.",
+  "3389\t264\tAnatomy",
+  "3754\t823\tCurrent stage: Won",
+  "4022\t288\tStage Skip — 1.5×",
+  "4119\t289\tWIZPIPELINESTEPPER · PARTS",
+  "4155\t325\tCompleted stage",
+  "4156\t449\tWizStepperDot 20 · primary/main",
+  "4179\t325\twhite check — the deal went through this stage",
+  "4219\t325\tSkipped stage",
+  "4220\t429\tsmall filled dot · primary/main",
+  "4243\t325\tStage Skip only — passed over, not completed",
+  "4283\t325\tConnector",
+  "4284\t405\t50 × 3",
+  "4307\t325\tprimary/main behind the current stage, bold-disabled after it",
+  "4347\t325\tCurrent stage",
+  "4348\t427\tWizStepperDot · Active",
+  "4371\t325\tsurface fill, primary/main ring + 10 px inner dot",
+  "4411\t325\tUpcoming stage",
+  "4412\t443\tWizStepperDot · Upcoming",
+  "4435\t325\tsurface fill, border/strong outline",
+  "4475\t325\tCurrent stage label",
+  "4476\t462\tText/SM/Semibold",
+  "4499\t325\tnames the stage; Won renders in success/text",
+  "4711\t808\tTwo variant axes, one text property and two stage booleans. Turn Stage 7 (then Stage 6) off to run a five- or six-stage pipeline — each boolean hides its dot and the connector before it.",
+  "4719\t264\tProperties",
+  "4820\t281\tProperty",
+  "4820\t501\tDefault",
+  "4820\t681\tWhat it does",
+  "4866\t281\tType",
+  "4866\t681\tWhether the deal walked every stage or jumped. Compact is the label-free size for feed cards and dense rows",
+  "4867\t509\tLinear · Stage Skip · Compact",
+  "4917\t281\tCurrent Stage Label",
+  "4917\t681\tThe label under the dots; keep it in sync with the ringed stage. Not shown on Compact",
+  "4918\t509\tCurrent stage: Won",
+  "4968\t281\tWon",
+  "4968\t681\tFalse keeps the current-stage label neutral; True turns it success for closed-won; Lost (Compact only) rings the stopped stage in error",
+  "4969\t509\tTrue · False · Lost",
+  "5019\t281\tStage 6 · Stage 7",
+  "5019\t681\tBooleans — turn off from the end to run a 5- or 6-stage pipeline; each hides its dot and the connector before it",
+  "5070\t281\tNested WizStepperDot",
+  "5070\t681\tPer-stage states come from the dot component",
+  "5071\t509\tCompleted · Active · Upcoming",
+  "5274\t808\tMeasured from the main components. Dot states come from WizStepperDot; only the connectors and label live here.",
+  "5282\t264\tSpecs",
+  "5370\t264\tSize",
+  "5427\t281\tPart",
+  "5427\t481\tSize",
+  "5427\t601\tGap",
+  "5427\t781\tStages",
+  "5427\t881\tText",
+  "5427\t1161\tRadius",
+  "5427\t1361\tPreview",
+  "5470\t781\t7 dots · 20 px",
+  "5480\t281\tStepper",
+  "5480\t481\t440 × 54",
+  "5480\t881\tText/SM/Semibold · 14",
+  "5493\t1431\tCurrent stage: Won",
+  "5535\t781\t6 between stages",
+  "5545\t281\tConnector",
+  "5545\t481\t50 × 3",
+  "5558\t1431\tCurrent stage: Won",
+  "5629\t264\tColours by stage state",
+  "5686\t281\tStage state",
+  "5686\t521\tPreview",
+  "5686\t753\tFill",
+  "5686\t1033\tMark",
+  "5686\t1313\tConnector after",
+  "5729\t281\tCompleted",
+  "5729\t753\tprimary/main",
+  "5729\t1049\ticon/inverse",
+  "5729\t1313\tprimary/main",
+  "5741\t568\tCurrent stage: Won",
+  "5774\t281\tSkipped",
+  "5774\t753\tprimary/main",
+  "5774\t1033\ticon/inverse",
+  "5774\t1313\tprimary/main",
+  "5786\t568\tCurrent stage: Won",
+  "5819\t281\tCurrent",
+  "5819\t753\tbackground/surface",
+  "5819\t1049\tprimary/main",
+  "5819\t1313\tbackground/bold-disabled",
+  "5831\t568\tCurrent stage: Won",
+  "5864\t281\tUpcoming",
+  "5864\t753\tbackground/surface",
+  "5864\t1049\tborder/strong",
+  "5864\t1313\tprimary/main",
+  "5876\t568\tCurrent stage: Won",
+  "5938\t264\tParts that come and go",
+  "5995\t281\tPart",
+  "5995\t521\tPreview",
+  "5995\t753\tWhen it shows",
+  "5995\t1033\tSpec",
+  "5995\t1313\tToken",
+  "6038\t281\tCheck mark",
+  "6038\t753\tCompleted stages",
+  "6038\t1033\t12 px in the dot",
+  "6038\t1313\ticon/inverse",
+  "6050\t568\tCurrent stage: Won",
+  "6083\t281\tSkipped dot",
+  "6083\t753\tStage Skip, passed-over stages",
+  "6083\t1033\tsmall filled dot",
+  "6083\t1313\tprimary/main",
+  "6095\t568\tCurrent stage: Won",
+  "6133\t264\tWon renders the label in success/text; every other stage uses the default label colour.",
+  "6193\t264\tColour tokens",
+  "6244\t325\tprimary/main",
+  "6253\t657\ticon/inverse",
+  "6253\t989\tbackground/surface",
+  "6253\t1321\tborder/strong",
+  "6266\t325\tCompleted + skipped stages, filled connectors",
+  "6275\t657\tCheck mark",
+  "6275\t989\tCurrent + upcoming stage fill",
+  "6275\t1321\tUpcoming stage outline",
+  "6341\t325\tbackground/bold-disabled",
+  "6341\t657\tsuccess/text",
+  "6363\t325\tConnector after the current stage",
+  "6363\t657\t“Won” label",
+  "6572\t264\tAccessibility",
+  "6592\t808\tChecked against WCAG 2.2 AA in light mode.",
+  "6660\t264\tContrast",
+  "6717\t281\tPair",
+  "6717\t593\tForeground",
+  "6717\t813\tBackground",
+  "6717\t1033\tRatio",
+  "6717\t1193\tNeeds",
+  "6717\t1353\tResult",
+  "6763\t281\tCheck on completed stage",
+  "6763\t1033\t2.91:1",
+  "6763\t1193\t3:1",
+  "6764\t601\ticon/inverse",
+  "6764\t821\tprimary/main",
+  "6765\t1361\tAdvisory",
+  "6814\t281\tCompleted stage on surface",
+  "6814\t1033\t2.91:1",
+  "6814\t1193\t3:1",
+  "6815\t601\tprimary/main",
+  "6815\t821\tbackground/surface",
+  "6816\t1361\tAdvisory",
+  "6865\t281\tUpcoming outline",
+  "6865\t1033\t3.37:1",
+  "6865\t1193\t3:1",
+  "6866\t601\tborder/strong",
+  "6866\t821\tbackground/surface",
+  "6867\t1361\tPass",
+  "6916\t281\t“Won” label",
+  "6916\t1033\t6.60:1",
+  "6916\t1193\t4.5:1",
+  "6917\t601\tsuccess/text",
+  "6917\t821\tbackground/surface",
+  "6918\t1361\tPass",
+  "6969\t264\tThe two orange pairs sit at 2.91 : 1 — your brand decision (same as the checkbox). The check glyph and the “Current stage” label carry the state in text, so nothing relies on the orange alone.",
+  "7029\t264\tTarget size",
+  "7086\t281\tType",
+  "7086\t593\tSize",
+  "7086\t853\tNeeds (2.5.8)",
+  "7086\t1113\tResult",
+  "7086\t1353\tNote",
+  "7129\t1353\tDisplay-only today; add a 24 px hit area if stages become clickable",
+  "7149\t281\tStage dot",
+  "7149\t593\t20 × 20",
+  "7149\t853\t24 × 24",
+  "7151\t1121\tAdvisory",
+  "7216\t281\tWhole stepper",
+  "7216\t593\t440 × 54",
+  "7216\t853\t24 × 24",
+  "7218\t1121\tPass",
+  "7292\t264\tScreen readers and keyboard",
+  "7361\t289\tIt’s a list of stages.",
+  "7361\t623\tSay skipped out loud.",
+  "7361\t957\tThe label is the summary.",
+  "7361\t1291\tNot interactive by default.",
+  "7393\t289\tRender as <ol aria-label=\"Pipeline\"> with one <li> per stage. aria-current=\"step\" on the ringed stage.",
+  "7393\t623\tSkipped stages get visually hidden text: \"Sampling, skipped\" — the dot shape alone isn’t enough for screen readers.",
+  "7393\t957\t\"Current stage: Won\" is real text, not an image — it reads first and carries the state for everyone.",
+  "7393\t1291\tStages don’t take focus. If stage-jumping ever becomes clickable, each stage needs button semantics and 24 px targets.",
+  "7673\t264\tContent",
+  "7693\t808\tOnly the label carries text — keep its shape fixed.",
+  "7774\t281\tRule",
+  "7774\t1137\tDon’t",
+  "7817\t709\tCurrent stage: Won",
+  "7817\t1165\tWon!",
+  "7819\t281\tFixed prefix",
+  "7866\t709\tCurrent stage: Negotiation",
+  "7866\t1165\tCurrent stage: Talking",
+  "7868\t281\tStage names match the pipeline",
+  "7915\t709\tCurrent stage: Quote Sent",
+  "7915\t1165\tcurrent stage: quote sent",
+  "7917\t281\tTitle case stages",
+  "8128\t264\tUsage",
+  "8148\t808\tWhere the pipeline stepper belongs and how to keep it honest.",
+  "8216\t264\tWhich control",
+  "8273\t281\tYou need to",
+  "8273\t761\tUse",
+  "8316\t281\tDeal stage on a record header",
+  "8316\t761\tWizPipelineStepper",
+  "8361\t281\tSteps in a form or setup flow",
+  "8361\t761\tWizStepper",
+  "8406\t281\tWhole pipeline, deals as cards",
+  "8406\t761\tKanban board (WizKanbanColumn)",
+  "8451\t281\tPercent progress",
+  "8451\t761\tWizProgressBar",
+  "8496\t281\tA single status chip",
+  "8496\t761\tWizBadge",
+  "8570\t264\tDo and don't",
+  "8754\t521\tCurrent stage: Won",
+  "8754\t1189\tCurrent stage: Won",
+  "8892\t981\tDon't",
+  "8920\t289\tKeep it on the record header",
+  "8920\t957\tDon’t use it in forms",
+  "8952\t289\tOne glance tells the rep where the deal stands.",
+  "8952\t957\tForm progress is WizStepper; this one is pipeline state.",
+  "9153\t521\tCurrent stage: Won",
+  "9153\t1189\tCurrent stage: Won",
+  "9291\t981\tDon't",
+  "9319\t289\tUse Stage Skip when the deal jumped",
+  "9319\t957\tDon’t fake skips with Linear",
+  "9351\t289\tSkipped stages stay visible as dots — the history is part of the story.",
+  "9351\t957\tMarking a skipped stage as completed lies about the deal.",
+  "9552\t521\tCurrent stage: Won",
+  "9552\t1165\tCurrent stage: Negotiation",
+  "9690\t981\tDon't",
+  "9718\t289\tLabel matches the ringed stage",
+  "9718\t957\tDon’t edit the label by hand",
+  "9750\t289\tThe active stage in stages[] drives both — they can never disagree.",
+  "9750\t957\tIt’s the Current Stage Label property, not a layer.",
+  "9951\t521\tCurrent stage: Won",
+  "9951\t1189\tCurrent stage: Won",
+  "10089\t981\tDon't",
+  "10117\t289\tTrim stages from the end only",
+  "10117\t957\tDon’t recolour the skipped dots",
+  "10149\t289\tStage 7 then Stage 6 shorten the pipeline for simpler workflows. Never hide a middle stage — a skipped stage renders as a plain dot instead.",
+  "10149\t957\tShape carries the meaning; a grey or red skip invents a new state.",
+  "10370\t521\tCurrent stage: Won",
+  "10370\t1189\tCurrent stage: Won",
+  "10508\t981\tDon't",
+  "10536\t289\tLet “Won” celebrate in the label",
+  "10536\t957\tDon’t use it as navigation",
+  "10568\t289\tWon is the one stage whose label renders in success/text.",
+  "10568\t957\tStages aren’t tabs — moving a deal happens through its own actions.",
+  "10788\t264\tKnown issues",
+  "10808\t808\tFound in the 2 Dec, 2026 review. Fixed items live in the changelog.",
+  "10892\t316\tCompleted orange is 2.91 : 1 — brand decision",
+  "10916\t316\tprimary/main on white sits just under 3:1 for the completed dots. Kept by your earlier brand call (same as the checkbox); the check glyph and the “Current stage” label carry the state. Changing it means a token change on your side.",
+  "11004\t316\tWon=Lost is a stepper-level override",
+  "11028\t316\tWizStepperDot has no Lost state yet, so the red ring is an override on Stage 3 of Compact · Won=Lost. To stop at another stage, set dot states on the instance and re-apply palette/error/main to that dot. Fix later with a WizStepperDot State=Lost.",
+  "11124\t264\tChangelog",
+  "11181\t281\tDate",
+  "11181\t461\tChange",
+  "11223\t461\tType=Compact added (Won=False / True / Lost) for the CRM Deal activity card — no label, uniform 16px dots, 2px connectors that flex to fill, Stage 6 / Stage 7 booleans kept. Won gains a Lost option, built on Compact only. Existing variants unchanged.",
+  "11233\t281\t4 Dec, 2026",
+  "11288\t281\t2 Dec, 2026",
+  "11288\t461\tDescription added (the one open issue from the 17 Nov review).",
+  "11333\t281\t2 Dec, 2026",
+  "11333\t461\tStage Skip layer names reordered Stage 1–7; label layers renamed \"Current stage label\".",
+  "11378\t281\t2 Dec, 2026",
+  "11378\t461\tDoc rebuilt as Docs v2 with a staged record-header scene.",
+  "11423\t281\t2 Dec, 2026",
+  "11423\t461\tWon variant axis added — Won=False renders a neutral current-stage label (was positional styling).",
+  "11468\t281\t2 Dec, 2026",
+  "11468\t461\tStage 6 / Stage 7 booleans trim the pipeline to 5–7 stages; connectors set to grow so instances stretch.",
+  "11513\t281\t2 Dec, 2026",
+  "11513\t461\tStage 6 / Stage 7 booleans trim the pipeline to 5–7 stages; connectors set to grow so instances stretch.",
+  "11558\t461\t04 split into API (props contract + usage — what product teams write) and Source (packages/ui/src/WizPipelineStepper/WizPipelineStepper.tsx — React + MUI v5 + TypeScript, built from DS atoms + theme tokens, type-checked strict).",
+  "11568\t281\t2 Dec, 2026"
+ ]
+}
