@@ -66,6 +66,13 @@ const PALETTE: Record<string, Palette> = {
     disabled: { text: "text/disabled" },
     spinner: "icon/brand",
   },
+  "tertiary-neutral": {
+    rest: { text: "text/secondary" },
+    hover: { fill: "background/hover" },
+    pressed: { fill: "background/hover" },
+    disabled: { text: "text/disabled" },
+    spinner: "icon/secondary",
+  },
   "tertiary-inverse": {
     rest: { text: "text/inverse" },
     hover: { fill: "inverse/hover" },
@@ -144,11 +151,13 @@ const Root = styled("button", {
     ? "wizpilot-ask"
     : kind === "wizpilot" && square
       ? "wizpilot-icon"
-      : inverse && ["primary", "secondary", "tertiary"].includes(kind)
-        ? `${kind}-inverse`
+      : inverse && ["primary", "secondary", "tertiary", "tertiary-neutral"].includes(kind)
+        ? // Figma draws Tertiary Neutral on Inverse exactly like Tertiary on Inverse.
+          `${kind === "tertiary-neutral" ? "tertiary" : kind}-inverse`
         : kind;
   const p = PALETTE[key] ?? PALETTE.primary!;
-  const textLike = kind === "tertiary" || kind === "wizpilot";
+  const tertiary = kind === "tertiary" || kind === "tertiary-neutral";
+  const textLike = tertiary || kind === "wizpilot";
   const h = square || !textLike ? (HEIGHT[size] ?? HEIGHT.sm) : 24;
   return {
     position: "relative",
@@ -185,10 +194,10 @@ const Root = styled("button", {
     ...(square
       ? { width: h, padding: 0 }
       : {
-          minWidth: kind === "tertiary" ? 0 : 90,
+          minWidth: tertiary ? 0 : 90,
           padding: pilot
             ? `0 ${space(theme, "desktop", "component/lg")} 0 ${space(theme, "desktop", size === "lg" ? "component/md" : "component/sm")}`
-            : kind === "tertiary"
+            : tertiary
               ? `0 ${space(theme, "desktop", "component/xs")}`
               : kind === "wizpilot"
                 ? 0

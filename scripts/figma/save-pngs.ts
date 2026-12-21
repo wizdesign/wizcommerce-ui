@@ -4,7 +4,7 @@
 // Usage: tsx scripts/figma/save-pngs.ts <mcp-result.txt> <Component>
 // The result must be { pngs: [{ name, id, png, variant?, storyId?, args?, mode?, density? }] }.
 // Entries without storyId get one from <Component>'s rule below.
-import { mkdirSync, readFileSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { kebab } from "./naming";
@@ -58,6 +58,15 @@ const rules: Record<string, (p: Png) => { storyId: string; args?: Record<string,
   }),
 };
 
+/** The Storybook section a component's own stories use ("Atoms", "Molecules"…); default Atoms. */
+const section = (component: string) => {
+  const stories = resolve(root, "packages/ui/src", component, `${component}.stories.tsx`);
+  const m = existsSync(stories)
+    ? new RegExp(`title: "([^"/]+)/${component}"`).exec(readFileSync(stories, "utf8"))
+    : null;
+  return m?.[1] ?? "Atoms";
+};
+
 for (const [component, pngs] of batches) {
   const dir = resolve(root, "design-data/figma-png", component);
   mkdirSync(dir, { recursive: true });
@@ -68,7 +77,10 @@ for (const [component, pngs] of batches) {
     const story = p.storyId
       ? { storyId: p.storyId, args: p.args }
       : (rules[component]?.(p) ?? {
-          story: { title: `Atoms/${component}/Figma variants`, name: p.variant ?? p.name },
+          story: {
+            title: `${section(component)}/${component}/Figma variants`,
+            name: p.variant ?? p.name,
+          },
         });
     return {
       variant: p.variant ?? p.name,
