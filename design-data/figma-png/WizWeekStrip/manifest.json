@@ -1,0 +1,20 @@
+[
+  {
+    "variant": "Show pager=False",
+    "nodeId": "54435:34797",
+    "file": "show-pager-false.png",
+    "story": {
+      "title": "Molecules/WizWeekStrip/Figma variants",
+      "name": "Show pager=False"
+    }
+  },
+  {
+    "variant": "Show pager=True",
+    "nodeId": "I60723:803117;60468:243;60727:604504",
+    "file": "show-pager-true.png",
+    "story": {
+      "title": "Molecules/WizWeekStrip/Figma variants",
+      "name": "Show pager=True"
+    }
+  }
+]

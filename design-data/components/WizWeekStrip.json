@@ -1,0 +1,812 @@
+{
+  "name": "WeekStrip",
+  "id": "54435:34797",
+  "page": "54435:34798",
+  "docsId": "60103:666890",
+  "description": "Seven-day week strip built from WizWeekDay (all exposed \u2014 set State/date per day; Today and Today selected states mark the current day). Show pager adds previous/next-week buttons. Days grow equally when the strip is stretched.",
+  "defs": {
+    "Show pager": {
+      "type": "BOOLEAN",
+      "default": false
+    }
+  },
+  "variants": [
+    {
+      "name": "Show pager=False",
+      "id": "54435:34797",
+      "props": {
+        "Show pager": false
+      },
+      "tree": {
+        "n": "WeekStrip",
+        "t": "COMPONENT",
+        "w": 388,
+        "h": 76,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            8,
+            0,
+            8,
+            0
+          ],
+          "gap": 4,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "bound": {
+          "itemSpacing": "spacing/component/xs",
+          "paddingLeft": "spacing/component/none",
+          "paddingTop": "spacing/component/sm"
+        },
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "c": [
+          {
+            "n": "Previous week",
+            "t": "INSTANCE",
+            "w": 24,
+            "h": 24,
+            "hidden": true,
+            "x": 0,
+            "y": 26,
+            "props": {
+              "visible": "Show pager"
+            },
+            "iprops": {
+              "State": "default",
+              "Size": "sm"
+            },
+            "main": "WizNavIconButton / State=default, Size=sm",
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/FIXED",
+            "bound": {
+              "itemSpacing": "spacing/component/none",
+              "paddingLeft": "spacing/component/none",
+              "paddingTop": "spacing/component/none",
+              "topLeftRadius": "shape/radius/md"
+            },
+            "radius": 8,
+            "fills": [
+              {
+                "c": "#ffffff",
+                "v": "palette/background/surface"
+              }
+            ],
+            "sw": 0.6000000238418579,
+            "sa": "INSIDE"
+          },
+          {
+            "n": "Day 1",
+            "t": "INSTANCE",
+            "w": 52,
+            "h": 60,
+            "x": 0,
+            "y": 8,
+            "iprops": {
+              "Date": "26",
+              "Weekday": "SUN",
+              "State": "Default"
+            },
+            "main": "WizWeekDay / State=Default",
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                8,
+                0,
+                8,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/HUG",
+            "bound": {
+              "topLeftRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "fills": [
+              {
+                "c": "#ffffff",
+                "v": "palette/background/surface"
+              }
+            ]
+          },
+          {
+            "n": "Day 2",
+            "t": "INSTANCE",
+            "w": 52,
+            "h": 60,
+            "x": 56,
+            "y": 8,
+            "iprops": {
+              "Date": "27",
+              "Weekday": "MON",
+              "State": "Default"
+            },
+            "main": "WizWeekDay / State=Default",
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                8,
+                0,
+                8,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/HUG",
+            "bound": {
+              "topLeftRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "fills": [
+              {
+                "c": "#ffffff",
+                "v": "palette/background/surface"
+              }
+            ]
+          },
+          {
+            "n": "Day 3",
+            "t": "INSTANCE",
+            "w": 52,
+            "h": 60,
+            "x": 112,
+            "y": 8,
+            "iprops": {
+              "Date": "28",
+              "Weekday": "TUE",
+              "State": "Default"
+            },
+            "main": "WizWeekDay / State=Default",
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                8,
+                0,
+                8,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/HUG",
+            "bound": {
+              "topLeftRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "fills": [
+              {
+                "c": "#ffffff",
+                "v": "palette/background/surface"
+              }
+            ]
+          },
+          {
+            "n": "Day 4",
+            "t": "INSTANCE",
+            "w": 52,
+            "h": 60,
+            "x": 168,
+            "y": 8,
+            "iprops": {
+              "Date": "29",
+              "Weekday": "WED",
+              "State": "Today selected"
+            },
+            "main": "WizWeekDay / State=Today selected",
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                8,
+                0,
+                8,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/HUG",
+            "bound": {
+              "topLeftRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/background/bold"
+              }
+            ]
+          },
+          {
+            "n": "Day 5",
+            "t": "INSTANCE",
+            "w": 52,
+            "h": 60,
+            "x": 224,
+            "y": 8,
+            "iprops": {
+              "Date": "30",
+              "Weekday": "THU",
+              "State": "Default"
+            },
+            "main": "WizWeekDay / State=Default",
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                8,
+                0,
+                8,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/HUG",
+            "bound": {
+              "topLeftRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "fills": [
+              {
+                "c": "#ffffff",
+                "v": "palette/background/surface"
+              }
+            ]
+          },
+          {
+            "n": "Day 6",
+            "t": "INSTANCE",
+            "w": 52,
+            "h": 60,
+            "x": 280,
+            "y": 8,
+            "iprops": {
+              "Date": "31",
+              "Weekday": "FRI",
+              "State": "Default"
+            },
+            "main": "WizWeekDay / State=Default",
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                8,
+                0,
+                8,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/HUG",
+            "bound": {
+              "topLeftRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "fills": [
+              {
+                "c": "#ffffff",
+                "v": "palette/background/surface"
+              }
+            ]
+          },
+          {
+            "n": "Day 7",
+            "t": "INSTANCE",
+            "w": 52,
+            "h": 60,
+            "x": 336,
+            "y": 8,
+            "iprops": {
+              "Date": "01",
+              "Weekday": "SAT",
+              "State": "Default"
+            },
+            "main": "WizWeekDay / State=Default",
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                8,
+                0,
+                8,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/HUG",
+            "bound": {
+              "topLeftRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "fills": [
+              {
+                "c": "#ffffff",
+                "v": "palette/background/surface"
+              }
+            ]
+          },
+          {
+            "n": "Next week",
+            "t": "INSTANCE",
+            "w": 24,
+            "h": 24,
+            "hidden": true,
+            "x": 354.67,
+            "y": 26,
+            "props": {
+              "visible": "Show pager"
+            },
+            "iprops": {
+              "State": "default",
+              "Size": "sm"
+            },
+            "main": "WizNavIconButton / State=default, Size=sm",
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/FIXED",
+            "bound": {
+              "itemSpacing": "spacing/component/none",
+              "paddingLeft": "spacing/component/none",
+              "paddingTop": "spacing/component/none",
+              "topLeftRadius": "shape/radius/md"
+            },
+            "radius": 8,
+            "fills": [
+              {
+                "c": "#ffffff",
+                "v": "palette/background/surface"
+              }
+            ],
+            "sw": 0.6000000238418579,
+            "sa": "INSIDE"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Show pager=True",
+      "id": "I60723:803117;60468:243;60727:604504",
+      "props": {
+        "Show pager": true
+      },
+      "tree": {
+        "n": "WeekStrip",
+        "t": "INSTANCE",
+        "w": 444,
+        "h": 76,
+        "iprops": {
+          "Show pager": true
+        },
+        "main": "WeekStrip",
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            8,
+            0,
+            8,
+            0
+          ],
+          "gap": 4,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "bound": {
+          "itemSpacing": "spacing/component/xs",
+          "paddingLeft": "spacing/component/none",
+          "paddingTop": "spacing/component/sm"
+        },
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ]
+      }
+    }
+  ],
+  "docs": [
+    "200\t1840\tMAIN COMPONENT",
+    "246\t1855\tSUN",
+    "246\t1909\tMON",
+    "246\t1968\tTUE",
+    "246\t2022\tWED",
+    "246\t2079\tTHU",
+    "246\t2138\tFRI",
+    "246\t2192\tSAT",
+    "256\t280\tComposed \u203a Calendar",
+    "330\t264\tWeekStrip",
+    "340\t1058\tThis week",
+    "372\t1058\tNov 26 \u2013 Dec 1 \u00b7 6 visits planned",
+    "416\t264\tSeven-day navigation strip built from WizWeekDay: weekday + date per cell, today marked, one day selected. Show pager adds previous/next-week buttons; all seven days are exposed instances.",
+    "422\t1101\tSUN",
+    "422\t1155\tMON",
+    "422\t1214\tTUE",
+    "422\t1268\tWED",
+    "422\t1325\tTHU",
+    "422\t1384\tFRI",
+    "422\t1438\tSAT",
+    "602\t264\tProps",
+    "602\t444\tUses",
+    "602\t521\tMUI",
+    "602\t590\tUpdated",
+    "624\t264\tShow pager + 7 days",
+    "624\t590\t2 Dec, 2026",
+    "787\t808\tWeekStrip is the seven-day picker on dashboards and agendas: weekday and date per cell, one day selected. It navigates within a week \u2014 paging between weeks lives outside the strip.",
+    "795\t264\tOverview",
+    "981\t741\tSUN",
+    "981\t795\tMON",
+    "981\t854\tTUE",
+    "981\t908\tWED",
+    "981\t965\tTHU",
+    "981\t1024\tFRI",
+    "981\t1078\tSAT",
+    "1136\t288\tThe strip at rest \u2014 WED 29 selected.",
+    "1241\t297\tUse it when",
+    "1241\t965\tDon't use it for",
+    "1289\t325\tDay-level navigation on dashboards, agendas and route plans.",
+    "1289\t993\tMonth-level navigation: use a calendar, not seven cells.",
+    "1333\t325\tWith exactly one Selected day \u2014 the view below follows it.",
+    "1333\t993\tMulti-select of days: the strip is single-select by design.",
+    "1377\t325\tWith real dates \u2014 all seven days are exposed WizWeekDay instances.",
+    "1377\t993\tAs a range picker \u2014 selection is one day, not a span.",
+    "1421\t325\tStretched to its container \u2014 days grow equally.",
+    "1421\t993\tHiding days \u2014 a week is always seven cells.",
+    "1534\t316\tSelection is state, not structure",
+    "1558\t316\tMove the Selected state between WizWeekDay instances \u2014 never reorder or restyle cells to fake a selection.",
+    "1761\t808\tNo variants \u2014 the strip has a Show pager boolean, and the rest lives in the seven exposed WizWeekDay cells (Weekday, Date, State incl. Today).",
+    "1769\t264\tVariants",
+    "1955\t741\tSUN",
+    "1955\t795\tMON",
+    "1955\t854\tTUE",
+    "1955\t908\tWED",
+    "1955\t965\tTHU",
+    "1955\t1024\tFRI",
+    "1955\t1078\tSAT",
+    "2110\t288\tDefault \u2014 today (WED 29) is selected; the dot marks today.",
+    "2280\t741\tSUN",
+    "2280\t795\tMON",
+    "2280\t854\tTUE",
+    "2280\t908\tWED",
+    "2280\t965\tTHU",
+    "2280\t1024\tFRI",
+    "2280\t1078\tSAT",
+    "2435\t288\tShow pager on; today (MON) outlined while FRI is selected.",
+    "2634\t808\tA container and seven WizWeekDay cells. Each cell: weekday label over date, surface fill, radius 4; the selected cell swaps to the bold fill.",
+    "2642\t264\tAnatomy",
+    "2974\t745\tSUN",
+    "2974\t799\tMON",
+    "2974\t858\tTUE",
+    "2974\t912\tWED",
+    "2974\t969\tTHU",
+    "2974\t1028\tFRI",
+    "2974\t1082\tSAT",
+    "3275\t288\tAll seven days are exposed \u2014 select any cell and change Weekday, Date or State.",
+    "3372\t289\tWEEKSTRIP \u00b7 PARTS",
+    "3408\t325\tContainer",
+    "3409\t401\tRequired",
+    "3432\t325\tbackground/surface, 8 px vertical padding, 4 px gap",
+    "3472\t325\tDay cell \u00d77",
+    "3473\t405\tRequired",
+    "3496\t325\tWizWeekDay \u2014 Weekday + Date props, grows when stretched",
+    "3536\t325\tSelected / today",
+    "3537\t444\tExactly one selected",
+    "3560\t325\tSelected = background/bold; Today = primary/main outline; Today selected adds a dot",
+    "3600\t325\t\u2014 \u00b7 Pager",
+    "3601\t393\tShow pager",
+    "3624\t325\tWizNavIconButton sm with chevron-left / chevron-right at both ends",
+    "3836\t808\tOne boolean on the strip; everything else is configured on the seven exposed WizWeekDay cells.",
+    "3844\t264\tProperties",
+    "3945\t281\tProperty",
+    "3945\t501\tDefault",
+    "3945\t681\tWhat it does",
+    "3991\t281\tShow pager",
+    "3991\t681\tPrevious / next-week WizNavIconButtons at both ends",
+    "3992\t509\tOff",
+    "4042\t281\tDay 1\u20137 (exposed)",
+    "4042\t681\tEach cell is a WizWeekDay instance",
+    "4043\t509\tSUN 26 \u2026 SAT 01",
+    "4093\t281\t\u21b3 Weekday \u00b7 Date",
+    "4093\t681\tThree-letter weekday, day-of-month",
+    "4094\t509\tSUN \u00b7 26",
+    "4144\t281\t\u21b3 State",
+    "4144\t681\tToday outlines the current day; Today selected adds a dot",
+    "4145\t509\tDefault \u00b7 Selected \u00b7 Today \u00b7 Today selected",
+    "4348\t808\tMeasured from the main component. Cell states come from WizWeekDay \u2014 the strip adds layout only.",
+    "4356\t264\tSpecs",
+    "4444\t264\tSize",
+    "4501\t281\tPart",
+    "4501\t481\tHeight \u00b7 width",
+    "4501\t601\tPadding (V / H)",
+    "4501\t781\tGap",
+    "4501\t881\tRadius",
+    "4501\t1161\tText styles",
+    "4501\t1361\tPreview",
+    "4544\t481\t76 \u00b7 379 \u2014 stretches",
+    "4554\t281\tStrip",
+    "4554\t601\t8 / 0",
+    "4554\t1161\tfrom WizWeekDay",
+    "4609\t481\t60 \u00b7 52 \u2014 grows",
+    "4619\t281\tDay cell",
+    "4619\t601\t8 / 0",
+    "4619\t1161\tweekday + date",
+    "4703\t264\tColours by state",
+    "4760\t281\tCell \u00b7 state",
+    "4760\t521\tPreview",
+    "4760\t753\tFill",
+    "4760\t1033\tWeekday",
+    "4760\t1313\tDate",
+    "4803\t281\tDefault",
+    "4803\t753\tbackground/surface",
+    "4803\t1033\ttext/secondary",
+    "4803\t1313\ttext/primary",
+    "4848\t281\tSelected",
+    "4848\t753\tbackground/bold",
+    "4848\t1033\ttext/inverse",
+    "4848\t1313\ttext/inverse",
+    "4922\t264\tStates",
+    "4979\t281\tState",
+    "4979\t521\tPreview",
+    "4979\t753\tFill",
+    "4979\t1033\tText",
+    "4979\t1313\tNotes",
+    "5022\t281\tDefault",
+    "5022\t753\tbackground/surface",
+    "5022\t1033\tsecondary / primary",
+    "5022\t1313\tmost cells",
+    "5067\t281\tSelected",
+    "5067\t753\tbackground/bold",
+    "5067\t1033\ttext/inverse",
+    "5067\t1313\texactly one",
+    "5112\t281\tToday",
+    "5112\t753\tsurface + primary/main outline",
+    "5112\t1033\tsecondary / primary",
+    "5112\t1313\ttoday, when not selected",
+    "5156\t281\tToday selected",
+    "5156\t753\tbackground/bold + dot",
+    "5156\t1033\ttext/inverse",
+    "5156\t1313\ttoday is the selection",
+    "5205\t264\tHover, Focus and Disabled also ship on WizWeekDay; set them per cell for prototypes.",
+    "5265\t264\tColour tokens",
+    "5325\t325\tbackground/surface",
+    "5325\t657\tbackground/bold",
+    "5325\t989\ttext/secondary",
+    "5325\t1321\ttext/primary",
+    "5347\t325\tStrip + default cells",
+    "5347\t657\tSelected cell",
+    "5347\t989\tWeekday label",
+    "5347\t1321\tDate",
+    "5413\t325\ttext/inverse",
+    "5435\t325\tSelected text",
+    "5636\t808\tComputed from the file tokens. Every pairing clears 4.5 : 1 \u2014 the work is in roles and the 52 px touch target.",
+    "5644\t264\tAccessibility",
+    "5732\t264\tContrast",
+    "5789\t281\tPair",
+    "5789\t593\tForeground",
+    "5789\t813\tBackground",
+    "5789\t1033\tRatio",
+    "5789\t1193\tNeeds",
+    "5789\t1353\tResult",
+    "5835\t281\tWeekday label",
+    "5835\t1033\t7.80 : 1",
+    "5835\t1193\t4.5 : 1",
+    "5836\t601\ttext/secondary",
+    "5836\t821\tbackground/surface",
+    "5837\t1361\tPass",
+    "5886\t281\tDate",
+    "5886\t1033\t19.80 : 1",
+    "5886\t1193\t4.5 : 1",
+    "5887\t601\ttext/primary",
+    "5887\t821\tbackground/surface",
+    "5888\t1361\tPass",
+    "5937\t281\tSelected text",
+    "5937\t1033\t19.80 : 1",
+    "5937\t1193\t4.5 : 1",
+    "5938\t601\ttext/inverse",
+    "5938\t821\tbackground/bold",
+    "5939\t1361\tPass",
+    "5988\t281\tSelected cell vs strip",
+    "5988\t1033\t19.80 : 1",
+    "5988\t1193\t3 : 1 (non-text)",
+    "5989\t601\tbackground/bold",
+    "5989\t821\tbackground/surface",
+    "5990\t1361\tPass",
+    "6041\t264\tThe selected cell is identified by its bold fill AND its state \u2014 not colour alone, since the date stays visible.",
+    "6101\t264\tTarget size",
+    "6158\t281\tType",
+    "6158\t593\tSize",
+    "6158\t853\tNeeds (2.5.8)",
+    "6158\t1113\tResult",
+    "6158\t1353\tNote",
+    "6203\t281\tDay cell",
+    "6203\t593\t52 \u00d7 60 \u2014 grows",
+    "6203\t853\t24 \u00d7 24",
+    "6203\t1353\tcomfortable touch target",
+    "6205\t1121\tPass",
+    "6279\t264\tScreen readers and keyboard",
+    "6348\t289\tIt\u2019s a radio group.",
+    "6348\t623\tFull date in the name.",
+    "6348\t957\tArrow keys move days.",
+    "6348\t1291\tAnnounce the view change.",
+    "6380\t289\tSeven options, one selected: role=\"radiogroup\" with aria-label \"Week of Nov 26\", each day a radio with its full date as the name.",
+    "6380\t623\t\u201cWednesday 29 November\u201d, not \u201cWED 29\u201d \u2014 screen readers shouldn\u2019t read abbreviations.",
+    "6380\t957\tLeft/Right move through the week, one tab stop for the strip; selection follows focus.",
+    "6380\t1291\tSelecting a day updates the agenda below \u2014 announce it politely so the connection is heard.",
+    "6660\t264\tContent",
+    "6680\t808\tWeekday and date formats \u2014 short in the cell, full for assistive tech.",
+    "6761\t281\tRule",
+    "6761\t1137\tDon\u2019t",
+    "6804\t709\tWED",
+    "6804\t1165\tWednesday \u00b7 wed",
+    "6806\t281\tThree-letter weekday, caps",
+    "6853\t1165\tNov 29 \u00b7 29th",
+    "6855\t281\tDate is the day number only",
+    "6902\t709\t\u2026 FRI 31 \u00b7 SAT 01",
+    "6902\t1165\trestarting labels mid-strip",
+    "6904\t281\tCross-month weeks keep counting",
+    "7115\t264\tUsage",
+    "7135\t808\tWhen a week strip beats its neighbours, and ten rules from the agenda screens.",
+    "7203\t264\tWhich control",
+    "7260\t281\tYou need to",
+    "7260\t761\tUse",
+    "7303\t281\tPick a day within the visible week",
+    "7303\t761\tWeekStrip",
+    "7348\t281\tPick any date, any month",
+    "7348\t761\tA calendar / date picker",
+    "7393\t281\tPage between weeks",
+    "7393\t761\tWeekStrip \u00b7 Show pager",
+    "7438\t281\tShow a schedule, not pick a day",
+    "7438\t761\tA plain agenda header",
+    "7512\t264\tDo and don't",
+    "7667\t407\tSUN",
+    "7667\t461\tMON",
+    "7667\t520\tTUE",
+    "7667\t574\tWED",
+    "7667\t631\tTHU",
+    "7667\t690\tFRI",
+    "7667\t744\tSAT",
+    "7667\t1075\tSUN",
+    "7667\t1129\tMON",
+    "7667\t1188\tTUE",
+    "7667\t1242\tWED",
+    "7667\t1299\tTHU",
+    "7667\t1358\tFRI",
+    "7667\t1412\tSAT",
+    "7834\t981\tDon't",
+    "7862\t289\tExactly one day selected",
+    "7862\t957\tDon\u2019t select two days",
+    "7894\t289\tThe agenda below follows the Selected cell \u2014 it is the strip\u2019s whole output.",
+    "7894\t957\tTwo bold cells read as a range picker, which this is not.",
+    "8066\t407\tSUN",
+    "8066\t461\tMON",
+    "8066\t520\tTUE",
+    "8066\t574\tWED",
+    "8066\t631\tTHU",
+    "8066\t690\tFRI",
+    "8066\t744\tSAT",
+    "8066\t1075\tSUN",
+    "8066\t1129\tMON",
+    "8066\t1188\tTUE",
+    "8066\t1242\tWED",
+    "8066\t1299\tTHU",
+    "8066\t1358\tFRI",
+    "8066\t1412\tSAT",
+    "8233\t981\tDon't",
+    "8261\t289\tReal dates, in order",
+    "8261\t957\tDon\u2019t leave the week unselected",
+    "8293\t289\tCross-month weeks keep counting: FRI 31 \u2192 SAT 01.",
+    "8293\t957\tNo Selected cell means the agenda has no anchor \u2014 default to today.",
+    "8465\t407\tSUN",
+    "8465\t461\tMON",
+    "8465\t520\tTUE",
+    "8465\t574\tWED",
+    "8465\t631\tTHU",
+    "8465\t690\tFRI",
+    "8465\t744\tSAT",
+    "8465\t1075\tSUN",
+    "8465\t1129\tMON",
+    "8465\t1188\tTUE",
+    "8465\t1242\tWED",
+    "8465\t1299\tTHU",
+    "8465\t1358\tFRI",
+    "8465\t1412\tSAT",
+    "8632\t981\tDon't",
+    "8660\t289\tMark today with the Today state",
+    "8660\t957\tDon\u2019t restyle cells by hand",
+    "8692\t289\tToday outlines the current day; when it is also the selection, Today selected adds a dot.",
+    "8692\t957\tState, Weekday and Date are props on the exposed cells \u2014 no detaching, no manual fills.",
+    "8864\t407\tSUN",
+    "8864\t461\tMON",
+    "8864\t520\tTUE",
+    "8864\t574\tWED",
+    "8864\t631\tTHU",
+    "8864\t690\tFRI",
+    "8864\t744\tSAT",
+    "8864\t1075\tSUN",
+    "8864\t1129\tMON",
+    "8864\t1188\tTUE",
+    "8864\t1242\tWED",
+    "8864\t1299\tTHU",
+    "8864\t1358\tFRI",
+    "8864\t1412\tSAT",
+    "9031\t981\tDon't",
+    "9059\t289\tStretch it to the content column",
+    "9059\t957\tDon\u2019t squeeze below ~340 px",
+    "9091\t289\tCells grow equally, so the strip lines up with the agenda below.",
+    "9091\t957\tCells collapse into the 4 px gaps; keep the strip at least as wide as its seven 44 px targets.",
+    "9263\t407\tSUN",
+    "9263\t461\tMON",
+    "9263\t520\tTUE",
+    "9263\t574\tWED",
+    "9263\t631\tTHU",
+    "9263\t690\tFRI",
+    "9263\t744\tSAT",
+    "9263\t1075\tSUN",
+    "9263\t1129\tMON",
+    "9263\t1188\tTUE",
+    "9263\t1242\tWED",
+    "9263\t1299\tTHU",
+    "9263\t1358\tFRI",
+    "9263\t1412\tSAT",
+    "9430\t981\tDon't",
+    "9458\t289\tTurn on Show pager to change weeks",
+    "9458\t957\tDon\u2019t use it as a calendar",
+    "9490\t289\tPrevious / next-week buttons sit at the strip\u2019s ends; the strip picks a day within the week.",
+    "9490\t957\tMonth navigation needs a real date picker \u2014 seven cells cannot carry it.",
+    "9710\t264\tKnown issues",
+    "9730\t808\tFound in the 2 Dec, 2026 review \u2014 all fixed. Details live in the changelog.",
+    "9814\t316\tNo open issues",
+    "9838\t316\tEvery finding from the review was fixed in the component \u2014 see the changelog below.",
+    "9914\t264\tChangelog",
+    "9971\t281\tDate",
+    "9971\t461\tChange",
+    "10013\t281\t2 Dec, 2026",
+    "10013\t461\tRoot fill bound to background/surface (was raw #fff); description added.",
+    "10058\t281\t2 Dec, 2026",
+    "10058\t461\tCells renamed Day 1\u20137, all exposed as instances, and set to grow \u2014 the strip now stretches.",
+    "10103\t281\t2 Dec, 2026",
+    "10103\t461\tDoc rebuilt as Docs v2 with a dashboard agenda scene.",
+    "10147\t281\t2 Dec, 2026",
+    "10147\t461\tShow pager boolean added \u2014 previous/next-week WizNavIconButtons (chevron-left/right) at both ends; days shrink to fit.",
+    "10191\t281\t2 Dec, 2026",
+    "10191\t461\tDefault Day 4 set to Today selected; doc now shows the existing WizWeekDay Today / Today selected states (the \u201cno Today marker\u201d finding was wrong \u2014 the atom had it).",
+    "10235\t461\t04 split into API (props contract + usage \u2014 what product teams write) and Source (packages/ui/src/WeekStrip/WeekStrip.tsx \u2014 React + MUI v5 + TypeScript, built from DS atoms + theme tokens, type-checked strict).",
+    "10245\t281\t2 Dec, 2026"
+  ]
+}

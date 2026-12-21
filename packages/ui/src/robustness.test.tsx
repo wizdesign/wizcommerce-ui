@@ -17,6 +17,7 @@ import {
   WizSearchBar,
   WizStatusIcon,
   WizStepperDot,
+  WizWeekStrip,
   WizTooltip,
 } from "./index";
 
@@ -49,6 +50,7 @@ const cases: [string, ReactElement][] = [
   ["WizSearchBar", <WizSearchBar placeholder="Search" size={bad} />],
   ["WizStatusIcon", <WizStatusIcon state={bad} />],
   ["WizStepperDot", <WizStepperDot state={bad} color={bad} />],
+  ["WizWeekStrip", <WizWeekStrip weekStart={bad} today={bad} selected={bad} />],
   [
     "WizTooltip",
     <WizTooltip text="Hint" size={bad} open>
