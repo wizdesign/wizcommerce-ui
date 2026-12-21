@@ -11,6 +11,7 @@ export interface ForcedState {
   hover?: boolean;
   active?: boolean;
   focusVisible?: boolean;
+  focusWithin?: boolean;
 }
 
 export interface FigmaMapping {

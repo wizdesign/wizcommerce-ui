@@ -1,0 +1,254 @@
+[
+  {
+    "variant": "Leading=Icon, State=Default, Tone=Default",
+    "nodeId": "60633:790068",
+    "file": "leading-icon-state-default-tone-default.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=Icon, State=Default, Tone=Default"
+    }
+  },
+  {
+    "variant": "Leading=Icon, State=Hover, Tone=Default",
+    "nodeId": "60633:790150",
+    "file": "leading-icon-state-hover-tone-default.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=Icon, State=Hover, Tone=Default"
+    }
+  },
+  {
+    "variant": "Leading=Icon, State=Focus, Tone=Default",
+    "nodeId": "60633:790164",
+    "file": "leading-icon-state-focus-tone-default.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=Icon, State=Focus, Tone=Default"
+    }
+  },
+  {
+    "variant": "Leading=Icon, State=Disabled, Tone=Default",
+    "nodeId": "60633:790179",
+    "file": "leading-icon-state-disabled-tone-default.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=Icon, State=Disabled, Tone=Default"
+    }
+  },
+  {
+    "variant": "Leading=Icon, State=Default, Tone=Destructive",
+    "nodeId": "60633:790345",
+    "file": "leading-icon-state-default-tone-destructive.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=Icon, State=Default, Tone=Destructive"
+    }
+  },
+  {
+    "variant": "Leading=Icon, State=Hover, Tone=Destructive",
+    "nodeId": "60633:790359",
+    "file": "leading-icon-state-hover-tone-destructive.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=Icon, State=Hover, Tone=Destructive"
+    }
+  },
+  {
+    "variant": "Leading=Icon, State=Focus, Tone=Destructive",
+    "nodeId": "60633:790373",
+    "file": "leading-icon-state-focus-tone-destructive.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=Icon, State=Focus, Tone=Destructive"
+    }
+  },
+  {
+    "variant": "Leading=Icon, State=Disabled, Tone=Destructive",
+    "nodeId": "60633:790388",
+    "file": "leading-icon-state-disabled-tone-destructive.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=Icon, State=Disabled, Tone=Destructive"
+    }
+  },
+  {
+    "variant": "Leading=None, State=Default, Tone=Default",
+    "nodeId": "60633:790082",
+    "file": "leading-none-state-default-tone-default.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=None, State=Default, Tone=Default"
+    }
+  },
+  {
+    "variant": "Leading=None, State=Hover, Tone=Default",
+    "nodeId": "60633:790193",
+    "file": "leading-none-state-hover-tone-default.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=None, State=Hover, Tone=Default"
+    }
+  },
+  {
+    "variant": "Leading=None, State=Focus, Tone=Default",
+    "nodeId": "60633:790202",
+    "file": "leading-none-state-focus-tone-default.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=None, State=Focus, Tone=Default"
+    }
+  },
+  {
+    "variant": "Leading=None, State=Disabled, Tone=Default",
+    "nodeId": "60633:790212",
+    "file": "leading-none-state-disabled-tone-default.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=None, State=Disabled, Tone=Default"
+    }
+  },
+  {
+    "variant": "Leading=None, State=Default, Tone=Destructive",
+    "nodeId": "60633:790402",
+    "file": "leading-none-state-default-tone-destructive.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=None, State=Default, Tone=Destructive"
+    }
+  },
+  {
+    "variant": "Leading=None, State=Hover, Tone=Destructive",
+    "nodeId": "60633:790411",
+    "file": "leading-none-state-hover-tone-destructive.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=None, State=Hover, Tone=Destructive"
+    }
+  },
+  {
+    "variant": "Leading=None, State=Focus, Tone=Destructive",
+    "nodeId": "60633:790420",
+    "file": "leading-none-state-focus-tone-destructive.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=None, State=Focus, Tone=Destructive"
+    }
+  },
+  {
+    "variant": "Leading=None, State=Disabled, Tone=Destructive",
+    "nodeId": "60633:790430",
+    "file": "leading-none-state-disabled-tone-destructive.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=None, State=Disabled, Tone=Destructive"
+    }
+  },
+  {
+    "variant": "Leading=Radio, State=Default, Tone=Default",
+    "nodeId": "60633:790094",
+    "file": "leading-radio-state-default-tone-default.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=Radio, State=Default, Tone=Default"
+    }
+  },
+  {
+    "variant": "Leading=Radio, State=Hover, Tone=Default",
+    "nodeId": "60633:790221",
+    "file": "leading-radio-state-hover-tone-default.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=Radio, State=Hover, Tone=Default"
+    }
+  },
+  {
+    "variant": "Leading=Radio, State=Focus, Tone=Default",
+    "nodeId": "60633:790232",
+    "file": "leading-radio-state-focus-tone-default.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=Radio, State=Focus, Tone=Default"
+    }
+  },
+  {
+    "variant": "Leading=Radio, State=Disabled, Tone=Default",
+    "nodeId": "60633:790244",
+    "file": "leading-radio-state-disabled-tone-default.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=Radio, State=Disabled, Tone=Default"
+    }
+  },
+  {
+    "variant": "Leading=Checkbox, State=Default, Tone=Default",
+    "nodeId": "60633:790108",
+    "file": "leading-checkbox-state-default-tone-default.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=Checkbox, State=Default, Tone=Default"
+    }
+  },
+  {
+    "variant": "Leading=Checkbox, State=Hover, Tone=Default",
+    "nodeId": "60633:790256",
+    "file": "leading-checkbox-state-hover-tone-default.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=Checkbox, State=Hover, Tone=Default"
+    }
+  },
+  {
+    "variant": "Leading=Checkbox, State=Focus, Tone=Default",
+    "nodeId": "60633:790268",
+    "file": "leading-checkbox-state-focus-tone-default.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=Checkbox, State=Focus, Tone=Default"
+    }
+  },
+  {
+    "variant": "Leading=Checkbox, State=Disabled, Tone=Default",
+    "nodeId": "60633:790281",
+    "file": "leading-checkbox-state-disabled-tone-default.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=Checkbox, State=Disabled, Tone=Default"
+    }
+  },
+  {
+    "variant": "Leading=Tile, State=Default, Tone=Default",
+    "nodeId": "60633:790123",
+    "file": "leading-tile-state-default-tone-default.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=Tile, State=Default, Tone=Default"
+    }
+  },
+  {
+    "variant": "Leading=Tile, State=Hover, Tone=Default",
+    "nodeId": "60633:790295",
+    "file": "leading-tile-state-hover-tone-default.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=Tile, State=Hover, Tone=Default"
+    }
+  },
+  {
+    "variant": "Leading=Tile, State=Focus, Tone=Default",
+    "nodeId": "60633:790310",
+    "file": "leading-tile-state-focus-tone-default.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=Tile, State=Focus, Tone=Default"
+    }
+  },
+  {
+    "variant": "Leading=Tile, State=Disabled, Tone=Default",
+    "nodeId": "60633:790326",
+    "file": "leading-tile-state-disabled-tone-default.png",
+    "story": {
+      "title": "Molecules/WizMenuItem/Figma variants",
+      "name": "Leading=Tile, State=Disabled, Tone=Default"
+    }
+  }
+]

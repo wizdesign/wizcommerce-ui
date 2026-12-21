@@ -2914,5 +2914,653 @@
       "title": "Atoms/WizButton/Figma variants",
       "name": "Type=WizPilot, Surface=Default, Size=lg, State=Loading, Icon only=True"
     }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Default, Icon only=False",
+    "nodeId": "61427:3929",
+    "file": "type-tertiary-neutral-surface-default-size-sm-state-default-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Default, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Hover, Icon only=False",
+    "nodeId": "61427:4153",
+    "file": "type-tertiary-neutral-surface-default-size-sm-state-hover-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Hover, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Pressed, Icon only=False",
+    "nodeId": "61427:4435",
+    "file": "type-tertiary-neutral-surface-default-size-sm-state-pressed-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Pressed, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Focus, Icon only=False",
+    "nodeId": "61427:4717",
+    "file": "type-tertiary-neutral-surface-default-size-sm-state-focus-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Focus, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Disabled, Icon only=False",
+    "nodeId": "61427:4934",
+    "file": "type-tertiary-neutral-surface-default-size-sm-state-disabled-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Disabled, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Loading, Icon only=False",
+    "nodeId": "61427:5110",
+    "file": "type-tertiary-neutral-surface-default-size-sm-state-loading-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Loading, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Default, Icon only=False",
+    "nodeId": "61427:5292",
+    "file": "type-tertiary-neutral-surface-default-size-md-state-default-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Default, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Hover, Icon only=False",
+    "nodeId": "61427:5613",
+    "file": "type-tertiary-neutral-surface-default-size-md-state-hover-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Hover, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Pressed, Icon only=False",
+    "nodeId": "61427:7721",
+    "file": "type-tertiary-neutral-surface-default-size-md-state-pressed-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Pressed, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Focus, Icon only=False",
+    "nodeId": "61427:7829",
+    "file": "type-tertiary-neutral-surface-default-size-md-state-focus-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Focus, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Disabled, Icon only=False",
+    "nodeId": "61427:7953",
+    "file": "type-tertiary-neutral-surface-default-size-md-state-disabled-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Disabled, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Loading, Icon only=False",
+    "nodeId": "61427:8333",
+    "file": "type-tertiary-neutral-surface-default-size-md-state-loading-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Loading, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Default, Icon only=False",
+    "nodeId": "61427:9676",
+    "file": "type-tertiary-neutral-surface-default-size-lg-state-default-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Default, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Hover, Icon only=False",
+    "nodeId": "61427:11016",
+    "file": "type-tertiary-neutral-surface-default-size-lg-state-hover-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Hover, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Pressed, Icon only=False",
+    "nodeId": "61427:12672",
+    "file": "type-tertiary-neutral-surface-default-size-lg-state-pressed-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Pressed, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Focus, Icon only=False",
+    "nodeId": "61427:14144",
+    "file": "type-tertiary-neutral-surface-default-size-lg-state-focus-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Focus, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Disabled, Icon only=False",
+    "nodeId": "61427:14981",
+    "file": "type-tertiary-neutral-surface-default-size-lg-state-disabled-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Disabled, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Loading, Icon only=False",
+    "nodeId": "61427:15871",
+    "file": "type-tertiary-neutral-surface-default-size-lg-state-loading-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Loading, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Default, Icon only=True",
+    "nodeId": "61427:16395",
+    "file": "type-tertiary-neutral-surface-default-size-sm-state-default-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Default, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Hover, Icon only=True",
+    "nodeId": "61427:16882",
+    "file": "type-tertiary-neutral-surface-default-size-sm-state-hover-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Hover, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Pressed, Icon only=True",
+    "nodeId": "61427:17441",
+    "file": "type-tertiary-neutral-surface-default-size-sm-state-pressed-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Pressed, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Focus, Icon only=True",
+    "nodeId": "61427:19901",
+    "file": "type-tertiary-neutral-surface-default-size-sm-state-focus-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Focus, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Disabled, Icon only=True",
+    "nodeId": "61427:20385",
+    "file": "type-tertiary-neutral-surface-default-size-sm-state-disabled-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Disabled, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Loading, Icon only=True",
+    "nodeId": "61427:21425",
+    "file": "type-tertiary-neutral-surface-default-size-sm-state-loading-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=sm, State=Loading, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Default, Icon only=True",
+    "nodeId": "61427:22167",
+    "file": "type-tertiary-neutral-surface-default-size-md-state-default-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Default, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Hover, Icon only=True",
+    "nodeId": "61427:24881",
+    "file": "type-tertiary-neutral-surface-default-size-md-state-hover-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Hover, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Pressed, Icon only=True",
+    "nodeId": "61427:25450",
+    "file": "type-tertiary-neutral-surface-default-size-md-state-pressed-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Pressed, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Focus, Icon only=True",
+    "nodeId": "61427:26279",
+    "file": "type-tertiary-neutral-surface-default-size-md-state-focus-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Focus, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Disabled, Icon only=True",
+    "nodeId": "61427:26909",
+    "file": "type-tertiary-neutral-surface-default-size-md-state-disabled-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Disabled, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Loading, Icon only=True",
+    "nodeId": "61427:27407",
+    "file": "type-tertiary-neutral-surface-default-size-md-state-loading-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=md, State=Loading, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Default, Icon only=True",
+    "nodeId": "61427:29497",
+    "file": "type-tertiary-neutral-surface-default-size-lg-state-default-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Default, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Hover, Icon only=True",
+    "nodeId": "61427:29985",
+    "file": "type-tertiary-neutral-surface-default-size-lg-state-hover-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Hover, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Pressed, Icon only=True",
+    "nodeId": "61427:30630",
+    "file": "type-tertiary-neutral-surface-default-size-lg-state-pressed-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Pressed, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Focus, Icon only=True",
+    "nodeId": "61427:31484",
+    "file": "type-tertiary-neutral-surface-default-size-lg-state-focus-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Focus, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Disabled, Icon only=True",
+    "nodeId": "61427:33340",
+    "file": "type-tertiary-neutral-surface-default-size-lg-state-disabled-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Disabled, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Loading, Icon only=True",
+    "nodeId": "61427:33739",
+    "file": "type-tertiary-neutral-surface-default-size-lg-state-loading-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Default, Size=lg, State=Loading, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Default, Icon only=False",
+    "nodeId": "61427:34906",
+    "file": "type-tertiary-neutral-surface-inverse-size-sm-state-default-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Default, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Hover, Icon only=False",
+    "nodeId": "61427:34910",
+    "file": "type-tertiary-neutral-surface-inverse-size-sm-state-hover-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Hover, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Pressed, Icon only=False",
+    "nodeId": "61427:34914",
+    "file": "type-tertiary-neutral-surface-inverse-size-sm-state-pressed-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Pressed, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Focus, Icon only=False",
+    "nodeId": "61427:34918",
+    "file": "type-tertiary-neutral-surface-inverse-size-sm-state-focus-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Focus, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Disabled, Icon only=False",
+    "nodeId": "61427:34923",
+    "file": "type-tertiary-neutral-surface-inverse-size-sm-state-disabled-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Disabled, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Loading, Icon only=False",
+    "nodeId": "61427:34927",
+    "file": "type-tertiary-neutral-surface-inverse-size-sm-state-loading-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Loading, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Default, Icon only=False",
+    "nodeId": "61427:34934",
+    "file": "type-tertiary-neutral-surface-inverse-size-md-state-default-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Default, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Hover, Icon only=False",
+    "nodeId": "61427:34938",
+    "file": "type-tertiary-neutral-surface-inverse-size-md-state-hover-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Hover, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Pressed, Icon only=False",
+    "nodeId": "61427:34942",
+    "file": "type-tertiary-neutral-surface-inverse-size-md-state-pressed-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Pressed, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Focus, Icon only=False",
+    "nodeId": "61427:34946",
+    "file": "type-tertiary-neutral-surface-inverse-size-md-state-focus-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Focus, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Disabled, Icon only=False",
+    "nodeId": "61427:34951",
+    "file": "type-tertiary-neutral-surface-inverse-size-md-state-disabled-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Disabled, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Loading, Icon only=False",
+    "nodeId": "61427:34955",
+    "file": "type-tertiary-neutral-surface-inverse-size-md-state-loading-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Loading, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Default, Icon only=False",
+    "nodeId": "61427:34962",
+    "file": "type-tertiary-neutral-surface-inverse-size-lg-state-default-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Default, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Hover, Icon only=False",
+    "nodeId": "61427:34966",
+    "file": "type-tertiary-neutral-surface-inverse-size-lg-state-hover-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Hover, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Pressed, Icon only=False",
+    "nodeId": "61427:34970",
+    "file": "type-tertiary-neutral-surface-inverse-size-lg-state-pressed-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Pressed, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Focus, Icon only=False",
+    "nodeId": "61427:34974",
+    "file": "type-tertiary-neutral-surface-inverse-size-lg-state-focus-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Focus, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Disabled, Icon only=False",
+    "nodeId": "61427:34979",
+    "file": "type-tertiary-neutral-surface-inverse-size-lg-state-disabled-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Disabled, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Loading, Icon only=False",
+    "nodeId": "61427:34983",
+    "file": "type-tertiary-neutral-surface-inverse-size-lg-state-loading-icon-only-false.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Loading, Icon only=False"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Default, Icon only=True",
+    "nodeId": "61427:34990",
+    "file": "type-tertiary-neutral-surface-inverse-size-sm-state-default-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Default, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Hover, Icon only=True",
+    "nodeId": "61427:34994",
+    "file": "type-tertiary-neutral-surface-inverse-size-sm-state-hover-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Hover, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Pressed, Icon only=True",
+    "nodeId": "61427:34998",
+    "file": "type-tertiary-neutral-surface-inverse-size-sm-state-pressed-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Pressed, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Focus, Icon only=True",
+    "nodeId": "61427:35002",
+    "file": "type-tertiary-neutral-surface-inverse-size-sm-state-focus-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Focus, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Disabled, Icon only=True",
+    "nodeId": "61427:35007",
+    "file": "type-tertiary-neutral-surface-inverse-size-sm-state-disabled-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Disabled, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Loading, Icon only=True",
+    "nodeId": "61427:35011",
+    "file": "type-tertiary-neutral-surface-inverse-size-sm-state-loading-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=sm, State=Loading, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Default, Icon only=True",
+    "nodeId": "61427:35018",
+    "file": "type-tertiary-neutral-surface-inverse-size-md-state-default-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Default, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Hover, Icon only=True",
+    "nodeId": "61427:35022",
+    "file": "type-tertiary-neutral-surface-inverse-size-md-state-hover-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Hover, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Pressed, Icon only=True",
+    "nodeId": "61427:35026",
+    "file": "type-tertiary-neutral-surface-inverse-size-md-state-pressed-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Pressed, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Focus, Icon only=True",
+    "nodeId": "61427:35030",
+    "file": "type-tertiary-neutral-surface-inverse-size-md-state-focus-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Focus, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Disabled, Icon only=True",
+    "nodeId": "61427:35035",
+    "file": "type-tertiary-neutral-surface-inverse-size-md-state-disabled-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Disabled, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Loading, Icon only=True",
+    "nodeId": "61427:35039",
+    "file": "type-tertiary-neutral-surface-inverse-size-md-state-loading-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=md, State=Loading, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Default, Icon only=True",
+    "nodeId": "61427:35046",
+    "file": "type-tertiary-neutral-surface-inverse-size-lg-state-default-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Default, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Hover, Icon only=True",
+    "nodeId": "61427:35050",
+    "file": "type-tertiary-neutral-surface-inverse-size-lg-state-hover-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Hover, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Pressed, Icon only=True",
+    "nodeId": "61427:35054",
+    "file": "type-tertiary-neutral-surface-inverse-size-lg-state-pressed-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Pressed, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Focus, Icon only=True",
+    "nodeId": "61427:35058",
+    "file": "type-tertiary-neutral-surface-inverse-size-lg-state-focus-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Focus, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Disabled, Icon only=True",
+    "nodeId": "61427:35063",
+    "file": "type-tertiary-neutral-surface-inverse-size-lg-state-disabled-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Disabled, Icon only=True"
+    }
+  },
+  {
+    "variant": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Loading, Icon only=True",
+    "nodeId": "61427:35067",
+    "file": "type-tertiary-neutral-surface-inverse-size-lg-state-loading-icon-only-true.png",
+    "story": {
+      "title": "Atoms/WizButton/Figma variants",
+      "name": "Type=Tertiary Neutral, Surface=Inverse, Size=lg, State=Loading, Icon only=True"
+    }
   }
 ]
