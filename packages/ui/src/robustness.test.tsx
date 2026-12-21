@@ -10,6 +10,7 @@ import {
   WizButton,
   WizCardBrand,
   WizGraphLines,
+  WizInlineNote,
   WizInput,
   WizDropdownMenu,
   WizMenuItem,
@@ -49,6 +50,7 @@ const cases: [string, ReactElement][] = [
   ["WizSearchBar", <WizSearchBar placeholder="Search" size={bad} />],
   ["WizStatusIcon", <WizStatusIcon state={bad} />],
   ["WizStepperDot", <WizStepperDot state={bad} color={bad} />],
+  ["WizInlineNote", <WizInlineNote type={bad}>Note</WizInlineNote>],
   [
     "WizTooltip",
     <WizTooltip text="Hint" size={bad} open>

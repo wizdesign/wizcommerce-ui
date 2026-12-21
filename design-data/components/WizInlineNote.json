@@ -1,0 +1,923 @@
+{
+  "name": "WizInlineNote",
+  "id": "53776:42724",
+  "page": "2671:34752",
+  "docsId": "60103:656111",
+  "description": "WizInlineNote \u2014 a one-line note or alert inside a card, cart line or table row. Type: Note (file icon, More link, delete button) or Alert (warning fill and icon, no actions). Expanded=false keeps the text to one line ending in &quot;\u2026&quot;; Expanded=true wraps the full text and shows &quot;Less&quot;. Note text sets the copy; Show more hides the More / Less link for short notes. Delete is a WizButton (Tertiary, sm, icon only). Fills its container; 40 px high collapsed. Formerly &quot;Inline Notes&quot;.",
+  "defs": {
+    "Note text": {
+      "type": "TEXT",
+      "default": "Ship with the matching brass canopy; the customer approved the finish on the call and wants it gift-wrapped."
+    },
+    "Show more": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "Type": {
+      "type": "VARIANT",
+      "default": "Note",
+      "options": [
+        "Note",
+        "Alert"
+      ]
+    },
+    "Expanded": {
+      "type": "VARIANT",
+      "default": "false",
+      "options": [
+        "false",
+        "true"
+      ]
+    }
+  },
+  "variants": [
+    {
+      "name": "Type=Note, Expanded=false",
+      "id": "2671:34767",
+      "props": {
+        "Type": "Note",
+        "Expanded": "false"
+      },
+      "tree": {
+        "n": "Type=Note, Expanded=false",
+        "t": "COMPONENT",
+        "w": 593,
+        "h": 40,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            4,
+            8,
+            4,
+            16
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "itemSpacing": "spacing/2",
+          "paddingLeft": "spacing/component/lg",
+          "paddingRight": "spacing/2",
+          "paddingTop": "spacing/1",
+          "paddingBottom": "spacing/1",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "sw": 1,
+        "sa": "INSIDE",
+        "c": [
+          {
+            "n": "content",
+            "t": "FRAME",
+            "w": 529,
+            "h": 24,
+            "x": 16,
+            "y": 8,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "bound": {
+              "itemSpacing": "spacing/2"
+            },
+            "c": [
+              {
+                "n": "note-icon",
+                "t": "INSTANCE",
+                "w": 24,
+                "h": 24,
+                "x": 16,
+                "y": 8,
+                "iprops": {},
+                "main": "file",
+                "sizing": "FIXED/FIXED"
+              },
+              {
+                "n": "text",
+                "t": "FRAME",
+                "w": 497,
+                "h": 20,
+                "x": 48,
+                "y": 10,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 8,
+                  "main": "MIN",
+                  "cross": "CENTER"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "bound": {
+                  "itemSpacing": "spacing/2"
+                },
+                "c": [
+                  {
+                    "n": "Note text",
+                    "t": "TEXT",
+                    "w": 453,
+                    "h": 20,
+                    "x": 48,
+                    "y": 10,
+                    "props": {
+                      "characters": "Note text"
+                    },
+                    "sizing": "FILL/HUG",
+                    "grow": 1,
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Ship with the matching brass canopy; the customer approved the finish on the call and wants it gift-wrapped.",
+                    "style": "Text/SM/Medium",
+                    "resize": "HEIGHT",
+                    "truncate": 1,
+                    "align": "LEFT"
+                  },
+                  {
+                    "n": "More",
+                    "t": "TEXT",
+                    "w": 36,
+                    "h": 20,
+                    "x": 509,
+                    "y": 10,
+                    "props": {
+                      "visible": "Show more"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#b94100",
+                        "v": "palette/primary/text"
+                      }
+                    ],
+                    "text": "More",
+                    "style": "Text/SM/Semibold",
+                    "resize": "WIDTH_AND_HEIGHT",
+                    "align": "LEFT"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "n": "delete",
+            "t": "INSTANCE",
+            "w": 32,
+            "h": 32,
+            "x": 553,
+            "y": 4,
+            "iprops": {
+              "Right icon": "639:2943",
+              "Icon right": false,
+              "Left icon": "462:30",
+              "Icon left": false,
+              "Label": "Button",
+              "Type": "Tertiary",
+              "Surface": "Default",
+              "Size": "sm",
+              "State": "Default",
+              "Icon only": "True"
+            },
+            "main": "WizButton / Type=Tertiary, Surface=Default, Size=sm, State=Default, Icon only=True",
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/FIXED",
+            "bound": {
+              "itemSpacing": "spacing/component/xs",
+              "topLeftRadius": "shape/radius/none"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Type=Note, Expanded=true",
+      "id": "60670:855444",
+      "props": {
+        "Type": "Note",
+        "Expanded": "true"
+      },
+      "tree": {
+        "n": "Type=Note, Expanded=true",
+        "t": "COMPONENT",
+        "w": 593,
+        "h": 80,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            8,
+            8,
+            8,
+            16
+          ],
+          "gap": 8,
+          "main": "SPACE_BETWEEN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "itemSpacing": "spacing/2",
+          "paddingLeft": "spacing/component/lg",
+          "paddingRight": "spacing/2",
+          "paddingTop": "spacing/2",
+          "paddingBottom": "spacing/2",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "sw": 1,
+        "sa": "INSIDE",
+        "c": [
+          {
+            "n": "content",
+            "t": "FRAME",
+            "w": 537,
+            "h": 64,
+            "x": 16,
+            "y": 8,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "bound": {
+              "itemSpacing": "spacing/2"
+            },
+            "c": [
+              {
+                "n": "note-icon",
+                "t": "INSTANCE",
+                "w": 24,
+                "h": 24,
+                "x": 16,
+                "y": 8,
+                "iprops": {},
+                "main": "file",
+                "sizing": "FIXED/FIXED"
+              },
+              {
+                "n": "text",
+                "t": "FRAME",
+                "w": 505,
+                "h": 64,
+                "x": 48,
+                "y": 8,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "bound": {
+                  "itemSpacing": "spacing/1"
+                },
+                "c": [
+                  {
+                    "n": "Note text",
+                    "t": "TEXT",
+                    "w": 505,
+                    "h": 40,
+                    "x": 48,
+                    "y": 8,
+                    "props": {
+                      "characters": "Note text"
+                    },
+                    "sizing": "FILL/FILL",
+                    "grow": 1,
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Ship with the matching brass canopy; the customer approved the finish on the call and wants it gift-wrapped.",
+                    "style": "Text/SM/Medium",
+                    "resize": "HEIGHT",
+                    "align": "LEFT"
+                  },
+                  {
+                    "n": "Less",
+                    "t": "TEXT",
+                    "w": 32,
+                    "h": 20,
+                    "x": 48,
+                    "y": 52,
+                    "props": {
+                      "visible": "Show more"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#b94100",
+                        "v": "palette/primary/text"
+                      }
+                    ],
+                    "text": "Less",
+                    "style": "Text/SM/Semibold",
+                    "resize": "WIDTH_AND_HEIGHT",
+                    "align": "LEFT"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "n": "delete",
+            "t": "INSTANCE",
+            "w": 32,
+            "h": 32,
+            "x": 553,
+            "y": 8,
+            "iprops": {
+              "Right icon": "639:2943",
+              "Icon right": false,
+              "Left icon": "462:30",
+              "Icon left": false,
+              "Label": "Button",
+              "Type": "Tertiary",
+              "Surface": "Default",
+              "Size": "sm",
+              "State": "Default",
+              "Icon only": "True"
+            },
+            "main": "WizButton / Type=Tertiary, Surface=Default, Size=sm, State=Default, Icon only=True",
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/FIXED",
+            "bound": {
+              "itemSpacing": "spacing/component/xs",
+              "topLeftRadius": "shape/radius/none"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Type=Alert, Expanded=false",
+      "id": "53776:45025",
+      "props": {
+        "Type": "Alert",
+        "Expanded": "false"
+      },
+      "tree": {
+        "n": "Type=Alert, Expanded=false",
+        "t": "COMPONENT",
+        "w": 593,
+        "h": 40,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            8,
+            16,
+            8,
+            16
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "itemSpacing": "spacing/2",
+          "paddingLeft": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingTop": "spacing/component/sm",
+          "paddingBottom": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#fff8e6",
+            "v": "palette/warning/bg"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#fde38a",
+            "v": "palette/warning/light"
+          }
+        ],
+        "sw": 1,
+        "sa": "INSIDE",
+        "c": [
+          {
+            "n": "alert-icon",
+            "t": "INSTANCE",
+            "w": 24,
+            "h": 24,
+            "x": 16,
+            "y": 8,
+            "iprops": {},
+            "main": "alert-triangle",
+            "sizing": "FIXED/FIXED"
+          },
+          {
+            "n": "Note text",
+            "t": "TEXT",
+            "w": 529,
+            "h": 20,
+            "x": 48,
+            "y": 10,
+            "props": {
+              "characters": "Note text"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "Ship with the matching brass canopy; the customer approved the finish on the call and wants it gift-wrapped.",
+            "style": "Text/SM/Medium",
+            "resize": "HEIGHT",
+            "truncate": 1,
+            "align": "LEFT"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Type=Alert, Expanded=true",
+      "id": "60670:855465",
+      "props": {
+        "Type": "Alert",
+        "Expanded": "true"
+      },
+      "tree": {
+        "n": "Type=Alert, Expanded=true",
+        "t": "COMPONENT",
+        "w": 593,
+        "h": 56,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            8,
+            16,
+            8,
+            16
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "itemSpacing": "spacing/2",
+          "paddingLeft": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingTop": "spacing/2",
+          "paddingBottom": "spacing/2",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#fff8e6",
+            "v": "palette/warning/bg"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#fde38a",
+            "v": "palette/warning/light"
+          }
+        ],
+        "sw": 1,
+        "sa": "INSIDE",
+        "c": [
+          {
+            "n": "alert-icon",
+            "t": "INSTANCE",
+            "w": 24,
+            "h": 24,
+            "x": 16,
+            "y": 8,
+            "iprops": {},
+            "main": "alert-triangle",
+            "sizing": "FIXED/FIXED"
+          },
+          {
+            "n": "Note text",
+            "t": "TEXT",
+            "w": 529,
+            "h": 40,
+            "x": 48,
+            "y": 8,
+            "props": {
+              "characters": "Note text"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "Ship with the matching brass canopy; the customer approved the finish on the call and wants it gift-wrapped.",
+            "style": "Text/SM/Medium",
+            "resize": "HEIGHT",
+            "align": "LEFT"
+          }
+        ]
+      }
+    }
+  ],
+  "docs": [
+    "200\t1840\tMAIN COMPONENT",
+    "256\t280\tComposed \u203a Inline Notes",
+    "260\t1908\tShip with the matching brass canopy; the customer approved the finish on the call and wants it gift-wrapped.",
+    "260\t2369\tMore",
+    "301\t1099\tPineapple table lamp",
+    "312\t1482\t$516.00",
+    "325\t1099\tSKU LMP-2041 \u00b7 Qty 4",
+    "338\t1908\tShip with the matching brass canopy; the customer approved the finish on the call and wants it gift-wrapped.",
+    "358\t264\tWizInlineNote",
+    "372\t1075\tShip with the matching brass canopy; the customer approved the finish on the call and wants it gift-wrapped.",
+    "372\t1449\tMore",
+    "382\t1908\tLess",
+    "442\t1099\tLinen cushion, rust",
+    "444\t264\tA one-line note or warning inside a card, cart line or table row, with More to read the rest.",
+    "453\t1479\t$288.00",
+    "460\t1908\tShip with the matching brass canopy; the customer approved the finish on the call and wants it gift-wrapped.",
+    "466\t1099\tSKU CUS-1180 \u00b7 Qty 12",
+    "514\t1075\tPrice list changed: this line now uses Wholesale 2026.",
+    "538\t1908\tShip with the matching brass canopy; the customer approved the finish on the call and wants it gift-wrapped.",
+    "602\t264\tVariants",
+    "602\t368\tUses",
+    "602\t452\tMUI",
+    "602\t533\tUpdated",
+    "624\t368\t2,448",
+    "624\t452\tAlert",
+    "624\t533\t30 Nov, 2026",
+    "765\t808\tWizInlineNote puts a short note or warning right where it applies: on a cart line, an order row or a card. Notes show one line with More to read the rest and a delete button; alerts use the warning colours and have no actions.",
+    "801\t264\tOverview",
+    "979\t688\tShip with the matching brass canopy; the customer approved the finish on the call and wants it gift-wrapped.",
+    "979\t1116\tMore",
+    "1025\t640\tType=Note",
+    "1077\t688\tChanging the price list updates prices on every line in this order.",
+    "1123\t640\tType=Alert",
+    "1234\t288\tA cart line note and a pricing alert at 1\u00d7, 560 px wide.",
+    "1339\t297\tUse it when",
+    "1339\t965\tDon't use it for",
+    "1387\t325\tA buyer or rep left a note on a line, order or account.",
+    "1387\t993\tPage-wide or blocking messages: use an alert banner (AgentStatusBanner, WizToast).",
+    "1431\t325\tA short warning applies to one row or card, like a price-list change.",
+    "1455\t993\tWriting a new note: use WizCommentComposer.",
+    "1475\t325\tThe note can be long but the row must stay one line.",
+    "1499\t993\tA thread of notes with authors and dates: use WizNoteItem.",
+    "1519\t325\tPeople may delete their own note.",
+    "1543\t993\tStatus labels: use WizBadge.",
+    "1656\t316\tNote or alert?",
+    "1680\t316\tUse Note for something a person wrote. Use Alert for something the system needs people to notice before they continue. Alerts can't be deleted from the row.",
+    "1883\t808\tType (Note, Alert) \u00d7 Expanded (false, true): 4 variants. Expanded=false is one line ending in \"\u2026\"; Expanded=true wraps the whole text. Clicking a note toggles it in prototypes.",
+    "1891\t264\tVariants",
+    "2045\t688\tShip with the matching brass canopy; the customer approved the finish on the call and wants it gift-wrapped.",
+    "2045\t1116\tMore",
+    "2091\t640\tType=Note, Expanded=false",
+    "2141\t688\tShip with the matching brass canopy; the customer approved the finish on the call and wants it gift-wrapped.",
+    "2185\t688\tLess",
+    "2229\t640\tType=Note, Expanded=true",
+    "2281\t688\tShip with the matching brass canopy; the customer approved the finish on the call and wants it gift-wrapped.",
+    "2327\t640\tType=Alert, Expanded=false",
+    "2377\t688\tShip with the matching brass canopy; the customer approved the finish on the call and wants it gift-wrapped.",
+    "2441\t640\tType=Alert, Expanded=true",
+    "2528\t288\tAll 4 variants at 1\u00d7, 560 px wide.",
+    "2666\t688\tLeave at the back door.",
+    "2712\t640\tShort note \u00b7 Show more off",
+    "2764\t688\tShip with the matching brass canopy; the customer approved the finish on the call and wants it gift-wrapped.",
+    "2764\t1116\tMore",
+    "2810\t640\tLong note \u00b7 Show more on",
+    "2897\t288\tShow more at 1\u00d7. Turn it off when the note already fits on one line, so there is no More link that does nothing.",
+    "3096\t808\tFive parts: the container, the icon, the note text, the More link and the delete button. Alerts keep the container, icon and text, in warning colours.",
+    "3104\t264\tAnatomy",
+    "3383\t632\tShip with the matching brass canopy; the customer approved the finish on the call and wants it gift-wrapped.",
+    "3383\t1155\tMore",
+    "3617\t288\tWizInlineNote at 1.5\u00d7: Type=Note, Expanded=false, 480 px wide.",
+    "3714\t289\tWIZINLINENOTE \u00b7 PARTS",
+    "3750\t325\tContainer",
+    "3751\t401\tRequired",
+    "3774\t325\tFills its parent; 40 px high collapsed. Padding 4 / 8 / 4 / 16 (spacing/1, spacing/2, spacing/4), gap 8 (spacing/2). Note: background/surface with a 1 px border/hairline line. Alert: warning/bg with a 1 px warning/light line.",
+    "3834\t325\tIcon",
+    "3835\t362\tRequired",
+    "3858\t325\t24 px. Note: file-2 in icon/primary. Alert: alert-triangle in warning/text (6.34 : 1 on warning/bg).",
+    "3898\t325\tNote text",
+    "3899\t397\tRequired",
+    "3922\t325\tText/SM/Medium, text/primary. One line ending in \"\u2026\" when collapsed; wraps when Expanded. Set with Note text.",
+    "3962\t325\tMore / Less link",
+    "3963\t439\tOptional \u00b7 Note only",
+    "3986\t325\tText/SM/Semibold in primary/text, the same colour as a Tertiary button. Expands or collapses the note. Hidden with Show more.",
+    "4026\t325\tDelete",
+    "4027\t377\tOptional \u00b7 Note only",
+    "4050\t325\tWizButton Tertiary, sm, icon only (trash), 32 \u00d7 32. Removes the note.",
+    "4262\t808\tType, Expanded, the note text and the More switch. The note expands in place; delete removes it.",
+    "4270\t264\tProperties",
+    "4371\t281\tProperty",
+    "4371\t501\tDefault",
+    "4371\t741\tWhat it does",
+    "4417\t281\tType",
+    "4417\t741\tNote: something a person wrote, with More and delete. Alert: a system warning in warning colours, no actions.",
+    "4418\t509\tNote",
+    "4468\t281\tExpanded",
+    "4468\t741\tfalse: one line ending in \"\u2026\". true: the whole text wraps and More becomes Less. Click toggles it in prototypes.",
+    "4469\t509\tfalse",
+    "4519\t281\tNote text",
+    "4519\t741\tThe note or warning. Write it as a sentence.",
+    "4520\t509\tShip with the matching\u2026",
+    "4570\t281\tShow more",
+    "4570\t741\tShows More / Less. Turn it off when the text fits on one line.",
+    "4621\t281\tDelete",
+    "4621\t741\tTertiary icon button on notes. Ask before deleting someone else's note.",
+    "4825\t808\tSizes, spacing and colour tokens. Measured from the main component. Collapsed rows are always 40 px high.",
+    "4833\t264\tSpecs",
+    "4921\t264\tSize",
+    "4978\t281\tPart",
+    "4978\t521\tSize",
+    "4978\t741\tPadding",
+    "4978\t961\tGap",
+    "4978\t1161\tText",
+    "5021\t521\tFills its parent \u00d7 40 (collapsed); hugs when Expanded",
+    "5031\t741\t4 / 8 / 4 / 16 (8 / 8 / 8 / 16 Expanded)",
+    "5041\t281\tContainer",
+    "5041\t961\t8 (spacing/2)",
+    "5106\t281\tIcon",
+    "5106\t521\t24 \u00d7 24",
+    "5151\t961\t8 to More; 4 to Less (Expanded)",
+    "5161\t281\tNote text",
+    "5161\t521\tFills the row; 1 line collapsed",
+    "5161\t1161\tText/SM/Medium",
+    "5216\t281\tMore / Less",
+    "5216\t521\tHugs",
+    "5216\t1161\tText/SM/Semibold",
+    "5261\t521\t32 \u00d7 32 (WizButton sm, icon only)",
+    "5271\t281\tDelete",
+    "5271\t1161\t16 px trash",
+    "5355\t264\tColours",
+    "5412\t281\tPart",
+    "5412\t521\tToken",
+    "5412\t1057\tRatio",
+    "5412\t1325\tNote",
+    "5455\t281\tNote fill",
+    "5455\t537\tbackground/surface",
+    "5455\t1325\tBorder border/hairline",
+    "5500\t281\tNote text",
+    "5500\t537\ttext/primary",
+    "5500\t789\tbackground/surface",
+    "5500\t1057\t19.80 : 1",
+    "5500\t1325\tAlso on Alert: 18.69 on warning/bg",
+    "5545\t281\tMore / Less",
+    "5545\t537\tprimary/text",
+    "5545\t789\tbackground/surface",
+    "5545\t1057\t5.50 : 1",
+    "5545\t1325\tSame as the Tertiary button label",
+    "5590\t281\tNote icon",
+    "5590\t537\ticon/primary",
+    "5590\t789\tbackground/surface",
+    "5590\t1057\t19.80 : 1",
+    "5590\t1325\tfile-2",
+    "5635\t281\tAlert fill",
+    "5635\t537\twarning/bg",
+    "5635\t1325\tBorder warning/light",
+    "5680\t281\tAlert icon",
+    "5680\t537\twarning/text",
+    "5680\t789\twarning/bg",
+    "5680\t1057\t6.34 : 1",
+    "5680\t1325\talert-triangle",
+    "5754\t264\tParts",
+    "5811\t281\tPart",
+    "5811\t541\tSpec",
+    "5854\t281\tCollapsed",
+    "5854\t541\tOne line; the text ends in \"\u2026\" and More stays visible at the end.",
+    "5899\t281\tExpanded",
+    "5899\t541\tThe whole text wraps; Less sits under it. Icon and delete align to the top.",
+    "5944\t281\tAlert",
+    "5944\t541\twarning/bg fill, warning/light border, warning/text icon. No More and no delete.",
+    "5989\t281\tDelete",
+    "5989\t541\tWizButton Tertiary sm icon only, so it gets the button's Hover, Pressed and Focus states.",
+    "6034\t281\tWidth",
+    "6034\t541\tFills its parent (cart line, card or table cell). The text truncates, never the actions.",
+    "6108\t264\tColour tokens",
+    "6168\t325\tbackground/surface",
+    "6168\t657\tborder/hairline",
+    "6168\t989\ttext/primary",
+    "6168\t1321\tprimary/text",
+    "6190\t325\tNote fill",
+    "6190\t657\tNote border",
+    "6190\t989\tText",
+    "6190\t1321\tMore / Less",
+    "6256\t325\twarning/bg",
+    "6256\t657\twarning/light",
+    "6256\t989\twarning/text",
+    "6278\t325\tAlert fill",
+    "6278\t657\tAlert border",
+    "6278\t989\tAlert icon",
+    "6479\t808\tText, link and icons pass AA on both fills. More and delete are real buttons with names, and the full note is always available to screen readers.",
+    "6487\t264\tAccessibility",
+    "6575\t264\tContrast",
+    "6632\t281\tPair",
+    "6632\t593\tForeground",
+    "6632\t813\tBackground",
+    "6632\t1033\tRatio",
+    "6632\t1193\tNeeds",
+    "6632\t1353\tResult",
+    "6678\t281\tNote text",
+    "6678\t1033\t19.80 : 1",
+    "6678\t1193\t4.5 : 1",
+    "6679\t601\ttext/primary",
+    "6679\t821\tbackground/surface",
+    "6680\t1361\tPass",
+    "6729\t281\tAlert text",
+    "6729\t1033\t18.69 : 1",
+    "6729\t1193\t4.5 : 1",
+    "6730\t601\ttext/primary",
+    "6730\t821\twarning/bg",
+    "6731\t1361\tPass",
+    "6780\t281\tMore / Less",
+    "6780\t1033\t5.50 : 1",
+    "6780\t1193\t4.5 : 1",
+    "6781\t601\tprimary/text",
+    "6781\t821\tbackground/surface",
+    "6782\t1361\tPass",
+    "6831\t281\tAlert icon",
+    "6831\t1033\t6.34 : 1",
+    "6831\t1193\t3 : 1",
+    "6832\t601\twarning/text",
+    "6832\t821\twarning/bg",
+    "6833\t1361\tPass",
+    "6882\t281\tNote border",
+    "6882\t1033\t1.19 : 1",
+    "6882\t1193\t3 : 1",
+    "6883\t601\tborder/hairline",
+    "6883\t821\tbackground/surface",
+    "6884\t1361\tAdvisory",
+    "6959\t264\tTarget size",
+    "7016\t281\tTarget",
+    "7016\t593\tSize",
+    "7016\t853\tNeeds (2.5.8)",
+    "7016\t1113\tResult",
+    "7016\t1353\tNote",
+    "7061\t281\tDelete",
+    "7061\t593\t32 \u00d7 32",
+    "7061\t853\t24 \u00d7 24",
+    "7061\t1353\tWizButton sm",
+    "7063\t1121\tPass",
+    "7108\t1353\tMake the hit area the full row height",
+    "7118\t281\tMore / Less",
+    "7118\t593\tHugs \u00d7 20 (row is 40)",
+    "7118\t853\t24 \u00d7 24",
+    "7120\t1121\tPass",
+    "7202\t264\tScreen readers and keyboard",
+    "7271\t289\tThe note is text.",
+    "7271\t623\tMore is a button.",
+    "7271\t957\tName the delete button.",
+    "7271\t1291\tAlerts are status.",
+    "7303\t289\tRender the full note in the DOM and truncate it with CSS (text-overflow: ellipsis), so screen readers read all of it even when collapsed.",
+    "7303\t623\tUse <button aria-expanded> for More / Less, labelled \"Show full note\" / \"Show less\".",
+    "7303\t957\tIcon-only, so give it aria-label=\"Delete note\". Ask before deleting a note someone else wrote.",
+    "7303\t1291\tUse role=\"status\" for alerts that appear after an action (like a price-list change), so the change is announced.",
+    "7575\t808\tWrite notes as plain sentences that say what to do. Start alerts with what changed, then what it affects.",
+    "7583\t264\tContent",
+    "7684\t281\tRule",
+    "7684\t1055\tDon\u2019t",
+    "7737\t647\tShip with the matching brass canopy.",
+    "7737\t1103\tsee email",
+    "7753\t281\tNote: say what to do",
+    "7775\t627\tClear instruction for the warehouse.",
+    "7775\t1083\tNobody knows which email.",
+    "7834\t647\tChanging the price list updates prices on every line.",
+    "7834\t1103\tWarning!!",
+    "7850\t281\tAlert: what changed, then the effect",
+    "7872\t627\tPeople know what will happen.",
+    "7872\t1083\tSays nothing about the problem.",
+    "7931\t647\tGift-wrap each item separately.",
+    "7931\t1103\tGIFT WRAP EACH ITEM SEPARATELY",
+    "7947\t281\tSentence case, no shouting",
+    "7969\t627\tEasy to read in a busy row.",
+    "7969\t1083\tCaps read as shouting and run long.",
+    "8174\t808\tPut the note right under the thing it is about. Keep it to one line until people ask for more, and keep alerts for things they must notice.",
+    "8182\t264\tUsage",
+    "8270\t264\tWhich control",
+    "8327\t281\tSituation",
+    "8327\t761\tUse",
+    "8370\t281\tA short note on a line, order or card",
+    "8370\t761\tWizInlineNote, Type=Note",
+    "8415\t281\tA warning about one row or card",
+    "8415\t761\tWizInlineNote, Type=Alert",
+    "8460\t281\tWriting a new note",
+    "8460\t761\tWizCommentComposer",
+    "8505\t281\tA thread of notes with authors",
+    "8505\t761\tWizNoteItem",
+    "8550\t281\tA page-wide or blocking message",
+    "8550\t761\tAgentStatusBanner or WizToast",
+    "8624\t264\tDo and don't",
+    "8749\t1152\tShip with the matching brass canopy; the customer approved the finish on the call and wants it gift-wrapped with a card.",
+    "8791\t484\tShip with the matching brass canopy; the customer approved the finish on the call.",
+    "8791\t652\tMore",
+    "8833\t1152\tLess",
+    "8946\t981\tDon't",
+    "8974\t289\tKeep long notes to one line",
+    "8974\t957\tDon't start notes expanded",
+    "9006\t289\tMore opens the rest when people want it.",
+    "9006\t957\tA wall of text pushes the order lines apart.",
+    "9190\t484\tThis price list ends on 31 Dec.",
+    "9190\t1152\tWarning: this price list ends on 31 Dec.",
+    "9345\t981\tDon't",
+    "9373\t289\tUse Alert for warnings",
+    "9373\t957\tDon't write warnings as notes",
+    "9405\t289\tThe yellow fill gets noticed.",
+    "9405\t957\tA warning in a plain note is easy to miss.",
+    "9589\t484\tLeave at the back door.",
+    "9589\t1320\tMore",
+    "9744\t981\tDon't",
+    "9772\t289\tTurn off More for short notes",
+    "9772\t957\tDon't show More on a short note",
+    "9804\t289\tNothing to expand, so no link.",
+    "9804\t957\tThe link does nothing.",
+    "9994\t264\tChangelog",
+    "10051\t281\tDate",
+    "10051\t461\tChange",
+    "10093\t461\tComponent fixes: renamed Inline Notes \u2192 WizInlineNote; Type values Expand Text / Alert note \u2192 Note / Alert; Expanded added (4 variants) with wrapping text and Less; Note text and Show more properties (each instance kept its text); the text now truncates and More stays visible; More restyled as a link (primary/text, Semibold, \"More\" instead of \"..More\"); delete is a WizButton (Tertiary, sm, icon only); Alert uses warning/bg, warning/light and warning/text; gaps and padding bound to spacing tokens; layers renamed; description added. All 2,448 instances keep their height.",
+    "10123\t281\t30 Nov, 2026",
+    "10198\t281\t30 Nov, 2026",
+    "10198\t461\tDocs v2 created."
+  ]
+}
