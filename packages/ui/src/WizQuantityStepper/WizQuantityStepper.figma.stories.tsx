@@ -13,14 +13,7 @@ export default meta;
 export const StateMinimumSizeSmShapeSquare: StoryObj = {
   ...figmaStory(
     mapping,
-    {
-      "Show variants added": false,
-      Quantity: "12",
-      "Variants added": "2/8 added",
-      State: "Minimum",
-      Size: "sm",
-      Shape: "Square",
-    },
+    { Quantity: "12", State: "Minimum", Size: "sm", Shape: "Square" },
     { w: 124, h: 32 },
   ),
   name: "State=Minimum, Size=sm, Shape=Square",
@@ -28,14 +21,7 @@ export const StateMinimumSizeSmShapeSquare: StoryObj = {
 export const StateDefaultSizeSmShapeSquare: StoryObj = {
   ...figmaStory(
     mapping,
-    {
-      "Show variants added": false,
-      Quantity: "12",
-      "Variants added": "2/8 added",
-      State: "Default",
-      Size: "sm",
-      Shape: "Square",
-    },
+    { Quantity: "12", State: "Default", Size: "sm", Shape: "Square" },
     { w: 124, h: 32 },
   ),
   name: "State=Default, Size=sm, Shape=Square",
@@ -43,14 +29,7 @@ export const StateDefaultSizeSmShapeSquare: StoryObj = {
 export const StateAddSizeSmShapeSquare: StoryObj = {
   ...figmaStory(
     mapping,
-    {
-      "Show variants added": false,
-      Quantity: "12",
-      "Variants added": "2/8 added",
-      State: "Add",
-      Size: "sm",
-      Shape: "Square",
-    },
+    { Quantity: "12", State: "Add", Size: "sm", Shape: "Square" },
     { w: 124, h: 32 },
   ),
   name: "State=Add, Size=sm, Shape=Square",
@@ -58,14 +37,7 @@ export const StateAddSizeSmShapeSquare: StoryObj = {
 export const StateReadOnlySizeSmShapeSquare: StoryObj = {
   ...figmaStory(
     mapping,
-    {
-      "Show variants added": false,
-      Quantity: "12",
-      "Variants added": "2/8 added",
-      State: "Read-only",
-      Size: "sm",
-      Shape: "Square",
-    },
+    { Quantity: "12", State: "Read-only", Size: "sm", Shape: "Square" },
     { w: 94, h: 32 },
   ),
   name: "State=Read-only, Size=sm, Shape=Square",
@@ -73,14 +45,7 @@ export const StateReadOnlySizeSmShapeSquare: StoryObj = {
 export const StateMinimumSizeMdShapeSquare: StoryObj = {
   ...figmaStory(
     mapping,
-    {
-      "Show variants added": false,
-      Quantity: "12",
-      "Variants added": "2/8 added",
-      State: "Minimum",
-      Size: "md",
-      Shape: "Square",
-    },
+    { Quantity: "12", State: "Minimum", Size: "md", Shape: "Square" },
     { w: 140, h: 40 },
   ),
   name: "State=Minimum, Size=md, Shape=Square",
@@ -88,14 +53,7 @@ export const StateMinimumSizeMdShapeSquare: StoryObj = {
 export const StateDefaultSizeMdShapeSquare: StoryObj = {
   ...figmaStory(
     mapping,
-    {
-      "Show variants added": false,
-      Quantity: "12",
-      "Variants added": "2/8 added",
-      State: "Default",
-      Size: "md",
-      Shape: "Square",
-    },
+    { Quantity: "12", State: "Default", Size: "md", Shape: "Square" },
     { w: 140, h: 40 },
   ),
   name: "State=Default, Size=md, Shape=Square",
@@ -103,14 +61,7 @@ export const StateDefaultSizeMdShapeSquare: StoryObj = {
 export const StateAddSizeMdShapeSquare: StoryObj = {
   ...figmaStory(
     mapping,
-    {
-      "Show variants added": false,
-      Quantity: "12",
-      "Variants added": "2/8 added",
-      State: "Add",
-      Size: "md",
-      Shape: "Square",
-    },
+    { Quantity: "12", State: "Add", Size: "md", Shape: "Square" },
     { w: 140, h: 40 },
   ),
   name: "State=Add, Size=md, Shape=Square",
@@ -118,14 +69,7 @@ export const StateAddSizeMdShapeSquare: StoryObj = {
 export const StateMinimumSizeMdShapeRound: StoryObj = {
   ...figmaStory(
     mapping,
-    {
-      "Show variants added": false,
-      Quantity: "12",
-      "Variants added": "2/8 added",
-      State: "Minimum",
-      Size: "md",
-      Shape: "Round",
-    },
+    { Quantity: "12", State: "Minimum", Size: "md", Shape: "Round" },
     { w: 136, h: 40 },
   ),
   name: "State=Minimum, Size=md, Shape=Round",
@@ -133,14 +77,7 @@ export const StateMinimumSizeMdShapeRound: StoryObj = {
 export const StateDefaultSizeMdShapeRound: StoryObj = {
   ...figmaStory(
     mapping,
-    {
-      "Show variants added": false,
-      Quantity: "12",
-      "Variants added": "2/8 added",
-      State: "Default",
-      Size: "md",
-      Shape: "Round",
-    },
+    { Quantity: "12", State: "Default", Size: "md", Shape: "Round" },
     { w: 136, h: 40 },
   ),
   name: "State=Default, Size=md, Shape=Round",
@@ -148,14 +85,7 @@ export const StateDefaultSizeMdShapeRound: StoryObj = {
 export const StateAddSizeMdShapeRound: StoryObj = {
   ...figmaStory(
     mapping,
-    {
-      "Show variants added": false,
-      Quantity: "12",
-      "Variants added": "2/8 added",
-      State: "Add",
-      Size: "md",
-      Shape: "Round",
-    },
+    { Quantity: "12", State: "Add", Size: "md", Shape: "Round" },
     { w: 136, h: 40 },
   ),
   name: "State=Add, Size=md, Shape=Round",

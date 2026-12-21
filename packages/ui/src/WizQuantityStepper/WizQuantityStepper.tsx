@@ -92,10 +92,6 @@ const Root = styled("div", { shouldForwardProp: omitProps("size", "shape") })<{
       color: c(theme, "icon/inverse"),
       background: c(theme, "background/bold"),
     },
-    "&.stepper.round .step.up": {
-      border: `1px solid ${c(theme, "border/bold")}`,
-      boxSizing: "border-box",
-    },
     // + at max is aria-disabled, not disabled, so it keeps focus.
     "& .step[aria-disabled='true']": {
       cursor: "default",

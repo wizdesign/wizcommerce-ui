@@ -11,6 +11,6 @@
 | State=Minimum, Size=md, Shape=Square | ❌ differs | 49 (0.219%) | 280×80 | 280×80 |
 | State=Default, Size=md, Shape=Square | ✅ match | 0 (0%) | 280×80 | 280×80 |
 | State=Add, Size=md, Shape=Square | ✅ match | 0 (0%) | 280×80 | 280×80 |
-| State=Minimum, Size=md, Shape=Round | ❌ differs | 67 (0.308%) | 272×80 | 272×80 |
-| State=Default, Size=md, Shape=Round | ❌ differs | 71 (0.326%) | 272×80 | 272×80 |
+| State=Minimum, Size=md, Shape=Round | ❌ differs | 39 (0.179%) | 272×80 | 272×80 |
+| State=Default, Size=md, Shape=Round | ❌ differs | 43 (0.198%) | 272×80 | 272×80 |
 | State=Add, Size=md, Shape=Round | ✅ match | 0 (0%) | 272×80 | 272×80 |
