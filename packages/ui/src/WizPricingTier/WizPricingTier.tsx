@@ -1,3 +1,5 @@
+"use client";
+
 import type { WizPricingTierProps } from "./WizPricingTier.types";
 
 /**
