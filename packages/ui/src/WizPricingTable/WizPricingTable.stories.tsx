@@ -15,7 +15,7 @@ const TIERS: [string, string][] = [
 const meta: Meta<typeof WizPricingTable> = {
   title: "Molecules/WizPricingTable",
   component: WizPricingTable,
-  argTypes: { quantity: { control: { type: "number", min: 0, step: 50 } } },
+  argTypes: { quantity: { control: { type: "range", min: 0, max: 600, step: 50 } } },
   args: { quantity: 250 },
   render: (args) => (
     <WizPricingTable {...args}>
