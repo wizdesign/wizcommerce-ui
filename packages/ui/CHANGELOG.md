@@ -1,5 +1,16 @@
 # @wizdesign/ui
 
+## 0.2.0
+
+### Minor Changes
+
+- 16d30f6: WizFilterDropdown opens a WizDropdownMenu: pass the rows as children (or a function that gets `close`) and the rest of the menu in `menuProps`. The menu sits 8 px below the trigger, as in Figma, and is named after the filter's `label`. Open state can be left to the component or controlled with `open` and `onOpenChange`. The `menu` slot stays for custom panels. WizDropdownMenu gains an `offset` prop, and returns focus to the trigger when a picked row closes it.
+- 9ce2367: WizButton: add `variant="tertiary-neutral"`, Figma's grey text button (Type=Tertiary Neutral), for actions that shouldn't draw the eye such as a filter's Clear. On an inverse surface it looks the same as tertiary, as in Figma.
+- 51142de: Add `WizDropdownMenu` (Figma `WizDropdownMenu`): the popup panel that holds WizMenuItems, with an optional header, search field and footer, and the Actions/Choices/Filter, Described and Export layouts. With a search or footer the popup is a small dialog holding the menu (the trigger uses `aria-haspopup="dialog"`); otherwise it is a menu. It never grows past the window: the rows scroll while the header, search and footer stay put, and `maxHeight` caps it lower. `label` is required when there's no `header`. Built on MUI's Popper, ClickAwayListener and MenuList for focus and keyboard handling. The Date range and Custom range types are not built yet.
+- 8605187: Add `WizInput`, the single-line text field from Figma (Input Field): outlined or filled, sm / md / lg, label above or inline, helper text, error, disabled and read-only states, and optional leading and trailing icons. It is a native `<input>` tied to its `<label>`, with the helper text linked through `aria-describedby`.
+- f5495ca: Add `WizMenuItem`, a menu row (Figma `WizMenuItem`) with icon, radio, checkbox and tile leading slots, description, count, submenu chevron and a destructive tone. Built on MUI's `MenuItem`, so it must sit inside a `MenuList` or `Menu`.
+- c1f8b96: Add `WizSearchBar`, the product search box from Figma: md (40 px) or sm (32 px), a Clear button while there is a query, and an optional "Search by image" button on md (`onImageSearch`). It is a native `<input type="search">` in a `role="search"` landmark: Enter calls `onSearch`, Esc clears, and clearing keeps focus in the input.
+
 ## 0.1.1
 
 ### Patch Changes
