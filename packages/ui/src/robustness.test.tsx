@@ -11,6 +11,7 @@ import {
   WizCardBrand,
   WizGraphLines,
   WizInput,
+  WizDropdownMenu,
   WizMenuItem,
   WizProgressBar,
   WizSearchBar,
@@ -30,6 +31,12 @@ const cases: [string, ReactElement][] = [
   ["WizCardBrand", <WizCardBrand brand={bad} />],
   ["WizGraphLines", <WizGraphLines trend={bad} tone={bad} />],
   ["WizInput", <WizInput label="Company" variant={bad} size={bad} labelPlacement={bad} />],
+  [
+    "WizDropdownMenu",
+    <WizDropdownMenu open anchorEl={document.body} onClose={() => {}} label="Menu" layout={bad}>
+      <WizMenuItem>Rename</WizMenuItem>
+    </WizDropdownMenu>,
+  ],
   [
     "WizMenuItem",
     <MenuList>

@@ -141,7 +141,7 @@ const Root = styled(MenuItem, { shouldForwardProp: omitProps("leading", "tone") 
       color: tok(danger ? "icon/error" : "icon/primary"),
     },
     "& .tile.bare": { background: "none" },
-    "& .tile > img": { width: "100%", height: "100%", objectFit: "cover" },
+    "& .tile > .photo": { width: "100%", height: "100%", objectFit: "cover" },
   };
 });
 
@@ -201,7 +201,11 @@ export const WizMenuItem = forwardRef<HTMLLIElement, WizMenuItemProps>(function 
         ) : null}
         {leading === "tile" ? (
           <span className={tileBackground ? "tile" : "tile bare"} aria-hidden>
-            {image ? <img src={image} alt="" /> : Icon ? <Icon size={16} /> : null}
+            {image ? (
+              <img className="photo" src={image} alt="" />
+            ) : Icon ? (
+              <Icon size={16} />
+            ) : null}
           </span>
         ) : null}
         <span className="text">
