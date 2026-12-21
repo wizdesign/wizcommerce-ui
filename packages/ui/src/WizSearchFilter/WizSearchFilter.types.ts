@@ -27,7 +27,7 @@ export interface WizSearchFilterProps extends Omit<
   >;
   /**
    * Figma `Filters applied`: how many column filters are on. Above 0 it shows the brand dot and
-   * names the button "Filters, 2 applied".
+   * names the button from `filterLabel`, e.g. "Filter columns, 2 applied".
    */
   filtersApplied?: number;
   /** The button's icon, for other toolbar actions. Default FilterIcon. */

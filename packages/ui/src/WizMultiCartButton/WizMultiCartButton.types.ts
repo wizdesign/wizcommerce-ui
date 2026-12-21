@@ -25,7 +25,10 @@ export interface WizMultiCartButtonProps extends Omit<
   defaultOpen?: boolean;
   /** Called when the switcher opens or closes, with why. */
   onOpenChange?: (open: boolean, reason: WizFilterDropdownOpenReason) => void;
-  /** The switcher's rows, one WizMenuItem per cart, or a function that gets `close`. */
+  /**
+   * The switcher's rows, one WizMenuItem per cart, or a function that gets `close`. Without
+   * rows the chevron is a plain button: no menu, and a press only calls `onOpenChange(true)`.
+   */
   children?: ReactNode | ((close: () => void) => ReactNode);
   /** Switcher menu settings: `label`, `search`, `footer`, `width`... */
   menuProps?: WizFilterDropdownMenuProps;

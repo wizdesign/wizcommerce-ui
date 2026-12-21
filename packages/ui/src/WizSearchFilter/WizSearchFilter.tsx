@@ -18,10 +18,8 @@ const Root = styled("div")(({ theme }) => ({
   // The bar fills; the button keeps 32 px.
   "& > .bar": { flex: "1 1 auto", minWidth: 0 },
   "& > .action": { position: "relative", display: "inline-flex", flexShrink: 0 },
-  // Figma draws a md WizNavIconButton scaled to 32 px, its icon in icon/secondary.
-  "& > .action > button": { width: 32, height: 32 },
+  // Figma: a sm (32 px) WizNavIconButton, its icon in icon/secondary.
   "& > .action > button:not(:disabled)": { color: c(theme, "icon/secondary") },
-  "& > .action > button > svg": { width: 20, height: 20 },
   // Figma `Filters applied`: an 8 px icon/brand dot with a 1.5 px surface ring, top right.
   "& .applied": {
     position: "absolute",
@@ -91,8 +89,9 @@ export const WizSearchFilter = forwardRef<HTMLDivElement, WizSearchFilterProps>(
         <span className="action">
           <WizNavIconButton
             ref={setAnchor}
+            size="sm"
             icon={filterIcon}
-            aria-label={applied ? `Filters, ${filtersApplied} applied` : filterLabel}
+            aria-label={applied ? `${filterLabel}, ${filtersApplied} applied` : filterLabel}
             aria-haspopup={
               hasRows ? (menuProps?.search || menuProps?.footer ? "dialog" : "menu") : undefined
             }

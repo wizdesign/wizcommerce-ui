@@ -52,8 +52,15 @@ describe("WizSearchFilter", () => {
 
   it("names the button with the number of filters applied", () => {
     const { container } = render(<WizSearchFilter filtersApplied={2}>{rows}</WizSearchFilter>);
-    expect(screen.getByRole("button", { name: "Filters, 2 applied" })).toBeInTheDocument();
+    expect(
+      screen.getByRole("button", { name: "Filter columns, 2 applied" }),
+    ).toBeInTheDocument();
     expect(container.querySelector(".applied")).toHaveAttribute("aria-hidden");
+  });
+
+  it("builds the applied name from filterLabel", () => {
+    render(<WizSearchFilter filterLabel="Sort" filtersApplied={1} />);
+    expect(screen.getByRole("button", { name: "Sort, 1 applied" })).toBeInTheDocument();
   });
 
   it("is a plain button without rows", async () => {

@@ -10,21 +10,49 @@ const meta: Meta = {
 };
 export default meta;
 
-export const StateDefaultSizeMd: StoryObj = {
-  ...figmaStory(mapping, { State: "default", Size: "md" }, { w: 40, h: 40 }),
-  name: "State=default, Size=md",
+export const StateDefaultSizeXs: StoryObj = {
+  ...figmaStory(mapping, { State: "default", Size: "xs" }, { w: 24, h: 24 }),
+  name: "State=default, Size=xs",
+};
+export const StateHoverSizeXs: StoryObj = {
+  ...figmaStory(mapping, { State: "hover", Size: "xs" }, { w: 24, h: 24 }),
+  name: "State=hover, Size=xs",
+};
+export const StateActiveSizeXs: StoryObj = {
+  ...figmaStory(mapping, { State: "active", Size: "xs" }, { w: 24, h: 24 }),
+  name: "State=active, Size=xs",
+};
+export const StateFocusSizeXs: StoryObj = {
+  ...figmaStory(
+    mapping,
+    { State: "focus", Size: "xs" },
+    { w: 24, h: 24, outset: { left: 4, top: 4, right: 4, bottom: 4 } },
+  ),
+  name: "State=focus, Size=xs",
 };
 export const StateDefaultSizeSm: StoryObj = {
-  ...figmaStory(mapping, { State: "default", Size: "sm" }, { w: 24, h: 24 }),
+  ...figmaStory(mapping, { State: "default", Size: "sm" }, { w: 32, h: 32 }),
   name: "State=default, Size=sm",
 };
 export const StateHoverSizeSm: StoryObj = {
-  ...figmaStory(mapping, { State: "hover", Size: "sm" }, { w: 24, h: 24 }),
+  ...figmaStory(mapping, { State: "hover", Size: "sm" }, { w: 32, h: 32 }),
   name: "State=hover, Size=sm",
 };
 export const StateActiveSizeSm: StoryObj = {
-  ...figmaStory(mapping, { State: "active", Size: "sm" }, { w: 24, h: 24 }),
+  ...figmaStory(mapping, { State: "active", Size: "sm" }, { w: 32, h: 32 }),
   name: "State=active, Size=sm",
+};
+export const StateFocusSizeSm: StoryObj = {
+  ...figmaStory(
+    mapping,
+    { State: "focus", Size: "sm" },
+    { w: 32, h: 32, outset: { left: 4, top: 4, right: 4, bottom: 4 } },
+  ),
+  name: "State=focus, Size=sm",
+};
+export const StateDefaultSizeMd: StoryObj = {
+  ...figmaStory(mapping, { State: "default", Size: "md" }, { w: 40, h: 40 }),
+  name: "State=default, Size=md",
 };
 export const StateHoverSizeMd: StoryObj = {
   ...figmaStory(mapping, { State: "hover", Size: "md" }, { w: 40, h: 40 }),
@@ -33,14 +61,6 @@ export const StateHoverSizeMd: StoryObj = {
 export const StateActiveSizeMd: StoryObj = {
   ...figmaStory(mapping, { State: "active", Size: "md" }, { w: 40, h: 40 }),
   name: "State=active, Size=md",
-};
-export const StateFocusSizeSm: StoryObj = {
-  ...figmaStory(
-    mapping,
-    { State: "focus", Size: "sm" },
-    { w: 24, h: 24, outset: { left: 4, top: 4, right: 4, bottom: 4 } },
-  ),
-  name: "State=focus, Size=sm",
 };
 export const StateFocusSizeMd: StoryObj = {
   ...figmaStory(

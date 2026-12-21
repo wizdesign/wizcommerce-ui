@@ -7,12 +7,29 @@ describe("WizMultiCartButton", () => {
   it("is two buttons: open the cart (with the count in its name) and switch cart", async () => {
     const user = userEvent.setup();
     const onOpenCart = vi.fn();
-    render(<WizMultiCartButton count={3} onOpenCart={onOpenCart} />);
+    render(
+      <WizMultiCartButton count={3} onOpenCart={onOpenCart}>
+        <WizMenuItem>Hollis &amp; Co.</WizMenuItem>
+      </WizMultiCartButton>,
+    );
     await user.click(screen.getByRole("button", { name: "Open cart, 3 carts open" }));
     expect(onOpenCart).toHaveBeenCalledTimes(1);
     const sw = screen.getByRole("button", { name: "Switch cart" });
     expect(sw).toHaveAttribute("aria-haspopup", "menu");
     expect(sw).toHaveAttribute("aria-expanded", "false");
+  });
+
+  it("is a plain chevron button without rows, reporting the press", async () => {
+    const user = userEvent.setup();
+    const onOpenChange = vi.fn();
+    render(<WizMultiCartButton onOpenChange={onOpenChange} />);
+    const sw = screen.getByRole("button", { name: "Switch cart" });
+    expect(sw).not.toHaveAttribute("aria-haspopup");
+    expect(sw).not.toHaveAttribute("aria-expanded");
+    await user.click(sw);
+    expect(onOpenChange).toHaveBeenCalledWith(true, "trigger");
+    expect(sw).not.toHaveAttribute("aria-expanded");
+    expect(screen.queryByRole("menu")).not.toBeInTheDocument();
   });
 
   it("caps the badge at 9+ and hides it without a count", () => {

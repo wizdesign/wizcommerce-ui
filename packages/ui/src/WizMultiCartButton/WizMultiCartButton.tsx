@@ -102,6 +102,8 @@ export const WizMultiCartButton = forwardRef<HTMLDivElement, WizMultiCartButtonP
       onOpenChange?.(next, reason);
     };
     const close = () => setOpen(false, "close");
+    // With no rows there is no menu: the chevron is a plain button that only reports the press.
+    // The open look still follows a controlled `open`, for an app that draws its own switcher.
     const Chevron = open ? ChevronUpIcon : ChevronDownIcon;
 
     return (
@@ -127,10 +129,14 @@ export const WizMultiCartButton = forwardRef<HTMLDivElement, WizMultiCartButtonP
             className="switch"
             aria-label={switchLabel}
             // With a search or footer the popup is a dialog holding the menu.
-            aria-haspopup={menuProps?.search || menuProps?.footer ? "dialog" : "menu"}
-            aria-expanded={open}
+            aria-haspopup={
+              hasRows ? (menuProps?.search || menuProps?.footer ? "dialog" : "menu") : undefined
+            }
+            aria-expanded={hasRows ? open : undefined}
             aria-controls={open && hasRows ? (menuProps?.id ?? menuId) : undefined}
-            onClick={() => setOpen(!open, "trigger")}
+            onClick={() =>
+              hasRows ? setOpen(!open, "trigger") : onOpenChange?.(true, "trigger")
+            }
           >
             <Chevron size={24} />
           </button>
