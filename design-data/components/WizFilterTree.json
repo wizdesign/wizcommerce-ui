@@ -1,0 +1,1585 @@
+{
+ "batch": "ft-data",
+ "page": "56132:408059",
+ "docsId": "60103:655122",
+ "name": "WizFilterTree",
+ "id": "56119:404923",
+ "description": "A category tree for one filter in the filter panel: WizTreeNode rows (checkbox, expand toggle, label, count) inside a 16 px padded box that fills the panel width. Put any number of WizTreeNodes, at any depth, into the Rows slot. State is a preset: Collapsed shows one parent row, Expanded shows a parent, child and leaf. Parents show the indeterminate checkbox when only some children are checked. Labels truncate with an ellipsis; counts stay at the right edge. Formerly WizFilterValueRow.",
+ "defs": {
+  "Rows": {
+   "type": "SLOT"
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Collapsed",
+   "options": [
+    "Expanded",
+    "Collapsed"
+   ]
+  }
+ },
+ "variants": [
+  {
+   "name": "State=Collapsed",
+   "id": "56132:407923",
+   "props": {
+    "State": "Collapsed"
+   },
+   "tree": {
+    "n": "State=Collapsed",
+    "t": "COMPONENT",
+    "w": 256,
+    "h": 60,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      16,
+      16,
+      16,
+      16
+     ],
+     "gap": 12,
+     "main": "CENTER",
+     "cross": "MIN"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/lg",
+     "paddingRight": "spacing/component/lg",
+     "paddingBottom": "spacing/component/lg",
+     "paddingLeft": "spacing/component/lg",
+     "itemSpacing": "spacing/3"
+    },
+    "c": [
+     {
+      "n": "Rows",
+      "t": "SLOT",
+      "w": 224,
+      "h": 28,
+      "x": 16,
+      "y": 16,
+      "props": {
+       "slotContentId": "Rows"
+      },
+      "layout": {
+       "mode": "VERTICAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "sizing": "FILL/HUG",
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "c": [
+       {
+        "n": "WizTreeNode",
+        "t": "INSTANCE",
+        "w": 224,
+        "h": 28,
+        "x": 16,
+        "y": 16,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          8,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "CENTER"
+        },
+        "sizing": "FILL/HUG",
+        "bound": {
+         "paddingRight": "spacing/2",
+         "paddingLeft": "spacing/0",
+         "itemSpacing": "spacing/1",
+         "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "main": "WizTreeNode / Depth=0, HasChildren=true, Expanded=false, State=Default",
+        "c": [
+         {
+          "n": "expand-toggle",
+          "t": "FRAME",
+          "w": 24,
+          "h": 24,
+          "x": 16,
+          "y": 18,
+          "layout": {
+           "mode": "HORIZONTAL",
+           "pad": [
+            5,
+            5,
+            5,
+            5
+           ],
+           "gap": 0,
+           "main": "CENTER",
+           "cross": "CENTER"
+          },
+          "sizing": "FIXED/FIXED",
+          "c": [
+           {
+            "n": "circle",
+            "t": "FRAME",
+            "w": 14,
+            "h": 14,
+            "x": 21,
+            "y": 23,
+            "layout": {
+             "mode": "HORIZONTAL",
+             "pad": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "gap": 0,
+             "main": "CENTER",
+             "cross": "CENTER"
+            },
+            "sizing": "FIXED/FIXED",
+            "radius": 999,
+            "strokes": [
+             {
+              "c": "#535251",
+              "v": "palette/icon/secondary"
+             }
+            ],
+            "stroke": {
+             "w": 1.5,
+             "align": "INSIDE"
+            },
+            "c": [
+             {
+              "n": "plus",
+              "t": "INSTANCE",
+              "w": 14,
+              "h": 14,
+              "x": 21,
+              "y": 23,
+              "sizing": "FIXED/FIXED",
+              "main": "plus"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "n": "WizCheckbox",
+          "t": "INSTANCE",
+          "w": 28,
+          "h": 28,
+          "x": 44,
+          "y": 16,
+          "layout": {
+           "mode": "HORIZONTAL",
+           "pad": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "gap": 8,
+           "main": "MIN",
+           "cross": "CENTER"
+          },
+          "sizing": "HUG/HUG",
+          "bound": {
+           "paddingTop": "spacing/1",
+           "paddingRight": "spacing/1",
+           "paddingBottom": "spacing/1",
+           "paddingLeft": "spacing/1",
+           "itemSpacing": "spacing/2"
+          },
+          "main": "WizCheckbox / Checked=Unchecked, State=Default, Label=false, Color=Orange",
+          "c": [
+           {
+            "n": "box",
+            "t": "FRAME",
+            "w": 20,
+            "h": 20,
+            "x": 48,
+            "y": 20,
+            "layout": {
+             "mode": "HORIZONTAL",
+             "pad": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "gap": 0,
+             "main": "CENTER",
+             "cross": "CENTER"
+            },
+            "sizing": "FIXED/FIXED",
+            "bound": {
+             "topLeftRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "fills": [
+             {
+              "c": "#ffffff",
+              "v": "palette/background/surface"
+             }
+            ],
+            "strokes": [
+             {
+              "c": "#535251",
+              "v": "palette/icon/secondary"
+             }
+            ],
+            "stroke": {
+             "w": 1.5,
+             "align": "INSIDE"
+            }
+           }
+          ]
+         },
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 136,
+          "h": 20,
+          "x": 76,
+          "y": 20,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "FILL/HUG",
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "Gifts",
+          "style": "Text/SM/Regular"
+         },
+         {
+          "n": "Count",
+          "t": "TEXT",
+          "w": 16,
+          "h": 20,
+          "x": 216,
+          "y": 20,
+          "props": {
+           "visible": "Show count",
+           "characters": "Count"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "(2)",
+          "style": "Text/SM/Regular"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Expanded",
+   "id": "56119:404921",
+   "props": {
+    "State": "Expanded"
+   },
+   "tree": {
+    "n": "State=Expanded",
+    "t": "COMPONENT",
+    "w": 256,
+    "h": 180,
+    "layout": {
+     "mode": "VERTICAL",
+     "pad": [
+      16,
+      16,
+      16,
+      16
+     ],
+     "gap": 12,
+     "main": "CENTER",
+     "cross": "MIN"
+    },
+    "sizing": "FIXED/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/lg",
+     "paddingRight": "spacing/component/lg",
+     "paddingBottom": "spacing/component/lg",
+     "paddingLeft": "spacing/component/lg",
+     "itemSpacing": "spacing/3"
+    },
+    "c": [
+     {
+      "n": "Rows",
+      "t": "SLOT",
+      "w": 224,
+      "h": 148,
+      "x": 16,
+      "y": 16,
+      "props": {
+       "slotContentId": "Rows"
+      },
+      "layout": {
+       "mode": "VERTICAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "sizing": "FILL/HUG",
+      "bound": {
+       "itemSpacing": "spacing/3"
+      },
+      "c": [
+       {
+        "n": "WizTreeNode",
+        "t": "INSTANCE",
+        "w": 224,
+        "h": 28,
+        "x": 16,
+        "y": 16,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          8,
+          0,
+          0
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "CENTER"
+        },
+        "sizing": "FILL/HUG",
+        "bound": {
+         "paddingRight": "spacing/2",
+         "paddingLeft": "spacing/0",
+         "itemSpacing": "spacing/1",
+         "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "main": "WizTreeNode / Depth=0, HasChildren=true, Expanded=true, State=Default",
+        "c": [
+         {
+          "n": "expand-toggle",
+          "t": "FRAME",
+          "w": 24,
+          "h": 24,
+          "x": 16,
+          "y": 18,
+          "layout": {
+           "mode": "HORIZONTAL",
+           "pad": [
+            5,
+            5,
+            5,
+            5
+           ],
+           "gap": 0,
+           "main": "CENTER",
+           "cross": "CENTER"
+          },
+          "sizing": "FIXED/FIXED",
+          "c": [
+           {
+            "n": "circle",
+            "t": "FRAME",
+            "w": 14,
+            "h": 14,
+            "x": 21,
+            "y": 23,
+            "layout": {
+             "mode": "HORIZONTAL",
+             "pad": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "gap": 0,
+             "main": "CENTER",
+             "cross": "CENTER"
+            },
+            "sizing": "FIXED/FIXED",
+            "radius": 999,
+            "strokes": [
+             {
+              "c": "#535251",
+              "v": "palette/icon/secondary"
+             }
+            ],
+            "stroke": {
+             "w": 1.5,
+             "align": "INSIDE"
+            },
+            "c": [
+             {
+              "n": "minus",
+              "t": "INSTANCE",
+              "w": 8,
+              "h": 8,
+              "x": 24,
+              "y": 26,
+              "layout": {
+               "mode": "HORIZONTAL",
+               "pad": [
+                0,
+                0,
+                0,
+                0
+               ],
+               "gap": 0,
+               "main": "CENTER",
+               "cross": "CENTER"
+              },
+              "sizing": "FIXED/FIXED",
+              "main": "minus"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "n": "WizCheckbox",
+          "t": "INSTANCE",
+          "w": 28,
+          "h": 28,
+          "x": 44,
+          "y": 16,
+          "layout": {
+           "mode": "HORIZONTAL",
+           "pad": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "gap": 8,
+           "main": "MIN",
+           "cross": "CENTER"
+          },
+          "sizing": "HUG/HUG",
+          "bound": {
+           "paddingTop": "spacing/1",
+           "paddingRight": "spacing/1",
+           "paddingBottom": "spacing/1",
+           "paddingLeft": "spacing/1",
+           "itemSpacing": "spacing/2"
+          },
+          "main": "WizCheckbox / Checked=Indeterminate, State=Default, Label=false, Color=Orange",
+          "c": [
+           {
+            "n": "box",
+            "t": "FRAME",
+            "w": 20,
+            "h": 20,
+            "x": 48,
+            "y": 20,
+            "layout": {
+             "mode": "HORIZONTAL",
+             "pad": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "gap": 0,
+             "main": "CENTER",
+             "cross": "CENTER"
+            },
+            "sizing": "FIXED/FIXED",
+            "bound": {
+             "topLeftRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "fills": [
+             {
+              "c": "#fd691f",
+              "v": "palette/primary/main"
+             }
+            ],
+            "c": [
+             {
+              "n": "dash",
+              "t": "RECTANGLE",
+              "w": 10,
+              "h": 2,
+              "x": 53,
+              "y": 29,
+              "sizing": "FIXED/FIXED",
+              "bound": {
+               "topLeftRadius": "shape/radius/xs"
+              },
+              "radius": 2,
+              "fills": [
+               {
+                "c": "#ffffff",
+                "v": "palette/icon/inverse"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 136,
+          "h": 20,
+          "x": 76,
+          "y": 20,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "FILL/HUG",
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "Gifts",
+          "style": "Text/SM/Regular"
+         },
+         {
+          "n": "Count",
+          "t": "TEXT",
+          "w": 16,
+          "h": 20,
+          "x": 216,
+          "y": 20,
+          "props": {
+           "visible": "Show count",
+           "characters": "Count"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "(2)",
+          "style": "Text/SM/Regular"
+         }
+        ]
+       },
+       {
+        "n": "WizTreeNode",
+        "t": "INSTANCE",
+        "w": 224,
+        "h": 28,
+        "x": 16,
+        "y": 56,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          8,
+          0,
+          16
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "CENTER"
+        },
+        "sizing": "FILL/HUG",
+        "bound": {
+         "paddingRight": "spacing/2",
+         "paddingLeft": "spacing/4",
+         "itemSpacing": "spacing/1",
+         "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "main": "WizTreeNode / Depth=1, HasChildren=true, Expanded=true, State=Default",
+        "c": [
+         {
+          "n": "expand-toggle",
+          "t": "FRAME",
+          "w": 24,
+          "h": 24,
+          "x": 32,
+          "y": 58,
+          "layout": {
+           "mode": "HORIZONTAL",
+           "pad": [
+            5,
+            5,
+            5,
+            5
+           ],
+           "gap": 0,
+           "main": "CENTER",
+           "cross": "CENTER"
+          },
+          "sizing": "FIXED/FIXED",
+          "c": [
+           {
+            "n": "circle",
+            "t": "FRAME",
+            "w": 14,
+            "h": 14,
+            "x": 37,
+            "y": 63,
+            "layout": {
+             "mode": "HORIZONTAL",
+             "pad": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "gap": 0,
+             "main": "CENTER",
+             "cross": "CENTER"
+            },
+            "sizing": "FIXED/FIXED",
+            "radius": 999,
+            "strokes": [
+             {
+              "c": "#535251",
+              "v": "palette/icon/secondary"
+             }
+            ],
+            "stroke": {
+             "w": 1.5,
+             "align": "INSIDE"
+            },
+            "c": [
+             {
+              "n": "minus",
+              "t": "INSTANCE",
+              "w": 8,
+              "h": 8,
+              "x": 40,
+              "y": 66,
+              "layout": {
+               "mode": "HORIZONTAL",
+               "pad": [
+                0,
+                0,
+                0,
+                0
+               ],
+               "gap": 0,
+               "main": "CENTER",
+               "cross": "CENTER"
+              },
+              "sizing": "FIXED/FIXED",
+              "main": "minus"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "n": "WizCheckbox",
+          "t": "INSTANCE",
+          "w": 28,
+          "h": 28,
+          "x": 60,
+          "y": 56,
+          "layout": {
+           "mode": "HORIZONTAL",
+           "pad": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "gap": 8,
+           "main": "MIN",
+           "cross": "CENTER"
+          },
+          "sizing": "HUG/HUG",
+          "bound": {
+           "paddingTop": "spacing/1",
+           "paddingRight": "spacing/1",
+           "paddingBottom": "spacing/1",
+           "paddingLeft": "spacing/1",
+           "itemSpacing": "spacing/2"
+          },
+          "main": "WizCheckbox / Checked=Indeterminate, State=Default, Label=false, Color=Orange",
+          "c": [
+           {
+            "n": "box",
+            "t": "FRAME",
+            "w": 20,
+            "h": 20,
+            "x": 64,
+            "y": 60,
+            "layout": {
+             "mode": "HORIZONTAL",
+             "pad": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "gap": 0,
+             "main": "CENTER",
+             "cross": "CENTER"
+            },
+            "sizing": "FIXED/FIXED",
+            "bound": {
+             "topLeftRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "fills": [
+             {
+              "c": "#fd691f",
+              "v": "palette/primary/main"
+             }
+            ],
+            "c": [
+             {
+              "n": "dash",
+              "t": "RECTANGLE",
+              "w": 10,
+              "h": 2,
+              "x": 69,
+              "y": 69,
+              "sizing": "FIXED/FIXED",
+              "bound": {
+               "topLeftRadius": "shape/radius/xs"
+              },
+              "radius": 2,
+              "fills": [
+               {
+                "c": "#ffffff",
+                "v": "palette/icon/inverse"
+               }
+              ]
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 120,
+          "h": 20,
+          "x": 92,
+          "y": 60,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "FILL/HUG",
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "Beauty & Wellness",
+          "style": "Text/SM/Regular"
+         },
+         {
+          "n": "Count",
+          "t": "TEXT",
+          "w": 16,
+          "h": 20,
+          "x": 216,
+          "y": 60,
+          "props": {
+           "visible": "Show count",
+           "characters": "Count"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "(2)",
+          "style": "Text/SM/Regular"
+         }
+        ]
+       },
+       {
+        "n": "WizTreeNode",
+        "t": "INSTANCE",
+        "w": 224,
+        "h": 28,
+        "x": 16,
+        "y": 96,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          8,
+          0,
+          32
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "CENTER"
+        },
+        "sizing": "FILL/HUG",
+        "bound": {
+         "paddingRight": "spacing/2",
+         "paddingLeft": "spacing/7",
+         "itemSpacing": "spacing/1",
+         "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "main": "WizTreeNode / Depth=2, HasChildren=false, Expanded=false, State=Default",
+        "c": [
+         {
+          "n": "expand-toggle",
+          "t": "FRAME",
+          "w": 24,
+          "h": 24,
+          "x": 48,
+          "y": 98,
+          "layout": {
+           "mode": "HORIZONTAL",
+           "pad": [
+            5,
+            5,
+            5,
+            5
+           ],
+           "gap": 0,
+           "main": "CENTER",
+           "cross": "CENTER"
+          },
+          "sizing": "FIXED/FIXED"
+         },
+         {
+          "n": "WizCheckbox",
+          "t": "INSTANCE",
+          "w": 28,
+          "h": 28,
+          "x": 76,
+          "y": 96,
+          "layout": {
+           "mode": "HORIZONTAL",
+           "pad": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "gap": 8,
+           "main": "MIN",
+           "cross": "CENTER"
+          },
+          "sizing": "HUG/HUG",
+          "bound": {
+           "paddingTop": "spacing/1",
+           "paddingRight": "spacing/1",
+           "paddingBottom": "spacing/1",
+           "paddingLeft": "spacing/1",
+           "itemSpacing": "spacing/2"
+          },
+          "main": "WizCheckbox / Checked=Checked, State=Default, Label=false, Color=Orange",
+          "c": [
+           {
+            "n": "box",
+            "t": "FRAME",
+            "w": 20,
+            "h": 20,
+            "x": 80,
+            "y": 100,
+            "layout": {
+             "mode": "HORIZONTAL",
+             "pad": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "gap": 0,
+             "main": "CENTER",
+             "cross": "CENTER"
+            },
+            "sizing": "FIXED/FIXED",
+            "bound": {
+             "topLeftRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "fills": [
+             {
+              "c": "#fd691f",
+              "v": "palette/primary/main"
+             }
+            ],
+            "c": [
+             {
+              "n": "check",
+              "t": "INSTANCE",
+              "w": 16,
+              "h": 16,
+              "x": 82,
+              "y": 102,
+              "sizing": "FIXED/FIXED",
+              "main": "check"
+             }
+            ]
+           }
+          ]
+         },
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 107,
+          "h": 20,
+          "x": 108,
+          "y": 100,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "FILL/HUG",
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "Lip Balm",
+          "style": "Text/SM/Regular"
+         },
+         {
+          "n": "Count",
+          "t": "TEXT",
+          "w": 13,
+          "h": 20,
+          "x": 219,
+          "y": 100,
+          "props": {
+           "visible": "Show count",
+           "characters": "Count"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "(1)",
+          "style": "Text/SM/Regular"
+         }
+        ]
+       },
+       {
+        "n": "WizTreeNode",
+        "t": "INSTANCE",
+        "w": 224,
+        "h": 28,
+        "x": 16,
+        "y": 136,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          8,
+          0,
+          32
+         ],
+         "gap": 4,
+         "main": "MIN",
+         "cross": "CENTER"
+        },
+        "sizing": "FILL/HUG",
+        "bound": {
+         "paddingRight": "spacing/2",
+         "paddingLeft": "spacing/7",
+         "itemSpacing": "spacing/1",
+         "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "main": "WizTreeNode / Depth=2, HasChildren=false, Expanded=false, State=Default",
+        "c": [
+         {
+          "n": "expand-toggle",
+          "t": "FRAME",
+          "w": 24,
+          "h": 24,
+          "x": 48,
+          "y": 138,
+          "layout": {
+           "mode": "HORIZONTAL",
+           "pad": [
+            5,
+            5,
+            5,
+            5
+           ],
+           "gap": 0,
+           "main": "CENTER",
+           "cross": "CENTER"
+          },
+          "sizing": "FIXED/FIXED"
+         },
+         {
+          "n": "WizCheckbox",
+          "t": "INSTANCE",
+          "w": 28,
+          "h": 28,
+          "x": 76,
+          "y": 136,
+          "layout": {
+           "mode": "HORIZONTAL",
+           "pad": [
+            4,
+            4,
+            4,
+            4
+           ],
+           "gap": 8,
+           "main": "MIN",
+           "cross": "CENTER"
+          },
+          "sizing": "HUG/HUG",
+          "bound": {
+           "paddingTop": "spacing/1",
+           "paddingRight": "spacing/1",
+           "paddingBottom": "spacing/1",
+           "paddingLeft": "spacing/1",
+           "itemSpacing": "spacing/2"
+          },
+          "main": "WizCheckbox / Checked=Unchecked, State=Default, Label=false, Color=Orange",
+          "c": [
+           {
+            "n": "box",
+            "t": "FRAME",
+            "w": 20,
+            "h": 20,
+            "x": 80,
+            "y": 140,
+            "layout": {
+             "mode": "HORIZONTAL",
+             "pad": [
+              0,
+              0,
+              0,
+              0
+             ],
+             "gap": 0,
+             "main": "CENTER",
+             "cross": "CENTER"
+            },
+            "sizing": "FIXED/FIXED",
+            "bound": {
+             "topLeftRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "fills": [
+             {
+              "c": "#ffffff",
+              "v": "palette/background/surface"
+             }
+            ],
+            "strokes": [
+             {
+              "c": "#535251",
+              "v": "palette/icon/secondary"
+             }
+            ],
+            "stroke": {
+             "w": 1.5,
+             "align": "INSIDE"
+            }
+           }
+          ]
+         },
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 107,
+          "h": 20,
+          "x": 108,
+          "y": 140,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "FILL/HUG",
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "Hand Cream",
+          "style": "Text/SM/Regular"
+         },
+         {
+          "n": "Count",
+          "t": "TEXT",
+          "w": 13,
+          "h": 20,
+          "x": 219,
+          "y": 140,
+          "props": {
+           "visible": "Show count",
+           "characters": "Count"
+          },
+          "sizing": "HUG/HUG",
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "(1)",
+          "style": "Text/SM/Regular"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "docs": [
+  "200\t1840\tMAIN COMPONENT",
+  "256\t280\tComposed › Filter Tree",
+  "270\t1936\tGifts",
+  "270\t2076\t(2)",
+  "320\t1176\tGifts",
+  "320\t1415\t(12)",
+  "358\t264\tWizFilterTree",
+  "360\t1192\tBeauty & Wellness",
+  "360\t1420\t(4)",
+  "370\t1936\tGifts",
+  "370\t2076\t(2)",
+  "400\t1208\tLip Balm",
+  "400\t1423\t(1)",
+  "410\t1952\tBeauty & Wellness",
+  "410\t2076\t(2)",
+  "440\t1208\tHand Cream",
+  "440\t1419\t(3)",
+  "444\t264\tCategory tree for one filter: WizTreeNode rows in a slot, with nested options, checkboxes and counts.",
+  "450\t1968\tLip Balm",
+  "450\t2079\t(1)",
+  "480\t1192\tCandles",
+  "480\t1419\t(8)",
+  "490\t1968\tHand Cream",
+  "490\t2079\t(1)",
+  "520\t1176\tHome Decor",
+  "520\t1411\t(30)",
+  "560\t1176\tGift Cards",
+  "560\t1420\t(2)",
+  "602\t264\tVariants",
+  "602\t368\tUses",
+  "602\t445\tMUI",
+  "602\t557\tUpdated",
+  "624\t445\tTree View",
+  "624\t557\t30 Nov, 2026",
+  "787\t808\tWizFilterTree is the category tree inside one filter of the filter panel. Each row is a WizTreeNode: expand toggle, checkbox, label and count. People tick categories to narrow the product list.",
+  "795\t264\tOverview",
+  "983\t716\tGifts",
+  "983\t856\t(2)",
+  "983\t1020\tGifts",
+  "983\t1160\t(2)",
+  "1023\t1036\tBeauty & Wellness",
+  "1023\t1160\t(2)",
+  "1039\t640\tCollapsed",
+  "1063\t1052\tLip Balm",
+  "1063\t1163\t(1)",
+  "1103\t1052\tHand Cream",
+  "1103\t1163\t(1)",
+  "1159\t944\tExpanded",
+  "1270\t288\tA Category filter at 1×. Collapsed shows the top level; Expanded opens Gifts › Beauty & Wellness, with Lip Balm ticked and Hand Cream not, so both parents show the dash.",
+  "1375\t297\tUse it when",
+  "1375\t965\tDon't use it for",
+  "1423\t325\tA filter's values form a hierarchy, like categories and sub-categories.",
+  "1423\t993\tA flat list of values: use WizCheckbox rows.",
+  "1467\t325\tPeople can pick several values at different levels.",
+  "1467\t993\tPicking one value from a short list: use WizDropdownMenu, Type=Choices.",
+  "1511\t325\tThe filter sits in the filter side panel.",
+  "1511\t993\tA filter in the top filter bar: use WizFilterDropdown.",
+  "1555\t325\tEach value needs a product count.",
+  "1555\t993\tMoving between pages: use the side nav.",
+  "1668\t316\tA parent reflects its children",
+  "1692\t316\tTicking a parent ticks all its children. When only some children are ticked, the parent shows the dash (indeterminate) so people can see something inside is picked.",
+  "1873\t808\tState (Collapsed, Expanded) is a preset for the Rows slot: 2 variants. Collapsed is the default. The rows themselves are WizTreeNodes, so depth, toggle, checkbox and count are set on each row.",
+  "1909\t264\tVariants",
+  "2073\t716\tGifts",
+  "2073\t856\t(2)",
+  "2073\t1020\tGifts",
+  "2073\t1160\t(2)",
+  "2113\t1036\tBeauty & Wellness",
+  "2113\t1160\t(2)",
+  "2129\t640\tState=Collapsed",
+  "2153\t1052\tLip Balm",
+  "2153\t1163\t(1)",
+  "2193\t1052\tHand Cream",
+  "2193\t1163\t(1)",
+  "2249\t944\tState=Expanded",
+  "2336\t288\tBoth variants at 1×. Collapsed shows one parent row; Expanded shows a parent, a child and two leaves. Click toggles between them in prototypes.",
+  "2484\t868\tGifts",
+  "2484\t1011\t(1)",
+  "2524\t884\tBeauty & Wellness",
+  "2524\t1011\t(1)",
+  "2564\t900\tLip Balm",
+  "2564\t1011\t(1)",
+  "2604\t900\tHand Cream",
+  "2604\t1007\t(3)",
+  "2644\t884\tCandles",
+  "2644\t1007\t(8)",
+  "2684\t868\tHome Decor",
+  "2684\t999\t(30)",
+  "2724\t868\tGift Cards",
+  "2724\t1008\t(2)",
+  "2780\t792\tCustom rows in the slot",
+  "2867\t288\tRows slot at 1×. Only WizTreeNode is allowed: add as many rows as the category tree needs, at depth 0, 1 or 2. Leaf rows keep the toggle space so checkboxes line up.",
+  "3066\t808\tSix parts. The box and the Rows slot belong to WizFilterTree; each row is a WizTreeNode with a toggle, checkbox, label and count.",
+  "3074\t264\tAnatomy",
+  "3338\t842\tGifts",
+  "3338\t1052\t(2)",
+  "3398\t866\tBeauty & Wellness",
+  "3398\t1052\t(2)",
+  "3458\t890\tLip Balm",
+  "3458\t1056\t(1)",
+  "3518\t890\tHand Cream",
+  "3518\t1056\t(1)",
+  "3707\t288\tWizFilterTree at 1.5×: State=Expanded. Markers 3–6 point at the first row; every row has the same parts.",
+  "3804\t289\tWIZFILTERTREE · PARTS",
+  "3840\t325\tBox",
+  "3841\t359\tRequired",
+  "3864\t325\tFills the filter panel width (256 in the component); hugs its height. Padding 16 (spacing/4) on all sides. No fill or border: it sits on the panel surface.",
+  "3904\t325\tRows slot",
+  "3905\t398\tRequired",
+  "3928\t325\tVertical stack, 12 px gap (spacing/3). Only WizTreeNode is allowed. Add as many rows as the tree needs; each depth indents 16 px (0 / 16 / 32).",
+  "3968\t325\tExpand toggle",
+  "3969\t429\tOptional",
+  "3992\t325\t24 × 24 hit area with a 14 px circle, plus when closed and minus when open, icon/secondary. Only on rows with children; leaf rows keep the empty 24 px space.",
+  "4032\t325\tCheckbox",
+  "4033\t402\tRequired",
+  "4056\t325\tWizCheckbox, 28 × 28. Checked, Unchecked or Indeterminate (the dash) when only some children are ticked.",
+  "4096\t325\tLabel",
+  "4097\t370\tRequired",
+  "4120\t325\tText/SM/Regular, text/primary. One line; truncates with \"…\" and fills the row.",
+  "4160\t325\tCount",
+  "4161\t375\tOptional",
+  "4184\t325\tText/SM/Regular, text/secondary, at the right edge. Number of products in brackets. Turn it off with Show count.",
+  "4396\t808\tWizFilterTree has two properties: State and the Rows slot. Everything else is set on each WizTreeNode row; parent states follow their children.",
+  "4404\t264\tProperties",
+  "4505\t281\tProperty",
+  "4505\t501\tDefault",
+  "4505\t741\tWhat it does",
+  "4548\t741\tPreset for the Rows slot. Collapsed shows one parent row; Expanded shows a parent, a child and two leaves. Click toggles them in prototypes.",
+  "4558\t281\tState",
+  "4559\t509\tCollapsed",
+  "4616\t281\tRows (slot)",
+  "4616\t741\tOnly WizTreeNode is allowed. Add one row per category, in tree order.",
+  "4617\t509\t1 WizTreeNode",
+  "4667\t281\tLabel (row)",
+  "4667\t741\tThe category name.",
+  "4668\t509\tGifts",
+  "4718\t281\tCount (row)",
+  "4718\t741\tNumber of products, in brackets.",
+  "4719\t509\t(1)",
+  "4769\t281\tShow count (row)",
+  "4769\t741\tHides the count.",
+  "4820\t281\tDepth (row)",
+  "4820\t741\tIndent level 0, 1 or 2 (16 px each). Match it to the row's place in the tree.",
+  "4868\t281\tHasChildren · Expanded (row)",
+  "4878\t741\tShows the toggle: plus when closed, minus when open. Leaf rows: HasChildren false.",
+  "4879\t509\ttrue · false",
+  "4936\t281\tCheckbox (row)",
+  "4936\t741\tChecked, Unchecked or Indeterminate. Set parents to Indeterminate when only some children are ticked.",
+  "4937\t509\tUnchecked",
+  "4987\t281\tCheckbox colour (row)",
+  "4987\t741\tWizCheckbox Color on each row: Orange (brand) or Black. Use one colour per tree.",
+  "4988\t509\tOrange",
+  "5191\t808\tSizes, spacing and colour tokens. The box has no fill; rows only fill on Hover. Measured from the main component.",
+  "5199\t264\tSpecs",
+  "5287\t264\tSize",
+  "5344\t281\tPart",
+  "5344\t521\tSize",
+  "5344\t741\tPadding",
+  "5344\t961\tGap",
+  "5344\t1161\tText",
+  "5387\t521\t256 in the component; fills the panel. Hugs height (60 Collapsed, 140 Expanded).",
+  "5407\t281\tBox",
+  "5407\t741\t16 all sides (spacing/4)",
+  "5472\t961\t12 between rows (spacing/3)",
+  "5482\t281\tRows slot",
+  "5482\t521\tFills the box",
+  "5537\t281\tRow (WizTreeNode)",
+  "5537\t521\tFills the slot × 28",
+  "5537\t741\t0 / 8 / 0 / 0, plus 16 per depth",
+  "5537\t961\t4 between parts",
+  "5537\t1161\tLabel and count Text/SM/Regular",
+  "5582\t281\tToggle · checkbox",
+  "5582\t521\t24 × 24 · 28 × 28",
+  "5582\t741\t5 · 4",
+  "5656\t264\tColours",
+  "5713\t281\tPart",
+  "5713\t521\tToken",
+  "5713\t1057\tRatio",
+  "5713\t1325\tNote",
+  "5756\t281\tLabel",
+  "5756\t537\ttext/primary",
+  "5756\t789\tbackground/surface",
+  "5756\t1057\t19.80 : 1",
+  "5756\t1325\t17.36 on Hover",
+  "5801\t281\tCount",
+  "5801\t537\ttext/secondary",
+  "5801\t789\tbackground/surface",
+  "5801\t1057\t7.80 : 1",
+  "5801\t1325\t6.84 on Hover",
+  "5846\t281\tToggle",
+  "5846\t537\ticon/secondary",
+  "5846\t789\tbackground/surface",
+  "5846\t1057\t7.80 : 1",
+  "5846\t1325\ticon/disabled when Disabled",
+  "5891\t1325\tBrand orange, kept on purpose (see WizCheckbox)",
+  "5901\t281\tCheckbox tick / dash",
+  "5901\t537\tprimary/main",
+  "5901\t789\tbackground/surface",
+  "5901\t1057\t2.91 : 1",
+  "5956\t281\tRow hover",
+  "5956\t537\tbackground/hover",
+  "5956\t789\tbackground/surface",
+  "5956\t1057\t1.14 : 1",
+  "5956\t1325\tExtra feedback only",
+  "6001\t281\tFocus ring",
+  "6001\t537\tborder/focus",
+  "6001\t789\tbackground/surface",
+  "6001\t1057\t6.76 : 1",
+  "6001\t1325\t2 px, 4 px outside the row",
+  "6046\t281\tDisabled label, count",
+  "6046\t537\ttext/disabled",
+  "6046\t789\tbackground/surface",
+  "6046\t1057\t2.08 : 1",
+  "6046\t1325\tExempt (inactive)",
+  "6120\t264\tParts",
+  "6177\t281\tPart",
+  "6177\t541\tSpec",
+  "6220\t281\tHover",
+  "6220\t541\tbackground/hover fill on the row, radius 4 (shape/radius/xs). Pointer only, inside @media (hover: hover).",
+  "6265\t281\tFocus",
+  "6265\t541\t2 px border/focus ring, 4 px outside the row, radius 8.",
+  "6310\t281\tDisabled",
+  "6310\t541\ttext/disabled label and count, icon/disabled toggle, WizCheckbox Disabled.",
+  "6355\t281\tIndeterminate",
+  "6355\t541\tWizCheckbox Checked=Indeterminate on a parent when only some of its children are ticked.",
+  "6400\t281\tTruncation",
+  "6400\t541\tThe label fills the row and ends with \"…\". The count never truncates.",
+  "6474\t264\tColour tokens",
+  "6534\t325\ttext/primary",
+  "6534\t657\ttext/secondary",
+  "6534\t989\ticon/secondary",
+  "6534\t1321\tprimary/main",
+  "6556\t325\tLabel",
+  "6556\t657\tCount",
+  "6556\t989\tToggle",
+  "6556\t1321\tCheckbox tick, dash",
+  "6622\t325\tbackground/hover",
+  "6622\t657\tborder/focus",
+  "6622\t989\ttext/disabled",
+  "6644\t325\tRow hover",
+  "6644\t657\tFocus ring",
+  "6644\t989\tDisabled label, count, toggle",
+  "6823\t808\tLabel, count and toggle pass AA. It is a tree: people move with the arrow keys and tick with Space. The checkbox orange is below 3 : 1 and is kept on purpose, so the tick and the dash carry the state.",
+  "6859\t264\tAccessibility",
+  "6947\t264\tContrast",
+  "7004\t281\tPair",
+  "7004\t593\tForeground",
+  "7004\t813\tBackground",
+  "7004\t1033\tRatio",
+  "7004\t1193\tNeeds",
+  "7004\t1353\tResult",
+  "7050\t281\tLabel",
+  "7050\t1033\t19.80 : 1",
+  "7050\t1193\t4.5 : 1",
+  "7051\t601\ttext/primary",
+  "7051\t821\tbackground/surface",
+  "7052\t1361\tPass",
+  "7101\t281\tLabel on Hover",
+  "7101\t1033\t17.36 : 1",
+  "7101\t1193\t4.5 : 1",
+  "7102\t601\ttext/primary",
+  "7102\t821\tbackground/hover",
+  "7103\t1361\tPass",
+  "7152\t281\tCount",
+  "7152\t1033\t7.80 : 1",
+  "7152\t1193\t4.5 : 1",
+  "7153\t601\ttext/secondary",
+  "7153\t821\tbackground/surface",
+  "7154\t1361\tPass",
+  "7203\t281\tToggle",
+  "7203\t1033\t7.80 : 1",
+  "7203\t1193\t3 : 1",
+  "7204\t601\ticon/secondary",
+  "7204\t821\tbackground/surface",
+  "7205\t1361\tPass",
+  "7254\t281\tFocus ring",
+  "7254\t1033\t6.76 : 1",
+  "7254\t1193\t3 : 1",
+  "7255\t601\tborder/focus",
+  "7255\t821\tbackground/surface",
+  "7256\t1361\tPass",
+  "7305\t281\tCheckbox fill",
+  "7305\t1033\t2.91 : 1",
+  "7305\t1193\t3 : 1",
+  "7306\t601\tprimary/main",
+  "7306\t821\tbackground/surface",
+  "7307\t1361\tAdvisory",
+  "7382\t264\tTarget size",
+  "7439\t281\tTarget",
+  "7439\t593\tSize",
+  "7439\t853\tNeeds (2.5.8)",
+  "7439\t1113\tResult",
+  "7439\t1353\tNote",
+  "7484\t281\tExpand toggle",
+  "7484\t593\t24 × 24",
+  "7484\t853\t24 × 24",
+  "7484\t1353\tExactly the minimum; keep it",
+  "7486\t1121\tPass",
+  "7533\t281\tCheckbox",
+  "7533\t593\t28 × 28",
+  "7533\t853\t24 × 24",
+  "7533\t1353\tThe label also toggles it",
+  "7535\t1121\tPass",
+  "7580\t1353\t12 px between rows keeps targets apart",
+  "7590\t281\tRow",
+  "7590\t593\tFills × 28",
+  "7590\t853\t24 × 24",
+  "7592\t1121\tPass",
+  "7674\t264\tScreen readers and keyboard",
+  "7743\t289\tIt is a tree.",
+  "7743\t623\tSay what is ticked.",
+  "7743\t957\tMove with the keyboard.",
+  "7743\t1291\tShow focus.",
+  "7775\t289\tUse role=\"tree\" with aria-label set to the filter name (e.g. \"Category\"). Each row is role=\"treeitem\" with aria-level, and aria-expanded on rows that have children.",
+  "7775\t623\tEach row uses aria-checked: \"true\", \"false\" or \"mixed\" for the dash. Announce the count with the name: \"Lip Balm, 1 product\".",
+  "7775\t957\tUp and Down move between rows; Right opens a branch, Left closes it or moves to the parent; Space ticks; Home and End jump to the first and last row.",
+  "7775\t1291\tUse the 2 px border/focus ring (6.76 : 1) on keyboard focus only (:focus-visible). Keep one tab stop for the whole tree.",
+  "8047\t808\tUse the category names from the catalogue, keep them short, and put only the number in the count.",
+  "8055\t264\tContent",
+  "8156\t281\tRule",
+  "8156\t1055\tDon’t",
+  "8203\t659\tLip Balm",
+  "8203\t802\t(1)",
+  "8203\t1115\tLIP-BALM-SKU22",
+  "8203\t1258\t(1)",
+  "8219\t281\tLabel: the name from the catalogue",
+  "8235\t627\tMatches what buyers see in the catalogue.",
+  "8235\t1083\tCodes and caps mean nothing to buyers.",
+  "8288\t659\tCandles",
+  "8288\t798\t(8)",
+  "8288\t1115\tCandles",
+  "8288\t1202\t8 products",
+  "8304\t281\tCount: just the number, in brackets",
+  "8320\t627\tShort and easy to scan down the right edge.",
+  "8320\t1083\tWords crowd the count column.",
+  "8373\t659\tHand Cream",
+  "8373\t798\t(3)",
+  "8373\t1115\tHand cream for dry and sensitive skin",
+  "8373\t1254\t(3)",
+  "8389\t281\tLength: one to three words",
+  "8405\t627\tFits on one line at 256 px.",
+  "8405\t1083\tIt truncates and hides the end.",
+  "8610\t808\tUse it in the filter side panel for filters whose values nest. Open the branch that holds a ticked value, and keep the tree to three levels.",
+  "8618\t264\tUsage",
+  "8706\t264\tWhich control",
+  "8763\t281\tSituation",
+  "8763\t761\tUse",
+  "8806\t281\tValues that nest, like categories",
+  "8806\t761\tWizFilterTree",
+  "8851\t281\tA flat list of values",
+  "8851\t761\tWizCheckbox rows",
+  "8896\t281\tPicking one value from a short list",
+  "8896\t761\tWizDropdownMenu, Type=Choices",
+  "8941\t281\tA filter in the top filter bar",
+  "8941\t761\tWizFilterDropdown",
+  "8986\t281\tSwitching between filter groups in the panel",
+  "8986\t761\tWizFilterTabItem",
+  "9060\t264\tDo and don't",
+  "9167\t534\tGifts",
+  "9167\t674\t(2)",
+  "9187\t1202\tGifts",
+  "9187\t1345\t(1)",
+  "9207\t550\tBeauty & Wellness",
+  "9207\t674\t(2)",
+  "9227\t1218\tBeauty & Wellness",
+  "9227\t1345\t(1)",
+  "9247\t566\tLip Balm",
+  "9247\t677\t(1)",
+  "9267\t1234\tLip Balm",
+  "9267\t1345\t(1)",
+  "9287\t566\tHand Cream",
+  "9287\t677\t(1)",
+  "9382\t981\tDon't",
+  "9410\t289\tShow the dash on partly ticked parents",
+  "9410\t957\tDon't leave parents empty",
+  "9442\t289\tPeople see that something inside is picked.",
+  "9442\t957\tA ticked value hides inside a closed branch.",
+  "9566\t534\tGifts",
+  "9566\t674\t(2)",
+  "9606\t550\tBeauty & Wellness",
+  "9606\t674\t(2)",
+  "9626\t1202\tGifts",
+  "9626\t1342\t(2)",
+  "9646\t566\tLip Balm",
+  "9646\t677\t(1)",
+  "9686\t566\tHand Cream",
+  "9686\t677\t(1)",
+  "9781\t981\tDon't",
+  "9809\t289\tOpen the branch with a ticked value",
+  "9809\t957\tDon't collapse everything on load",
+  "9841\t289\tThe choice stays visible after the panel reopens.",
+  "9841\t957\tPeople can't tell what is already filtered.",
+  "9965\t534\tGifts",
+  "9965\t674\t(2)",
+  "9985\t1202\tGifts",
+  "9985\t1345\t(1)",
+  "10005\t550\tBeauty & Wellness",
+  "10005\t674\t(2)",
+  "10025\t1218\tBeauty, Wellness & Personal Care",
+  "10025\t1345\t(1)",
+  "10045\t566\tLip Balm",
+  "10045\t677\t(1)",
+  "10065\t1234\tOrganic shea butter lip balm with SPF 15",
+  "10065\t1345\t(1)",
+  "10085\t566\tHand Cream",
+  "10085\t677\t(1)",
+  "10180\t981\tDon't",
+  "10208\t289\tKeep it to three levels",
+  "10208\t957\tDon't put long names deep in the tree",
+  "10240\t289\tDepth 0, 1 and 2 stay readable at 256 px.",
+  "10240\t957\tDeep rows have the least room, so long labels truncate.",
+  "10430\t264\tChangelog",
+  "10487\t281\tDate",
+  "10487\t461\tChange",
+  "10529\t461\tComponent fixes: renamed WizFilterValueRow → WizFilterTree; rows moved into a Rows slot that only accepts WizTreeNode (any number, depth 0–2); State Default → Collapsed (now the default) and Expanded; Expanded top row now shows minus; parents of the ticked leaf show the indeterminate dash; preset row labels back to Text/SM/Regular (were overridden to Text/XS, smaller than the count); 12 px gap bound to spacing/3; click toggles Collapsed ↔ Expanded; description rewritten. All 62 instances stay linked. Page renamed Filter Rows → Filter Tree.",
+  "10559\t281\t30 Nov, 2026",
+  "10634\t281\t30 Nov, 2026",
+  "10634\t461\tDocs v2 created, including the checkbox colour prop (checkboxColor, orange by default) in Properties & code.",
+  "10679\t461\tFrom the #31 review: the Expanded preset had both parents on the dash with their only leaf ticked. Added an unticked Hand Cream (1) under Beauty & Wellness, so the dash is now correct; parent counts are (2).",
+  "10689\t281\t22 Dec, 2026"
+ ],
+ "renderOverflow": {}
+}
