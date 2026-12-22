@@ -9,15 +9,16 @@ import {
   WizBadge,
   WizButton,
   WizCardBrand,
+  WizDropdownMenu,
   WizGraphLines,
   WizInput,
-  WizDropdownMenu,
   WizMenuItem,
   WizProgressBar,
   WizSearchBar,
   WizStatusIcon,
   WizStepperDot,
   WizTooltip,
+  WizVariantBar,
 } from "./index";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -48,6 +49,7 @@ const cases: [string, ReactElement][] = [
   ["WizProgressBar", <WizProgressBar value={50} variant={bad} size={bad} aria-label="Done" />],
   ["WizSearchBar", <WizSearchBar placeholder="Search" size={bad} />],
   ["WizStatusIcon", <WizStatusIcon state={bad} />],
+  ["WizVariantBar", <WizVariantBar count="0/3" layout={bad} status={bad} />],
   ["WizStepperDot", <WizStepperDot state={bad} color={bad} />],
   [
     "WizTooltip",
