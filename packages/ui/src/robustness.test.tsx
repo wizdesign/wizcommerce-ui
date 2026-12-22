@@ -11,11 +11,8 @@ import {
   WizButton,
   WizCardBrand,
   WizGraphLines,
-<<<<<<< HEAD
   WizInlineNote,
-=======
   WizGroupHeader,
->>>>>>> origin/main
   WizInput,
   WizDropdownMenu,
   WizMenuItem,

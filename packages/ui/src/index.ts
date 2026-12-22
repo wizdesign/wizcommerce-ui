@@ -18,11 +18,8 @@ export * from "./WizDropdownMenu";
 export * from "./WizFilterDropdown";
 export * from "./WizFilterTabItem";
 export * from "./WizGraphLines";
-<<<<<<< HEAD
 export * from "./WizInlineNote";
-=======
 export * from "./WizGroupHeader";
->>>>>>> origin/main
 export * from "./WizInput";
 export * from "./WizKeyValueRow";
 export * from "./WizMenuItem";
