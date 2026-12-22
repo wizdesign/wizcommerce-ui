@@ -1,0 +1,1652 @@
+{
+ "batch": "vt-data",
+ "page": "60335:733514",
+ "docsId": null,
+ "name": "WizViewToggle",
+ "id": "52877:30665",
+ "description": "WizViewToggle — segmented control that switches how one set of data is shown (grid/list, order status, segments). Type: Icon, Text or Segmented; Size: md (40) or sm (32). The tabs live in the Items slot: add a tab with + next to Items (WizTab, then set Type to Segment / Segment - small / Segment - icon to match), remove or reorder tabs there, and set State=Active on the one pressed tab. Active=1–5 was removed 21 Dec 2026.",
+ "defs": {
+  "Items": {
+   "type": "SLOT"
+  },
+  "Type": {
+   "type": "VARIANT",
+   "default": "Icon",
+   "options": [
+    "Icon",
+    "Text",
+    "Segmented"
+   ]
+  },
+  "Size": {
+   "type": "VARIANT",
+   "default": "md",
+   "options": [
+    "md",
+    "sm"
+   ]
+  }
+ },
+ "variants": [
+  {
+   "name": "Type=Icon, Size=md",
+   "id": "52877:30664",
+   "props": {
+    "Type": "Icon",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Type=Icon, Size=md",
+    "t": "COMPONENT",
+    "w": 80,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "clip": true,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Items",
+      "t": "SLOT",
+      "w": 72,
+      "h": 32,
+      "x": 4,
+      "y": 4,
+      "props": {
+       "slotContentId": "Items"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "itemSpacing": "spacing/component/none"
+      },
+      "c": [
+       {
+        "n": "Item 1",
+        "t": "INSTANCE",
+        "w": 36,
+        "h": 32,
+        "x": 4,
+        "y": 4,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/xs",
+         "topRightRadius": "shape/radius/xs",
+         "bottomLeftRadius": "shape/radius/xs",
+         "bottomRightRadius": "shape/radius/xs"
+        },
+        "radius": 2,
+        "clip": true,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#e2e2e0",
+          "v": "palette/border/default"
+         }
+        ],
+        "stroke": {
+         "w": 1,
+         "align": "INSIDE"
+        },
+        "effects": [],
+        "main": "WizTab / Type=Segment - icon, State=Active",
+        "c": [
+         {
+          "n": "Icon",
+          "t": "INSTANCE",
+          "w": 20,
+          "h": 20,
+          "x": 12,
+          "y": 10,
+          "props": {
+           "mainComponent": "Icon swap"
+          },
+          "sizing": "FIXED/FIXED",
+          "main": "layout-grid"
+         }
+        ]
+       },
+       {
+        "n": "Item 2",
+        "t": "INSTANCE",
+        "w": 36,
+        "h": 32,
+        "x": 40,
+        "y": 4,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/xs",
+         "topRightRadius": "shape/radius/xs",
+         "bottomLeftRadius": "shape/radius/xs",
+         "bottomRightRadius": "shape/radius/xs"
+        },
+        "radius": 2,
+        "clip": true,
+        "main": "WizTab / Type=Segment - icon, State=Inactive",
+        "c": [
+         {
+          "n": "Icon",
+          "t": "INSTANCE",
+          "w": 20,
+          "h": 20,
+          "x": 48,
+          "y": 10,
+          "props": {
+           "mainComponent": "Icon swap"
+          },
+          "layout": {
+           "mode": "HORIZONTAL",
+           "pad": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "gap": 0,
+           "main": "CENTER",
+           "cross": "CENTER"
+          },
+          "sizing": "FIXED/FIXED",
+          "main": "list-view"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Text, Size=md",
+   "id": "53907:2456",
+   "props": {
+    "Type": "Text",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Type=Text, Size=md",
+    "t": "COMPONENT",
+    "w": 305,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "clip": true,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Items",
+      "t": "SLOT",
+      "w": 297,
+      "h": 32,
+      "x": 4,
+      "y": 4,
+      "props": {
+       "slotContentId": "Items"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "itemSpacing": "spacing/component/none"
+      },
+      "c": [
+       {
+        "n": "Item 1",
+        "t": "INSTANCE",
+        "w": 48,
+        "h": 32,
+        "x": 4,
+        "y": 4,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          8,
+          0,
+          8
+         ],
+         "gap": 4,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "paddingRight": "spacing/component/sm",
+         "paddingLeft": "spacing/component/sm",
+         "itemSpacing": "spacing/component/xs",
+         "topLeftRadius": "shape/radius/xs",
+         "topRightRadius": "shape/radius/xs",
+         "bottomLeftRadius": "shape/radius/xs",
+         "bottomRightRadius": "shape/radius/xs"
+        },
+        "radius": 2,
+        "clip": true,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#e2e2e0",
+          "v": "palette/border/default"
+         }
+        ],
+        "stroke": {
+         "w": 1,
+         "align": "INSIDE"
+        },
+        "effects": [],
+        "main": "WizTab / Type=Segment, State=Active",
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 32,
+          "h": 20,
+          "x": 12,
+          "y": 10,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "FILL/HUG",
+          "grow": 1,
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "All",
+          "style": "Text/SM/Medium",
+          "align": "CENTER",
+          "resize": "HEIGHT"
+         }
+        ]
+       },
+       {
+        "n": "Item 2",
+        "t": "INSTANCE",
+        "w": 52,
+        "h": 32,
+        "x": 52,
+        "y": 4,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          8,
+          0,
+          8
+         ],
+         "gap": 4,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "paddingRight": "spacing/component/sm",
+         "paddingLeft": "spacing/component/sm",
+         "itemSpacing": "spacing/component/xs",
+         "topLeftRadius": "shape/radius/xs",
+         "topRightRadius": "shape/radius/xs",
+         "bottomLeftRadius": "shape/radius/xs",
+         "bottomRightRadius": "shape/radius/xs"
+        },
+        "radius": 2,
+        "clip": true,
+        "main": "WizTab / Type=Segment, State=Inactive",
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 36,
+          "h": 20,
+          "x": 60,
+          "y": 10,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "FILL/HUG",
+          "grow": 1,
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Open",
+          "style": "Text/SM/Medium",
+          "align": "CENTER",
+          "resize": "HEIGHT"
+         }
+        ]
+       },
+       {
+        "n": "Item 3",
+        "t": "INSTANCE",
+        "w": 64,
+        "h": 32,
+        "x": 104,
+        "y": 4,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          8,
+          0,
+          8
+         ],
+         "gap": 4,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "paddingRight": "spacing/component/sm",
+         "paddingLeft": "spacing/component/sm",
+         "itemSpacing": "spacing/component/xs",
+         "topLeftRadius": "shape/radius/xs",
+         "topRightRadius": "shape/radius/xs",
+         "bottomLeftRadius": "shape/radius/xs",
+         "bottomRightRadius": "shape/radius/xs"
+        },
+        "radius": 2,
+        "clip": true,
+        "main": "WizTab / Type=Segment, State=Inactive",
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 48,
+          "h": 20,
+          "x": 112,
+          "y": 10,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "FILL/HUG",
+          "grow": 1,
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Packed",
+          "style": "Text/SM/Medium",
+          "align": "CENTER",
+          "resize": "HEIGHT"
+         }
+        ]
+       },
+       {
+        "n": "Item 4",
+        "t": "INSTANCE",
+        "w": 70,
+        "h": 32,
+        "x": 168,
+        "y": 4,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          8,
+          0,
+          8
+         ],
+         "gap": 4,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "paddingRight": "spacing/component/sm",
+         "paddingLeft": "spacing/component/sm",
+         "itemSpacing": "spacing/component/xs",
+         "topLeftRadius": "shape/radius/xs",
+         "topRightRadius": "shape/radius/xs",
+         "bottomLeftRadius": "shape/radius/xs",
+         "bottomRightRadius": "shape/radius/xs"
+        },
+        "radius": 2,
+        "clip": true,
+        "main": "WizTab / Type=Segment, State=Inactive",
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 54,
+          "h": 20,
+          "x": 176,
+          "y": 10,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "FILL/HUG",
+          "grow": 1,
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Shipped",
+          "style": "Text/SM/Medium",
+          "align": "CENTER",
+          "resize": "HEIGHT"
+         }
+        ]
+       },
+       {
+        "n": "Item 5",
+        "t": "INSTANCE",
+        "w": 63,
+        "h": 32,
+        "x": 238,
+        "y": 4,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          8,
+          0,
+          8
+         ],
+         "gap": 4,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "paddingRight": "spacing/component/sm",
+         "paddingLeft": "spacing/component/sm",
+         "itemSpacing": "spacing/component/xs",
+         "topLeftRadius": "shape/radius/xs",
+         "topRightRadius": "shape/radius/xs",
+         "bottomLeftRadius": "shape/radius/xs",
+         "bottomRightRadius": "shape/radius/xs"
+        },
+        "radius": 2,
+        "clip": true,
+        "main": "WizTab / Type=Segment, State=Inactive",
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 47,
+          "h": 20,
+          "x": 246,
+          "y": 10,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "FILL/HUG",
+          "grow": 1,
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Closed",
+          "style": "Text/SM/Medium",
+          "align": "CENTER",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Text, Size=sm",
+   "id": "59927:560047",
+   "props": {
+    "Type": "Text",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Type=Text, Size=sm",
+    "t": "COMPONENT",
+    "w": 307,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "clip": true,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Items",
+      "t": "SLOT",
+      "w": 299,
+      "h": 24,
+      "x": 4,
+      "y": 4,
+      "props": {
+       "slotContentId": "Items"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "itemSpacing": "spacing/component/none"
+      },
+      "c": [
+       {
+        "n": "Item 1",
+        "t": "INSTANCE",
+        "w": 40,
+        "h": 24,
+        "x": 4,
+        "y": 4,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          12,
+          0,
+          12
+         ],
+         "gap": 4,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "paddingRight": "spacing/3",
+         "paddingLeft": "spacing/3",
+         "itemSpacing": "spacing/component/xs",
+         "topLeftRadius": "shape/radius/sm",
+         "topRightRadius": "shape/radius/sm",
+         "bottomLeftRadius": "shape/radius/sm",
+         "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#e2e2e0",
+          "v": "palette/border/default"
+         }
+        ],
+        "stroke": {
+         "w": 1,
+         "align": "INSIDE"
+        },
+        "main": "WizTab / Type=Segment - small, State=Active",
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 16,
+          "h": 18,
+          "x": 16,
+          "y": 7,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "FILL/HUG",
+          "grow": 1,
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "All",
+          "style": "Text/XS/Medium",
+          "align": "CENTER",
+          "resize": "HEIGHT"
+         }
+        ]
+       },
+       {
+        "n": "Item 2",
+        "t": "INSTANCE",
+        "w": 56,
+        "h": 24,
+        "x": 44,
+        "y": 4,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          12,
+          0,
+          12
+         ],
+         "gap": 4,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "paddingRight": "spacing/3",
+         "paddingLeft": "spacing/3",
+         "itemSpacing": "spacing/component/xs",
+         "topLeftRadius": "shape/radius/sm",
+         "topRightRadius": "shape/radius/sm",
+         "bottomLeftRadius": "shape/radius/sm",
+         "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "main": "WizTab / Type=Segment - small, State=Inactive",
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 32,
+          "h": 18,
+          "x": 56,
+          "y": 7,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "FILL/HUG",
+          "grow": 1,
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Open",
+          "style": "Text/XS/Medium",
+          "align": "CENTER",
+          "resize": "HEIGHT"
+         }
+        ]
+       },
+       {
+        "n": "Item 3",
+        "t": "INSTANCE",
+        "w": 66,
+        "h": 24,
+        "x": 100,
+        "y": 4,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          12,
+          0,
+          12
+         ],
+         "gap": 4,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "paddingRight": "spacing/3",
+         "paddingLeft": "spacing/3",
+         "itemSpacing": "spacing/component/xs",
+         "topLeftRadius": "shape/radius/sm",
+         "topRightRadius": "shape/radius/sm",
+         "bottomLeftRadius": "shape/radius/sm",
+         "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "main": "WizTab / Type=Segment - small, State=Inactive",
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 42,
+          "h": 18,
+          "x": 112,
+          "y": 7,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "FILL/HUG",
+          "grow": 1,
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Packed",
+          "style": "Text/XS/Medium",
+          "align": "CENTER",
+          "resize": "HEIGHT"
+         }
+        ]
+       },
+       {
+        "n": "Item 4",
+        "t": "INSTANCE",
+        "w": 72,
+        "h": 24,
+        "x": 166,
+        "y": 4,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          12,
+          0,
+          12
+         ],
+         "gap": 4,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "paddingRight": "spacing/3",
+         "paddingLeft": "spacing/3",
+         "itemSpacing": "spacing/component/xs",
+         "topLeftRadius": "shape/radius/sm",
+         "topRightRadius": "shape/radius/sm",
+         "bottomLeftRadius": "shape/radius/sm",
+         "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "main": "WizTab / Type=Segment - small, State=Inactive",
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 48,
+          "h": 18,
+          "x": 178,
+          "y": 7,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "FILL/HUG",
+          "grow": 1,
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Shipped",
+          "style": "Text/XS/Medium",
+          "align": "CENTER",
+          "resize": "HEIGHT"
+         }
+        ]
+       },
+       {
+        "n": "Item 5",
+        "t": "INSTANCE",
+        "w": 65,
+        "h": 24,
+        "x": 238,
+        "y": 4,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          12,
+          0,
+          12
+         ],
+         "gap": 4,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "paddingRight": "spacing/3",
+         "paddingLeft": "spacing/3",
+         "itemSpacing": "spacing/component/xs",
+         "topLeftRadius": "shape/radius/sm",
+         "topRightRadius": "shape/radius/sm",
+         "bottomLeftRadius": "shape/radius/sm",
+         "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "main": "WizTab / Type=Segment - small, State=Inactive",
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 41,
+          "h": 18,
+          "x": 250,
+          "y": 7,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "FILL/HUG",
+          "grow": 1,
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Closed",
+          "style": "Text/XS/Medium",
+          "align": "CENTER",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Segmented, Size=md",
+   "id": "59795:586672",
+   "props": {
+    "Type": "Segmented",
+    "Size": "md"
+   },
+   "tree": {
+    "n": "Type=Segmented, Size=md",
+    "t": "COMPONENT",
+    "w": 175,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 4,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/xs",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "c": [
+     {
+      "n": "Items",
+      "t": "SLOT",
+      "w": 167,
+      "h": 32,
+      "x": 4,
+      "y": 4,
+      "props": {
+       "slotContentId": "Items"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 4,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "itemSpacing": "spacing/component/xs"
+      },
+      "c": [
+       {
+        "n": "Item 1",
+        "t": "INSTANCE",
+        "w": 86,
+        "h": 32,
+        "x": 4,
+        "y": 4,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          8,
+          0,
+          8
+         ],
+         "gap": 4,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "paddingRight": "spacing/component/sm",
+         "paddingLeft": "spacing/component/sm",
+         "itemSpacing": "spacing/component/xs",
+         "topLeftRadius": "shape/radius/xs",
+         "topRightRadius": "shape/radius/xs",
+         "bottomLeftRadius": "shape/radius/xs",
+         "bottomRightRadius": "shape/radius/xs"
+        },
+        "radius": 2,
+        "clip": true,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#e2e2e0",
+          "v": "palette/border/default"
+         }
+        ],
+        "stroke": {
+         "w": 1,
+         "align": "INSIDE"
+        },
+        "effects": [],
+        "main": "WizTab / Type=Segment, State=Active",
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 70,
+          "h": 20,
+          "x": 12,
+          "y": 10,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "FILL/HUG",
+          "grow": 1,
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "Scheduled",
+          "style": "Text/SM/Medium",
+          "align": "CENTER",
+          "resize": "HEIGHT"
+         }
+        ]
+       },
+       {
+        "n": "Item 2",
+        "t": "INSTANCE",
+        "w": 77,
+        "h": 32,
+        "x": 94,
+        "y": 4,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          8,
+          0,
+          8
+         ],
+         "gap": 4,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "paddingRight": "spacing/component/sm",
+         "paddingLeft": "spacing/component/sm",
+         "itemSpacing": "spacing/component/xs",
+         "topLeftRadius": "shape/radius/xs",
+         "topRightRadius": "shape/radius/xs",
+         "bottomLeftRadius": "shape/radius/xs",
+         "bottomRightRadius": "shape/radius/xs"
+        },
+        "radius": 2,
+        "clip": true,
+        "main": "WizTab / Type=Segment, State=Inactive",
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 61,
+          "h": 20,
+          "x": 102,
+          "y": 10,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "FILL/HUG",
+          "grow": 1,
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Test runs",
+          "style": "Text/SM/Medium",
+          "align": "CENTER",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Icon, Size=sm",
+   "id": "60727:604958",
+   "props": {
+    "Type": "Icon",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Type=Icon, Size=sm",
+    "t": "COMPONENT",
+    "w": 72,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 0,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/none",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "clip": true,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Items",
+      "t": "SLOT",
+      "w": 64,
+      "h": 24,
+      "x": 4,
+      "y": 4,
+      "props": {
+       "slotContentId": "Items"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "itemSpacing": "spacing/component/none"
+      },
+      "c": [
+       {
+        "n": "Item 1",
+        "t": "INSTANCE",
+        "w": 32,
+        "h": 24,
+        "x": 4,
+        "y": 4,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/xs",
+         "topRightRadius": "shape/radius/xs",
+         "bottomLeftRadius": "shape/radius/xs",
+         "bottomRightRadius": "shape/radius/xs"
+        },
+        "radius": 2,
+        "clip": true,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#e2e2e0",
+          "v": "palette/border/default"
+         }
+        ],
+        "stroke": {
+         "w": 1,
+         "align": "INSIDE"
+        },
+        "effects": [],
+        "main": "WizTab / Type=Segment - icon, State=Active",
+        "c": [
+         {
+          "n": "layout-grid",
+          "t": "INSTANCE",
+          "w": 20,
+          "h": 20,
+          "x": 10,
+          "y": 6,
+          "props": {
+           "mainComponent": "Icon swap"
+          },
+          "sizing": "FIXED/FIXED",
+          "main": "layout-grid"
+         }
+        ]
+       },
+       {
+        "n": "Item 2",
+        "t": "INSTANCE",
+        "w": 32,
+        "h": 24,
+        "x": 36,
+        "y": 4,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          0,
+          0,
+          0
+         ],
+         "gap": 0,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+         "topLeftRadius": "shape/radius/xs",
+         "topRightRadius": "shape/radius/xs",
+         "bottomLeftRadius": "shape/radius/xs",
+         "bottomRightRadius": "shape/radius/xs"
+        },
+        "radius": 2,
+        "clip": true,
+        "main": "WizTab / Type=Segment - icon, State=Inactive",
+        "c": [
+         {
+          "n": "Icon",
+          "t": "INSTANCE",
+          "w": 20,
+          "h": 20,
+          "x": 42,
+          "y": 6,
+          "props": {
+           "mainComponent": "Icon swap"
+          },
+          "layout": {
+           "mode": "HORIZONTAL",
+           "pad": [
+            0,
+            0,
+            0,
+            0
+           ],
+           "gap": 0,
+           "main": "CENTER",
+           "cross": "CENTER"
+          },
+          "sizing": "FIXED/FIXED",
+          "main": "list-view"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Segmented, Size=sm",
+   "id": "60727:604972",
+   "props": {
+    "Type": "Segmented",
+    "Size": "sm"
+   },
+   "tree": {
+    "n": "Type=Segmented, Size=sm",
+    "t": "COMPONENT",
+    "w": 176,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      4,
+      4,
+      4,
+      4
+     ],
+     "gap": 4,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "HUG/HUG",
+    "bound": {
+     "paddingTop": "spacing/component/xs",
+     "paddingRight": "spacing/component/xs",
+     "paddingBottom": "spacing/component/xs",
+     "paddingLeft": "spacing/component/xs",
+     "itemSpacing": "spacing/component/xs",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/border/hairline"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Items",
+      "t": "SLOT",
+      "w": 168,
+      "h": 24,
+      "x": 4,
+      "y": 4,
+      "props": {
+       "slotContentId": "Items"
+      },
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 4,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "HUG/HUG",
+      "bound": {
+       "itemSpacing": "spacing/component/xs"
+      },
+      "c": [
+       {
+        "n": "Item 1",
+        "t": "INSTANCE",
+        "w": 86,
+        "h": 24,
+        "x": 4,
+        "y": 4,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          12,
+          0,
+          12
+         ],
+         "gap": 4,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "paddingRight": "spacing/3",
+         "paddingLeft": "spacing/3",
+         "itemSpacing": "spacing/component/xs",
+         "topLeftRadius": "shape/radius/sm",
+         "topRightRadius": "shape/radius/sm",
+         "bottomLeftRadius": "shape/radius/sm",
+         "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/background/surface"
+         }
+        ],
+        "strokes": [
+         {
+          "c": "#e2e2e0",
+          "v": "palette/border/default"
+         }
+        ],
+        "stroke": {
+         "w": 1,
+         "align": "INSIDE"
+        },
+        "main": "WizTab / Type=Segment - small, State=Active",
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 62,
+          "h": 18,
+          "x": 16,
+          "y": 7,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "FILL/HUG",
+          "grow": 1,
+          "fills": [
+           {
+            "c": "#0a0a0a",
+            "v": "palette/text/primary"
+           }
+          ],
+          "text": "Scheduled",
+          "style": "Text/XS/Medium",
+          "align": "CENTER",
+          "resize": "HEIGHT"
+         }
+        ]
+       },
+       {
+        "n": "Item 2",
+        "t": "INSTANCE",
+        "w": 78,
+        "h": 24,
+        "x": 94,
+        "y": 4,
+        "layout": {
+         "mode": "HORIZONTAL",
+         "pad": [
+          0,
+          12,
+          0,
+          12
+         ],
+         "gap": 4,
+         "main": "CENTER",
+         "cross": "CENTER"
+        },
+        "sizing": "HUG/FIXED",
+        "bound": {
+         "paddingRight": "spacing/3",
+         "paddingLeft": "spacing/3",
+         "itemSpacing": "spacing/component/xs",
+         "topLeftRadius": "shape/radius/sm",
+         "topRightRadius": "shape/radius/sm",
+         "bottomLeftRadius": "shape/radius/sm",
+         "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "main": "WizTab / Type=Segment - small, State=Inactive",
+        "c": [
+         {
+          "n": "Label",
+          "t": "TEXT",
+          "w": 54,
+          "h": 18,
+          "x": 106,
+          "y": 7,
+          "props": {
+           "characters": "Label"
+          },
+          "sizing": "FILL/HUG",
+          "grow": 1,
+          "fills": [
+           {
+            "c": "#535251",
+            "v": "palette/text/secondary"
+           }
+          ],
+          "text": "Test runs",
+          "style": "Text/XS/Medium",
+          "align": "CENTER",
+          "resize": "HEIGHT"
+         }
+        ]
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "docs": null
+}

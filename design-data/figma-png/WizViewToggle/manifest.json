@@ -1,0 +1,56 @@
+[
+  {
+    "variant": "Type=Icon, Size=md",
+    "nodeId": "52877:30664",
+    "file": "type-icon-size-md.png",
+    "story": {
+      "title": "Molecules/WizViewToggle/Figma variants",
+      "name": "Type=Icon, Size=md"
+    }
+  },
+  {
+    "variant": "Type=Text, Size=md",
+    "nodeId": "53907:2456",
+    "file": "type-text-size-md.png",
+    "story": {
+      "title": "Molecules/WizViewToggle/Figma variants",
+      "name": "Type=Text, Size=md"
+    }
+  },
+  {
+    "variant": "Type=Text, Size=sm",
+    "nodeId": "59927:560047",
+    "file": "type-text-size-sm.png",
+    "story": {
+      "title": "Molecules/WizViewToggle/Figma variants",
+      "name": "Type=Text, Size=sm"
+    }
+  },
+  {
+    "variant": "Type=Segmented, Size=md",
+    "nodeId": "59795:586672",
+    "file": "type-segmented-size-md.png",
+    "story": {
+      "title": "Molecules/WizViewToggle/Figma variants",
+      "name": "Type=Segmented, Size=md"
+    }
+  },
+  {
+    "variant": "Type=Icon, Size=sm",
+    "nodeId": "60727:604958",
+    "file": "type-icon-size-sm.png",
+    "story": {
+      "title": "Molecules/WizViewToggle/Figma variants",
+      "name": "Type=Icon, Size=sm"
+    }
+  },
+  {
+    "variant": "Type=Segmented, Size=sm",
+    "nodeId": "60727:604972",
+    "file": "type-segmented-size-sm.png",
+    "story": {
+      "title": "Molecules/WizViewToggle/Figma variants",
+      "name": "Type=Segmented, Size=sm"
+    }
+  }
+]
