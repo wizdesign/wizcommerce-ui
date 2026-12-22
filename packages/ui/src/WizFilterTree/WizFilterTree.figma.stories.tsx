@@ -15,6 +15,6 @@ export const StateCollapsed: StoryObj = {
   name: "State=Collapsed",
 };
 export const StateExpanded: StoryObj = {
-  ...figmaStory(mapping, { State: "Expanded" }, { w: 256, h: 140 }),
+  ...figmaStory(mapping, { State: "Expanded" }, { w: 256, h: 180 }),
   name: "State=Expanded",
 };

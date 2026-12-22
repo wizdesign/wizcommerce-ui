@@ -161,4 +161,37 @@ describe("WizFilterTree", () => {
     setup({ showCount: false });
     expect(row("Gifts")).not.toHaveTextContent("(12)");
   });
+
+  it("reads the count with countLabel", () => {
+    setup({ countLabel: (n) => `${n} items` });
+    expect(row("Gifts, 12 items")).toBeInTheDocument();
+  });
+
+  it("disables a parent whose children are all disabled", async () => {
+    const user = userEvent.setup();
+    const onCheckedChange = vi.fn();
+    render(
+      <WizFilterTree
+        label="Category"
+        defaultExpanded={["sale"]}
+        onCheckedChange={onCheckedChange}
+        items={[
+          {
+            id: "sale",
+            label: "Sale",
+            children: [
+              { id: "a", label: "A", disabled: true },
+              { id: "b", label: "B", disabled: true },
+            ],
+          },
+          { id: "new", label: "New" },
+        ]}
+      />,
+    );
+    const sale = row("Sale");
+    expect(sale).toHaveAttribute("aria-disabled", "true");
+    await user.click(within(sale).getByText("Sale"));
+    expect(onCheckedChange).not.toHaveBeenCalled();
+    expect(row("New")).not.toHaveAttribute("aria-disabled");
+  });
 });

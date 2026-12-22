@@ -65,6 +65,8 @@ function index(items: WizFilterTreeItem[]) {
         const sub = walk(children, depth + 1, item.id, disabled);
         node.leaves = sub.all;
         node.tickable = sub.on;
+        // A parent with nothing it could tick (every leaf disabled) is disabled too.
+        if (!sub.on.length) node.disabled = true;
       } else {
         node.leaves = [item.id];
         node.tickable = disabled ? [] : [item.id];
@@ -96,6 +98,10 @@ function useList(
   return [list, set] as const;
 }
 
+/** Default spoken count: "1 product", "12 products". */
+const productCount = (count: number) =>
+  `${count.toLocaleString()} product${count === 1 ? "" : "s"}`;
+
 const countText = (count: WizFilterTreeItem["count"]) =>
   typeof count === "number" ? `(${count.toLocaleString()})` : count;
 
@@ -121,6 +127,7 @@ export const WizFilterTree = forwardRef<HTMLDivElement, WizFilterTreeProps>(
       defaultExpanded,
       onExpandedChange,
       showCount = true,
+      countLabel = productCount,
       ...rest
     },
     ref,
@@ -235,7 +242,7 @@ export const WizFilterTree = forwardRef<HTMLDivElement, WizFilterTreeProps>(
               aria-posinset={node.posinset}
               aria-label={
                 showCount && typeof item.count === "number"
-                  ? `${item.label}, ${item.count.toLocaleString()} product${item.count === 1 ? "" : "s"}`
+                  ? `${item.label}, ${countLabel(item.count)}`
                   : undefined
               }
               hasChildren={branch}

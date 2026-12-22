@@ -45,4 +45,9 @@ export interface WizFilterTreeProps extends Omit<
   onExpandedChange?: (expanded: string[]) => void;
   /** Figma `Show count` on every row. Default true. */
   showCount?: boolean;
+  /**
+   * The count as screen readers hear it after the label, for a numeric `count`: `(n) => "3 items"`
+   * makes the row "Candles, 3 items". Default "1 product" / "12 products".
+   */
+  countLabel?: (count: number) => string;
 }
