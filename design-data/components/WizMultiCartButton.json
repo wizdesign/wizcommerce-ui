@@ -1,0 +1,532 @@
+{
+ "name": "WizMultiCartButton",
+ "id": "60715:652766",
+ "description": "Store-header button for working with multiple carts. Cart icon with an optional count badge, divider, and a chevron that opens the cart switcher. States: Default, Hover. Count is a text property; Show count toggles the badge. State=Open while the cart-switcher menu is showing (selected fill, border/strong edge, chevron up).",
+ "defs": {
+  "Count": {
+   "type": "TEXT",
+   "default": "2"
+  },
+  "Show count": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Default",
+   "options": [
+    "Default",
+    "Hover",
+    "Open"
+   ]
+  }
+ },
+ "variants": [
+  {
+   "name": "State=Default",
+   "id": "1602:10808",
+   "props": {
+    "State": "Default"
+   },
+   "tree": {
+    "n": "State=Default",
+    "t": "COMPONENT",
+    "w": 87,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      8,
+      0,
+      12
+     ],
+     "gap": 8,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/sm",
+     "paddingLeft": "spacing/component/md",
+     "itemSpacing": "spacing/component/sm",
+     "topLeftRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/border/default"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Cart icon",
+      "t": "INSTANCE",
+      "w": 24,
+      "h": 24,
+      "x": 13,
+      "y": 8,
+      "main": "cart",
+      "props": {}
+     },
+     {
+      "n": "Divider",
+      "t": "INSTANCE",
+      "w": 1,
+      "h": 38,
+      "x": 45,
+      "y": 1,
+      "layout": {
+       "mode": "VERTICAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "fills": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "main": "WizDivider / Orientation=Vertical",
+      "props": {
+       "Orientation": "Vertical"
+      }
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "w": 24,
+      "h": 24,
+      "x": 54,
+      "y": 8,
+      "main": "chevron-down",
+      "props": {}
+     },
+     {
+      "n": "Count badge",
+      "t": "FRAME",
+      "w": 16,
+      "h": 16,
+      "x": 28,
+      "y": 1,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        4,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "abs": true,
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/xs",
+       "paddingLeft": "spacing/component/xs",
+       "itemSpacing": "spacing/component/none",
+       "topLeftRadius": "shape/radius/md"
+      },
+      "radius": 8,
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/background/bold"
+       }
+      ],
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 7,
+        "h": 18,
+        "x": 32.5,
+        "y": 0,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/text/inverse"
+         }
+        ],
+        "text": "2",
+        "style": "Text/XS/Semibold"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Hover",
+   "id": "60715:652760",
+   "props": {
+    "State": "Hover"
+   },
+   "tree": {
+    "n": "State=Hover",
+    "t": "COMPONENT",
+    "w": 87,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      8,
+      0,
+      12
+     ],
+     "gap": 8,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/sm",
+     "paddingLeft": "spacing/component/md",
+     "itemSpacing": "spacing/component/sm",
+     "topLeftRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#f0f0ef",
+      "v": "palette/background/hover"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/border/default"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Cart icon",
+      "t": "INSTANCE",
+      "w": 24,
+      "h": 24,
+      "x": 13,
+      "y": 8,
+      "main": "cart",
+      "props": {}
+     },
+     {
+      "n": "Divider",
+      "t": "INSTANCE",
+      "w": 1,
+      "h": 38,
+      "x": 45,
+      "y": 1,
+      "layout": {
+       "mode": "VERTICAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "fills": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "main": "WizDivider / Orientation=Vertical",
+      "props": {
+       "Orientation": "Vertical"
+      }
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "w": 24,
+      "h": 24,
+      "x": 54,
+      "y": 8,
+      "main": "chevron-down",
+      "props": {}
+     },
+     {
+      "n": "Count badge",
+      "t": "FRAME",
+      "w": 16,
+      "h": 16,
+      "x": 28,
+      "y": 1,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        4,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "abs": true,
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/xs",
+       "paddingLeft": "spacing/component/xs",
+       "itemSpacing": "spacing/component/none",
+       "topLeftRadius": "shape/radius/md"
+      },
+      "radius": 8,
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/background/bold"
+       }
+      ],
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 7,
+        "h": 18,
+        "x": 32.5,
+        "y": 0,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/text/inverse"
+         }
+        ],
+        "text": "2",
+        "style": "Text/XS/Semibold"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Open",
+   "id": "60727:803641",
+   "props": {
+    "State": "Open"
+   },
+   "tree": {
+    "n": "State=Open",
+    "t": "COMPONENT",
+    "w": 87,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      8,
+      0,
+      12
+     ],
+     "gap": 8,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/sm",
+     "paddingLeft": "spacing/component/md",
+     "itemSpacing": "spacing/component/sm",
+     "topLeftRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#ebebe9",
+      "v": "palette/background/selected"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#8c8c8a",
+      "v": "palette/border/strong"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Cart icon",
+      "t": "INSTANCE",
+      "w": 24,
+      "h": 24,
+      "x": 13,
+      "y": 8,
+      "main": "cart",
+      "props": {}
+     },
+     {
+      "n": "Divider",
+      "t": "INSTANCE",
+      "w": 1,
+      "h": 38,
+      "x": 45,
+      "y": 1,
+      "layout": {
+       "mode": "VERTICAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "MIN",
+       "cross": "MIN"
+      },
+      "fills": [
+       {
+        "c": "#e2e2e0",
+        "v": "palette/border/default"
+       }
+      ],
+      "main": "WizDivider / Orientation=Vertical",
+      "props": {
+       "Orientation": "Vertical"
+      }
+     },
+     {
+      "n": "Chevron",
+      "t": "INSTANCE",
+      "w": 24,
+      "h": 24,
+      "x": 54,
+      "y": 8,
+      "main": "chevron-up",
+      "props": {}
+     },
+     {
+      "n": "Count badge",
+      "t": "FRAME",
+      "w": 16,
+      "h": 16,
+      "x": 28,
+      "y": 1,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        4,
+        0,
+        4
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "abs": true,
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/xs",
+       "paddingLeft": "spacing/component/xs",
+       "itemSpacing": "spacing/component/none",
+       "topLeftRadius": "shape/radius/md"
+      },
+      "radius": 8,
+      "fills": [
+       {
+        "c": "#0a0a0a",
+        "v": "palette/background/bold"
+       }
+      ],
+      "c": [
+       {
+        "n": "Count",
+        "t": "TEXT",
+        "w": 7,
+        "h": 18,
+        "x": 32.5,
+        "y": 0,
+        "fills": [
+         {
+          "c": "#ffffff",
+          "v": "palette/text/inverse"
+         }
+        ],
+        "text": "2",
+        "style": "Text/XS/Semibold"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "docsText": [
+  "Composed \u203a Search & Filters",
+  "Store-header button for working with multiple carts: a cart icon with an optional count badge, a divider, and a chevron that opens the cart switcher.",
+  "WizMultiCartButton sits in the store header when a rep can have several carts open at once \u2014 one per customer. The badge shows how many; the chevron opens the switcher listing carts by customer.",
+  "Default, Hover and Open, with the count badge on (1\u00d7).",
+  "Letting a rep hold one open cart per customer and jump between them.",
+  "Showing how many carts are open \u2014 the badge is the count.",
+  "Opening the cart switcher: the chevron is the menu trigger.",
+  "Store header only, at the right, next to search.",
+  "Checkout or \u201cview cart\u201d \u2014 that is the cart page\u2019s own CTA.",
+  "A single-cart store: hide the badge and consider a plain cart button.",
+  "Notification counts that aren\u2019t carts: use the badge patterns on WizTab.",
+  "Two click targets, one control",
+  "The cart half and the chevron half do different things \u2014 cart opens the active cart, chevron opens the switcher. The divider is the boundary; don\u2019t remove it.",
+  "Two states and two properties. Count is a text property shown in the badge; Show count hides the badge for the single-cart case.",
+  "Count property: badge grows with the number; cap it at 9+.",
+  "Shown as Default with the badge on, at 2\u00d7. The badge sits on the cart\u2019s top-right corner, outside the icon.",
+  "WIZMULTICARTBUTTON \u00b7 PARTS",
+  "background/surface \u00b7 1 px border/default; background/hover on Hover; background/selected + border/strong while Open",
+  "16 px pill \u00b7 background/bold",
+  "Count in Text/XS/Semibold text/inverse; hidden when Show count = false",
+  "1 px \u00b7 border/default, full height",
+  "boundary between the two click targets",
+  "One variant property and two for the badge. The switcher menu itself is a separate overlay \u2014 this component is just the trigger.",
+  "Hover swaps the fill; Open = selected fill, border/strong edge, chevron up while the switcher shows",
+  "Number in the badge; cap long counts at 9+",
+  "Hides the badge when only one cart is open",
+  "Measured from the main component. One size only \u2014 it matches the 40 px store-header controls.",
+  "16 px pill, grows with digits",
+  "Hide the badge rather than showing 0. The divider and both icons are always there.",
+  "Checked against WCAG 2.2 AA in light mode. Text pairs need 4.5:1, icons and borders 3:1, targets 24 \u00d7 24.",
+  "Divider and border are advisory: the cart and chevron icons (19.8 : 1) identify both hit areas, so the edges aren\u2019t needed to recognise the control. Open adds a border/strong edge (3.37 : 1).",
+  "Screen readers and keyboard",
+  "Cart half is <button aria-label=\"Open cart\">, chevron is <button aria-label=\"Switch cart\" aria-haspopup=\"menu\" aria-expanded>. Both in the tab order.",
+  "Fold the badge into the label: aria-label=\"Open cart, 3 carts open\". Don\u2019t make the badge its own stop.",
+  "The chevron opens a role=\"menu\" listing carts by customer; arrow keys move, Esc closes and returns focus to the chevron.",
+  "After switching, announce the new active cart in a polite live region (\"Cart for Hollis Home is active\").",
+  "The only text is the count. Keep it a number.",
+  "Hide the badge (Show count off)",
+  "Switcher names carts after customers",
+  "When the cart button belongs in the header, and how the badge behaves."
+ ],
+ "docsId": "60715:675232",
+ "page": "680:2"
+}

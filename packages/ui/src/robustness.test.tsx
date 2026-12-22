@@ -14,7 +14,9 @@ import {
   WizDropdownMenu,
   WizMenuItem,
   WizProgressBar,
+  WizMultiCartButton,
   WizSearchBar,
+  WizSearchFilter,
   WizStatusIcon,
   WizStepperDot,
   WizTooltip,
@@ -47,6 +49,8 @@ const cases: [string, ReactElement][] = [
   ],
   ["WizProgressBar", <WizProgressBar value={50} variant={bad} size={bad} aria-label="Done" />],
   ["WizSearchBar", <WizSearchBar placeholder="Search" size={bad} />],
+  ["WizSearchFilter", <WizSearchFilter filtersApplied={-3} placeholder="Search" />],
+  ["WizMultiCartButton", <WizMultiCartButton count={-1} />],
   ["WizStatusIcon", <WizStatusIcon state={bad} />],
   ["WizStepperDot", <WizStepperDot state={bad} color={bad} />],
   [
