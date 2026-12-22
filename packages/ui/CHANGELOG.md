@@ -1,5 +1,11 @@
 # @wizdesign/ui
 
+## 0.3.0
+
+### Minor Changes
+
+- 62e8039: Add WizAccordion (collapsible section with title bar, badge, search and action) and WizGroupHeader (collapsible header for groups of rows in a list).
+
 ## 0.2.0
 
 ### Minor Changes
