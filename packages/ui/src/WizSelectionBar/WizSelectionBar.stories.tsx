@@ -1,6 +1,9 @@
 import { useRef, useState } from "react";
 import type { Meta, StoryObj } from "@storybook/react-vite";
+import { ChevronDownIcon } from "@wizdesign/icons/ChevronDownIcon";
 import { WizButton } from "../WizButton";
+import { WizDropdownMenu } from "../WizDropdownMenu";
+import { WizMenuItem } from "../WizMenuItem";
 import { WizCheckbox } from "../WizCheckbox";
 import { WizSelectionBar } from "./WizSelectionBar";
 
@@ -18,11 +21,44 @@ export const Playground: StoryObj<typeof WizSelectionBar> = {
         {args.layout === "web" ? (
           <WizButton variant="secondary" size="md" label="Cancel" />
         ) : null}
-        {args.layout === "inline" ? null : <WizButton size="md" label="Add to cart" />}
+        {args.layout === "inline" ? null : <AddToCart />}
       </WizSelectionBar>
     </div>
   ),
 };
+
+/** Figma "Add to cart": a menu button that opens a WizDropdownMenu of carts. */
+function AddToCart({ onPick }: { onPick?: (cart: string) => void }) {
+  const [anchor, setAnchor] = useState<HTMLButtonElement | null>(null);
+  const [open, setOpen] = useState(false);
+  const pick = (cart: string) => {
+    onPick?.(cart);
+    setOpen(false);
+  };
+  return (
+    <>
+      <WizButton
+        ref={setAnchor}
+        size="md"
+        label="Add to cart"
+        iconRight={ChevronDownIcon}
+        aria-haspopup="menu"
+        aria-expanded={open}
+        onClick={() => setOpen(!open)}
+      />
+      <WizDropdownMenu
+        label="Add to cart"
+        open={open}
+        anchorEl={anchor}
+        onClose={() => setOpen(false)}
+      >
+        <WizMenuItem onClick={() => pick("Hollis & Co.")}>Hollis & Co.</WizMenuItem>
+        <WizMenuItem onClick={() => pick("Marlow Home")}>Marlow Home</WizMenuItem>
+        <WizMenuItem onClick={() => pick("New cart")}>New cart</WizMenuItem>
+      </WizDropdownMenu>
+    </>
+  );
+}
 
 /** Web replaces the table toolbar, Inline sits tinted inside a list, Mobile is the bottom bar. */
 export const Layouts: StoryObj = {
@@ -30,7 +66,7 @@ export const Layouts: StoryObj = {
     <div style={{ display: "grid", gap: 24, width: 600, padding: 24 }}>
       <WizSelectionBar count={2} onClear={() => {}}>
         <WizButton variant="secondary" size="md" label="Cancel" />
-        <WizButton size="md" label="Add to cart" />
+        <AddToCart />
       </WizSelectionBar>
       <WizSelectionBar
         layout="inline"
@@ -40,7 +76,7 @@ export const Layouts: StoryObj = {
       />
       <div style={{ width: 362 }}>
         <WizSelectionBar layout="mobile" count={2} onDismiss={() => {}}>
-          <WizButton size="md" label="Add to cart" />
+          <AddToCart />
         </WizSelectionBar>
       </div>
     </div>
@@ -79,7 +115,7 @@ export const OverAList: StoryObj = {
                 size="md"
                 label={`Delete ${picked.length} ${picked.length === 1 ? "product" : "products"}`}
               />
-              <WizButton size="md" label="Add to cart" />
+              <AddToCart />
             </WizSelectionBar>
           ) : (
             <strong>Products</strong>

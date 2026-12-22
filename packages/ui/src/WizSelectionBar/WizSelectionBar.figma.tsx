@@ -16,13 +16,19 @@ const mapping: FigmaMapping = {
         layout={layout}
         count={2}
         countLabel={String(state === "Inline" ? p["Count · Inline"] : p.Count)}
-        clearLabel="Clear Selection"
         onClear={layout === "mobile" ? undefined : noop}
         onDismiss={layout === "mobile" ? noop : undefined}
       >
         {layout === "web" ? <WizButton variant="secondary" size="md" label="Cancel" /> : null}
         {layout === "inline" ? null : (
-          <WizButton size="md" label="Add to cart" iconRight={ChevronDownIcon} />
+          // A menu button: it opens a WizDropdownMenu of carts (closed in the Figma frame).
+          <WizButton
+            size="md"
+            label="Add to cart"
+            iconRight={ChevronDownIcon}
+            aria-haspopup="menu"
+            aria-expanded={false}
+          />
         )}
       </WizSelectionBar>
     );

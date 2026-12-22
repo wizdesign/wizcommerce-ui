@@ -29,7 +29,8 @@ export interface WizSelectionBarProps extends Omit<HTMLAttributes<HTMLDivElement
   dismissLabel?: string;
   /**
    * The batch actions: WizButtons, secondary left of the primary, primary rightmost.
-   * Mobile keeps one primary action.
+   * Mobile keeps one primary action. The primary action can be a menu button: a WizButton with
+   * `aria-haspopup="menu"` and `aria-expanded` that opens a WizDropdownMenu (Figma "Add to cart").
    */
   children?: ReactNode;
   /** The toolbar's accessible name. Default "Bulk actions". */

@@ -1,6 +1,13 @@
 "use client";
 
-import { forwardRef, useCallback } from "react";
+import {
+  forwardRef,
+  useEffect,
+  useImperativeHandle,
+  useLayoutEffect,
+  useRef,
+  useState,
+} from "react";
 import type { KeyboardEvent } from "react";
 import { styled } from "@mui/material/styles";
 import { CheckIcon } from "@wizdesign/icons/CheckIcon";
@@ -13,6 +20,7 @@ import {
   omitProps,
   shadow,
   textStyle,
+  visuallyHidden,
   wizSpace,
 } from "../theme";
 import { WizButton } from "../WizButton";
@@ -60,6 +68,7 @@ const Root = styled("div", { shouldForwardProp: omitProps("layout") })<{
     overflow: "hidden",
     textOverflow: "ellipsis",
   },
+  "& .live": visuallyHidden,
   "& .actions": {
     display: "flex",
     alignItems: "center",
@@ -68,12 +77,20 @@ const Root = styled("div", { shouldForwardProp: omitProps("layout") })<{
   },
 }));
 
-const FOCUSABLE = "button:not(:disabled), a[href], [tabindex]:not([tabindex='-1'])";
+// The toolbar's controls, including ones the roving tabindex has taken out of the Tab order.
+const ITEMS = "button:not(:disabled), a[href], [tabindex]:not(.live)";
+
+// How long the live region stays empty after mount (ms).
+const LIVE_DELAY = 100;
+
+// Before paint on the client; useEffect on the server, where layout effects warn.
+const useIsoLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
 
 /**
  * Figma `WizSelectionBar`: the bulk-selection bar shown while rows or cards are selected. It names
  * the count (a polite live region), offers Clear, and holds the batch actions.
- * A `role="toolbar"`: Left/Right arrows (and Home/End) move between its buttons.
+ * A `role="toolbar"`: one Tab stop (roving tabindex); Left/Right arrows and Home/End move between
+ * its buttons.
  */
 export const WizSelectionBar = forwardRef<HTMLDivElement, WizSelectionBarProps>(
   function WizSelectionBar(
@@ -96,26 +113,48 @@ export const WizSelectionBar = forwardRef<HTMLDivElement, WizSelectionBarProps>(
       layoutProp === "inline" || layoutProp === "mobile" ? layoutProp : "web";
     const label = countLabel ?? `${Math.max(0, Math.floor(count) || 0)} selected`;
 
-    const handleKeyDown = useCallback(
-      (event: KeyboardEvent<HTMLDivElement>) => {
-        onKeyDown?.(event);
-        if (event.defaultPrevented) return;
-        const keys = ["ArrowLeft", "ArrowRight", "Home", "End"];
-        if (!keys.includes(event.key)) return;
-        const items = Array.from(event.currentTarget.querySelectorAll<HTMLElement>(FOCUSABLE));
-        const at = items.indexOf(document.activeElement as HTMLElement);
-        if (at < 0 || items.length < 2) return;
-        event.preventDefault();
-        const next =
-          event.key === "Home"
-            ? 0
-            : event.key === "End"
-              ? items.length - 1
-              : (at + (event.key === "ArrowRight" ? 1 : -1) + items.length) % items.length;
-        items[next]?.focus();
-      },
-      [onKeyDown],
-    );
+    const root = useRef<HTMLDivElement>(null);
+    useImperativeHandle(ref, () => root.current as HTMLDivElement);
+
+    // The live region mounts empty and gets the count a moment later: most screen readers skip a
+    // live region's first content, so filling it in a later task makes "1 selected" heard. A
+    // timer, not an effect alone: after a click React runs effects in the same task as the mount.
+    const [ready, setReady] = useState(false);
+    useEffect(() => {
+      const timer = setTimeout(() => setReady(true), LIVE_DELAY);
+      return () => clearTimeout(timer);
+    }, []);
+    const spoken = ready ? label : "";
+
+    // Roving tabindex: only the last-focused control (first by default) is a Tab stop.
+    const active = useRef<HTMLElement | null>(null);
+    const items = () =>
+      root.current ? Array.from(root.current.querySelectorAll<HTMLElement>(ITEMS)) : [];
+    const rove = () => {
+      const list = items();
+      const current =
+        active.current && list.includes(active.current) ? active.current : list[0];
+      for (const el of list) el.setAttribute("tabindex", el === current ? "0" : "-1");
+    };
+    useIsoLayoutEffect(rove);
+
+    const handleKeyDown = (event: KeyboardEvent<HTMLDivElement>) => {
+      onKeyDown?.(event);
+      if (event.defaultPrevented) return;
+      const keys = ["ArrowLeft", "ArrowRight", "Home", "End"];
+      if (!keys.includes(event.key)) return;
+      const list = items();
+      const at = list.indexOf(document.activeElement as HTMLElement);
+      if (at < 0 || list.length < 2) return;
+      event.preventDefault();
+      const next =
+        event.key === "Home"
+          ? 0
+          : event.key === "End"
+            ? list.length - 1
+            : (at + (event.key === "ArrowRight" ? 1 : -1) + list.length) % list.length;
+      list[next]?.focus();
+    };
 
     const clear = onClear ? (
       <WizButton
@@ -129,18 +168,28 @@ export const WizSelectionBar = forwardRef<HTMLDivElement, WizSelectionBarProps>(
 
     return (
       <Root
-        ref={ref}
+        ref={root}
         role="toolbar"
         aria-label={ariaLabel}
         aria-orientation="horizontal"
         layout={layout}
         onKeyDown={handleKeyDown}
         {...rest}
+        onFocus={(event) => {
+          rest.onFocus?.(event);
+          if (items().includes(event.target)) {
+            active.current = event.target;
+            rove();
+          }
+        }}
       >
         <div className="info">
           {layout === "inline" ? <CheckIcon size={16} /> : null}
-          <span className="count" role="status">
+          <span className="count" aria-hidden="true">
             {label}
+          </span>
+          <span className="live" role="status">
+            {spoken}
           </span>
           {layout === "web" && clear ? (
             <>
