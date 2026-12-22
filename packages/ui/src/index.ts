@@ -22,6 +22,7 @@ export * from "./WizKeyValueRow";
 export * from "./WizMenuItem";
 export * from "./WizModeSwitch";
 export * from "./WizNavIconButton";
+export * from "./WizPipelineStepper";
 export * from "./WizProgressBar";
 export * from "./WizRadio";
 export * from "./WizSearchBar";

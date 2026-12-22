@@ -1,0 +1,65 @@
+[
+  {
+    "variant": "Type=Linear, Won=True",
+    "nodeId": "53579:577404",
+    "file": "type-linear-won-true.png",
+    "story": {
+      "title": "Molecules/WizPipelineStepper/Figma variants",
+      "name": "Type=Linear, Won=True"
+    }
+  },
+  {
+    "variant": "Type=Stage Skip, Won=True",
+    "nodeId": "58272:543170",
+    "file": "type-stage-skip-won-true.png",
+    "story": {
+      "title": "Molecules/WizPipelineStepper/Figma variants",
+      "name": "Type=Stage Skip, Won=True"
+    }
+  },
+  {
+    "variant": "Type=Linear, Won=False",
+    "nodeId": "60722:28730",
+    "file": "type-linear-won-false.png",
+    "story": {
+      "title": "Molecules/WizPipelineStepper/Figma variants",
+      "name": "Type=Linear, Won=False"
+    }
+  },
+  {
+    "variant": "Type=Stage Skip, Won=False",
+    "nodeId": "60722:28762",
+    "file": "type-stage-skip-won-false.png",
+    "story": {
+      "title": "Molecules/WizPipelineStepper/Figma variants",
+      "name": "Type=Stage Skip, Won=False"
+    }
+  },
+  {
+    "variant": "Type=Compact, Won=False",
+    "nodeId": "60815:809964",
+    "file": "type-compact-won-false.png",
+    "story": {
+      "title": "Molecules/WizPipelineStepper/Figma variants",
+      "name": "Type=Compact, Won=False"
+    }
+  },
+  {
+    "variant": "Type=Compact, Won=True",
+    "nodeId": "60815:809990",
+    "file": "type-compact-won-true.png",
+    "story": {
+      "title": "Molecules/WizPipelineStepper/Figma variants",
+      "name": "Type=Compact, Won=True"
+    }
+  },
+  {
+    "variant": "Type=Compact, Won=Lost",
+    "nodeId": "60815:810037",
+    "file": "type-compact-won-lost.png",
+    "story": {
+      "title": "Molecules/WizPipelineStepper/Figma variants",
+      "name": "Type=Compact, Won=Lost"
+    }
+  }
+]
