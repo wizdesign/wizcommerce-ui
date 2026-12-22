@@ -13,6 +13,8 @@ import {
   WizInput,
   WizDropdownMenu,
   WizMenuItem,
+  WizPricingTable,
+  WizPricingTier,
   WizProgressBar,
   WizSearchBar,
   WizStatusIcon,
@@ -44,6 +46,13 @@ const cases: [string, ReactElement][] = [
         Rename
       </WizMenuItem>
     </MenuList>,
+  ],
+  [
+    "WizPricingTable",
+    <WizPricingTable quantity={bad} announce={bad}>
+      <WizPricingTier range={bad} price={bad} />
+      <WizPricingTier range={undefined as never} price="$1" active={bad} />
+    </WizPricingTable>,
   ],
   ["WizProgressBar", <WizProgressBar value={50} variant={bad} size={bad} aria-label="Done" />],
   ["WizSearchBar", <WizSearchBar placeholder="Search" size={bad} />],

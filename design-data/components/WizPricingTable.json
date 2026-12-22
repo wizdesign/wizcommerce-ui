@@ -1,0 +1,424 @@
+{
+  "name": "WizPricingTable",
+  "id": "1031:2",
+  "page": "1028:3",
+  "docsId": "60103:658579",
+  "description": "Volume pricing for a product: one WizPricingTier per quantity range, left to right from smallest to largest. Tiers is a slot that takes WizPricingTier only; set the tier that matches the current quantity to State=Active.",
+  "note": "Lone component with a Tiers slot. Tiers=3 and Tiers=6 are the doc instances \"3 tiers\" and \"6 tiers, last Active\".",
+  "defs": {
+    "Tiers": {
+      "type": "VARIANT",
+      "default": "5",
+      "options": [
+        "5",
+        "3",
+        "6"
+      ]
+    }
+  },
+  "variants": [
+    {
+      "name": "Tiers=5",
+      "id": "1031:2",
+      "props": {
+        "Tiers": "5"
+      },
+      "tree": {
+        "n": "WizPricingTable",
+        "t": "COMPONENT",
+        "w": 375,
+        "h": 58,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 0,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "HUG/HUG",
+        "bound": {
+          "itemSpacing": "spacing/component/none",
+          "topLeftRadius": "shape/radius/xs"
+        },
+        "radius": 2,
+        "clip": true,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "Tiers",
+            "t": "SLOT",
+            "w": 375,
+            "h": 58,
+            "x": 0,
+            "y": 0,
+            "props": {
+              "slotContentId": "Tiers"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/none"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "WizPricingTier",
+                "t": "INSTANCE",
+                "w": 75,
+                "h": 58,
+                "x": 0,
+                "y": 0,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    16,
+                    8,
+                    16
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "paddingTop": "spacing/2",
+                  "paddingRight": "spacing/4",
+                  "paddingBottom": "spacing/2",
+                  "paddingLeft": "spacing/4",
+                  "itemSpacing": "spacing/1"
+                },
+                "clip": true,
+                "fills": [
+                  {
+                    "c": "#fafaf9",
+                    "v": "palette/background/canvas"
+                  }
+                ],
+                "strokes": [
+                  {
+                    "c": "#333333",
+                    "v": "palette/border/bold"
+                  }
+                ],
+                "stroke": {
+                  "w": 1,
+                  "align": "INSIDE"
+                },
+                "main": "WizPricingTier / State=Active"
+              },
+              {
+                "n": "WizPricingTier",
+                "t": "INSTANCE",
+                "w": 77,
+                "h": 58,
+                "x": 75,
+                "y": 0,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    16,
+                    8,
+                    16
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "paddingTop": "spacing/2",
+                  "paddingRight": "spacing/4",
+                  "paddingBottom": "spacing/2",
+                  "paddingLeft": "spacing/4",
+                  "itemSpacing": "spacing/1"
+                },
+                "clip": true,
+                "strokes": [
+                  {
+                    "c": "#e2e2e0",
+                    "v": "palette/border/default"
+                  }
+                ],
+                "stroke": {
+                  "w": [
+                    1,
+                    1,
+                    1,
+                    0
+                  ],
+                  "align": "INSIDE"
+                },
+                "main": "WizPricingTier / State=Default"
+              },
+              {
+                "n": "WizPricingTier",
+                "t": "INSTANCE",
+                "w": 78,
+                "h": 58,
+                "x": 152,
+                "y": 0,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    16,
+                    8,
+                    16
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "paddingTop": "spacing/2",
+                  "paddingRight": "spacing/4",
+                  "paddingBottom": "spacing/2",
+                  "paddingLeft": "spacing/4",
+                  "itemSpacing": "spacing/1"
+                },
+                "clip": true,
+                "strokes": [
+                  {
+                    "c": "#e2e2e0",
+                    "v": "palette/border/default"
+                  }
+                ],
+                "stroke": {
+                  "w": [
+                    1,
+                    1,
+                    1,
+                    0
+                  ],
+                  "align": "INSIDE"
+                },
+                "main": "WizPricingTier / State=Default"
+              },
+              {
+                "n": "WizPricingTier",
+                "t": "INSTANCE",
+                "w": 78,
+                "h": 58,
+                "x": 230,
+                "y": 0,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    16,
+                    8,
+                    16
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "paddingTop": "spacing/2",
+                  "paddingRight": "spacing/4",
+                  "paddingBottom": "spacing/2",
+                  "paddingLeft": "spacing/4",
+                  "itemSpacing": "spacing/1"
+                },
+                "clip": true,
+                "strokes": [
+                  {
+                    "c": "#e2e2e0",
+                    "v": "palette/border/default"
+                  }
+                ],
+                "stroke": {
+                  "w": [
+                    1,
+                    1,
+                    1,
+                    0
+                  ],
+                  "align": "INSIDE"
+                },
+                "main": "WizPricingTier / State=Default"
+              },
+              {
+                "n": "WizPricingTier",
+                "t": "INSTANCE",
+                "w": 67,
+                "h": 58,
+                "x": 308,
+                "y": 0,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    16,
+                    8,
+                    16
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "paddingTop": "spacing/2",
+                  "paddingRight": "spacing/4",
+                  "paddingBottom": "spacing/2",
+                  "paddingLeft": "spacing/4",
+                  "itemSpacing": "spacing/1"
+                },
+                "clip": true,
+                "strokes": [
+                  {
+                    "c": "#e2e2e0",
+                    "v": "palette/border/default"
+                  }
+                ],
+                "stroke": {
+                  "w": [
+                    1,
+                    1,
+                    1,
+                    0
+                  ],
+                  "align": "INSIDE"
+                },
+                "main": "WizPricingTier / State=Default"
+              }
+            ]
+          }
+        ]
+      },
+      "tiers": [
+        {
+          "w": 75,
+          "v": "Active",
+          "txt": "1–200 | $12.00"
+        },
+        {
+          "w": 77,
+          "v": "Default",
+          "txt": "201–300 | $11.40"
+        },
+        {
+          "w": 78,
+          "v": "Default",
+          "txt": "301–400 | $10.80"
+        },
+        {
+          "w": 78,
+          "v": "Default",
+          "txt": "401–500 | $10.20"
+        },
+        {
+          "w": 67,
+          "v": "Default",
+          "txt": "501+ | $9.60"
+        }
+      ]
+    },
+    {
+      "name": "Tiers=3",
+      "id": "I60691:618439;60468:235;60691:619549",
+      "props": {
+        "Tiers": "3"
+      },
+      "tree": {
+        "n": "WizPricingTable",
+        "t": "INSTANCE",
+        "w": 215,
+        "h": 58
+      },
+      "tiers": [
+        {
+          "w": 75,
+          "v": "Active",
+          "txt": "1–49 | $14.00"
+        },
+        {
+          "w": 71,
+          "v": "Default",
+          "txt": "50–199 | $12.50"
+        },
+        {
+          "w": 69,
+          "v": "Default",
+          "txt": "200+ | $11.00"
+        }
+      ]
+    },
+    {
+      "name": "Tiers=6",
+      "id": "I60691:618439;60468:235;60691:619841",
+      "props": {
+        "Tiers": "6"
+      },
+      "tree": {
+        "n": "WizPricingTable",
+        "t": "INSTANCE",
+        "w": 451,
+        "h": 58
+      },
+      "tiers": [
+        {
+          "w": 72,
+          "v": "Default",
+          "txt": "1–24 | $16.00"
+        },
+        {
+          "w": 72,
+          "v": "Default",
+          "txt": "25–99 | $15.00"
+        },
+        {
+          "w": 74,
+          "v": "Default",
+          "txt": "100–199 | $13.80"
+        },
+        {
+          "w": 80,
+          "v": "Default",
+          "txt": "200–399 | $12.60"
+        },
+        {
+          "w": 79,
+          "v": "Default",
+          "txt": "400–799 | $11.40"
+        },
+        {
+          "w": 74,
+          "v": "Active",
+          "txt": "800+ | $10.20"
+        }
+      ]
+    }
+  ],
+  "docs": null
+}
