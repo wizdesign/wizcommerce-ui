@@ -1,0 +1,2346 @@
+{
+ "page": "680:2",
+ "docsId": "60717:7817",
+ "name": "WizSearchBar",
+ "id": "696:30",
+ "description": "Product search input. Sizes md (40) and sm (32). States: default, hover, focused, filled, disabled. Border is border/strong (3.37:1 on surface) at rest, hover and filled — same as WizInput; focused swaps it for a 2px border/focus border drawn inside the bar (no outer ring, so it fits tight spots like the Filter dropdown). ImageSuggestion adds the visual-search entry point (md only); the ImageSuggestion=false md variants are deprecated. Placeholder and Value are text properties.",
+ "defs": {
+  "Placeholder": {
+   "type": "TEXT",
+   "default": "Search products"
+  },
+  "Value": {
+   "type": "TEXT",
+   "default": "Velvet accent chair"
+  },
+  "Image suggestion": {
+   "type": "BOOLEAN",
+   "default": true
+  },
+  "Size": {
+   "type": "VARIANT",
+   "default": "md",
+   "options": [
+    "md",
+    "sm"
+   ]
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "default",
+   "options": [
+    "default",
+    "hover",
+    "focused",
+    "filled",
+    "disabled"
+   ]
+  },
+  "ImageSuggestion": {
+   "type": "VARIANT",
+   "default": "true",
+   "options": [
+    "true",
+    "false"
+   ]
+  }
+ },
+ "variants": [
+  {
+   "name": "Size=md, State=default, ImageSuggestion=true",
+   "id": "696:2",
+   "props": {
+    "Size": "md",
+    "State": "default",
+    "ImageSuggestion": "true"
+   },
+   "tree": {
+    "n": "Size=md, State=default, ImageSuggestion=true",
+    "t": "COMPONENT",
+    "w": 340,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      16,
+      0,
+      16
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/lg",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/lg",
+     "itemSpacing": "spacing/component/sm",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#8c8c8a",
+      "v": "palette/border/strong"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 267,
+      "h": 20,
+      "x": 16,
+      "y": 10,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/3"
+      },
+      "c": [
+       {
+        "n": "search",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 16,
+        "y": 10,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "search"
+       },
+       {
+        "n": "Placeholder",
+        "t": "TEXT",
+        "w": 235,
+        "h": 20,
+        "x": 48,
+        "y": 10,
+        "props": {
+         "characters": "Placeholder"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#6f6f6d",
+          "v": "palette/text/placeholder"
+         }
+        ],
+        "text": "Search products",
+        "style": "Text/SM/Regular",
+        "align": "LEFT",
+        "resize": "HEIGHT",
+        "truncate": 1
+       }
+      ]
+     },
+     {
+      "n": "Divider",
+      "t": "RECTANGLE",
+      "w": 1,
+      "h": 24,
+      "x": 291,
+      "y": 8,
+      "props": {
+       "visible": "Image suggestion"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ]
+     },
+     {
+      "n": "photo-spark",
+      "t": "INSTANCE",
+      "w": 24,
+      "h": 24,
+      "x": 300,
+      "y": 8,
+      "props": {
+       "visible": "Image suggestion"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "photo-spark"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=md, State=default, ImageSuggestion=false",
+   "id": "1179:9007",
+   "props": {
+    "Size": "md",
+    "State": "default",
+    "ImageSuggestion": "false"
+   },
+   "tree": {
+    "n": "Size=md, State=default, ImageSuggestion=false",
+    "t": "COMPONENT",
+    "w": 340,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      16,
+      0,
+      16
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/lg",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/lg",
+     "itemSpacing": "spacing/component/sm",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#8c8c8a",
+      "v": "palette/border/strong"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 308,
+      "h": 20,
+      "x": 16,
+      "y": 10,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/3"
+      },
+      "c": [
+       {
+        "n": "search",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 16,
+        "y": 10,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "search"
+       },
+       {
+        "n": "Placeholder",
+        "t": "TEXT",
+        "w": 276,
+        "h": 20,
+        "x": 48,
+        "y": 10,
+        "props": {
+         "characters": "Placeholder"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#6f6f6d",
+          "v": "palette/text/placeholder"
+         }
+        ],
+        "text": "Search products",
+        "style": "Text/SM/Regular",
+        "align": "LEFT",
+        "resize": "HEIGHT",
+        "truncate": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=md, State=hover, ImageSuggestion=true",
+   "id": "696:8",
+   "props": {
+    "Size": "md",
+    "State": "hover",
+    "ImageSuggestion": "true"
+   },
+   "tree": {
+    "n": "Size=md, State=hover, ImageSuggestion=true",
+    "t": "COMPONENT",
+    "w": 340,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      16,
+      0,
+      16
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/lg",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/lg",
+     "itemSpacing": "spacing/component/sm",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#fafaf9",
+      "v": "palette/background/canvas"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#8c8c8a",
+      "v": "palette/border/strong"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 267,
+      "h": 20,
+      "x": 16,
+      "y": 10,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/3"
+      },
+      "c": [
+       {
+        "n": "search",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 16,
+        "y": 10,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "search"
+       },
+       {
+        "n": "Placeholder",
+        "t": "TEXT",
+        "w": 235,
+        "h": 20,
+        "x": 48,
+        "y": 10,
+        "props": {
+         "characters": "Placeholder"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#6f6f6d",
+          "v": "palette/text/placeholder"
+         }
+        ],
+        "text": "Search products",
+        "style": "Text/SM/Regular",
+        "align": "LEFT",
+        "resize": "HEIGHT",
+        "truncate": 1
+       }
+      ]
+     },
+     {
+      "n": "Divider",
+      "t": "RECTANGLE",
+      "w": 1,
+      "h": 24,
+      "x": 291,
+      "y": 8,
+      "props": {
+       "visible": "Image suggestion"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ]
+     },
+     {
+      "n": "photo-spark",
+      "t": "INSTANCE",
+      "w": 24,
+      "h": 24,
+      "x": 300,
+      "y": 8,
+      "props": {
+       "visible": "Image suggestion"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "photo-spark"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=md, State=hover, ImageSuggestion=false",
+   "id": "1179:9013",
+   "props": {
+    "Size": "md",
+    "State": "hover",
+    "ImageSuggestion": "false"
+   },
+   "tree": {
+    "n": "Size=md, State=hover, ImageSuggestion=false",
+    "t": "COMPONENT",
+    "w": 340,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      16,
+      0,
+      16
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/lg",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/lg",
+     "itemSpacing": "spacing/component/sm",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#fafaf9",
+      "v": "palette/background/canvas"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#8c8c8a",
+      "v": "palette/border/strong"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 308,
+      "h": 20,
+      "x": 16,
+      "y": 10,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/3"
+      },
+      "c": [
+       {
+        "n": "search",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 16,
+        "y": 10,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "search"
+       },
+       {
+        "n": "Placeholder",
+        "t": "TEXT",
+        "w": 276,
+        "h": 20,
+        "x": 48,
+        "y": 10,
+        "props": {
+         "characters": "Placeholder"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#6f6f6d",
+          "v": "palette/text/placeholder"
+         }
+        ],
+        "text": "Search products",
+        "style": "Text/SM/Regular",
+        "align": "LEFT",
+        "resize": "HEIGHT",
+        "truncate": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=md, State=focused, ImageSuggestion=true",
+   "id": "696:14",
+   "props": {
+    "Size": "md",
+    "State": "focused",
+    "ImageSuggestion": "true"
+   },
+   "tree": {
+    "n": "Size=md, State=focused, ImageSuggestion=true",
+    "t": "COMPONENT",
+    "w": 340,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      16,
+      0,
+      16
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/lg",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/lg",
+     "itemSpacing": "spacing/component/sm",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#1450d2",
+      "v": "palette/border/focus"
+     }
+    ],
+    "stroke": {
+     "w": 2,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 267,
+      "h": 20,
+      "x": 16,
+      "y": 10,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/3"
+      },
+      "c": [
+       {
+        "n": "search",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 16,
+        "y": 10,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "search"
+       },
+       {
+        "n": "Placeholder",
+        "t": "TEXT",
+        "w": 235,
+        "h": 20,
+        "x": 48,
+        "y": 10,
+        "props": {
+         "characters": "Placeholder"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#6f6f6d",
+          "v": "palette/text/placeholder"
+         }
+        ],
+        "text": "Search products",
+        "style": "Text/SM/Regular",
+        "align": "LEFT",
+        "resize": "HEIGHT",
+        "truncate": 1
+       }
+      ]
+     },
+     {
+      "n": "Divider",
+      "t": "RECTANGLE",
+      "w": 1,
+      "h": 24,
+      "x": 291,
+      "y": 8,
+      "props": {
+       "visible": "Image suggestion"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ]
+     },
+     {
+      "n": "photo-spark",
+      "t": "INSTANCE",
+      "w": 24,
+      "h": 24,
+      "x": 300,
+      "y": 8,
+      "props": {
+       "visible": "Image suggestion"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "photo-spark"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=md, State=focused, ImageSuggestion=false",
+   "id": "1179:9019",
+   "props": {
+    "Size": "md",
+    "State": "focused",
+    "ImageSuggestion": "false"
+   },
+   "tree": {
+    "n": "Size=md, State=focused, ImageSuggestion=false",
+    "t": "COMPONENT",
+    "w": 340,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      16,
+      0,
+      16
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/lg",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/lg",
+     "itemSpacing": "spacing/component/sm",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#1450d2",
+      "v": "palette/border/focus"
+     }
+    ],
+    "stroke": {
+     "w": 2,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 308,
+      "h": 20,
+      "x": 16,
+      "y": 10,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/3"
+      },
+      "c": [
+       {
+        "n": "search",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 16,
+        "y": 10,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "search"
+       },
+       {
+        "n": "Placeholder",
+        "t": "TEXT",
+        "w": 276,
+        "h": 20,
+        "x": 48,
+        "y": 10,
+        "props": {
+         "characters": "Placeholder"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#6f6f6d",
+          "v": "palette/text/placeholder"
+         }
+        ],
+        "text": "Search products",
+        "style": "Text/SM/Regular",
+        "align": "LEFT",
+        "resize": "HEIGHT",
+        "truncate": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=md, State=filled, ImageSuggestion=true",
+   "id": "696:20",
+   "props": {
+    "Size": "md",
+    "State": "filled",
+    "ImageSuggestion": "true"
+   },
+   "tree": {
+    "n": "Size=md, State=filled, ImageSuggestion=true",
+    "t": "COMPONENT",
+    "w": 340,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      16,
+      0,
+      16
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/lg",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/lg",
+     "itemSpacing": "spacing/component/sm",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#8c8c8a",
+      "v": "palette/border/strong"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 235,
+      "h": 20,
+      "x": 16,
+      "y": 10,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/3"
+      },
+      "c": [
+       {
+        "n": "search",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 16,
+        "y": 10,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "search"
+       },
+       {
+        "n": "Value",
+        "t": "TEXT",
+        "w": 203,
+        "h": 20,
+        "x": 48,
+        "y": 10,
+        "props": {
+         "characters": "Value"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "Velvet accent chair",
+        "style": "Text/SM/Regular",
+        "align": "LEFT",
+        "resize": "HEIGHT",
+        "truncate": 1
+       }
+      ]
+     },
+     {
+      "n": "Clear",
+      "t": "INSTANCE",
+      "w": 24,
+      "h": 24,
+      "x": 259,
+      "y": 8,
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "x"
+     },
+     {
+      "n": "Divider",
+      "t": "RECTANGLE",
+      "w": 1,
+      "h": 24,
+      "x": 291,
+      "y": 8,
+      "props": {
+       "visible": "Image suggestion"
+      },
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ]
+     },
+     {
+      "n": "photo-spark",
+      "t": "INSTANCE",
+      "w": 24,
+      "h": 24,
+      "x": 300,
+      "y": 8,
+      "props": {
+       "visible": "Image suggestion"
+      },
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "photo-spark"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=md, State=filled, ImageSuggestion=false",
+   "id": "1179:9025",
+   "props": {
+    "Size": "md",
+    "State": "filled",
+    "ImageSuggestion": "false"
+   },
+   "tree": {
+    "n": "Size=md, State=filled, ImageSuggestion=false",
+    "t": "COMPONENT",
+    "w": 340,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      16,
+      0,
+      16
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/lg",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/lg",
+     "itemSpacing": "spacing/component/sm",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#8c8c8a",
+      "v": "palette/border/strong"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 276,
+      "h": 20,
+      "x": 16,
+      "y": 10,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/3"
+      },
+      "c": [
+       {
+        "n": "search",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 16,
+        "y": 10,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "search"
+       },
+       {
+        "n": "Value",
+        "t": "TEXT",
+        "w": 244,
+        "h": 20,
+        "x": 48,
+        "y": 10,
+        "props": {
+         "characters": "Value"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "Velvet accent chair",
+        "style": "Text/SM/Regular",
+        "align": "LEFT",
+        "resize": "HEIGHT",
+        "truncate": 1
+       }
+      ]
+     },
+     {
+      "n": "Clear",
+      "t": "INSTANCE",
+      "w": 24,
+      "h": 24,
+      "x": 300,
+      "y": 8,
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "x"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=sm, State=default, ImageSuggestion=false",
+   "id": "1502:86",
+   "props": {
+    "Size": "sm",
+    "State": "default",
+    "ImageSuggestion": "false"
+   },
+   "tree": {
+    "n": "Size=sm, State=default, ImageSuggestion=false",
+    "t": "COMPONENT",
+    "w": 180,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      8,
+      0,
+      8
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/sm",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/sm",
+     "itemSpacing": "spacing/component/sm",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#8c8c8a",
+      "v": "palette/border/strong"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 164,
+      "h": 18,
+      "x": 8,
+      "y": 7,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/3"
+      },
+      "c": [
+       {
+        "n": "search",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 8,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "search"
+       },
+       {
+        "n": "Placeholder",
+        "t": "TEXT",
+        "w": 136,
+        "h": 18,
+        "x": 36,
+        "y": 7,
+        "props": {
+         "characters": "Placeholder"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#6f6f6d",
+          "v": "palette/text/placeholder"
+         }
+        ],
+        "text": "Search products",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "HEIGHT",
+        "truncate": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=sm, State=hover, ImageSuggestion=false",
+   "id": "1502:93",
+   "props": {
+    "Size": "sm",
+    "State": "hover",
+    "ImageSuggestion": "false"
+   },
+   "tree": {
+    "n": "Size=sm, State=hover, ImageSuggestion=false",
+    "t": "COMPONENT",
+    "w": 180,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      8,
+      0,
+      8
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/sm",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/sm",
+     "itemSpacing": "spacing/component/sm",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#fafaf9",
+      "v": "palette/background/canvas"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#8c8c8a",
+      "v": "palette/border/strong"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 164,
+      "h": 18,
+      "x": 8,
+      "y": 7,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/3"
+      },
+      "c": [
+       {
+        "n": "search",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 8,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "search"
+       },
+       {
+        "n": "Placeholder",
+        "t": "TEXT",
+        "w": 136,
+        "h": 18,
+        "x": 36,
+        "y": 7,
+        "props": {
+         "characters": "Placeholder"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#6f6f6d",
+          "v": "palette/text/placeholder"
+         }
+        ],
+        "text": "Search products",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "HEIGHT",
+        "truncate": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=sm, State=focused, ImageSuggestion=false",
+   "id": "1502:100",
+   "props": {
+    "Size": "sm",
+    "State": "focused",
+    "ImageSuggestion": "false"
+   },
+   "tree": {
+    "n": "Size=sm, State=focused, ImageSuggestion=false",
+    "t": "COMPONENT",
+    "w": 180,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      8,
+      0,
+      8
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/sm",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/sm",
+     "itemSpacing": "spacing/component/sm",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#1450d2",
+      "v": "palette/border/focus"
+     }
+    ],
+    "stroke": {
+     "w": 2,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 164,
+      "h": 18,
+      "x": 8,
+      "y": 7,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/3"
+      },
+      "c": [
+       {
+        "n": "search",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 8,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "search"
+       },
+       {
+        "n": "Placeholder",
+        "t": "TEXT",
+        "w": 136,
+        "h": 18,
+        "x": 36,
+        "y": 7,
+        "props": {
+         "characters": "Placeholder"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#6f6f6d",
+          "v": "palette/text/placeholder"
+         }
+        ],
+        "text": "Search products",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "HEIGHT",
+        "truncate": 1
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=sm, State=filled, ImageSuggestion=false",
+   "id": "1502:107",
+   "props": {
+    "Size": "sm",
+    "State": "filled",
+    "ImageSuggestion": "false"
+   },
+   "tree": {
+    "n": "Size=sm, State=filled, ImageSuggestion=false",
+    "t": "COMPONENT",
+    "w": 180,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      8,
+      0,
+      8
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/sm",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/sm",
+     "itemSpacing": "spacing/component/sm",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#ffffff",
+      "v": "palette/background/surface"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#8c8c8a",
+      "v": "palette/border/strong"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 140,
+      "h": 18,
+      "x": 8,
+      "y": 7,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/3"
+      },
+      "c": [
+       {
+        "n": "search",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 8,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "search"
+       },
+       {
+        "n": "Value",
+        "t": "TEXT",
+        "w": 112,
+        "h": 18,
+        "x": 36,
+        "y": 7,
+        "props": {
+         "characters": "Value"
+        },
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#0a0a0a",
+          "v": "palette/text/primary"
+         }
+        ],
+        "text": "Velvet accent chair",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "HEIGHT",
+        "truncate": 1
+       }
+      ]
+     },
+     {
+      "n": "Clear",
+      "t": "INSTANCE",
+      "w": 16,
+      "h": 16,
+      "x": 156,
+      "y": 8,
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "x"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=md, State=disabled, ImageSuggestion=true",
+   "id": "60727:803583",
+   "props": {
+    "Size": "md",
+    "State": "disabled",
+    "ImageSuggestion": "true"
+   },
+   "tree": {
+    "n": "Size=md, State=disabled, ImageSuggestion=true",
+    "t": "COMPONENT",
+    "w": 340,
+    "h": 40,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      16,
+      0,
+      16
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/lg",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/lg",
+     "itemSpacing": "spacing/component/sm",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#fafaf9",
+      "v": "palette/background/canvas"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/border/disabled"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 267,
+      "h": 20,
+      "x": 16,
+      "y": 10,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/3"
+      },
+      "c": [
+       {
+        "n": "search",
+        "t": "INSTANCE",
+        "w": 20,
+        "h": 20,
+        "x": 16,
+        "y": 10,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "search"
+       },
+       {
+        "n": "Placeholder",
+        "t": "TEXT",
+        "w": 235,
+        "h": 20,
+        "x": 48,
+        "y": 10,
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#b4b4b2",
+          "v": "palette/text/disabled"
+         }
+        ],
+        "text": "Search products",
+        "style": "Text/SM/Regular",
+        "align": "LEFT",
+        "resize": "HEIGHT",
+        "truncate": 1
+       }
+      ]
+     },
+     {
+      "n": "Divider",
+      "t": "RECTANGLE",
+      "w": 1,
+      "h": 24,
+      "x": 291,
+      "y": 8,
+      "sizing": "FIXED/FIXED",
+      "fills": [
+       {
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ]
+     },
+     {
+      "n": "photo-spark",
+      "t": "INSTANCE",
+      "w": 24,
+      "h": 24,
+      "x": 300,
+      "y": 8,
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "photo-spark"
+     }
+    ]
+   }
+  },
+  {
+   "name": "Size=sm, State=disabled, ImageSuggestion=false",
+   "id": "60727:803598",
+   "props": {
+    "Size": "sm",
+    "State": "disabled",
+    "ImageSuggestion": "false"
+   },
+   "tree": {
+    "n": "Size=sm, State=disabled, ImageSuggestion=false",
+    "t": "COMPONENT",
+    "w": 180,
+    "h": 32,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      8,
+      0,
+      8
+     ],
+     "gap": 8,
+     "main": "MIN",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/sm",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/sm",
+     "itemSpacing": "spacing/component/sm",
+     "topLeftRadius": "shape/radius/xs",
+     "topRightRadius": "shape/radius/xs",
+     "bottomLeftRadius": "shape/radius/xs",
+     "bottomRightRadius": "shape/radius/xs"
+    },
+    "radius": 2,
+    "fills": [
+     {
+      "c": "#fafaf9",
+      "v": "palette/background/canvas"
+     }
+    ],
+    "strokes": [
+     {
+      "c": "#e2e2e0",
+      "v": "palette/border/disabled"
+     }
+    ],
+    "stroke": {
+     "w": 1,
+     "align": "INSIDE"
+    },
+    "c": [
+     {
+      "n": "Content",
+      "t": "FRAME",
+      "w": 164,
+      "h": 18,
+      "x": 8,
+      "y": 7,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 12,
+       "main": "MIN",
+       "cross": "CENTER"
+      },
+      "sizing": "FILL/HUG",
+      "grow": 1,
+      "bound": {
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/none",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/none",
+       "itemSpacing": "spacing/3"
+      },
+      "c": [
+       {
+        "n": "search",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 8,
+        "y": 8,
+        "sizing": "FIXED/FIXED",
+        "clip": true,
+        "main": "search"
+       },
+       {
+        "n": "Placeholder",
+        "t": "TEXT",
+        "w": 136,
+        "h": 18,
+        "x": 36,
+        "y": 7,
+        "sizing": "FILL/HUG",
+        "grow": 1,
+        "fills": [
+         {
+          "c": "#b4b4b2",
+          "v": "palette/text/disabled"
+         }
+        ],
+        "text": "Search products",
+        "style": "Text/XS/Regular",
+        "align": "LEFT",
+        "resize": "HEIGHT",
+        "truncate": 1
+       }
+      ]
+     }
+    ]
+   }
+  }
+ ],
+ "docs": [
+  "56\t80\tComposed › Search & Filters",
+  "144\t64\tWizSearchBar",
+  "161\t892\tSearch products",
+  "213\t857\tBest sellers in brass",
+  "213\t1007\tReorder for Hollis",
+  "213\t1142\tUnder $300",
+  "230\t64\tProduct search input with a search icon, placeholder and an optional visual-search entry point. md (40) for page headers, sm (32) for toolbars and panels.",
+  "402\t64\tVariants",
+  "402\t168\tUses",
+  "402\t252\tMUI",
+  "402\t360\tUpdated",
+  "424\t168\t3,005",
+  "424\t252\tTextField",
+  "424\t360\t2 Dec, 2026",
+  "565\t608\tWizSearchBar is the product search input. One box everywhere: md in page headers and hero search, sm inside tables, toolbars and panels. It shows a placeholder or the typed query, with a Clear control and an optional visual-search entry on md.",
+  "601\t64\tOverview",
+  "779\t1054\tSearch products",
+  "782\t290\tSearch products",
+  "782\t678\tVelvet accent chair",
+  "820\t1018\tsm · toolbar",
+  "828\t242\tmd · page header",
+  "828\t630\tmd · filled",
+  "942\t88\tReal WizSearchBar instances (1×). md with the visual-search entry for page headers; sm for toolbars; filled with Clear.",
+  "1047\t97\tUse it when",
+  "1047\t765\tDon't use it for",
+  "1095\t125\tSearching a catalogue, customer list or order list from the page header: md.",
+  "1095\t793\tForm fields or single values: use WizInput.",
+  "1139\t125\tSearching inside a table, toolbar or side panel: sm (pair with the filter button as WizSearchFilter).",
+  "1139\t793\tFiltering one table column: use WizSearchFilter in the toolbar.",
+  "1183\t793\tAsking WizPilot a question: use the chat bar, not a search box.",
+  "1207\t125\tShowing the typed query back with a Clear control: State=filled.",
+  "1251\t125\tOffering search-by-image on product search: md with the Image suggestion boolean on.",
+  "1388\t116\tThe bar stretches; the states don’t move anything",
+  "1412\t116\tThe bar is resizable: Content fills, so stretch it to the container width. The outer sizes stay 40 px (md) and 32 px (sm) tall.",
+  "1615\t608\t2 sizes × 5 states (default, hover, focused, filled, disabled), plus an Image suggestion boolean on md. Same anatomy everywhere; only density changes.",
+  "1623\t64\tVariants",
+  "1777\t210\tSearch products",
+  "1777\t598\tSearch products",
+  "1777\t986\tSearch products",
+  "1823\t162\tdefault",
+  "1823\t550\thover",
+  "1823\t938\tfocused",
+  "1891\t210\tVelvet accent chair",
+  "1891\t598\tSearch products",
+  "1891\t986\tVelvet accent chair",
+  "1937\t162\tfilled",
+  "1937\t550\tdefault · no suggestion",
+  "1937\t938\tfilled · no suggestion",
+  "2024\t88\tSize md. Top row with the visual-search entry (Image suggestion on), bottom row with it off.",
+  "2159\t552\tSearch products",
+  "2159\t780\tSearch products",
+  "2200\t516\tdefault",
+  "2200\t744\thover",
+  "2265\t552\tSearch products",
+  "2265\t780\tVelvet accent chair",
+  "2306\t516\tfocused",
+  "2306\t744\tfilled",
+  "2393\t88\tSize sm — for toolbars and panels. No visual search at this size.",
+  "2592\t608\tShown as md · filled with the visual-search entry — the densest case. sm drops the divider and visual search and shrinks the icon to 16.",
+  "2600\t64\tAnatomy",
+  "2944\t598\tVelvet accent chair",
+  "3233\t88\tmd · filled · Image suggestion on — every part, 1×",
+  "3330\t89\tWIZSEARCHBAR · PARTS",
+  "3366\t125\tContainer",
+  "3367\t201\t340 × 40 (md) / 180 × 32 (sm)",
+  "3390\t125\tbackground/surface · 1 px border/strong · radius 2; 2 px border/focus when focused",
+  "3430\t125\tSearch icon",
+  "3431\t212\t20 px (md) / 16 px (sm)",
+  "3454\t125\ticon/secondary · fixed left, 16/10 px inset",
+  "3494\t125\tPlaceholder / Value",
+  "3495\t263\tText/SM (md) / Text/XS (sm)",
+  "3518\t125\ttext/placeholder when empty, text/primary when filled; fills the width",
+  "3558\t125\tClear",
+  "3559\t170\t24 px (md) / 16 px (sm)",
+  "3582\t125\tappears only in State=filled; clears the query",
+  "3622\t125\tDivider",
+  "3623\t181\t1 × 24 · border/hairline",
+  "3646\t125\tseparates the query area from visual search; md with Image suggestion on",
+  "3686\t125\tVisual search",
+  "3687\t223\t24 px · secondary/main",
+  "3710\t125\tImage suggestion entry point; opens search by image",
+  "3922\t608\tThree variant properties and two text properties. Set the query content through Placeholder and Value — never by editing layers.",
+  "3930\t64\tProperties",
+  "4031\t81\tProperty",
+  "4031\t301\tDefault",
+  "4031\t481\tWhat it does",
+  "4077\t81\tSize",
+  "4077\t481\tDensity: md 40 px for page headers, sm 32 px for toolbars",
+  "4078\t309\tmd · sm",
+  "4128\t81\tState",
+  "4128\t481\tInteraction state; filled shows the Value and the Clear control",
+  "4129\t309\tdefault · hover · focused · filled · disabled",
+  "4179\t81\tImage suggestion",
+  "4179\t481\tShows the visual-search entry on md; set it off instead of picking a variant",
+  "4180\t309\ttrue · false (boolean)",
+  "4230\t81\tPlaceholder",
+  "4230\t481\tPrompt shown while empty; name the scope",
+  "4231\t309\tSearch products",
+  "4281\t81\tValue",
+  "4281\t481\tThe typed query, mirrored exactly",
+  "4282\t309\tVelvet accent chair",
+  "4485\t608\tMeasured from the main components. Colours are identical in both sizes; only density changes.",
+  "4493\t64\tSpecs",
+  "4581\t64\tSize",
+  "4638\t81\tSize",
+  "4638\t281\tHeight × width",
+  "4638\t401\tPadding (H)",
+  "4638\t581\tGap",
+  "4638\t681\tRadius",
+  "4638\t961\tText",
+  "4638\t1161\tPreview",
+  "4681\t281\t40 × 340 · stretches",
+  "4691\t961\tText/SM/Regular · 14",
+  "4694\t1197\tSearch products",
+  "4746\t281\t32 × 180 · stretches",
+  "4756\t961\tText/XS/Regular · 12",
+  "4759\t1188\tSearch products",
+  "4840\t64\tColours by state",
+  "4897\t81\tState",
+  "4897\t321\tPreview",
+  "4897\t553\tFill",
+  "4897\t833\tText",
+  "4897\t1113\tBorder",
+  "4941\t81\tdefault",
+  "4941\t553\tbackground/surface",
+  "4941\t849\ttext/placeholder",
+  "4941\t1113\tborder/strong",
+  "4946\t347\tSearch products",
+  "4988\t81\thover",
+  "4988\t553\tbackground/canvas",
+  "4988\t849\ttext/placeholder",
+  "4988\t1113\tborder/strong",
+  "4993\t347\tSearch products",
+  "5035\t81\tfocused",
+  "5035\t553\tbackground/surface",
+  "5035\t849\ttext/placeholder",
+  "5035\t1113\tborder/focus",
+  "5040\t347\tSearch products",
+  "5082\t81\tfilled",
+  "5082\t553\tbackground/surface",
+  "5082\t849\ttext/primary",
+  "5082\t1113\tborder/strong",
+  "5087\t347\tVelvet accent chair",
+  "5157\t64\tParts that come and go",
+  "5214\t81\tPart",
+  "5214\t321\tPreview",
+  "5214\t553\tWhen it shows",
+  "5214\t833\tSpec",
+  "5214\t1113\tToken",
+  "5257\t81\tClear",
+  "5257\t553\tState=filled only",
+  "5257\t833\t24 px (md) / 16 px (sm)",
+  "5257\t1113\ticon/primary",
+  "5262\t345\tVelvet accent chair",
+  "5302\t81\tDivider",
+  "5302\t553\tmd + Image suggestion",
+  "5302\t833\t1 × 24",
+  "5302\t1113\tborder/hairline",
+  "5307\t345\tSearch products",
+  "5347\t81\tVisual search",
+  "5347\t553\tmd + Image suggestion",
+  "5347\t833\t24 px",
+  "5352\t345\tSearch products",
+  "5397\t64\tClear appears only when the bar has a value. Divider and Visual search exist only on md with Image suggestion on. Disabled drops the prototype wiring.",
+  "5457\t64\tColour tokens",
+  "5517\t125\tbackground/surface",
+  "5517\t457\tbackground/canvas",
+  "5517\t789\tborder/strong",
+  "5517\t1121\tborder/focus",
+  "5539\t125\tBar fill — default, focused, filled",
+  "5539\t457\tBar fill — hover",
+  "5539\t789\tBorder: default, hover, filled",
+  "5539\t1121\tBorder — focused, 2 px",
+  "5605\t125\ttext/placeholder",
+  "5605\t457\ttext/primary",
+  "5605\t789\ticon/secondary",
+  "5605\t1121\ticon/primary",
+  "5627\t125\tPlaceholder text",
+  "5627\t457\tTyped value",
+  "5627\t789\tSearch icon",
+  "5627\t1121\tClear icon",
+  "5693\t125\tborder/hairline",
+  "5693\t457\tsecondary/main",
+  "5715\t125\tDivider before visual search",
+  "5715\t457\tVisual-search icon",
+  "5916\t608\tChecked against WCAG 2.2 AA in light mode. Text pairs need 4.5:1, icons and borders 3:1, targets 24 × 24.",
+  "5924\t64\tAccessibility",
+  "6012\t64\tContrast",
+  "6069\t81\tPair",
+  "6069\t393\tForeground",
+  "6069\t613\tBackground",
+  "6069\t833\tRatio",
+  "6069\t993\tNeeds",
+  "6069\t1153\tResult",
+  "6115\t81\tPlaceholder on bar",
+  "6115\t833\t5.04:1",
+  "6115\t993\t4.5:1",
+  "6116\t401\ttext/placeholder",
+  "6116\t621\tbackground/surface",
+  "6117\t1161\tPass",
+  "6166\t81\tTyped value on bar",
+  "6166\t833\t19.80:1",
+  "6166\t993\t4.5:1",
+  "6167\t401\ttext/primary",
+  "6167\t621\tbackground/surface",
+  "6168\t1161\tPass",
+  "6217\t81\tPlaceholder on hover fill",
+  "6217\t833\t4.82:1",
+  "6217\t993\t4.5:1",
+  "6218\t401\ttext/placeholder",
+  "6218\t621\tbackground/canvas",
+  "6219\t1161\tPass",
+  "6268\t81\tSearch icon",
+  "6268\t833\t7.80:1",
+  "6268\t993\t3:1",
+  "6269\t401\ticon/secondary",
+  "6269\t621\tbackground/surface",
+  "6270\t1161\tPass",
+  "6319\t81\tClear icon",
+  "6319\t833\t19.80:1",
+  "6319\t993\t3:1",
+  "6320\t401\ticon/primary",
+  "6320\t621\tbackground/surface",
+  "6321\t1161\tPass",
+  "6370\t81\tVisual-search icon",
+  "6370\t833\t6.32:1",
+  "6370\t993\t3:1",
+  "6371\t401\tsecondary/main",
+  "6371\t621\tbackground/surface",
+  "6372\t1161\tPass",
+  "6421\t81\tResting border",
+  "6421\t833\t3.37:1",
+  "6421\t993\t3:1",
+  "6422\t401\tborder/strong",
+  "6422\t621\tbackground/surface",
+  "6423\t1161\tPass",
+  "6472\t81\tFocused border",
+  "6472\t833\t6.77:1",
+  "6472\t993\t3:1",
+  "6473\t401\tborder/focus",
+  "6473\t621\tbackground/surface",
+  "6474\t1161\tPass",
+  "6525\t64\tThe resting border is border/strong at 3.37 : 1, the same as WizInput, so the field's edge meets 1.4.11 on its own. Focus switches to a 2 px border/focus border inside the bar at 6.77 : 1.",
+  "6585\t64\tTarget size",
+  "6642\t81\tType",
+  "6642\t393\tSize",
+  "6642\t653\tNeeds (2.5.8)",
+  "6642\t913\tResult",
+  "6642\t1153\tNote",
+  "6687\t81\tWhole bar · md",
+  "6687\t393\t340 × 40",
+  "6687\t653\t24 × 24",
+  "6687\t1153\tStretches wider; height fixed",
+  "6689\t921\tPass",
+  "6736\t81\tWhole bar · sm",
+  "6736\t393\t180 × 32",
+  "6736\t653\t24 × 24",
+  "6736\t1153\tHeight 32 ≥ 24",
+  "6738\t921\tPass",
+  "6783\t1153\tsm Clear is 16 px — give it a 24 px hit area",
+  "6793\t81\tClear · md / sm",
+  "6793\t393\t24 / 16",
+  "6793\t653\t24 × 24",
+  "6795\t921\tAdvisory",
+  "6850\t81\tVisual search",
+  "6850\t393\t24 × 24",
+  "6850\t653\t24 × 24",
+  "6850\t1153\tmd only",
+  "6852\t921\tPass",
+  "6926\t64\tScreen readers and keyboard",
+  "6995\t89\tIt’s a search box.",
+  "6995\t423\tClear is a real button.",
+  "6995\t757\tAnnounce results.",
+  "6995\t1091\tVisual search is named.",
+  "7027\t89\tNative <input type=\"search\"> inside a role=\"search\" landmark. The accessible name comes from the placeholder plus an aria-label (\"Search products\"). Never a bare div.",
+  "7027\t423\tThe Clear control is a <button aria-label=\"Clear search\">. After clearing, keep focus in the input so the user can type again.",
+  "7027\t757\tAnnounce the result count in a polite live region (\"34 products\"). Don’t steal focus from the input while the user types.",
+  "7027\t1091\tThe visual-search entry is a separate <button aria-label=\"Search by image\">, reachable with Tab after the input. Keyboard: Esc clears, Enter submits.",
+  "7327\t64\tContent",
+  "7347\t608\tPlaceholder copy: say what the box searches, in two or three words, phrased as an action.",
+  "7428\t81\tRule",
+  "7428\t937\tDon’t",
+  "7471\t509\tSearch products",
+  "7471\t965\tSearch",
+  "7473\t81\tName the scope",
+  "7520\t509\tSearch customers",
+  "7520\t965\tCustomer search",
+  "7522\t81\tStart with the verb",
+  "7569\t509\tSearch orders",
+  "7569\t965\tSearch for any order by number, name or SKU",
+  "7571\t81\tKeep it short",
+  "7618\t509\tSearch products",
+  "7618\t965\tSearch Products…",
+  "7620\t81\tSentence case, no punctuation",
+  "7667\t509\tVelvet accent chair — as typed",
+  "7667\t965\tVELVET ACCENT CHAIR — re-cased",
+  "7669\t81\tValue mirrors the user",
+  "7880\t64\tUsage",
+  "7900\t608\tWhen to reach for WizSearchBar, and how to place it.",
+  "7968\t64\tWhich control",
+  "8025\t81\tYou need to",
+  "8025\t561\tUse",
+  "8068\t81\tSearch a catalogue or list from the page header",
+  "8068\t561\tWizSearchBar · md",
+  "8113\t81\tSearch rows inside a table, with column filters",
+  "8113\t561\tWizSearchFilter (sm bar + filter button)",
+  "8158\t81\tSearch by image on product search",
+  "8158\t561\tWizSearchBar · md + Image suggestion",
+  "8203\t81\tEnter or edit a form value",
+  "8203\t561\tWizInput",
+  "8248\t81\tPick one option from a fixed list",
+  "8248\t561\tWizDropdown",
+  "8293\t81\tFilter with a few visible choices",
+  "8293\t561\tWizCategoryPill / WizTab chips",
+  "8338\t81\tAsk a question in natural language",
+  "8338\t561\tWizPilot chat bar",
+  "8412\t64\tDo and don't",
+  "8551\t932\tSearch products",
+  "8579\t154\tSearch products",
+  "8607\t932\tSearch this page",
+  "8734\t781\tDon't",
+  "8762\t89\tStretch the bar to its container",
+  "8762\t757\tDon’t stack two search bars in one view",
+  "8794\t89\tContent fills, so the bar can take the full column width in a page header.",
+  "8794\t757\tOne view, one search. A second bar makes it unclear what either one searches.",
+  "8978\t264\tSearch customers",
+  "8978\t932\tType a product name, SKU or category to begin searching",
+  "9133\t781\tDon't",
+  "9161\t89\tName the scope in the placeholder",
+  "9161\t757\tDon’t write sentences in the placeholder",
+  "9193\t89\t\"Search customers\" tells the user what they will get before they type.",
+  "9193\t757\tThe placeholder is a prompt, not instructions — long copy truncates when the bar shrinks.",
+  "9377\t932\tSearch products",
+  "9378\t332\tSearch products",
+  "9532\t781\tDon't",
+  "9560\t89\tUse sm inside tables and toolbars",
+  "9560\t757\tDon’t use md inside a table toolbar",
+  "9592\t89\tsm matches 32 px toolbar controls; pair it with the filter button as WizSearchFilter.",
+  "9592\t757\tmd is 40 px tall and overpowers 32 px toolbar controls; it belongs in page headers.",
+  "9776\t264\tVelvet accent chair",
+  "9777\t1000\tSearch products",
+  "9931\t781\tDon't",
+  "9959\t89\tShow Clear whenever there is a value",
+  "9959\t757\tDon’t add the visual-search entry on sm",
+  "9991\t89\tState=filled keeps the query visible and one click from empty.",
+  "9991\t757\tThere is no room at 32 px — visual search is an md-only feature.",
+  "10175\t264\tSearch products",
+  "10175\t932\ttanya@wizcommerce.com",
+  "10330\t781\tDon't",
+  "10358\t89\tKeep visual search on product search",
+  "10358\t757\tDon’t use it as a form field",
+  "10390\t89\tThe camera entry makes sense where images identify the thing being searched.",
+  "10390\t757\tValues that get saved belong in WizInput with a label and helper text.",
+  "10610\t64\tKnown issues",
+  "10630\t608\tFound in the 2 Dec, 2026 review. Fixed items live in the changelog.",
+  "10714\t116\tRemove the old ImageSuggestion=false variants",
+  "10738\t116\tWaiting on WizPilot: 352 library instances still point at the md false variants. After you publish, accept the update in WizPilot and I’ll swap them to the boolean, then delete the 4 deprecated variants (marked in their descriptions).",
+  "10834\t64\tChangelog",
+  "10891\t81\tDate",
+  "10891\t261\tChange",
+  "10933\t81\t2 Dec, 2026",
+  "10933\t261\tRemoved dead variants State=KAI and State=duplicate (identical to default, 3 uses retargeted). Set is now 12 variants.",
+  "10978\t81\t2 Dec, 2026",
+  "10978\t261\tConverted every variant to auto layout — Content fills, bar is resizable. LINE dividers replaced with 1 × 24 rects.",
+  "11023\t81\t2 Dec, 2026",
+  "11023\t261\tAdded Placeholder and Value text properties; renamed layers (Content / Clear / Divider). Sample value is now “Velvet accent chair”.",
+  "11068\t81\t2 Dec, 2026",
+  "11068\t261\tPrototype wired: default → hover → focused → filled per size, smart-animate 150 ms. Description added.",
+  "11113\t81\t2 Dec, 2026",
+  "11113\t261\tImage suggestion boolean added on md; all 66 in-file instances of the md ImageSuggestion=false variants moved to true + boolean off.",
+  "11158\t81\t2 Dec, 2026",
+  "11158\t261\tState=disabled added (md + sm): background/canvas, border/disabled, text/icon disabled, no prototype wiring.",
+  "11203\t81\t2 Dec, 2026",
+  "11203\t261\tFocused border primary/main → border/focus (2.91 → 6.77 : 1).",
+  "11248\t261\t04 split into API (props contract + usage — what product teams write) and Source (packages/ui/src/WizSearchBar/WizSearchBar.tsx — React + MUI v5 + TypeScript, built from DS atoms + theme tokens, type-checked strict).",
+  "11258\t81\t2 Dec, 2026"
+ ],
+ "renderOverflow": {}
+}
