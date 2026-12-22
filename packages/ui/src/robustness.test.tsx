@@ -4,12 +4,14 @@ import { render } from "@testing-library/react";
 import type { ReactElement } from "react";
 import MenuList from "@mui/material/MenuList";
 import {
+  WizAccordion,
   WizActionChip,
   WizAvatar,
   WizBadge,
   WizButton,
   WizCardBrand,
   WizGraphLines,
+  WizGroupHeader,
   WizInput,
   WizDropdownMenu,
   WizMenuItem,
@@ -48,6 +50,16 @@ const cases: [string, ReactElement][] = [
   ],
   ["WizProgressBar", <WizProgressBar value={50} variant={bad} size={bad} aria-label="Done" />],
   ["WizSelectionBar", <WizSelectionBar layout={bad} count={Number.NaN} />],
+  [
+    "WizAccordion",
+    <WizAccordion
+      title="Shipping"
+      device={bad}
+      headingLevel={bad}
+      action={{ label: "Edit", onClick: () => {} }}
+    />,
+  ],
+  ["WizGroupHeader", <WizGroupHeader label="Today" count={bad} headingLevel={bad} />],
   ["WizSearchBar", <WizSearchBar placeholder="Search" size={bad} />],
   ["WizStatusIcon", <WizStatusIcon state={bad} />],
   ["WizStepperDot", <WizStepperDot state={bad} color={bad} />],
