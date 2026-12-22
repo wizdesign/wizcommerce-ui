@@ -16,6 +16,7 @@ import {
   WizDropdownMenu,
   WizMenuItem,
   WizProgressBar,
+  WizQuantityStepper,
   WizSearchBar,
   WizStatusIcon,
   WizStepperDot,
@@ -48,6 +49,17 @@ const cases: [string, ReactElement][] = [
     </MenuList>,
   ],
   ["WizProgressBar", <WizProgressBar value={50} variant={bad} size={bad} aria-label="Done" />],
+  [
+    "WizQuantityStepper",
+    <WizQuantityStepper
+      value={3}
+      productName="Sofa"
+      size={bad}
+      shape={bad}
+      min={-2}
+      step={0}
+    />,
+  ],
   [
     "WizAccordion",
     <WizAccordion
