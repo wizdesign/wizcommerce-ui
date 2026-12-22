@@ -1,0 +1,56 @@
+[
+  {
+    "variant": "Steps=2, Current=1",
+    "nodeId": "56202:106878",
+    "file": "steps-2-current-1.png",
+    "story": {
+      "title": "Molecules/WizStepper/Figma variants",
+      "name": "Steps=2, Current=1"
+    }
+  },
+  {
+    "variant": "Steps=2, Current=2",
+    "nodeId": "56202:106984",
+    "file": "steps-2-current-2.png",
+    "story": {
+      "title": "Molecules/WizStepper/Figma variants",
+      "name": "Steps=2, Current=2"
+    }
+  },
+  {
+    "variant": "Steps=4, Current=1",
+    "nodeId": "58845:570249",
+    "file": "steps-4-current-1.png",
+    "story": {
+      "title": "Molecules/WizStepper/Figma variants",
+      "name": "Steps=4, Current=1"
+    }
+  },
+  {
+    "variant": "Steps=4, Current=2",
+    "nodeId": "58845:570273",
+    "file": "steps-4-current-2.png",
+    "story": {
+      "title": "Molecules/WizStepper/Figma variants",
+      "name": "Steps=4, Current=2"
+    }
+  },
+  {
+    "variant": "Steps=4, Current=3",
+    "nodeId": "58845:570326",
+    "file": "steps-4-current-3.png",
+    "story": {
+      "title": "Molecules/WizStepper/Figma variants",
+      "name": "Steps=4, Current=3"
+    }
+  },
+  {
+    "variant": "Steps=4, Current=4",
+    "nodeId": "58845:570356",
+    "file": "steps-4-current-4.png",
+    "story": {
+      "title": "Molecules/WizStepper/Figma variants",
+      "name": "Steps=4, Current=4"
+    }
+  }
+]
