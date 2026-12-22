@@ -36,3 +36,4 @@ export * from "./WizUsageMeter";
 export * from "./WizVariantSwatch";
 export * from "./WizWaveform";
 export * from "./WizWeekDay";
+export * from "./WizWeekStrip";
