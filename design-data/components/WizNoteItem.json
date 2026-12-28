@@ -1,0 +1,2136 @@
+{
+  "name": "WizNoteItem",
+  "id": "56852:30441",
+  "page": "60623:452974",
+  "docsId": "60103:643586",
+  "description": "One note in a notes list: avatar, author, timestamp and the note. The menu (Edit, Delete) appears on hover or keyboard focus; its space is kept so the note never reflows. Editing turns the note into a field with Cancel and Save.",
+  "defs": {
+    "Author": {
+      "type": "TEXT",
+      "default": "Riya Sharma"
+    },
+    "Timestamp": {
+      "type": "TEXT",
+      "default": "28 Jul, 2026 · 16:05"
+    },
+    "Note": {
+      "type": "TEXT",
+      "default": "Asked for brass samples of the Preston line before the Q4 order."
+    },
+    "Edited": {
+      "type": "BOOLEAN",
+      "default": false
+    },
+    "Show menu": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "State": {
+      "type": "VARIANT",
+      "default": "Default",
+      "options": [
+        "Default",
+        "Hover",
+        "Editing",
+        "Focus"
+      ]
+    }
+  },
+  "variants": [
+    {
+      "name": "State=Default",
+      "id": "53982:181422",
+      "props": {
+        "State": "Default"
+      },
+      "tree": {
+        "n": "State=Default",
+        "t": "COMPONENT",
+        "w": 460,
+        "h": 102,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 12,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "itemSpacing": "spacing/component/md"
+        },
+        "clip": true,
+        "c": [
+          {
+            "n": "Avatar column",
+            "t": "FRAME",
+            "w": 36,
+            "h": 102,
+            "x": 0,
+            "y": 0,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/FILL",
+            "bound": {
+              "itemSpacing": "spacing/component/none"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "WizAvatar",
+                "t": "INSTANCE",
+                "w": 36,
+                "h": 36,
+                "x": 0,
+                "y": 0,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "topLeftRadius": "shape/radius/full",
+                  "topRightRadius": "shape/radius/full",
+                  "bottomLeftRadius": "shape/radius/full",
+                  "bottomRightRadius": "shape/radius/full"
+                },
+                "radius": 999,
+                "fills": [
+                  {
+                    "c": "#b9e3d2",
+                    "v": "palette/success/bg"
+                  }
+                ],
+                "main": "WizAvatar / Size=md, Type=initials, Color=Green",
+                "c": [
+                  {
+                    "n": "Initials",
+                    "t": "TEXT",
+                    "w": 16,
+                    "h": 18,
+                    "x": 10,
+                    "y": 9,
+                    "props": {
+                      "characters": "Initials"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#1a4331",
+                        "v": "palette/success/dark"
+                      }
+                    ],
+                    "text": "RS",
+                    "style": "Text/XS/Medium",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "n": "Content",
+            "t": "FRAME",
+            "w": 412,
+            "h": 102,
+            "x": 48,
+            "y": 0,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 12,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "bound": {
+              "itemSpacing": "spacing/component/md"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Header",
+                "t": "FRAME",
+                "w": 103,
+                "h": 42,
+                "x": 48,
+                "y": 0,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "HUG/HUG",
+                "c": [
+                  {
+                    "n": "Author",
+                    "t": "TEXT",
+                    "w": 81,
+                    "h": 20,
+                    "x": 48,
+                    "y": 0,
+                    "props": {
+                      "characters": "Author"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Riya Sharma",
+                    "style": "Text/SM/Medium",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Meta",
+                    "t": "FRAME",
+                    "w": 103,
+                    "h": 18,
+                    "x": 48,
+                    "y": 24,
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "gap": 4,
+                      "main": "MIN",
+                      "cross": "MIN"
+                    },
+                    "sizing": "HUG/HUG",
+                    "bound": {
+                      "itemSpacing": "spacing/component/xs"
+                    },
+                    "c": [
+                      {
+                        "n": "Timestamp",
+                        "t": "TEXT",
+                        "w": 103,
+                        "h": 18,
+                        "x": 48,
+                        "y": 24,
+                        "props": {
+                          "characters": "Timestamp"
+                        },
+                        "sizing": "HUG/HUG",
+                        "fills": [
+                          {
+                            "c": "#6f6f6d",
+                            "v": "palette/text/tertiary"
+                          }
+                        ],
+                        "text": "28 Jul, 2026 · 16:05",
+                        "style": "Text/XS/Regular",
+                        "align": "LEFT",
+                        "resize": "WIDTH_AND_HEIGHT"
+                      },
+                      {
+                        "n": "Edited",
+                        "t": "TEXT",
+                        "hidden": true,
+                        "w": 43,
+                        "h": 18,
+                        "x": 155,
+                        "y": 24,
+                        "props": {
+                          "visible": "Edited"
+                        },
+                        "sizing": "FIXED/FIXED",
+                        "fills": [
+                          {
+                            "c": "#6f6f6d",
+                            "v": "palette/text/tertiary"
+                          }
+                        ],
+                        "text": "· Edited",
+                        "style": "Text/XS/Regular",
+                        "align": "LEFT",
+                        "resize": "WIDTH_AND_HEIGHT"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "n": "Note row",
+                "t": "FRAME",
+                "w": 412,
+                "h": 48,
+                "x": 48,
+                "y": 54,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 8,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "FILL/HUG",
+                "bound": {
+                  "itemSpacing": "spacing/component/sm"
+                },
+                "c": [
+                  {
+                    "n": "Note",
+                    "t": "TEXT",
+                    "w": 372,
+                    "h": 48,
+                    "x": 48,
+                    "y": 54,
+                    "props": {
+                      "characters": "Note"
+                    },
+                    "sizing": "FILL/HUG",
+                    "grow": 1,
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Asked for brass samples of the Preston line before the Q4 order.",
+                    "style": "Text/MD/Regular",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  },
+                  {
+                    "n": "Menu",
+                    "t": "INSTANCE",
+                    "w": 32,
+                    "h": 32,
+                    "x": 428,
+                    "y": 54,
+                    "opacity": 0,
+                    "props": {
+                      "visible": "Show menu"
+                    },
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "gap": 4,
+                      "main": "CENTER",
+                      "cross": "CENTER"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "bound": {
+                      "itemSpacing": "spacing/component/xs",
+                      "topLeftRadius": "shape/radius/none",
+                      "topRightRadius": "shape/radius/none",
+                      "bottomLeftRadius": "shape/radius/none",
+                      "bottomRightRadius": "shape/radius/none"
+                    },
+                    "main": "WizButton / Type=Primary, Surface=Inverse, Size=sm, State=Default, Icon only=True",
+                    "c": [
+                      {
+                        "n": "icon-left",
+                        "t": "INSTANCE",
+                        "w": 16,
+                        "h": 16,
+                        "x": 436,
+                        "y": 62,
+                        "props": {
+                          "mainComponent": "Left icon"
+                        },
+                        "sizing": "FIXED/FIXED",
+                        "clip": true,
+                        "main": "dots-vertical"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Hover",
+      "id": "60623:460726",
+      "props": {
+        "State": "Hover"
+      },
+      "tree": {
+        "n": "State=Hover",
+        "t": "COMPONENT",
+        "w": 460,
+        "h": 102,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 12,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "itemSpacing": "spacing/component/md"
+        },
+        "clip": true,
+        "c": [
+          {
+            "n": "Avatar column",
+            "t": "FRAME",
+            "w": 36,
+            "h": 102,
+            "x": 0,
+            "y": 0,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/FILL",
+            "bound": {
+              "itemSpacing": "spacing/component/none"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "WizAvatar",
+                "t": "INSTANCE",
+                "w": 36,
+                "h": 36,
+                "x": 0,
+                "y": 0,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "topLeftRadius": "shape/radius/full",
+                  "topRightRadius": "shape/radius/full",
+                  "bottomLeftRadius": "shape/radius/full",
+                  "bottomRightRadius": "shape/radius/full"
+                },
+                "radius": 999,
+                "fills": [
+                  {
+                    "c": "#b9e3d2",
+                    "v": "palette/success/bg"
+                  }
+                ],
+                "main": "WizAvatar / Size=md, Type=initials, Color=Green",
+                "c": [
+                  {
+                    "n": "Initials",
+                    "t": "TEXT",
+                    "w": 16,
+                    "h": 18,
+                    "x": 10,
+                    "y": 9,
+                    "props": {
+                      "characters": "Initials"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#1a4331",
+                        "v": "palette/success/dark"
+                      }
+                    ],
+                    "text": "RS",
+                    "style": "Text/XS/Medium",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "n": "Content",
+            "t": "FRAME",
+            "w": 412,
+            "h": 102,
+            "x": 48,
+            "y": 0,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 12,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "bound": {
+              "itemSpacing": "spacing/component/md"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Header",
+                "t": "FRAME",
+                "w": 103,
+                "h": 42,
+                "x": 48,
+                "y": 0,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "HUG/HUG",
+                "c": [
+                  {
+                    "n": "Author",
+                    "t": "TEXT",
+                    "w": 81,
+                    "h": 20,
+                    "x": 48,
+                    "y": 0,
+                    "props": {
+                      "characters": "Author"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Riya Sharma",
+                    "style": "Text/SM/Medium",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Meta",
+                    "t": "FRAME",
+                    "w": 103,
+                    "h": 18,
+                    "x": 48,
+                    "y": 24,
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "gap": 4,
+                      "main": "MIN",
+                      "cross": "MIN"
+                    },
+                    "sizing": "HUG/HUG",
+                    "bound": {
+                      "itemSpacing": "spacing/component/xs"
+                    },
+                    "c": [
+                      {
+                        "n": "Timestamp",
+                        "t": "TEXT",
+                        "w": 103,
+                        "h": 18,
+                        "x": 48,
+                        "y": 24,
+                        "props": {
+                          "characters": "Timestamp"
+                        },
+                        "sizing": "HUG/HUG",
+                        "fills": [
+                          {
+                            "c": "#6f6f6d",
+                            "v": "palette/text/tertiary"
+                          }
+                        ],
+                        "text": "28 Jul, 2026 · 16:05",
+                        "style": "Text/XS/Regular",
+                        "align": "LEFT",
+                        "resize": "WIDTH_AND_HEIGHT"
+                      },
+                      {
+                        "n": "Edited",
+                        "t": "TEXT",
+                        "hidden": true,
+                        "w": 43,
+                        "h": 18,
+                        "x": 155,
+                        "y": 24,
+                        "props": {
+                          "visible": "Edited"
+                        },
+                        "sizing": "FIXED/FIXED",
+                        "fills": [
+                          {
+                            "c": "#6f6f6d",
+                            "v": "palette/text/tertiary"
+                          }
+                        ],
+                        "text": "· Edited",
+                        "style": "Text/XS/Regular",
+                        "align": "LEFT",
+                        "resize": "WIDTH_AND_HEIGHT"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "n": "Note row",
+                "t": "FRAME",
+                "w": 412,
+                "h": 48,
+                "x": 48,
+                "y": 54,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 8,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "FILL/HUG",
+                "bound": {
+                  "itemSpacing": "spacing/component/sm"
+                },
+                "c": [
+                  {
+                    "n": "Note",
+                    "t": "TEXT",
+                    "w": 372,
+                    "h": 48,
+                    "x": 48,
+                    "y": 54,
+                    "props": {
+                      "characters": "Note"
+                    },
+                    "sizing": "FILL/HUG",
+                    "grow": 1,
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Asked for brass samples of the Preston line before the Q4 order.",
+                    "style": "Text/MD/Regular",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  },
+                  {
+                    "n": "Menu",
+                    "t": "INSTANCE",
+                    "w": 32,
+                    "h": 32,
+                    "x": 428,
+                    "y": 54,
+                    "props": {
+                      "visible": "Show menu"
+                    },
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "gap": 4,
+                      "main": "CENTER",
+                      "cross": "CENTER"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "bound": {
+                      "itemSpacing": "spacing/component/xs",
+                      "topLeftRadius": "shape/radius/none",
+                      "topRightRadius": "shape/radius/none",
+                      "bottomLeftRadius": "shape/radius/none",
+                      "bottomRightRadius": "shape/radius/none"
+                    },
+                    "main": "WizButton / Type=Primary, Surface=Inverse, Size=sm, State=Default, Icon only=True",
+                    "c": [
+                      {
+                        "n": "icon-left",
+                        "t": "INSTANCE",
+                        "w": 16,
+                        "h": 16,
+                        "x": 436,
+                        "y": 62,
+                        "props": {
+                          "mainComponent": "Left icon"
+                        },
+                        "sizing": "FIXED/FIXED",
+                        "clip": true,
+                        "main": "dots-vertical"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Focus",
+      "id": "60680:342291",
+      "props": {
+        "State": "Focus"
+      },
+      "tree": {
+        "n": "State=Focus",
+        "t": "COMPONENT",
+        "w": 460,
+        "h": 102,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 12,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "itemSpacing": "spacing/component/md"
+        },
+        "c": [
+          {
+            "n": "Avatar column",
+            "t": "FRAME",
+            "w": 36,
+            "h": 102,
+            "x": 0,
+            "y": 0,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/FILL",
+            "bound": {
+              "itemSpacing": "spacing/component/none"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "WizAvatar",
+                "t": "INSTANCE",
+                "w": 36,
+                "h": 36,
+                "x": 0,
+                "y": 0,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "topLeftRadius": "shape/radius/full",
+                  "topRightRadius": "shape/radius/full",
+                  "bottomLeftRadius": "shape/radius/full",
+                  "bottomRightRadius": "shape/radius/full"
+                },
+                "radius": 999,
+                "fills": [
+                  {
+                    "c": "#b9e3d2",
+                    "v": "palette/success/bg"
+                  }
+                ],
+                "main": "WizAvatar / Size=md, Type=initials, Color=Green",
+                "c": [
+                  {
+                    "n": "Initials",
+                    "t": "TEXT",
+                    "w": 16,
+                    "h": 18,
+                    "x": 10,
+                    "y": 9,
+                    "props": {
+                      "characters": "Initials"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#1a4331",
+                        "v": "palette/success/dark"
+                      }
+                    ],
+                    "text": "RS",
+                    "style": "Text/XS/Medium",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "n": "Content",
+            "t": "FRAME",
+            "w": 412,
+            "h": 102,
+            "x": 48,
+            "y": 0,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 12,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "bound": {
+              "itemSpacing": "spacing/component/md"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Header",
+                "t": "FRAME",
+                "w": 103,
+                "h": 42,
+                "x": 48,
+                "y": 0,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "HUG/HUG",
+                "c": [
+                  {
+                    "n": "Author",
+                    "t": "TEXT",
+                    "w": 81,
+                    "h": 20,
+                    "x": 48,
+                    "y": 0,
+                    "props": {
+                      "characters": "Author"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Riya Sharma",
+                    "style": "Text/SM/Medium",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Meta",
+                    "t": "FRAME",
+                    "w": 103,
+                    "h": 18,
+                    "x": 48,
+                    "y": 24,
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "gap": 4,
+                      "main": "MIN",
+                      "cross": "MIN"
+                    },
+                    "sizing": "HUG/HUG",
+                    "bound": {
+                      "itemSpacing": "spacing/component/xs"
+                    },
+                    "c": [
+                      {
+                        "n": "Timestamp",
+                        "t": "TEXT",
+                        "w": 103,
+                        "h": 18,
+                        "x": 48,
+                        "y": 24,
+                        "props": {
+                          "characters": "Timestamp"
+                        },
+                        "sizing": "HUG/HUG",
+                        "fills": [
+                          {
+                            "c": "#6f6f6d",
+                            "v": "palette/text/tertiary"
+                          }
+                        ],
+                        "text": "28 Jul, 2026 · 16:05",
+                        "style": "Text/XS/Regular",
+                        "align": "LEFT",
+                        "resize": "WIDTH_AND_HEIGHT"
+                      },
+                      {
+                        "n": "Edited",
+                        "t": "TEXT",
+                        "hidden": true,
+                        "w": 43,
+                        "h": 18,
+                        "x": 155,
+                        "y": 24,
+                        "props": {
+                          "visible": "Edited"
+                        },
+                        "sizing": "FIXED/FIXED",
+                        "fills": [
+                          {
+                            "c": "#6f6f6d",
+                            "v": "palette/text/tertiary"
+                          }
+                        ],
+                        "text": "· Edited",
+                        "style": "Text/XS/Regular",
+                        "align": "LEFT",
+                        "resize": "WIDTH_AND_HEIGHT"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "n": "Note row",
+                "t": "FRAME",
+                "w": 412,
+                "h": 48,
+                "x": 48,
+                "y": 54,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 8,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "FILL/HUG",
+                "bound": {
+                  "itemSpacing": "spacing/component/sm"
+                },
+                "c": [
+                  {
+                    "n": "Note",
+                    "t": "TEXT",
+                    "w": 372,
+                    "h": 48,
+                    "x": 48,
+                    "y": 54,
+                    "props": {
+                      "characters": "Note"
+                    },
+                    "sizing": "FILL/HUG",
+                    "grow": 1,
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Asked for brass samples of the Preston line before the Q4 order.",
+                    "style": "Text/MD/Regular",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  },
+                  {
+                    "n": "Menu",
+                    "t": "INSTANCE",
+                    "w": 32,
+                    "h": 32,
+                    "x": 428,
+                    "y": 54,
+                    "props": {
+                      "visible": "Show menu"
+                    },
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "gap": 4,
+                      "main": "CENTER",
+                      "cross": "CENTER"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "bound": {
+                      "itemSpacing": "spacing/component/xs",
+                      "topLeftRadius": "shape/radius/none",
+                      "topRightRadius": "shape/radius/none",
+                      "bottomLeftRadius": "shape/radius/none",
+                      "bottomRightRadius": "shape/radius/none"
+                    },
+                    "main": "WizButton / Type=Primary, Surface=Inverse, Size=sm, State=Default, Icon only=True",
+                    "c": [
+                      {
+                        "n": "icon-left",
+                        "t": "INSTANCE",
+                        "w": 16,
+                        "h": 16,
+                        "x": 436,
+                        "y": 62,
+                        "props": {
+                          "mainComponent": "Left icon"
+                        },
+                        "sizing": "FIXED/FIXED",
+                        "clip": true,
+                        "main": "dots-vertical"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "n": "focus-ring",
+            "t": "RECTANGLE",
+            "w": 476,
+            "h": 118,
+            "x": -8,
+            "y": -8,
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "bound": {
+              "topLeftRadius": "shape/radius/sm",
+              "topRightRadius": "shape/radius/sm",
+              "bottomLeftRadius": "shape/radius/sm",
+              "bottomRightRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "strokes": [
+              {
+                "c": "#1450d2",
+                "v": "palette/border/focus"
+              }
+            ],
+            "stroke": {
+              "w": 2,
+              "align": "INSIDE"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Editing",
+      "id": "56852:30442",
+      "props": {
+        "State": "Editing"
+      },
+      "tree": {
+        "n": "State=Editing",
+        "t": "COMPONENT",
+        "w": 460,
+        "h": 120,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 12,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "itemSpacing": "spacing/component/md"
+        },
+        "clip": true,
+        "c": [
+          {
+            "n": "Avatar column",
+            "t": "FRAME",
+            "w": 36,
+            "h": 120,
+            "x": 0,
+            "y": 0,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/FILL",
+            "bound": {
+              "itemSpacing": "spacing/component/none"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "WizAvatar",
+                "t": "INSTANCE",
+                "w": 36,
+                "h": 36,
+                "x": 0,
+                "y": 0,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "topLeftRadius": "shape/radius/full",
+                  "topRightRadius": "shape/radius/full",
+                  "bottomLeftRadius": "shape/radius/full",
+                  "bottomRightRadius": "shape/radius/full"
+                },
+                "radius": 999,
+                "fills": [
+                  {
+                    "c": "#b9e3d2",
+                    "v": "palette/success/bg"
+                  }
+                ],
+                "main": "WizAvatar / Size=md, Type=initials, Color=Green",
+                "c": [
+                  {
+                    "n": "Initials",
+                    "t": "TEXT",
+                    "w": 16,
+                    "h": 18,
+                    "x": 10,
+                    "y": 9,
+                    "props": {
+                      "characters": "Initials"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#1a4331",
+                        "v": "palette/success/dark"
+                      }
+                    ],
+                    "text": "RS",
+                    "style": "Text/XS/Medium",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "n": "Content",
+            "t": "FRAME",
+            "w": 412,
+            "h": 120,
+            "x": 48,
+            "y": 0,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 12,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "bound": {
+              "itemSpacing": "spacing/component/md"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Header",
+                "t": "FRAME",
+                "w": 103,
+                "h": 42,
+                "x": 48,
+                "y": 0,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "HUG/HUG",
+                "c": [
+                  {
+                    "n": "Author",
+                    "t": "TEXT",
+                    "w": 81,
+                    "h": 20,
+                    "x": 48,
+                    "y": 0,
+                    "props": {
+                      "characters": "Author"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Riya Sharma",
+                    "style": "Text/SM/Medium",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Meta",
+                    "t": "FRAME",
+                    "w": 103,
+                    "h": 18,
+                    "x": 48,
+                    "y": 24,
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "gap": 4,
+                      "main": "MIN",
+                      "cross": "MIN"
+                    },
+                    "sizing": "HUG/HUG",
+                    "bound": {
+                      "itemSpacing": "spacing/component/xs"
+                    },
+                    "c": [
+                      {
+                        "n": "Timestamp",
+                        "t": "TEXT",
+                        "w": 103,
+                        "h": 18,
+                        "x": 48,
+                        "y": 24,
+                        "props": {
+                          "characters": "Timestamp"
+                        },
+                        "sizing": "HUG/HUG",
+                        "fills": [
+                          {
+                            "c": "#6f6f6d",
+                            "v": "palette/text/tertiary"
+                          }
+                        ],
+                        "text": "28 Jul, 2026 · 16:05",
+                        "style": "Text/XS/Regular",
+                        "align": "LEFT",
+                        "resize": "WIDTH_AND_HEIGHT"
+                      },
+                      {
+                        "n": "Edited",
+                        "t": "TEXT",
+                        "hidden": true,
+                        "w": 43,
+                        "h": 18,
+                        "x": 155,
+                        "y": 24,
+                        "props": {
+                          "visible": "Edited"
+                        },
+                        "sizing": "FIXED/FIXED",
+                        "fills": [
+                          {
+                            "c": "#6f6f6d",
+                            "v": "palette/text/tertiary"
+                          }
+                        ],
+                        "text": "· Edited",
+                        "style": "Text/XS/Regular",
+                        "align": "LEFT",
+                        "resize": "WIDTH_AND_HEIGHT"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "n": "Note row",
+                "t": "FRAME",
+                "w": 412,
+                "h": 66,
+                "x": 48,
+                "y": 54,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 8,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "FILL/HUG",
+                "bound": {
+                  "itemSpacing": "spacing/component/sm"
+                },
+                "c": [
+                  {
+                    "n": "Field",
+                    "t": "FRAME",
+                    "w": 336,
+                    "h": 66,
+                    "x": 48,
+                    "y": 54,
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        8,
+                        12,
+                        8,
+                        12
+                      ],
+                      "gap": 10,
+                      "main": "CENTER",
+                      "cross": "CENTER"
+                    },
+                    "sizing": "FILL/HUG",
+                    "grow": 1,
+                    "bound": {
+                      "paddingTop": "spacing/component/sm",
+                      "paddingRight": "spacing/component/md",
+                      "paddingBottom": "spacing/component/sm",
+                      "paddingLeft": "spacing/component/md",
+                      "topLeftRadius": "shape/radius/xs",
+                      "topRightRadius": "shape/radius/xs",
+                      "bottomLeftRadius": "shape/radius/xs",
+                      "bottomRightRadius": "shape/radius/xs"
+                    },
+                    "radius": 2,
+                    "fills": [
+                      {
+                        "c": "#ffffff",
+                        "v": "palette/background/surface"
+                      }
+                    ],
+                    "strokes": [
+                      {
+                        "c": "#1450d2",
+                        "v": "palette/border/focus"
+                      }
+                    ],
+                    "stroke": {
+                      "w": 1,
+                      "align": "INSIDE"
+                    },
+                    "c": [
+                      {
+                        "n": "Note",
+                        "t": "TEXT",
+                        "w": 310,
+                        "h": 48,
+                        "x": 61,
+                        "y": 63,
+                        "props": {
+                          "characters": "Note"
+                        },
+                        "sizing": "FILL/HUG",
+                        "grow": 1,
+                        "fills": [
+                          {
+                            "c": "#0a0a0a",
+                            "v": "palette/text/primary"
+                          }
+                        ],
+                        "text": "Asked for brass samples of the Preston line before the Q4 order.",
+                        "style": "Text/MD/Regular",
+                        "align": "LEFT",
+                        "resize": "HEIGHT"
+                      }
+                    ]
+                  },
+                  {
+                    "n": "Actions",
+                    "t": "FRAME",
+                    "w": 68,
+                    "h": 32,
+                    "x": 392,
+                    "y": 54,
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "gap": 4,
+                      "main": "MIN",
+                      "cross": "CENTER"
+                    },
+                    "sizing": "HUG/HUG",
+                    "bound": {
+                      "itemSpacing": "spacing/component/xs"
+                    },
+                    "c": [
+                      {
+                        "n": "Cancel",
+                        "t": "INSTANCE",
+                        "w": 32,
+                        "h": 32,
+                        "x": 392,
+                        "y": 54,
+                        "layout": {
+                          "mode": "HORIZONTAL",
+                          "pad": [
+                            0,
+                            0,
+                            0,
+                            0
+                          ],
+                          "gap": 4,
+                          "main": "CENTER",
+                          "cross": "CENTER"
+                        },
+                        "sizing": "FIXED/FIXED",
+                        "bound": {
+                          "itemSpacing": "spacing/component/xs",
+                          "topLeftRadius": "shape/radius/none",
+                          "topRightRadius": "shape/radius/none",
+                          "bottomLeftRadius": "shape/radius/none",
+                          "bottomRightRadius": "shape/radius/none"
+                        },
+                        "strokes": [
+                          {
+                            "c": "#333333",
+                            "v": "palette/border/bold"
+                          }
+                        ],
+                        "stroke": {
+                          "w": 1,
+                          "align": "INSIDE"
+                        },
+                        "main": "WizButton / Type=Secondary, Surface=Default, Size=sm, State=Default, Icon only=True",
+                        "c": [
+                          {
+                            "n": "icon-left",
+                            "t": "INSTANCE",
+                            "w": 16,
+                            "h": 16,
+                            "x": 400,
+                            "y": 62,
+                            "props": {
+                              "mainComponent": "Left icon"
+                            },
+                            "sizing": "FIXED/FIXED",
+                            "clip": true,
+                            "main": "x"
+                          }
+                        ]
+                      },
+                      {
+                        "n": "Save",
+                        "t": "INSTANCE",
+                        "w": 32,
+                        "h": 32,
+                        "x": 428,
+                        "y": 54,
+                        "layout": {
+                          "mode": "HORIZONTAL",
+                          "pad": [
+                            0,
+                            0,
+                            0,
+                            0
+                          ],
+                          "gap": 4,
+                          "main": "CENTER",
+                          "cross": "CENTER"
+                        },
+                        "sizing": "FIXED/FIXED",
+                        "bound": {
+                          "itemSpacing": "spacing/component/xs",
+                          "topLeftRadius": "shape/radius/none",
+                          "topRightRadius": "shape/radius/none",
+                          "bottomLeftRadius": "shape/radius/none",
+                          "bottomRightRadius": "shape/radius/none"
+                        },
+                        "fills": [
+                          {
+                            "c": "#0a0a0a",
+                            "v": "palette/background/bold"
+                          }
+                        ],
+                        "main": "WizButton / Type=Primary, Surface=Default, Size=sm, State=Default, Icon only=True",
+                        "c": [
+                          {
+                            "n": "icon-left",
+                            "t": "INSTANCE",
+                            "w": 16,
+                            "h": 16,
+                            "x": 436,
+                            "y": 62,
+                            "props": {
+                              "mainComponent": "Left icon"
+                            },
+                            "sizing": "FIXED/FIXED",
+                            "clip": true,
+                            "main": "check"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "docs": [
+    "200\t1840\tMAIN COMPONENT",
+    "250\t1908\tRiya Sharma",
+    "256\t280\tComposed › Notes",
+    "259\t1870\tRS",
+    "274\t1908\t28 Jul, 2026 · 16:05",
+    "286\t1089\tMira J.",
+    "292\t1051\tMJ",
+    "304\t1908\tAsked for brass samples of the Preston line before the Q4 order.",
+    "309\t1087\tat 10:42 · Today",
+    "338\t1085\tPrefers freight on Tuesdays. Dock B closes at 4 pm — confirm before booking.",
+    "344\t264\tWizNoteItem",
+    "375\t1130\tKaren Killa",
+    "384\t1094\tKK",
+    "392\t1908\tRiya Sharma",
+    "398\t1131\tat 16:05 · Nov 12",
+    "401\t1870\tRS",
+    "416\t1908\t28 Jul, 2026 · 16:05",
+    "427\t1132\tAsked for brass samples of the Preston line before the Q4 order.",
+    "430\t264\tOne note in a notes list: who wrote it, when, and what it says. Editing turns the note into a field with Cancel and Save.",
+    "446\t1908\tAsked for brass samples of the Preston line before the Q4 order.",
+    "473\t1169\tPriya S.",
+    "481\t1133\tPS",
+    "496\t1169\tat 09:18 · Nov 3",
+    "534\t1181\tNet 30 approved. Credit limit raised to $25,000 from December.",
+    "534\t1908\tRiya Sharma",
+    "543\t1870\tRS",
+    "558\t1908\t28 Jul, 2026 · 16:05",
+    "588\t1908\tAsked for brass samples of the Preston line before the Q4 order.",
+    "602\t264\tVariants",
+    "602\t368\tUses",
+    "602\t445\tMUI",
+    "602\t547\tUpdated",
+    "624\t264\t3",
+    "624\t368\t32",
+    "624\t445\tListItem",
+    "624\t547\t25 Nov, 2026",
+    "676\t1908\tRiya Sharma",
+    "685\t1870\tRS",
+    "700\t1908\t28 Jul, 2026 · 16:05",
+    "739\t1921\tAsked for brass samples of the Preston line before the Q4 order.",
+    "765\t264\t01",
+    "787\t808\tWizNoteItem shows one note in a notes list: avatar, author, timestamp and the note. Notes stack newest first, and only one note is in Editing at a time.",
+    "795\t264\tOverview",
+    "988\t738\tRiya Sharma",
+    "997\t700\tRS",
+    "1012\t738\t24 Nov, 2026 · 11:20",
+    "1042\t738\tAsked for brass samples of the Preston line before the Q4 order.",
+    "1114\t738\tMira Joshi",
+    "1123\t699\tMJ",
+    "1138\t738\t22 Nov, 2026 · 16:05",
+    "1138\t849\t· Edited",
+    "1168\t738\tPrefers freight on Tuesdays. Dock B closes at 4 pm, so confirm before booking.",
+    "1240\t738\tArjun Mehta",
+    "1249\t698\tAM",
+    "1264\t738\t18 Nov, 2026 · 09:42",
+    "1294\t738\tCredit limit raised to ₹5L after the October review.",
+    "1436\t288\tReal WizNoteItem instances at 1×: three notes on a customer, newest first. Riya's note is hovered, so its menu shows; Mira's note was edited.",
+    "1541\t297\tUse it when",
+    "1541\t965\tDon't use it for",
+    "1589\t325\tNotes a team writes over time on a customer, order or quote.",
+    "1589\t993\tA note on one cart line: use Inline Notes.",
+    "1633\t325\tEach note needs an author and a time.",
+    "1633\t993\tWriting a new note: use WizCommentComposer below the list.",
+    "1677\t325\tPeople may edit or delete their own notes later.",
+    "1677\t993\tSystem events like \"Order shipped\": use Timeline.",
+    "1721\t325\tA running list, newest first.",
+    "1721\t993\tFiles or long documents: use WizFileCard.",
+    "1834\t316\tMenu on hover, own notes only",
+    "1858\t316\tThe menu appears on hover or keyboard focus, and only on the viewer's own notes: turn Show menu off for everyone else's. Edit and Delete live in that menu.",
+    "2039\t264\t02",
+    "2061\t808\tOne variant property, State (Default, Hover, Focus, Editing), plus two booleans: Show menu and Edited. Author, Timestamp and Note are text properties.",
+    "2069\t264\tVariants",
+    "2213\t340\tState=Default",
+    "2213\t640\tState=Hover",
+    "2213\t940\tState=Focus",
+    "2213\t1240\tState=Editing",
+    "2243\t388\tRiya Sharma",
+    "2243\t688\tRiya Sharma",
+    "2243\t988\tRiya Sharma",
+    "2243\t1288\tRiya Sharma",
+    "2252\t350\tRS",
+    "2252\t650\tRS",
+    "2252\t950\tRS",
+    "2252\t1250\tRS",
+    "2267\t388\t24 Nov, 2026 · 11:20",
+    "2267\t688\t24 Nov, 2026 · 11:20",
+    "2267\t988\t24 Nov, 2026 · 11:20",
+    "2267\t1288\t24 Nov, 2026 · 11:20",
+    "2297\t388\tAsked for brass samples of the Preston line before the Q4 order.",
+    "2297\t688\tAsked for brass samples of the Preston line before the Q4 order.",
+    "2297\t988\tAsked for brass samples of the Preston line before the Q4 order.",
+    "2306\t1301\tAsked for brass samples of the Preston line before the Q4 order.",
+    "2504\t288\tAll four States at 1×. Hover and Focus show the menu; Focus adds a focus ring. Default keeps the menu space so the note doesn't reflow. Editing swaps the note for a field with Cancel and Save.",
+    "2632\t316\tState=Hover · Show menu=On",
+    "2632\t740\tState=Hover · Show menu=Off",
+    "2632\t1164\tEdited=On",
+    "2662\t364\tRiya Sharma",
+    "2662\t788\tArjun Mehta",
+    "2662\t1212\tMira Joshi",
+    "2671\t326\tRS",
+    "2671\t748\tAM",
+    "2671\t1173\tMJ",
+    "2686\t364\t24 Nov, 2026 · 11:20",
+    "2686\t788\t24 Nov, 2026 · 11:20",
+    "2686\t1212\t24 Nov, 2026 · 11:20",
+    "2686\t1320\t· Edited",
+    "2716\t364\tAsked for brass samples of the Preston line before the Q4 order.",
+    "2716\t788\tAsked for brass samples of the Preston line before the Q4 order.",
+    "2716\t1212\tAsked for brass samples of the Preston line before the Q4 order.",
+    "2833\t288\tBooleans at 1×. Show menu is on only for the viewer's own notes, so others' notes show no menu even on hover. Edited adds \"· Edited\" after the timestamp.",
+    "3010\t264\t03",
+    "3032\t808\tAn avatar column and a content column. The content stacks a header (author, timestamp, Edited) over the note row. Editing swaps the note for a field and the menu for Cancel and Save.",
+    "3040\t264\tAnatomy",
+    "3211\t680\t2",
+    "3247\t788\t3",
+    "3247\t852\t4",
+    "3280\t647\tRiya Sharma",
+    "3292\t1238\t6",
+    "3294\t590\tRS",
+    "3316\t647\t24 Nov, 2026 · 11:20",
+    "3316\t808\t· Edited",
+    "3361\t647\tAsked for brass samples of the Preston line before the Q4 order.",
+    "3385\t600\t1",
+    "3484\t923\t5",
+    "3583\t647\tRiya Sharma",
+    "3597\t590\tRS",
+    "3619\t647\t24 Nov, 2026 · 11:20",
+    "3619\t808\t· Edited",
+    "3678\t667\tAsked for brass samples of the Preston line before the Q4 order.",
+    "3763\t1183\t8",
+    "3763\t1238\t9",
+    "3814\t896\t7",
+    "3928\t288\tWizNoteItem at 1.5×: State=Hover with Edited on (top) and State=Editing (bottom).",
+    "4025\t289\tWIZNOTEITEM · PARTS",
+    "4061\t325\tAvatar",
+    "4062\t377\tRequired",
+    "4064\t299\t1",
+    "4085\t325\tWizAvatar md (36), exposed: set Initials, Color or an image.",
+    "4125\t325\tAuthor",
+    "4126\t380\tRequired",
+    "4128\t298\t2",
+    "4149\t325\tText/SM/Medium, text/primary. Full name or first name plus initial.",
+    "4189\t325\tTimestamp",
+    "4190\t410\tRequired",
+    "4192\t298\t3",
+    "4213\t325\tText/XS/Regular, text/tertiary. \"24 Nov, 2026 · 11:20\".",
+    "4253\t325\tEdited",
+    "4254\t377\tOptional",
+    "4256\t297\t4",
+    "4277\t325\t\"· Edited\", same style as Timestamp. Turn on once the note has been changed.",
+    "4317\t325\tNote",
+    "4318\t366\tRequired",
+    "4320\t298\t5",
+    "4341\t325\tText/MD/Regular, text/primary. Wraps; no line limit.",
+    "4381\t325\tMenu",
+    "4382\t371\tHover",
+    "4384\t298\t6",
+    "4405\t325\tWizButton Primary · Inverse icon-only sm, dots-vertical. Shows on hover or focus; space is kept in Default. Own notes only.",
+    "4445\t325\tField",
+    "4446\t366\tEditing",
+    "4448\t298\t7",
+    "4469\t325\tNote in a box: background/surface, 1 px border/focus, shape/radius/xs, padding 8 · 12.",
+    "4509\t325\tCancel",
+    "4510\t380\tEditing",
+    "4512\t297\t8",
+    "4533\t325\tWizButton Secondary icon-only sm, x. Drops the changes.",
+    "4573\t325\tSave",
+    "4574\t366\tEditing",
+    "4576\t298\t9",
+    "4597\t325\tWizButton Primary icon-only sm, check. Saves and returns to Default.",
+    "4787\t264\t04",
+    "4809\t808\tOne variant property, three text properties and two booleans. Author, Timestamp and Note come from your data; State follows what the user is doing.",
+    "4817\t264\tProperties",
+    "4918\t281\tProperty",
+    "4918\t501\tDefault",
+    "4918\t741\tWhat it does",
+    "4961\t741\tHover shows the menu on pointer. Focus shows it with a focus ring when focus is inside the note. Editing turns the note into a field with Cancel and Save.",
+    "4971\t281\tState",
+    "4972\t509\tDefault",
+    "5029\t281\tAuthor",
+    "5029\t741\tWho wrote the note.",
+    "5030\t509\tRiya Sharma",
+    "5080\t281\tTimestamp",
+    "5080\t741\tWhen it was first written: \"D Mon, YYYY · HH:MM\". Edits don't change it.",
+    "5081\t509\t28 Jul, 2026 · 16:05",
+    "5131\t281\tNote",
+    "5131\t741\tThe note itself. Plain text; wraps to any length.",
+    "5132\t509\tAsked for brass samples…",
+    "5182\t281\tShow menu",
+    "5182\t741\tAllows the menu (Edit, Delete) on hover. On for the viewer's own notes only.",
+    "5183\t509\tOn",
+    "5233\t281\tEdited",
+    "5233\t741\tAdds \"· Edited\" after the timestamp once the note has changed.",
+    "5234\t509\tOff",
+    "5414\t264\t05",
+    "5436\t808\tMeasured from the component. Every colour, radius, padding and gap is bound to a semantic token or spacing variable.",
+    "5444\t264\tSpecs",
+    "5532\t264\tSize",
+    "5589\t281\tPart",
+    "5589\t521\tSize",
+    "5589\t741\tPadding",
+    "5589\t961\tGap",
+    "5589\t1161\tText",
+    "5632\t961\t12 avatar to content; 4 in header; 12 header to note; 8 note to menu",
+    "5642\t521\t460 wide by default; fills its list. Height hugs the note.",
+    "5642\t1161\tAuthor Text/SM/Medium; Timestamp Text/XS/Regular; Note Text/MD/Regular",
+    "5652\t281\tNote item",
+    "5652\t741\t0",
+    "5717\t521\tFills the row beside Cancel and Save",
+    "5717\t961\t8 field to actions; 4 Cancel to Save",
+    "5727\t281\tField (Editing)",
+    "5727\t741\t8 · 12",
+    "5727\t1161\tNote Text/MD/Regular",
+    "5810\t264\tColours",
+    "5867\t281\tPart",
+    "5867\t521\tToken",
+    "5867\t789\tOn",
+    "5867\t1057\tRatio",
+    "5867\t1325\tNote",
+    "5910\t281\tAuthor",
+    "5910\t537\ttext/primary",
+    "5910\t789\tbackground/surface",
+    "5910\t1057\t19.80 : 1",
+    "5910\t1325\tNote uses the same token",
+    "5955\t281\tTimestamp",
+    "5955\t537\ttext/tertiary",
+    "5955\t789\tbackground/surface",
+    "5955\t1057\t5.04 : 1",
+    "5955\t1325\t\"· Edited\" uses the same token",
+    "6000\t281\tAvatar initials",
+    "6000\t537\tsuccess/text",
+    "6000\t789\tsuccess/bg",
+    "6000\t1057\t4.71 : 1",
+    "6000\t1325\tPair changes with the avatar Color",
+    "6045\t281\tField border",
+    "6045\t537\tborder/focus",
+    "6045\t789\tbackground/surface",
+    "6045\t1057\t6.77 : 1",
+    "6045\t1325\tNon-text, needs 3 : 1",
+    "6090\t1325\tSame as the list, so only the border changes",
+    "6100\t281\tField fill",
+    "6100\t537\tbackground/surface",
+    "6100\t789\t—",
+    "6100\t1057\t—",
+    "6183\t264\tParts",
+    "6240\t281\tPart",
+    "6240\t541\tSpec",
+    "6283\t281\tRadius",
+    "6283\t541\tField shape/radius/xs, same as WizInput. Avatar shape/radius/full. Focus ring shape/radius/sm. The item itself has no box.",
+    "6328\t281\tMenu",
+    "6328\t541\tWizButton Primary · Inverse icon-only sm (32 × 32) with dots-vertical, icon/primary. Hidden in Default with its space kept; shown in Hover and Focus.",
+    "6373\t281\tEditing actions",
+    "6373\t541\tCancel: WizButton Secondary icon-only sm (x). Save: WizButton Primary icon-only sm (check).",
+    "6418\t281\tFocus",
+    "6418\t541\tState=Focus: 2 px border/focus ring, shape/radius/sm, 8 px outside the item. The field shows border/focus while Editing. Buttons use WizButton's own focus ring.",
+    "6491\t264\tColour tokens",
+    "6551\t325\tbackground/surface",
+    "6551\t657\ttext/primary",
+    "6551\t989\ttext/tertiary",
+    "6551\t1321\tborder/focus",
+    "6573\t325\tField fill",
+    "6573\t657\tAuthor, note",
+    "6573\t989\tTimestamp, Edited",
+    "6573\t1321\tField border",
+    "6752\t264\t06",
+    "6774\t808\tAll text and icons pass. The notes are a real list, every icon button has a name, the menu shows on focus as well as hover, and focus moves into the field on Edit and back after Save or Cancel.",
+    "6782\t264\tAccessibility",
+    "6870\t264\tContrast",
+    "6927\t281\tPair",
+    "6927\t593\tForeground",
+    "6927\t813\tBackground",
+    "6927\t1033\tRatio",
+    "6927\t1193\tNeeds",
+    "6927\t1353\tResult",
+    "6973\t281\tAuthor",
+    "6973\t1033\t19.80 : 1",
+    "6973\t1193\t4.5 : 1",
+    "6974\t601\ttext/primary",
+    "6974\t821\tbackground/surface",
+    "6974\t1377\tPass",
+    "7022\t281\tTimestamp, Edited",
+    "7022\t1033\t5.04 : 1",
+    "7022\t1193\t4.5 : 1",
+    "7023\t601\ttext/tertiary",
+    "7023\t821\tbackground/surface",
+    "7023\t1377\tPass",
+    "7071\t281\tNote",
+    "7071\t1033\t19.80 : 1",
+    "7071\t1193\t4.5 : 1",
+    "7072\t601\ttext/primary",
+    "7072\t821\tbackground/surface",
+    "7072\t1377\tPass",
+    "7120\t281\tAvatar initials",
+    "7120\t1033\t7.92 : 1",
+    "7120\t1193\t4.5 : 1",
+    "7121\t601\tsuccess/dark",
+    "7121\t821\tsuccess/bg",
+    "7121\t1377\tPass",
+    "7169\t281\tField border",
+    "7169\t1033\t6.77 : 1",
+    "7169\t1193\t3 : 1",
+    "7170\t601\tborder/focus",
+    "7170\t821\tbackground/surface",
+    "7170\t1377\tPass",
+    "7218\t281\tFocus ring (State=Focus)",
+    "7218\t1033\t6.77 : 1",
+    "7218\t1193\t3 : 1",
+    "7219\t601\tborder/focus",
+    "7219\t821\tbackground/surface",
+    "7219\t1377\tPass",
+    "7267\t281\tMenu icon, Cancel border",
+    "7267\t1033\t19.80, 12.70 : 1",
+    "7267\t1193\t3 : 1",
+    "7268\t601\ticon/primary, border/bold",
+    "7268\t821\tbackground/surface",
+    "7268\t1377\tPass",
+    "7341\t264\tTarget size",
+    "7398\t281\tTarget",
+    "7398\t593\tSize",
+    "7398\t853\tNeeds (2.5.8)",
+    "7398\t1113\tResult",
+    "7398\t1353\tNote",
+    "7443\t281\tMenu, Cancel, Save",
+    "7443\t593\t32 × 32",
+    "7443\t853\t24 × 24",
+    "7443\t1353\tWizButton icon-only sm",
+    "7445\t1137\tPass",
+    "7490\t1353\tClick anywhere in the box to place the caret",
+    "7494\t1137\tPass",
+    "7500\t281\tField",
+    "7500\t593\tNote width × 66+",
+    "7500\t853\t24 × 24",
+    "7567\t264\tScreen readers and keyboard",
+    "7636\t289\tA real list.",
+    "7636\t623\tName the icon buttons.",
+    "7636\t957\tFocus follows Editing.",
+    "7636\t1291\tHover or focus shows the menu.",
+    "7668\t289\tNotes sit in a <ul> with an aria-label such as \"Customer notes\"; each note is an <li>. Put the timestamp in a <time datetime> element.",
+    "7668\t623\tMenu: aria-label \"Note options\" with aria-haspopup=\"menu\". Cancel: \"Cancel edit\". Save: \"Save note\".",
+    "7668\t957\tEdit puts focus in the field with the caret at the end. Save or Cancel returns focus to the menu button. Esc cancels; Ctrl or Cmd + Enter saves.",
+    "7668\t1291\tThe menu appears on pointer hover and whenever focus is inside the note, so keyboard users reach it. Touch has no hover: keep the menu visible on mobile (State=Hover).",
+    "7938\t264\t07",
+    "7960\t808\tNote holds one fact someone can act on, Timestamp always reads date then 24-hour time, and Author is a real person.",
+    "7968\t264\tContent",
+    "8069\t281\tRule",
+    "8069\t599\tDo",
+    "8069\t1055\tDon’t",
+    "8112\t647\tRiya Sharma",
+    "8112\t1103\tRiya Sharma",
+    "8121\t609\tRS",
+    "8121\t1065\tRS",
+    "8136\t647\t24 Nov, 2026 · 11:20",
+    "8136\t1103\t24 Nov, 2026 · 11:20",
+    "8157\t281\tNote: one fact to act on",
+    "8166\t647\tPrefers freight on Tuesdays. Dock B closes at 4 pm.",
+    "8166\t1103\tTalked about delivery, see call.",
+    "8198\t627\tSpecific, with the detail that matters.",
+    "8198\t1083\tPoints elsewhere and says nothing.",
+    "8247\t647\tRiya Sharma",
+    "8247\t1103\tRiya Sharma",
+    "8256\t609\tRS",
+    "8256\t1065\tRS",
+    "8271\t647\t24 Nov, 2026 · 11:20",
+    "8271\t1103\tat 11:20 on Nov 24, 2026",
+    "8292\t281\tTimestamp: date, then time",
+    "8301\t647\tPrefers freight on Tuesdays. Dock B closes at 4 pm.",
+    "8301\t1103\tPrefers freight on Tuesdays. Dock B closes at 4 pm.",
+    "8333\t627\t\"D Mon, YYYY · HH:MM\", same everywhere.",
+    "8333\t1083\tOld format: time first, US date.",
+    "8382\t647\tRiya Sharma",
+    "8382\t1103\tTech Testing Account",
+    "8391\t609\tRS",
+    "8391\t1065\tTT",
+    "8406\t647\t24 Nov, 2026 · 11:20",
+    "8406\t1103\t24 Nov, 2026 · 11:20",
+    "8427\t281\tAuthor: a real person",
+    "8436\t647\tPrefers freight on Tuesdays. Dock B closes at 4 pm.",
+    "8436\t1103\tPrefers freight on Tuesdays. Dock B closes at 4 pm.",
+    "8468\t627\tThe person who wrote it.",
+    "8468\t1083\tA shared or test account hides who wrote it.",
+    "8650\t264\t08",
+    "8672\t808\tUse WizNoteItem for notes a team keeps on a customer, order or quote. Newest first, the menu on hover and on your own notes only, and one note in Editing at a time.",
+    "8680\t264\tUsage",
+    "8768\t264\tWhich control",
+    "8825\t281\tSituation",
+    "8825\t761\tUse",
+    "8868\t281\tA team note on a customer, order or quote",
+    "8868\t761\tWizNoteItem",
+    "8913\t281\tWriting a new note",
+    "8913\t761\tWizCommentComposer",
+    "8958\t281\tA note on one cart line",
+    "8958\t761\tInline Notes",
+    "9003\t281\tSystem events and status changes",
+    "9003\t761\tTimeline",
+    "9048\t281\tAn attached file",
+    "9048\t761\tWizFileCard",
+    "9121\t264\tDo and don't",
+    "9222\t400\tRiya Sharma",
+    "9222\t1068\tRiya Sharma",
+    "9229\t370\tRS",
+    "9229\t1038\tRS",
+    "9241\t400\t24 Nov, 2026 · 11:20",
+    "9241\t1068\t24 Nov, 2026 · 11:20",
+    "9266\t400\tBrass samples for the Preston line before Q4.",
+    "9266\t1068\tBrass samples for the Preston line before Q4.",
+    "9304\t400\tRiya Sharma",
+    "9304\t1068\tRiya Sharma",
+    "9311\t370\tRS",
+    "9311\t1038\tRS",
+    "9324\t400\t18 Nov, 2026 · 09:42",
+    "9324\t1068\t18 Nov, 2026 · 09:42",
+    "9348\t400\tCredit limit raised to ₹5L.",
+    "9348\t1068\tCredit limit raised to ₹5L.",
+    "9443\t313\tDo",
+    "9443\t981\tDon't",
+    "9471\t289\tShow the menu on hover",
+    "9471\t957\tDon't pin the menu on every note",
+    "9503\t289\tIt stays out of the way until someone points at or focuses a note.",
+    "9503\t957\tA column of ⋮ buttons is noise. Keep it for hover and focus (touch is the exception).",
+    "9624\t400\tRiya Sharma",
+    "9624\t1068\tArjun Mehta",
+    "9631\t370\tRS",
+    "9631\t1036\tAM",
+    "9643\t400\t24 Nov, 2026 · 11:20",
+    "9643\t1068\t18 Nov, 2026 · 09:42",
+    "9668\t400\tBrass samples for the Preston line before Q4.",
+    "9668\t1068\tCredit limit raised to ₹5L.",
+    "9701\t1068\tRiya Sharma",
+    "9706\t400\tArjun Mehta",
+    "9708\t1038\tRS",
+    "9713\t368\tAM",
+    "9720\t1068\t24 Nov, 2026 · 11:20",
+    "9725\t400\t18 Nov, 2026 · 09:42",
+    "9744\t1068\tBrass samples for the Preston line before Q4.",
+    "9750\t400\tCredit limit raised to ₹5L.",
+    "9842\t313\tDo",
+    "9842\t981\tDon't",
+    "9870\t289\tPut the newest note first",
+    "9870\t957\tDon't sort oldest first",
+    "9902\t289\tThe latest context is what people need.",
+    "9902\t957\tPeople scroll past old notes to find today's.",
+    "10011\t1068\tRiya Sharma",
+    "10016\t400\tRiya Sharma",
+    "10018\t1038\tRS",
+    "10023\t370\tRS",
+    "10031\t1068\t24 Nov, 2026 · 11:20",
+    "10035\t400\t24 Nov, 2026 · 11:20",
+    "10062\t1079\tBrass samples for the Preston line before Q4.",
+    "10067\t411\tBrass samples for the Preston line before Q4.",
+    "10102\t1068\tRiya Sharma",
+    "10107\t400\tRiya Sharma",
+    "10109\t1038\tRS",
+    "10114\t370\tRS",
+    "10122\t1068\t18 Nov, 2026 · 09:42",
+    "10126\t400\t18 Nov, 2026 · 09:42",
+    "10151\t400\tCredit limit raised to ₹5L.",
+    "10153\t1079\tCredit limit raised to ₹5L.",
+    "10241\t313\tDo",
+    "10241\t981\tDon't",
+    "10269\t289\tKeep one note in Editing",
+    "10269\t957\tDon't open several notes in Editing",
+    "10301\t289\tSave or cancel before editing another.",
+    "10301\t957\tPeople lose track of which change they're saving.",
+    "10460\t400\tRiya Sharma",
+    "10460\t1068\tRiya Sharma",
+    "10467\t370\tRS",
+    "10467\t1038\tRS",
+    "10480\t400\t24 Nov, 2026 · 11:20",
+    "10480\t487\t· Edited",
+    "10480\t1068\t25 Nov, 2026 · 09:05",
+    "10504\t400\tBrass samples for the Preston line before Q4.",
+    "10504\t1068\tBrass samples for the Preston line before Q4.",
+    "10640\t313\tDo",
+    "10640\t981\tDon't",
+    "10668\t289\tTurn on Edited after a change",
+    "10668\t957\tDon't move the timestamp to hide an edit",
+    "10700\t289\tReaders know the note isn't the original.",
+    "10700\t957\tKeep the original time and show \"· Edited\".",
+    "10890\t264\tChangelog",
+    "10947\t281\tDate",
+    "10947\t461\tChange",
+    "10989\t461\tAdded State=Focus: menu visible plus a 2 px border/focus ring, so keyboard focus matches the description. The menu is now WizButton Primary · Inverse in every state (Default was Tertiary, Hover was Primary · Inverse). Edit field radius shape/radius/sm → shape/radius/xs to match WizInput. Accessibility table: avatar initials corrected to success/dark (7.92 : 1), focus ring row added.",
+    "11009\t281\t30 Nov, 2026",
+    "11074\t461\tMoved from Cards to its own Notes page. New Author, Timestamp and Note text properties and Show menu and Edited booleans; every instance kept its text. State is now Default, Hover, Editing (Edit renamed). The menu is WizButton Tertiary icon-only and shows only on Hover, with its space kept in Default. Cancel and Save are WizButton icon-only (Secondary, Primary); the editing note is a bordered field with border/focus. Timestamp format is \"D Mon, YYYY · HH:MM\". Avatar exposed. Layers named, description added. Docs v2 created.",
+    "11104\t281\t25 Nov, 2026",
+    "11179\t281\t17 Nov, 2026",
+    "11179\t461\tDocs v1. Review found no text properties, unnamed layers and no component description."
+  ],
+  "renderOverflow": {
+    "State=Focus": {
+      "dx": -8,
+      "dy": -8,
+      "w": 476,
+      "h": 118
+    }
+  }
+}
