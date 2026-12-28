@@ -108,7 +108,12 @@ const byType: Record<string, () => ReactNode> = {
       </WizMenuItem>
     </DropdownPanel>
   ),
-  Filter: () => (
+  Filter: () => <FilterPanel />,
+};
+
+/** The Figma "Type=Filter" panel. WizFilterDropdown's Open variants draw it under the trigger. */
+export function FilterPanel() {
+  return (
     <DropdownPanel
       label="Category"
       width={425}
@@ -126,8 +131,8 @@ const byType: Record<string, () => ReactNode> = {
         </WizMenuItem>
       ))}
     </DropdownPanel>
-  ),
-};
+  );
+}
 
 const mapping: FigmaMapping = {
   render: (p) => {

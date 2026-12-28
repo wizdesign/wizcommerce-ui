@@ -4,16 +4,20 @@ import { render } from "@testing-library/react";
 import type { ReactElement } from "react";
 import MenuList from "@mui/material/MenuList";
 import {
+  WizAccordion,
   WizActionChip,
   WizAvatar,
   WizBadge,
   WizButton,
   WizCardBrand,
   WizDropdownMenu,
+  WizFilterTree,
   WizGraphLines,
+  WizGroupHeader,
   WizInput,
   WizMenuItem,
   WizProgressBar,
+  WizQuantityStepper,
   WizSearchBar,
   WizStatusIcon,
   WizStepperDot,
@@ -30,6 +34,13 @@ const cases: [string, ReactElement][] = [
   ["WizAvatar", <WizAvatar name="Tanya Thomas" size={bad} color={bad} />],
   ["WizActionChip", <WizActionChip action={bad} size={bad} />],
   ["WizCardBrand", <WizCardBrand brand={bad} />],
+  [
+    "WizFilterTree",
+    <WizFilterTree
+      label="Category"
+      items={[{ id: "a", label: "A", count: bad, children: bad }]}
+    />,
+  ],
   ["WizGraphLines", <WizGraphLines trend={bad} tone={bad} />],
   ["WizInput", <WizInput label="Company" variant={bad} size={bad} labelPlacement={bad} />],
   [
@@ -47,6 +58,27 @@ const cases: [string, ReactElement][] = [
     </MenuList>,
   ],
   ["WizProgressBar", <WizProgressBar value={50} variant={bad} size={bad} aria-label="Done" />],
+  [
+    "WizQuantityStepper",
+    <WizQuantityStepper
+      value={3}
+      productName="Sofa"
+      size={bad}
+      shape={bad}
+      min={-2}
+      step={0}
+    />,
+  ],
+  [
+    "WizAccordion",
+    <WizAccordion
+      title="Shipping"
+      device={bad}
+      headingLevel={bad}
+      action={{ label: "Edit", onClick: () => {} }}
+    />,
+  ],
+  ["WizGroupHeader", <WizGroupHeader label="Today" count={bad} headingLevel={bad} />],
   ["WizSearchBar", <WizSearchBar placeholder="Search" size={bad} />],
   ["WizStatusIcon", <WizStatusIcon state={bad} />],
   ["WizVariantBar", <WizVariantBar count="0/3" layout={bad} status={bad} />],
