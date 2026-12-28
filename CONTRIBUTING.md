@@ -122,6 +122,9 @@ crashing. Add the new component there if it has enumerated props (`size`, `varia
 1. Export the component's variants from Figma at 2× (see
    [scripts/figma/README.md](scripts/figma/README.md)) into `design-data/figma-png/WizName/`.
 2. With Storybook running, `pnpm visual WizName`. It writes `reports/visual/WizName/report.md`.
+   Figma rounds auto-width text up to whole pixels, so what follows a label can sit a fraction of
+   a pixel off. Differing pixels a horizontal shift of up to 1 px explains are forgiven and listed
+   in their own column (orange in the diff images); `--shift 0` turns that off.
 3. Every variant should match. Where one can't (Figma draws something the browser can't), say why
    in the PR and in the report's notes, as `WizTooltip` does.
 
