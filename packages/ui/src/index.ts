@@ -9,6 +9,7 @@ export * from "./WizActionChip";
 export * from "./WizAvatar";
 export * from "./WizBadge";
 export * from "./WizButton";
+export * from "./WizChatHistoryItem";
 export * from "./WizCardBrand";
 export * from "./WizCalendarDay";
 export * from "./WizCategoryPill";
