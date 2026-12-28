@@ -14,6 +14,7 @@ import {
   WizGraphLines,
   WizGroupHeader,
   WizInput,
+  WizListItem,
   WizDropdownMenu,
   WizMenuItem,
   WizProgressBar,
@@ -42,6 +43,12 @@ const cases: [string, ReactElement][] = [
   ],
   ["WizGraphLines", <WizGraphLines trend={bad} tone={bad} />],
   ["WizInput", <WizInput label="Company" variant={bad} size={bad} labelPlacement={bad} />],
+  [
+    "WizListItem",
+    <ul>
+      <WizListItem title="Riya Sharma" format={bad} badge="Active" badgeColor={bad} />
+    </ul>,
+  ],
   [
     "WizDropdownMenu",
     <WizDropdownMenu open anchorEl={document.body} onClose={() => {}} label="Menu" layout={bad}>

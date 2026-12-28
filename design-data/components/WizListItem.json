@@ -1,0 +1,3048 @@
+{
+  "name": "WizListItem",
+  "id": "54062:3551",
+  "page": "2589:29905",
+  "docsId": "60103:648798",
+  "description": "One row in a list. Format: Person (avatar, name, subtitle, badge), Detail (title, badge and subtitle, tag and date) or Status (name and status badge). State: Default, Hover, Selected. Show divider adds a bottom hairline.",
+  "defs": {
+    "Title": {
+      "type": "TEXT",
+      "default": "Riya Sharma"
+    },
+    "Subtitle": {
+      "type": "TEXT",
+      "default": "CUS-10482"
+    },
+    "Show avatar": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "Avatar": {
+      "type": "INSTANCE_SWAP",
+      "default": "720:13",
+      "defaultName": "Size=md, Type=initials, Color=Green",
+      "preferred": 2
+    },
+    "Show badge": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "Show radio": {
+      "type": "BOOLEAN",
+      "default": false
+    },
+    "Tag": {
+      "type": "TEXT",
+      "default": "New"
+    },
+    "Date": {
+      "type": "TEXT",
+      "default": "27 Jul"
+    },
+    "Show divider": {
+      "type": "BOOLEAN",
+      "default": false
+    },
+    "Format": {
+      "type": "VARIANT",
+      "default": "Person",
+      "options": [
+        "Status",
+        "Person",
+        "Detail"
+      ]
+    },
+    "State": {
+      "type": "VARIANT",
+      "default": "Default",
+      "options": [
+        "Default",
+        "Hover",
+        "Selected"
+      ]
+    }
+  },
+  "variants": [
+    {
+      "name": "Format=Person, State=Default",
+      "id": "53579:577335",
+      "props": {
+        "Format": "Person",
+        "State": "Default"
+      },
+      "tree": {
+        "n": "Format=Person, State=Default",
+        "t": "COMPONENT",
+        "w": 380,
+        "h": 64,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            8,
+            16,
+            8,
+            16
+          ],
+          "gap": 12,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/sm",
+          "paddingRight": "spacing/layout/xs",
+          "paddingBottom": "spacing/component/sm",
+          "paddingLeft": "spacing/layout/xs",
+          "itemSpacing": "spacing/component/md",
+          "topLeftRadius": "shape/radius/sm",
+          "topRightRadius": "shape/radius/sm",
+          "bottomLeftRadius": "shape/radius/sm",
+          "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "c": [
+          {
+            "n": "Avatar",
+            "t": "INSTANCE",
+            "w": 36,
+            "h": 36,
+            "x": 16,
+            "y": 14,
+            "props": {
+              "visible": "Show avatar",
+              "mainComponent": "Avatar"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/FIXED",
+            "bound": {
+              "topLeftRadius": "shape/radius/full",
+              "topRightRadius": "shape/radius/full",
+              "bottomLeftRadius": "shape/radius/full",
+              "bottomRightRadius": "shape/radius/full"
+            },
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#b9e3d2",
+                "v": "palette/success/bg"
+              }
+            ],
+            "main": "WizAvatar / Size=md, Type=initials, Color=Green",
+            "c": [
+              {
+                "n": "Initials",
+                "t": "TEXT",
+                "w": 19,
+                "h": 18,
+                "x": 24.5,
+                "y": 23,
+                "props": {
+                  "characters": "Initials"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#1a4331",
+                    "v": "palette/success/dark"
+                  }
+                ],
+                "text": "MS",
+                "style": "Text/XS/Medium",
+                "align": "LEFT",
+                "resize": "WIDTH_AND_HEIGHT"
+              }
+            ]
+          },
+          {
+            "n": "Content",
+            "t": "FRAME",
+            "w": 300,
+            "h": 48,
+            "x": 64,
+            "y": 8,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Title row",
+                "t": "FRAME",
+                "w": 183,
+                "h": 24,
+                "x": 64,
+                "y": 8,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 8,
+                  "main": "MIN",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "itemSpacing": "spacing/component/sm"
+                },
+                "clip": true,
+                "c": [
+                  {
+                    "n": "Title",
+                    "t": "TEXT",
+                    "w": 81,
+                    "h": 20,
+                    "x": 64,
+                    "y": 10,
+                    "props": {
+                      "characters": "Title"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Riya Sharma",
+                    "style": "Text/SM/Medium",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Badge",
+                    "t": "INSTANCE",
+                    "w": 94,
+                    "h": 24,
+                    "x": 153,
+                    "y": 8,
+                    "props": {
+                      "visible": "Show badge"
+                    },
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        4,
+                        8,
+                        4,
+                        8
+                      ],
+                      "gap": 4,
+                      "main": "CENTER",
+                      "cross": "CENTER"
+                    },
+                    "sizing": "HUG/FIXED",
+                    "bound": {
+                      "paddingTop": "spacing/component/xs",
+                      "paddingRight": "spacing/component/sm",
+                      "paddingBottom": "spacing/component/xs",
+                      "paddingLeft": "spacing/component/sm",
+                      "itemSpacing": "spacing/component/xs",
+                      "topLeftRadius": "shape/radius/full",
+                      "topRightRadius": "shape/radius/full",
+                      "bottomLeftRadius": "shape/radius/full",
+                      "bottomRightRadius": "shape/radius/full"
+                    },
+                    "radius": 999,
+                    "fills": [
+                      {
+                        "c": "#b9e3d2",
+                        "v": "palette/success/bg"
+                      }
+                    ],
+                    "main": "WizBadge / Type=Filled, Size=sm, Color=Green, Shape=Rounded, Icon Position=Trailing",
+                    "c": [
+                      {
+                        "n": "Label",
+                        "t": "TEXT",
+                        "w": 78,
+                        "h": 16,
+                        "x": 161,
+                        "y": 12,
+                        "props": {
+                          "characters": "Label"
+                        },
+                        "sizing": "HUG/HUG",
+                        "maxW": 200,
+                        "fills": [
+                          {
+                            "c": "#1a4331",
+                            "v": "palette/success/dark"
+                          }
+                        ],
+                        "text": "Decision maker",
+                        "style": "Text/2XS/Medium",
+                        "align": "LEFT",
+                        "resize": "WIDTH_AND_HEIGHT",
+                        "truncate": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "n": "Subtitle",
+                "t": "TEXT",
+                "w": 70,
+                "h": 20,
+                "x": 64,
+                "y": 36,
+                "props": {
+                  "characters": "Subtitle"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "CUS-10482",
+                "style": "Text/SM/Regular",
+                "align": "LEFT",
+                "resize": "WIDTH_AND_HEIGHT"
+              }
+            ]
+          },
+          {
+            "n": "Radio",
+            "t": "INSTANCE",
+            "hidden": true,
+            "w": 24,
+            "h": 24,
+            "x": 348,
+            "y": 24,
+            "props": {
+              "visible": "Show radio"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                4,
+                4,
+                4,
+                4
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "main": "WizRadio / Selected=Unselected, State=Default, Label=false",
+            "c": [
+              {
+                "n": "ring",
+                "t": "ELLIPSE",
+                "w": 16,
+                "h": 16,
+                "x": 352,
+                "y": 28,
+                "sizing": "FIXED/FIXED",
+                "strokes": [
+                  {
+                    "c": "#8c8c8a",
+                    "v": "palette/border/strong"
+                  }
+                ],
+                "stroke": {
+                  "w": 1.5,
+                  "align": "INSIDE"
+                }
+              }
+            ]
+          },
+          {
+            "n": "Divider",
+            "t": "RECTANGLE",
+            "hidden": true,
+            "w": 380,
+            "h": 1,
+            "x": 0,
+            "y": 63,
+            "props": {
+              "visible": "Show divider"
+            },
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "fills": [
+              {
+                "c": "#ebebe9",
+                "v": "palette/border/hairline"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Format=Person, State=Hover",
+      "id": "60625:524387",
+      "props": {
+        "Format": "Person",
+        "State": "Hover"
+      },
+      "tree": {
+        "n": "Format=Person, State=Hover",
+        "t": "COMPONENT",
+        "w": 380,
+        "h": 64,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            8,
+            16,
+            8,
+            16
+          ],
+          "gap": 12,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/sm",
+          "paddingRight": "spacing/layout/xs",
+          "paddingBottom": "spacing/component/sm",
+          "paddingLeft": "spacing/layout/xs",
+          "itemSpacing": "spacing/component/md",
+          "topLeftRadius": "shape/radius/sm",
+          "topRightRadius": "shape/radius/sm",
+          "bottomLeftRadius": "shape/radius/sm",
+          "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#f0f0ef",
+            "v": "palette/background/hover"
+          }
+        ],
+        "c": [
+          {
+            "n": "Avatar",
+            "t": "INSTANCE",
+            "w": 36,
+            "h": 36,
+            "x": 16,
+            "y": 14,
+            "props": {
+              "visible": "Show avatar",
+              "mainComponent": "Avatar"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/FIXED",
+            "bound": {
+              "topLeftRadius": "shape/radius/full",
+              "topRightRadius": "shape/radius/full",
+              "bottomLeftRadius": "shape/radius/full",
+              "bottomRightRadius": "shape/radius/full"
+            },
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#b9e3d2",
+                "v": "palette/success/bg"
+              }
+            ],
+            "main": "WizAvatar / Size=md, Type=initials, Color=Green",
+            "c": [
+              {
+                "n": "Initials",
+                "t": "TEXT",
+                "w": 19,
+                "h": 18,
+                "x": 24.5,
+                "y": 23,
+                "props": {
+                  "characters": "Initials"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#1a4331",
+                    "v": "palette/success/dark"
+                  }
+                ],
+                "text": "MS",
+                "style": "Text/XS/Medium",
+                "align": "LEFT",
+                "resize": "WIDTH_AND_HEIGHT"
+              }
+            ]
+          },
+          {
+            "n": "Content",
+            "t": "FRAME",
+            "w": 300,
+            "h": 48,
+            "x": 64,
+            "y": 8,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Title row",
+                "t": "FRAME",
+                "w": 183,
+                "h": 24,
+                "x": 64,
+                "y": 8,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 8,
+                  "main": "MIN",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "itemSpacing": "spacing/component/sm"
+                },
+                "clip": true,
+                "c": [
+                  {
+                    "n": "Title",
+                    "t": "TEXT",
+                    "w": 81,
+                    "h": 20,
+                    "x": 64,
+                    "y": 10,
+                    "props": {
+                      "characters": "Title"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Riya Sharma",
+                    "style": "Text/SM/Medium",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Badge",
+                    "t": "INSTANCE",
+                    "w": 94,
+                    "h": 24,
+                    "x": 153,
+                    "y": 8,
+                    "props": {
+                      "visible": "Show badge"
+                    },
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        4,
+                        8,
+                        4,
+                        8
+                      ],
+                      "gap": 4,
+                      "main": "CENTER",
+                      "cross": "CENTER"
+                    },
+                    "sizing": "HUG/FIXED",
+                    "bound": {
+                      "paddingTop": "spacing/component/xs",
+                      "paddingRight": "spacing/component/sm",
+                      "paddingBottom": "spacing/component/xs",
+                      "paddingLeft": "spacing/component/sm",
+                      "itemSpacing": "spacing/component/xs",
+                      "topLeftRadius": "shape/radius/full",
+                      "topRightRadius": "shape/radius/full",
+                      "bottomLeftRadius": "shape/radius/full",
+                      "bottomRightRadius": "shape/radius/full"
+                    },
+                    "radius": 999,
+                    "fills": [
+                      {
+                        "c": "#b9e3d2",
+                        "v": "palette/success/bg"
+                      }
+                    ],
+                    "main": "WizBadge / Type=Filled, Size=sm, Color=Green, Shape=Rounded, Icon Position=Trailing",
+                    "c": [
+                      {
+                        "n": "Label",
+                        "t": "TEXT",
+                        "w": 78,
+                        "h": 16,
+                        "x": 161,
+                        "y": 12,
+                        "props": {
+                          "characters": "Label"
+                        },
+                        "sizing": "HUG/HUG",
+                        "maxW": 200,
+                        "fills": [
+                          {
+                            "c": "#1a4331",
+                            "v": "palette/success/dark"
+                          }
+                        ],
+                        "text": "Decision maker",
+                        "style": "Text/2XS/Medium",
+                        "align": "LEFT",
+                        "resize": "WIDTH_AND_HEIGHT",
+                        "truncate": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "n": "Subtitle",
+                "t": "TEXT",
+                "w": 70,
+                "h": 20,
+                "x": 64,
+                "y": 36,
+                "props": {
+                  "characters": "Subtitle"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "CUS-10482",
+                "style": "Text/SM/Regular",
+                "align": "LEFT",
+                "resize": "WIDTH_AND_HEIGHT"
+              }
+            ]
+          },
+          {
+            "n": "Radio",
+            "t": "INSTANCE",
+            "hidden": true,
+            "w": 24,
+            "h": 24,
+            "x": 348,
+            "y": 24,
+            "props": {
+              "visible": "Show radio"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                4,
+                4,
+                4,
+                4
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "main": "WizRadio / Selected=Unselected, State=Default, Label=false"
+          },
+          {
+            "n": "Divider",
+            "t": "RECTANGLE",
+            "hidden": true,
+            "w": 380,
+            "h": 1,
+            "x": 0,
+            "y": 63,
+            "props": {
+              "visible": "Show divider"
+            },
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "fills": [
+              {
+                "c": "#ebebe9",
+                "v": "palette/border/hairline"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Format=Person, State=Selected",
+      "id": "60625:524404",
+      "props": {
+        "Format": "Person",
+        "State": "Selected"
+      },
+      "tree": {
+        "n": "Format=Person, State=Selected",
+        "t": "COMPONENT",
+        "w": 380,
+        "h": 64,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            8,
+            16,
+            8,
+            16
+          ],
+          "gap": 12,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/sm",
+          "paddingRight": "spacing/layout/xs",
+          "paddingBottom": "spacing/component/sm",
+          "paddingLeft": "spacing/layout/xs",
+          "itemSpacing": "spacing/component/md",
+          "topLeftRadius": "shape/radius/sm",
+          "topRightRadius": "shape/radius/sm",
+          "bottomLeftRadius": "shape/radius/sm",
+          "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/background/selected"
+          }
+        ],
+        "c": [
+          {
+            "n": "Avatar",
+            "t": "INSTANCE",
+            "w": 36,
+            "h": 36,
+            "x": 16,
+            "y": 14,
+            "props": {
+              "visible": "Show avatar",
+              "mainComponent": "Avatar"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/FIXED",
+            "bound": {
+              "topLeftRadius": "shape/radius/full",
+              "topRightRadius": "shape/radius/full",
+              "bottomLeftRadius": "shape/radius/full",
+              "bottomRightRadius": "shape/radius/full"
+            },
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#b9e3d2",
+                "v": "palette/success/bg"
+              }
+            ],
+            "main": "WizAvatar / Size=md, Type=initials, Color=Green",
+            "c": [
+              {
+                "n": "Initials",
+                "t": "TEXT",
+                "w": 19,
+                "h": 18,
+                "x": 24.5,
+                "y": 23,
+                "props": {
+                  "characters": "Initials"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#1a4331",
+                    "v": "palette/success/dark"
+                  }
+                ],
+                "text": "MS",
+                "style": "Text/XS/Medium",
+                "align": "LEFT",
+                "resize": "WIDTH_AND_HEIGHT"
+              }
+            ]
+          },
+          {
+            "n": "Content",
+            "t": "FRAME",
+            "w": 300,
+            "h": 48,
+            "x": 64,
+            "y": 8,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Title row",
+                "t": "FRAME",
+                "w": 183,
+                "h": 24,
+                "x": 64,
+                "y": 8,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 8,
+                  "main": "MIN",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "itemSpacing": "spacing/component/sm"
+                },
+                "clip": true,
+                "c": [
+                  {
+                    "n": "Title",
+                    "t": "TEXT",
+                    "w": 81,
+                    "h": 20,
+                    "x": 64,
+                    "y": 10,
+                    "props": {
+                      "characters": "Title"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Riya Sharma",
+                    "style": "Text/SM/Medium",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Badge",
+                    "t": "INSTANCE",
+                    "w": 94,
+                    "h": 24,
+                    "x": 153,
+                    "y": 8,
+                    "props": {
+                      "visible": "Show badge"
+                    },
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        4,
+                        8,
+                        4,
+                        8
+                      ],
+                      "gap": 4,
+                      "main": "CENTER",
+                      "cross": "CENTER"
+                    },
+                    "sizing": "HUG/FIXED",
+                    "bound": {
+                      "paddingTop": "spacing/component/xs",
+                      "paddingRight": "spacing/component/sm",
+                      "paddingBottom": "spacing/component/xs",
+                      "paddingLeft": "spacing/component/sm",
+                      "itemSpacing": "spacing/component/xs",
+                      "topLeftRadius": "shape/radius/full",
+                      "topRightRadius": "shape/radius/full",
+                      "bottomLeftRadius": "shape/radius/full",
+                      "bottomRightRadius": "shape/radius/full"
+                    },
+                    "radius": 999,
+                    "fills": [
+                      {
+                        "c": "#b9e3d2",
+                        "v": "palette/success/bg"
+                      }
+                    ],
+                    "main": "WizBadge / Type=Filled, Size=sm, Color=Green, Shape=Rounded, Icon Position=Trailing",
+                    "c": [
+                      {
+                        "n": "Label",
+                        "t": "TEXT",
+                        "w": 78,
+                        "h": 16,
+                        "x": 161,
+                        "y": 12,
+                        "props": {
+                          "characters": "Label"
+                        },
+                        "sizing": "HUG/HUG",
+                        "maxW": 200,
+                        "fills": [
+                          {
+                            "c": "#1a4331",
+                            "v": "palette/success/dark"
+                          }
+                        ],
+                        "text": "Decision maker",
+                        "style": "Text/2XS/Medium",
+                        "align": "LEFT",
+                        "resize": "WIDTH_AND_HEIGHT",
+                        "truncate": 1
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "n": "Subtitle",
+                "t": "TEXT",
+                "w": 70,
+                "h": 20,
+                "x": 64,
+                "y": 36,
+                "props": {
+                  "characters": "Subtitle"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "CUS-10482",
+                "style": "Text/SM/Regular",
+                "align": "LEFT",
+                "resize": "WIDTH_AND_HEIGHT"
+              }
+            ]
+          },
+          {
+            "n": "Radio",
+            "t": "INSTANCE",
+            "hidden": true,
+            "w": 24,
+            "h": 24,
+            "x": 348,
+            "y": 24,
+            "props": {
+              "visible": "Show radio"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                4,
+                4,
+                4,
+                4
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "main": "WizRadio / Selected=Selected, State=Default, Label=false",
+            "c": [
+              {
+                "n": "ring",
+                "t": "ELLIPSE",
+                "w": 16,
+                "h": 16,
+                "x": 352,
+                "y": 28,
+                "sizing": "FIXED/FIXED",
+                "strokes": [
+                  {
+                    "c": "#fd691f",
+                    "v": "palette/primary/main"
+                  }
+                ],
+                "stroke": {
+                  "w": 5,
+                  "align": "INSIDE"
+                }
+              }
+            ]
+          },
+          {
+            "n": "Divider",
+            "t": "RECTANGLE",
+            "hidden": true,
+            "w": 380,
+            "h": 1,
+            "x": 0,
+            "y": 63,
+            "props": {
+              "visible": "Show divider"
+            },
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "fills": [
+              {
+                "c": "#ebebe9",
+                "v": "palette/border/hairline"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Format=Detail, State=Default",
+      "id": "54435:33457",
+      "props": {
+        "Format": "Detail",
+        "State": "Default"
+      },
+      "tree": {
+        "n": "Format=Detail, State=Default",
+        "t": "COMPONENT",
+        "w": 380,
+        "h": 68,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            12,
+            0,
+            12,
+            0
+          ],
+          "gap": 12,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/md",
+          "paddingRight": "spacing/layout/none",
+          "paddingBottom": "spacing/component/md",
+          "paddingLeft": "spacing/layout/none",
+          "itemSpacing": "spacing/component/md",
+          "topLeftRadius": "shape/radius/sm",
+          "topRightRadius": "shape/radius/sm",
+          "bottomLeftRadius": "shape/radius/sm",
+          "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "c": [
+          {
+            "n": "Content",
+            "t": "FRAME",
+            "w": 336,
+            "h": 44,
+            "x": 0,
+            "y": 12,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Title row",
+                "t": "FRAME",
+                "w": 205,
+                "h": 20,
+                "x": 0,
+                "y": 12,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 8,
+                  "main": "MIN",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "itemSpacing": "spacing/component/sm"
+                },
+                "clip": true,
+                "c": [
+                  {
+                    "n": "Title",
+                    "t": "TEXT",
+                    "w": 205,
+                    "h": 20,
+                    "x": 0,
+                    "y": 12,
+                    "props": {
+                      "characters": "Title"
+                    },
+                    "sizing": "FIXED/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Riya Sharma",
+                    "style": "Text/SM/Medium",
+                    "align": "LEFT",
+                    "resize": "HEIGHT",
+                    "truncate": 1
+                  }
+                ]
+              },
+              {
+                "n": "Subtitle row",
+                "t": "FRAME",
+                "w": 140,
+                "h": 20,
+                "x": 0,
+                "y": 36,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 10,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "c": [
+                  {
+                    "n": "Badge",
+                    "t": "INSTANCE",
+                    "w": 60,
+                    "h": 18,
+                    "x": 0,
+                    "y": 37,
+                    "props": {
+                      "visible": "Show badge"
+                    },
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "gap": 4,
+                      "main": "CENTER",
+                      "cross": "CENTER"
+                    },
+                    "sizing": "HUG/HUG",
+                    "bound": {
+                      "itemSpacing": "spacing/component/xs"
+                    },
+                    "main": "WizBadge / Type=Inline, Size=md, Color=Green, Shape=Rounded, Icon Position=Trailing",
+                    "c": [
+                      {
+                        "n": "status-dot",
+                        "t": "ELLIPSE",
+                        "w": 6,
+                        "h": 6,
+                        "x": 0,
+                        "y": 43,
+                        "props": {
+                          "visible": "Dot Icon"
+                        },
+                        "sizing": "FIXED/FIXED",
+                        "fills": [
+                          {
+                            "c": "#146a47",
+                            "v": "palette/success/text"
+                          }
+                        ]
+                      },
+                      {
+                        "n": "Label",
+                        "t": "TEXT",
+                        "w": 50,
+                        "h": 18,
+                        "x": 10,
+                        "y": 37,
+                        "props": {
+                          "characters": "Label"
+                        },
+                        "sizing": "HUG/HUG",
+                        "maxW": 240,
+                        "fills": [
+                          {
+                            "c": "#146a47",
+                            "v": "palette/success/text"
+                          }
+                        ],
+                        "text": "8 orders",
+                        "style": "Text/XS/Semibold",
+                        "align": "LEFT",
+                        "resize": "WIDTH_AND_HEIGHT",
+                        "truncate": 1
+                      }
+                    ]
+                  },
+                  {
+                    "n": "Subtitle",
+                    "t": "TEXT",
+                    "w": 70,
+                    "h": 20,
+                    "x": 70,
+                    "y": 36,
+                    "props": {
+                      "characters": "Subtitle"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "CUS-10482",
+                    "style": "Text/SM/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT",
+                    "truncate": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "n": "Trailing",
+            "t": "FRAME",
+            "w": 32,
+            "h": 41,
+            "x": 348,
+            "y": 13.5,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 3,
+              "main": "MIN",
+              "cross": "MAX"
+            },
+            "sizing": "HUG/HUG",
+            "c": [
+              {
+                "n": "Tag",
+                "t": "TEXT",
+                "w": 30,
+                "h": 20,
+                "x": 350,
+                "y": 13.5,
+                "props": {
+                  "characters": "Tag"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#0a0a0a",
+                    "v": "palette/text/primary"
+                  }
+                ],
+                "text": "New",
+                "style": "Text/SM/Medium",
+                "align": "LEFT",
+                "resize": "WIDTH_AND_HEIGHT"
+              },
+              {
+                "n": "Date",
+                "t": "TEXT",
+                "w": 32,
+                "h": 18,
+                "x": 348,
+                "y": 36.5,
+                "props": {
+                  "characters": "Date"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#6f6f6d",
+                    "v": "palette/text/tertiary"
+                  }
+                ],
+                "text": "27 Jul",
+                "style": "Text/XS/Regular",
+                "align": "LEFT",
+                "resize": "WIDTH_AND_HEIGHT"
+              }
+            ]
+          },
+          {
+            "n": "Divider",
+            "t": "RECTANGLE",
+            "hidden": true,
+            "w": 380,
+            "h": 1,
+            "x": 0,
+            "y": 67,
+            "props": {
+              "visible": "Show divider"
+            },
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "fills": [
+              {
+                "c": "#ebebe9",
+                "v": "palette/border/hairline"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Format=Detail, State=Hover",
+      "id": "60625:524421",
+      "props": {
+        "Format": "Detail",
+        "State": "Hover"
+      },
+      "tree": {
+        "n": "Format=Detail, State=Hover",
+        "t": "COMPONENT",
+        "w": 380,
+        "h": 68,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            12,
+            0,
+            12,
+            0
+          ],
+          "gap": 12,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/md",
+          "paddingRight": "spacing/layout/none",
+          "paddingBottom": "spacing/component/md",
+          "paddingLeft": "spacing/layout/none",
+          "itemSpacing": "spacing/component/md",
+          "topLeftRadius": "shape/radius/sm",
+          "topRightRadius": "shape/radius/sm",
+          "bottomLeftRadius": "shape/radius/sm",
+          "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#f0f0ef",
+            "v": "palette/background/hover"
+          }
+        ],
+        "c": [
+          {
+            "n": "Content",
+            "t": "FRAME",
+            "w": 336,
+            "h": 44,
+            "x": 0,
+            "y": 12,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Title row",
+                "t": "FRAME",
+                "w": 205,
+                "h": 20,
+                "x": 0,
+                "y": 12,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 8,
+                  "main": "MIN",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "itemSpacing": "spacing/component/sm"
+                },
+                "clip": true,
+                "c": [
+                  {
+                    "n": "Title",
+                    "t": "TEXT",
+                    "w": 205,
+                    "h": 20,
+                    "x": 0,
+                    "y": 12,
+                    "props": {
+                      "characters": "Title"
+                    },
+                    "sizing": "FIXED/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Riya Sharma",
+                    "style": "Text/SM/Medium",
+                    "align": "LEFT",
+                    "resize": "HEIGHT",
+                    "truncate": 1
+                  }
+                ]
+              },
+              {
+                "n": "Subtitle row",
+                "t": "FRAME",
+                "w": 140,
+                "h": 20,
+                "x": 0,
+                "y": 36,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 10,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "c": [
+                  {
+                    "n": "Badge",
+                    "t": "INSTANCE",
+                    "w": 60,
+                    "h": 18,
+                    "x": 0,
+                    "y": 37,
+                    "props": {
+                      "visible": "Show badge"
+                    },
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "gap": 4,
+                      "main": "CENTER",
+                      "cross": "CENTER"
+                    },
+                    "sizing": "HUG/HUG",
+                    "bound": {
+                      "itemSpacing": "spacing/component/xs"
+                    },
+                    "main": "WizBadge / Type=Inline, Size=md, Color=Green, Shape=Rounded, Icon Position=Trailing",
+                    "c": [
+                      {
+                        "n": "status-dot",
+                        "t": "ELLIPSE",
+                        "w": 6,
+                        "h": 6,
+                        "x": 0,
+                        "y": 43,
+                        "props": {
+                          "visible": "Dot Icon"
+                        },
+                        "sizing": "FIXED/FIXED",
+                        "fills": [
+                          {
+                            "c": "#146a47",
+                            "v": "palette/success/text"
+                          }
+                        ]
+                      },
+                      {
+                        "n": "Label",
+                        "t": "TEXT",
+                        "w": 50,
+                        "h": 18,
+                        "x": 10,
+                        "y": 37,
+                        "props": {
+                          "characters": "Label"
+                        },
+                        "sizing": "HUG/HUG",
+                        "maxW": 240,
+                        "fills": [
+                          {
+                            "c": "#146a47",
+                            "v": "palette/success/text"
+                          }
+                        ],
+                        "text": "8 orders",
+                        "style": "Text/XS/Semibold",
+                        "align": "LEFT",
+                        "resize": "WIDTH_AND_HEIGHT",
+                        "truncate": 1
+                      }
+                    ]
+                  },
+                  {
+                    "n": "Subtitle",
+                    "t": "TEXT",
+                    "w": 70,
+                    "h": 20,
+                    "x": 70,
+                    "y": 36,
+                    "props": {
+                      "characters": "Subtitle"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "CUS-10482",
+                    "style": "Text/SM/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT",
+                    "truncate": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "n": "Trailing",
+            "t": "FRAME",
+            "w": 32,
+            "h": 41,
+            "x": 348,
+            "y": 13.5,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 3,
+              "main": "MIN",
+              "cross": "MAX"
+            },
+            "sizing": "HUG/HUG",
+            "c": [
+              {
+                "n": "Tag",
+                "t": "TEXT",
+                "w": 30,
+                "h": 20,
+                "x": 350,
+                "y": 13.5,
+                "props": {
+                  "characters": "Tag"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#0a0a0a",
+                    "v": "palette/text/primary"
+                  }
+                ],
+                "text": "New",
+                "style": "Text/SM/Medium",
+                "align": "LEFT",
+                "resize": "WIDTH_AND_HEIGHT"
+              },
+              {
+                "n": "Date",
+                "t": "TEXT",
+                "w": 32,
+                "h": 18,
+                "x": 348,
+                "y": 36.5,
+                "props": {
+                  "characters": "Date"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#6f6f6d",
+                    "v": "palette/text/tertiary"
+                  }
+                ],
+                "text": "27 Jul",
+                "style": "Text/XS/Regular",
+                "align": "LEFT",
+                "resize": "WIDTH_AND_HEIGHT"
+              }
+            ]
+          },
+          {
+            "n": "Divider",
+            "t": "RECTANGLE",
+            "hidden": true,
+            "w": 380,
+            "h": 1,
+            "x": 0,
+            "y": 67,
+            "props": {
+              "visible": "Show divider"
+            },
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "fills": [
+              {
+                "c": "#ebebe9",
+                "v": "palette/border/hairline"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Format=Detail, State=Selected",
+      "id": "60625:524439",
+      "props": {
+        "Format": "Detail",
+        "State": "Selected"
+      },
+      "tree": {
+        "n": "Format=Detail, State=Selected",
+        "t": "COMPONENT",
+        "w": 380,
+        "h": 68,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            12,
+            0,
+            12,
+            0
+          ],
+          "gap": 12,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/md",
+          "paddingRight": "spacing/layout/none",
+          "paddingBottom": "spacing/component/md",
+          "paddingLeft": "spacing/layout/none",
+          "itemSpacing": "spacing/component/md",
+          "topLeftRadius": "shape/radius/sm",
+          "topRightRadius": "shape/radius/sm",
+          "bottomLeftRadius": "shape/radius/sm",
+          "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/background/selected"
+          }
+        ],
+        "c": [
+          {
+            "n": "Content",
+            "t": "FRAME",
+            "w": 336,
+            "h": 44,
+            "x": 0,
+            "y": 12,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Title row",
+                "t": "FRAME",
+                "w": 205,
+                "h": 20,
+                "x": 0,
+                "y": 12,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 8,
+                  "main": "MIN",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "itemSpacing": "spacing/component/sm"
+                },
+                "clip": true,
+                "c": [
+                  {
+                    "n": "Title",
+                    "t": "TEXT",
+                    "w": 205,
+                    "h": 20,
+                    "x": 0,
+                    "y": 12,
+                    "props": {
+                      "characters": "Title"
+                    },
+                    "sizing": "FIXED/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Riya Sharma",
+                    "style": "Text/SM/Medium",
+                    "align": "LEFT",
+                    "resize": "HEIGHT",
+                    "truncate": 1
+                  }
+                ]
+              },
+              {
+                "n": "Subtitle row",
+                "t": "FRAME",
+                "w": 140,
+                "h": 20,
+                "x": 0,
+                "y": 36,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 10,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "c": [
+                  {
+                    "n": "Badge",
+                    "t": "INSTANCE",
+                    "w": 60,
+                    "h": 18,
+                    "x": 0,
+                    "y": 37,
+                    "props": {
+                      "visible": "Show badge"
+                    },
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "gap": 4,
+                      "main": "CENTER",
+                      "cross": "CENTER"
+                    },
+                    "sizing": "HUG/HUG",
+                    "bound": {
+                      "itemSpacing": "spacing/component/xs"
+                    },
+                    "main": "WizBadge / Type=Inline, Size=md, Color=Green, Shape=Rounded, Icon Position=Trailing",
+                    "c": [
+                      {
+                        "n": "status-dot",
+                        "t": "ELLIPSE",
+                        "w": 6,
+                        "h": 6,
+                        "x": 0,
+                        "y": 43,
+                        "props": {
+                          "visible": "Dot Icon"
+                        },
+                        "sizing": "FIXED/FIXED",
+                        "fills": [
+                          {
+                            "c": "#146a47",
+                            "v": "palette/success/text"
+                          }
+                        ]
+                      },
+                      {
+                        "n": "Label",
+                        "t": "TEXT",
+                        "w": 50,
+                        "h": 18,
+                        "x": 10,
+                        "y": 37,
+                        "props": {
+                          "characters": "Label"
+                        },
+                        "sizing": "HUG/HUG",
+                        "maxW": 240,
+                        "fills": [
+                          {
+                            "c": "#146a47",
+                            "v": "palette/success/text"
+                          }
+                        ],
+                        "text": "8 orders",
+                        "style": "Text/XS/Semibold",
+                        "align": "LEFT",
+                        "resize": "WIDTH_AND_HEIGHT",
+                        "truncate": 1
+                      }
+                    ]
+                  },
+                  {
+                    "n": "Subtitle",
+                    "t": "TEXT",
+                    "w": 70,
+                    "h": 20,
+                    "x": 70,
+                    "y": 36,
+                    "props": {
+                      "characters": "Subtitle"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "CUS-10482",
+                    "style": "Text/SM/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT",
+                    "truncate": 1
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "n": "Trailing",
+            "t": "FRAME",
+            "w": 32,
+            "h": 41,
+            "x": 348,
+            "y": 13.5,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 3,
+              "main": "MIN",
+              "cross": "MAX"
+            },
+            "sizing": "HUG/HUG",
+            "c": [
+              {
+                "n": "Tag",
+                "t": "TEXT",
+                "w": 30,
+                "h": 20,
+                "x": 350,
+                "y": 13.5,
+                "props": {
+                  "characters": "Tag"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#0a0a0a",
+                    "v": "palette/text/primary"
+                  }
+                ],
+                "text": "New",
+                "style": "Text/SM/Medium",
+                "align": "LEFT",
+                "resize": "WIDTH_AND_HEIGHT"
+              },
+              {
+                "n": "Date",
+                "t": "TEXT",
+                "w": 32,
+                "h": 18,
+                "x": 348,
+                "y": 36.5,
+                "props": {
+                  "characters": "Date"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#6f6f6d",
+                    "v": "palette/text/tertiary"
+                  }
+                ],
+                "text": "27 Jul",
+                "style": "Text/XS/Regular",
+                "align": "LEFT",
+                "resize": "WIDTH_AND_HEIGHT"
+              }
+            ]
+          },
+          {
+            "n": "Divider",
+            "t": "RECTANGLE",
+            "hidden": true,
+            "w": 380,
+            "h": 1,
+            "x": 0,
+            "y": 67,
+            "props": {
+              "visible": "Show divider"
+            },
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "fills": [
+              {
+                "c": "#ebebe9",
+                "v": "palette/border/hairline"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Format=Status, State=Default",
+      "id": "53579:577386",
+      "props": {
+        "Format": "Status",
+        "State": "Default"
+      },
+      "tree": {
+        "n": "Format=Status, State=Default",
+        "t": "COMPONENT",
+        "w": 380,
+        "h": 40,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            8,
+            0,
+            8,
+            0
+          ],
+          "gap": 0,
+          "main": "SPACE_BETWEEN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/sm",
+          "paddingBottom": "spacing/component/sm"
+        },
+        "c": [
+          {
+            "n": "Title",
+            "t": "TEXT",
+            "w": 90,
+            "h": 24,
+            "x": 0,
+            "y": 8,
+            "props": {
+              "characters": "Title"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "Riya Sharma",
+            "style": "Text/MD/Regular",
+            "align": "LEFT",
+            "resize": "WIDTH_AND_HEIGHT"
+          },
+          {
+            "n": "Badge",
+            "t": "INSTANCE",
+            "w": 48,
+            "h": 24,
+            "x": 332,
+            "y": 8,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                4,
+                8,
+                4,
+                8
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/FIXED",
+            "bound": {
+              "paddingTop": "spacing/component/xs",
+              "paddingRight": "spacing/component/sm",
+              "paddingBottom": "spacing/component/xs",
+              "paddingLeft": "spacing/component/sm",
+              "itemSpacing": "spacing/component/xs",
+              "topLeftRadius": "shape/radius/full",
+              "topRightRadius": "shape/radius/full",
+              "bottomLeftRadius": "shape/radius/full",
+              "bottomRightRadius": "shape/radius/full"
+            },
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#b9e3d2",
+                "v": "palette/success/bg"
+              }
+            ],
+            "main": "WizBadge / Type=Filled, Size=sm, Color=Green, Shape=Rounded, Icon Position=Trailing",
+            "c": [
+              {
+                "n": "Label",
+                "t": "TEXT",
+                "w": 32,
+                "h": 16,
+                "x": 340,
+                "y": 12,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "HUG/HUG",
+                "maxW": 200,
+                "fills": [
+                  {
+                    "c": "#1a4331",
+                    "v": "palette/success/dark"
+                  }
+                ],
+                "text": "Active",
+                "style": "Text/2XS/Medium",
+                "align": "LEFT",
+                "resize": "WIDTH_AND_HEIGHT",
+                "truncate": 1
+              }
+            ]
+          },
+          {
+            "n": "Divider",
+            "t": "RECTANGLE",
+            "hidden": true,
+            "w": 380,
+            "h": 1,
+            "x": 0,
+            "y": 39,
+            "props": {
+              "visible": "Show divider"
+            },
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "fills": [
+              {
+                "c": "#ebebe9",
+                "v": "palette/border/hairline"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Format=Status, State=Hover",
+      "id": "60625:524457",
+      "props": {
+        "Format": "Status",
+        "State": "Hover"
+      },
+      "tree": {
+        "n": "Format=Status, State=Hover",
+        "t": "COMPONENT",
+        "w": 380,
+        "h": 40,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            8,
+            0,
+            8,
+            0
+          ],
+          "gap": 0,
+          "main": "SPACE_BETWEEN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/sm",
+          "paddingBottom": "spacing/component/sm"
+        },
+        "fills": [
+          {
+            "c": "#f0f0ef",
+            "v": "palette/background/hover"
+          }
+        ],
+        "c": [
+          {
+            "n": "Title",
+            "t": "TEXT",
+            "w": 90,
+            "h": 24,
+            "x": 0,
+            "y": 8,
+            "props": {
+              "characters": "Title"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "Riya Sharma",
+            "style": "Text/MD/Regular",
+            "align": "LEFT",
+            "resize": "WIDTH_AND_HEIGHT"
+          },
+          {
+            "n": "Badge",
+            "t": "INSTANCE",
+            "w": 48,
+            "h": 24,
+            "x": 332,
+            "y": 8,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                4,
+                8,
+                4,
+                8
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/FIXED",
+            "bound": {
+              "paddingTop": "spacing/component/xs",
+              "paddingRight": "spacing/component/sm",
+              "paddingBottom": "spacing/component/xs",
+              "paddingLeft": "spacing/component/sm",
+              "itemSpacing": "spacing/component/xs",
+              "topLeftRadius": "shape/radius/full",
+              "topRightRadius": "shape/radius/full",
+              "bottomLeftRadius": "shape/radius/full",
+              "bottomRightRadius": "shape/radius/full"
+            },
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#b9e3d2",
+                "v": "palette/success/bg"
+              }
+            ],
+            "main": "WizBadge / Type=Filled, Size=sm, Color=Green, Shape=Rounded, Icon Position=Trailing",
+            "c": [
+              {
+                "n": "Label",
+                "t": "TEXT",
+                "w": 32,
+                "h": 16,
+                "x": 340,
+                "y": 12,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "HUG/HUG",
+                "maxW": 200,
+                "fills": [
+                  {
+                    "c": "#1a4331",
+                    "v": "palette/success/dark"
+                  }
+                ],
+                "text": "Active",
+                "style": "Text/2XS/Medium",
+                "align": "LEFT",
+                "resize": "WIDTH_AND_HEIGHT",
+                "truncate": 1
+              }
+            ]
+          },
+          {
+            "n": "Divider",
+            "t": "RECTANGLE",
+            "hidden": true,
+            "w": 380,
+            "h": 1,
+            "x": 0,
+            "y": 39,
+            "props": {
+              "visible": "Show divider"
+            },
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "fills": [
+              {
+                "c": "#ebebe9",
+                "v": "palette/border/hairline"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Format=Status, State=Selected",
+      "id": "60625:524467",
+      "props": {
+        "Format": "Status",
+        "State": "Selected"
+      },
+      "tree": {
+        "n": "Format=Status, State=Selected",
+        "t": "COMPONENT",
+        "w": 380,
+        "h": 40,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            8,
+            0,
+            8,
+            0
+          ],
+          "gap": 0,
+          "main": "SPACE_BETWEEN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/sm",
+          "paddingBottom": "spacing/component/sm"
+        },
+        "fills": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/background/selected"
+          }
+        ],
+        "c": [
+          {
+            "n": "Title",
+            "t": "TEXT",
+            "w": 90,
+            "h": 24,
+            "x": 0,
+            "y": 8,
+            "props": {
+              "characters": "Title"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "Riya Sharma",
+            "style": "Text/MD/Regular",
+            "align": "LEFT",
+            "resize": "WIDTH_AND_HEIGHT"
+          },
+          {
+            "n": "Badge",
+            "t": "INSTANCE",
+            "w": 48,
+            "h": 24,
+            "x": 332,
+            "y": 8,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                4,
+                8,
+                4,
+                8
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/FIXED",
+            "bound": {
+              "paddingTop": "spacing/component/xs",
+              "paddingRight": "spacing/component/sm",
+              "paddingBottom": "spacing/component/xs",
+              "paddingLeft": "spacing/component/sm",
+              "itemSpacing": "spacing/component/xs",
+              "topLeftRadius": "shape/radius/full",
+              "topRightRadius": "shape/radius/full",
+              "bottomLeftRadius": "shape/radius/full",
+              "bottomRightRadius": "shape/radius/full"
+            },
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#b9e3d2",
+                "v": "palette/success/bg"
+              }
+            ],
+            "main": "WizBadge / Type=Filled, Size=sm, Color=Green, Shape=Rounded, Icon Position=Trailing",
+            "c": [
+              {
+                "n": "Label",
+                "t": "TEXT",
+                "w": 32,
+                "h": 16,
+                "x": 340,
+                "y": 12,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "HUG/HUG",
+                "maxW": 200,
+                "fills": [
+                  {
+                    "c": "#1a4331",
+                    "v": "palette/success/dark"
+                  }
+                ],
+                "text": "Active",
+                "style": "Text/2XS/Medium",
+                "align": "LEFT",
+                "resize": "WIDTH_AND_HEIGHT",
+                "truncate": 1
+              }
+            ]
+          },
+          {
+            "n": "Divider",
+            "t": "RECTANGLE",
+            "hidden": true,
+            "w": 380,
+            "h": 1,
+            "x": 0,
+            "y": 39,
+            "props": {
+              "visible": "Show divider"
+            },
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "fills": [
+              {
+                "c": "#ebebe9",
+                "v": "palette/border/hairline"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "docs": [
+    "200\t1840\tMAIN COMPONENT",
+    "256\t280\tComposed › Cards",
+    "260\t1924\tRiya Sharma",
+    "260\t2344\tRiya Sharma",
+    "260\t2764\tRiya Sharma",
+    "262\t2021\tDecision maker",
+    "262\t2441\tDecision maker",
+    "262\t2861\tDecision maker",
+    "273\t1885\tMS",
+    "273\t2305\tMS",
+    "273\t2725\tMS",
+    "286\t1924\tCUS-10482",
+    "286\t2344\tCUS-10482",
+    "286\t2764\tCUS-10482",
+    "294\t995\tContacts",
+    "297\t1075\tBrass House Traders",
+    "356\t1047\tRiya Sharma",
+    "358\t264\tWizListItem",
+    "358\t1144\tDecision maker",
+    "366\t1860\tRiya Sharma",
+    "366\t2280\tRiya Sharma",
+    "366\t2700\tRiya Sharma",
+    "368\t2210\tNew",
+    "368\t2630\tNew",
+    "368\t3050\tNew",
+    "369\t1009\tRS",
+    "382\t1047\tHead of purchasing",
+    "390\t1930\tCUS-10482",
+    "390\t2350\tCUS-10482",
+    "390\t2770\tCUS-10482",
+    "391\t1870\t8 orders",
+    "391\t2208\t27 Jul",
+    "391\t2290\t8 orders",
+    "391\t2628\t27 Jul",
+    "391\t2710\t8 orders",
+    "391\t3048\t27 Jul",
+    "418\t1047\tArjun Mehta",
+    "431\t1007\tAM",
+    "442\t1047\tStore manager",
+    "444\t264\tOne row in a list: a person, a record with a tag and date, or a name with a status.",
+    "470\t1860\tRiya Sharma",
+    "470\t2280\tRiya Sharma",
+    "470\t2700\tRiya Sharma",
+    "474\t2200\tActive",
+    "474\t2620\tActive",
+    "474\t3040\tActive",
+    "478\t1047\tMira Joshi",
+    "491\t1008\tMJ",
+    "502\t1047\tAccounts",
+    "538\t983\tPriya Raman",
+    "542\t1537\tActive",
+    "578\t983\tSophia Nguyen",
+    "582\t1529\tInactive",
+    "602\t264\tVariants",
+    "602\t368\tUses",
+    "602\t445\tMUI",
+    "602\t547\tUpdated",
+    "624\t264\t9",
+    "624\t368\t534",
+    "624\t445\tListItem",
+    "624\t547\t25 Nov, 2026",
+    "765\t264\t01",
+    "787\t808\tWizListItem is one row in a list: a person, a record with a tag and date, or a name with a status. Rows stack with no gap; hover and selection tint the row.",
+    "795\t264\tOverview",
+    "971\t750\tPriya Raman",
+    "973\t442\tRiya Sharma",
+    "975\t539\tDecision maker",
+    "975\t1050\tActive",
+    "975\t1122\tBrass House Traders",
+    "977\t1432\tNew",
+    "986\t404\tRS",
+    "999\t442\tHead of purchasing",
+    "999\t1192\tLast order 3 days ago",
+    "1000\t1132\t8 orders",
+    "1000\t1424\t24 Nov",
+    "1011\t750\tEthan Cole",
+    "1015\t1050\tActive",
+    "1035\t442\tArjun Mehta",
+    "1043\t1122\tOak & Iron Co.",
+    "1045\t1436\tDue",
+    "1048\t402\tAM",
+    "1051\t750\tSophia Nguyen",
+    "1055\t1042\tInactive",
+    "1059\t442\tStore manager",
+    "1067\t1122\tQuote sent",
+    "1068\t1423\t28 Nov",
+    "1095\t442\tMira Joshi",
+    "1108\t403\tMJ",
+    "1119\t442\tAccounts",
+    "1240\t288\tReal WizListItem instances at 1×: Person rows (Default, Hover, Selected), Status rows with dividers, and Detail rows.",
+    "1345\t297\tUse it when",
+    "1345\t965\tDon't use it for",
+    "1393\t325\tA list of people to browse or pick from.",
+    "1393\t993\tA customer summary with stats and actions: use WizCustomerCard.",
+    "1437\t325\tA list of records where each row shows a status.",
+    "1437\t993\tA saved card in checkout: use WizPaymentMethod.",
+    "1481\t325\tRows with a short subtitle, a tag and a date.",
+    "1481\t993\tPast WizPilot chats: use WizChatHistoryItem.",
+    "1525\t325\tPickers: add Show radio for single choice.",
+    "1525\t993\tMany columns per row: use Data Table.",
+    "1638\t316\tSplit on 25 Nov, 2026",
+    "1662\t316\tCustomer, Payment method and Chat history moved out into WizCustomerCard, WizPaymentMethod and WizChatHistoryItem. Every instance moved with them.",
+    "1843\t264\t02",
+    "1865\t808\tFormat (Person, Detail, Status) × State (Default, Hover, Selected). Booleans add the avatar, badge, radio and divider.",
+    "1873\t264\tVariants",
+    "2017\t370\tFormat=Person · State=Default",
+    "2017\t750\tFormat=Person · State=Hover",
+    "2017\t1130\tFormat=Person · State=Selected",
+    "2057\t434\tRiya Sharma",
+    "2057\t814\tRiya Sharma",
+    "2057\t1194\tRiya Sharma",
+    "2059\t531\tDecision maker",
+    "2059\t911\tDecision maker",
+    "2059\t1291\tDecision maker",
+    "2070\t395\tMS",
+    "2070\t775\tMS",
+    "2070\t1155\tMS",
+    "2083\t434\tCUS-10482",
+    "2083\t814\tCUS-10482",
+    "2083\t1194\tCUS-10482",
+    "2143\t370\tFormat=Detail · State=Default",
+    "2143\t750\tFormat=Detail · State=Hover",
+    "2143\t1130\tFormat=Detail · State=Selected",
+    "2185\t370\tRiya Sharma",
+    "2185\t750\tRiya Sharma",
+    "2185\t1130\tRiya Sharma",
+    "2187\t680\tNew",
+    "2187\t1060\tNew",
+    "2187\t1440\tNew",
+    "2209\t440\tCUS-10482",
+    "2209\t820\tCUS-10482",
+    "2209\t1200\tCUS-10482",
+    "2210\t380\t8 orders",
+    "2210\t678\t27 Jul",
+    "2210\t760\t8 orders",
+    "2210\t1058\t27 Jul",
+    "2210\t1140\t8 orders",
+    "2210\t1438\t27 Jul",
+    "2273\t370\tFormat=Status · State=Default",
+    "2273\t750\tFormat=Status · State=Hover",
+    "2273\t1130\tFormat=Status · State=Selected",
+    "2311\t370\tRiya Sharma",
+    "2311\t750\tRiya Sharma",
+    "2311\t1130\tRiya Sharma",
+    "2315\t670\tActive",
+    "2315\t1050\tActive",
+    "2315\t1430\tActive",
+    "2412\t288\tAll nine variants at 1×. Hover uses background/hover and Selected uses background/selected, both with a small radius so stacked rows read as one list.",
+    "2557\t370\tShow radio=On",
+    "2557\t750\tShow avatar=Off",
+    "2557\t1130\tShow divider=On",
+    "2595\t1130\tRiya Sharma",
+    "2597\t434\tRiya Sharma",
+    "2597\t766\tRiya Sharma",
+    "2599\t531\tDecision maker",
+    "2599\t863\tDecision maker",
+    "2599\t1430\tActive",
+    "2610\t395\tMS",
+    "2623\t434\tCUS-10482",
+    "2623\t766\tCUS-10482",
+    "2737\t288\tBooleans at 1×. Show radio turns a Person row into a single-choice option; Show divider adds a bottom hairline for stacked rows.",
+    "2914\t808\tA leading avatar (Person), a title with an optional badge, a subtitle, and a trailing slot: radio (Person), tag and date (Detail) or a status badge (Status). An optional hairline sits at the bottom.",
+    "2920\t264\t03",
+    "2950\t264\tAnatomy",
+    "3129\t962\t3",
+    "3132\t818\t2",
+    "3189\t761\tRiya Sharma",
+    "3192\t906\tDecision maker",
+    "3209\t702\tMS",
+    "3213\t615\t1",
+    "3213\t1220\t5",
+    "3228\t761\tCUS-10482",
+    "3301\t810\t4",
+    "3312\t1095\t6",
+    "3398\t665\tRiya Sharma",
+    "3400\t1131\tNew",
+    "3406\t1220\t7",
+    "3434\t769\tCUS-10482",
+    "3435\t1127\t27 Jul",
+    "3436\t680\t8 orders",
+    "3439\t1219\t8",
+    "3591\t288\tWizListItem at 1.5×: Format=Person with Show radio and Show divider on (top), Format=Detail (bottom).",
+    "3688\t289\tWIZLISTITEM · PARTS",
+    "3724\t325\tAvatar",
+    "3725\t377\tPerson",
+    "3727\t299\t1",
+    "3748\t325\tWizAvatar md (36); swap with Avatar, hide with Show avatar.",
+    "3788\t325\tTitle",
+    "3789\t364\tRequired",
+    "3791\t298\t2",
+    "3812\t325\tText/SM/Medium, text/primary (Status uses Text/MD/Regular).",
+    "3852\t325\tBadge",
+    "3853\t376\tOptional",
+    "3855\t298\t3",
+    "3876\t325\tWizBadge sm beside the title (Person) or before the subtitle (Detail); the status badge in Status. Show badge.",
+    "3916\t325\tSubtitle",
+    "3917\t387\tPerson, Detail",
+    "3919\t297\t4",
+    "3940\t325\tText/SM/Regular, text/secondary.",
+    "3980\t325\tRadio",
+    "3981\t371\tOptional",
+    "3983\t298\t5",
+    "4004\t325\tWizRadio for single-choice pickers. Show radio.",
+    "4044\t325\tDivider",
+    "4045\t381\tOptional",
+    "4047\t298\t6",
+    "4068\t325\t1 px border/hairline at the bottom. Show divider; on for stacked Status rows.",
+    "4108\t325\tTag",
+    "4109\t358\tDetail",
+    "4111\t298\t7",
+    "4132\t325\tText/SM/Medium, text/primary, top right. A short word: \"New\", \"Due\".",
+    "4172\t325\tDate",
+    "4173\t365\tDetail",
+    "4175\t297\t8",
+    "4196\t325\tText/XS/Regular, text/tertiary, under the tag: \"27 Jul\".",
+    "4386\t264\t04",
+    "4408\t808\tFormat picks the layout, State comes from interaction, and every visible part is a text property or a boolean.",
+    "4416\t264\tProperties",
+    "4517\t281\tProperty",
+    "4517\t501\tDefault",
+    "4517\t741\tWhat it does",
+    "4563\t281\tFormat",
+    "4563\t741\tPerson, Detail or Status.",
+    "4564\t509\tPerson",
+    "4614\t281\tState",
+    "4614\t741\tHover: pointer or focus. Selected: the current or picked row.",
+    "4615\t509\tDefault",
+    "4665\t281\tTitle",
+    "4665\t741\tName or record title. One line.",
+    "4666\t509\tRiya Sharma",
+    "4716\t281\tSubtitle",
+    "4716\t741\tRole, code or a short line. Person and Detail.",
+    "4717\t509\tCUS-10482",
+    "4767\t281\tShow avatar",
+    "4767\t741\tPerson only.",
+    "4768\t509\tOn",
+    "4818\t281\tAvatar",
+    "4818\t741\tSwap for an image or icon avatar.",
+    "4819\t509\tWizAvatar",
+    "4868\t281\tShow badge",
+    "4868\t741\tBadge beside the title (Person) or before the subtitle (Detail).",
+    "4869\t509\tOn",
+    "4918\t281\tShow radio",
+    "4918\t741\tSingle-choice pickers.",
+    "4919\t509\tOff",
+    "4968\t281\tTag",
+    "4968\t741\tDetail only. A short word, top right.",
+    "4969\t509\tNew",
+    "5018\t281\tDate",
+    "5018\t741\tDetail only. \"D Mon\" this year, \"D Mon, YYYY\" otherwise.",
+    "5019\t509\t27 Jul",
+    "5068\t281\tShow divider",
+    "5068\t741\tBottom hairline for stacked rows.",
+    "5069\t509\tOff",
+    "5249\t264\t05",
+    "5271\t808\tMeasured from the component. Every colour, radius, padding and gap is bound to a semantic token or spacing variable.",
+    "5279\t264\tSpecs",
+    "5367\t264\tSize",
+    "5424\t281\tPart",
+    "5424\t521\tSize",
+    "5424\t741\tPadding",
+    "5424\t961\tGap",
+    "5424\t1161\tText",
+    "5467\t521\tFills its list (380 in the component), 64 tall",
+    "5467\t961\t12 avatar to text; 4 title to subtitle",
+    "5477\t281\tPerson",
+    "5477\t741\t8 · 16",
+    "5477\t1161\tTitle Text/SM/Medium; subtitle Text/SM/Regular",
+    "5532\t521\tFills its list; Detail 68, Status 40 tall",
+    "5532\t961\t4 title to subtitle; tag over date",
+    "5542\t281\tDetail · Status",
+    "5542\t741\t12 · 0 (Detail), 8 · 0 (Status)",
+    "5542\t1161\tStatus title Text/MD/Regular; date Text/XS/Regular",
+    "5625\t264\tColours",
+    "5682\t281\tPart",
+    "5682\t521\tToken",
+    "5682\t789\tOn",
+    "5682\t1057\tRatio",
+    "5682\t1325\tNote",
+    "5725\t281\tTitle",
+    "5725\t537\ttext/primary",
+    "5725\t789\tbackground/surface",
+    "5725\t1057\t19.80 : 1",
+    "5725\t1325\t17.36 on hover, 16.59 on selected",
+    "5770\t281\tSubtitle",
+    "5770\t537\ttext/secondary",
+    "5770\t789\tbackground/surface",
+    "5770\t1057\t7.80 : 1",
+    "5770\t1325\t6.84 on hover, 6.53 on selected",
+    "5815\t281\tDate",
+    "5815\t537\ttext/tertiary",
+    "5815\t789\tbackground/surface",
+    "5815\t1057\t5.04 : 1",
+    "5815\t1325\tDetail only",
+    "5860\t1325\tNot enough alone: pair with a radio or aria-selected",
+    "5870\t281\tSelected fill",
+    "5870\t537\tbackground/selected",
+    "5870\t789\tbackground/surface",
+    "5870\t1057\t1.19 : 1",
+    "5925\t281\tDivider",
+    "5925\t537\tborder/hairline",
+    "5925\t789\tbackground/surface",
+    "5925\t1057\t1.19 : 1",
+    "5925\t1325\tDecorative",
+    "5998\t264\tParts",
+    "6055\t281\tPart",
+    "6055\t541\tSpec",
+    "6098\t281\tRadius",
+    "6098\t541\tshape/radius/sm on Hover and Selected fills.",
+    "6143\t281\tBadge",
+    "6143\t541\tWizBadge sm. Person: beside the title. Detail: Inline type before the subtitle. Status: the status badge on the right.",
+    "6188\t281\tRadio",
+    "6188\t541\tWizRadio 24, right-aligned. Checked on the Selected row in single-choice pickers.",
+    "6233\t281\tDivider",
+    "6233\t541\tAbsolute 1 px rectangle at the bottom, full width. Leave it off the last row.",
+    "6306\t264\tColour tokens",
+    "6366\t325\tbackground/hover",
+    "6366\t657\tbackground/selected",
+    "6366\t989\tborder/hairline",
+    "6366\t1321\ttext/secondary",
+    "6388\t325\tHover fill",
+    "6388\t657\tSelected fill",
+    "6388\t989\tDivider",
+    "6388\t1321\tSubtitle",
+    "6567\t264\t06",
+    "6589\t808\tAll text passes on every state. The Selected fill is too subtle to carry selection alone, so pickers pair it with a radio and aria-selected.",
+    "6597\t264\tAccessibility",
+    "6685\t264\tContrast",
+    "6742\t281\tPair",
+    "6742\t593\tForeground",
+    "6742\t813\tBackground",
+    "6742\t1033\tRatio",
+    "6742\t1193\tNeeds",
+    "6742\t1353\tResult",
+    "6788\t281\tTitle",
+    "6788\t1033\t19.80 : 1",
+    "6788\t1193\t4.5 : 1",
+    "6789\t601\ttext/primary",
+    "6789\t821\tbackground/surface",
+    "6789\t1377\tPass",
+    "6837\t281\tTitle (Selected)",
+    "6837\t1033\t16.59 : 1",
+    "6837\t1193\t4.5 : 1",
+    "6838\t601\ttext/primary",
+    "6838\t821\tbackground/selected",
+    "6838\t1377\tPass",
+    "6886\t281\tSubtitle",
+    "6886\t1033\t7.80 : 1",
+    "6886\t1193\t4.5 : 1",
+    "6887\t601\ttext/secondary",
+    "6887\t821\tbackground/surface",
+    "6887\t1377\tPass",
+    "6935\t281\tSubtitle (Selected)",
+    "6935\t1033\t6.53 : 1",
+    "6935\t1193\t4.5 : 1",
+    "6936\t601\ttext/secondary",
+    "6936\t821\tbackground/selected",
+    "6936\t1377\tPass",
+    "6984\t281\tDate",
+    "6984\t1033\t5.04 : 1",
+    "6984\t1193\t4.5 : 1",
+    "6985\t601\ttext/tertiary",
+    "6985\t821\tbackground/surface",
+    "6985\t1377\tPass",
+    "7033\t281\tSelected fill",
+    "7033\t1033\t1.19 : 1",
+    "7033\t1193\t3 : 1",
+    "7034\t601\tbackground/selected",
+    "7034\t821\tbackground/surface",
+    "7034\t1377\tAdd radio",
+    "7107\t264\tTarget size",
+    "7164\t281\tTarget",
+    "7164\t593\tSize",
+    "7164\t853\tNeeds (2.5.8)",
+    "7164\t1113\tResult",
+    "7164\t1353\tNote",
+    "7209\t281\tRow",
+    "7209\t593\tFull width × 40–68",
+    "7209\t853\t24 × 24",
+    "7209\t1353\tThe whole row is the target",
+    "7211\t1137\tPass",
+    "7258\t281\tRadio",
+    "7258\t593\t24 × 24",
+    "7258\t853\t24 × 24",
+    "7258\t1353\tPart of the row target",
+    "7260\t1137\tPass",
+    "7333\t264\tScreen readers and keyboard",
+    "7402\t289\tPickers are listboxes.",
+    "7402\t623\tPlain lists are lists.",
+    "7402\t957\tThe badge is text.",
+    "7402\t1291\tFocus shows Hover.",
+    "7434\t289\tA picker list is role=\"listbox\"; each row is role=\"option\" with aria-selected. Up/Down moves, Enter or Space picks.",
+    "7434\t623\tA list to browse is a <ul>; each row is an <li> with one link or button covering the row.",
+    "7434\t957\tStatus and role badges are read as text after the title, e.g. \"Priya Raman, Active\".",
+    "7434\t1291\tKeyboard focus uses the Hover fill plus the focus ring, so the row under focus is clear.",
+    "7664\t264\t07",
+    "7686\t808\tTitles are real names, badges are one or two words in sentence case, and dates follow the DS format.",
+    "7694\t264\tContent",
+    "7795\t281\tRule",
+    "7795\t599\tDo",
+    "7795\t1055\tDon’t",
+    "7848\t663\tRiya Sharma",
+    "7848\t1119\tMrs. Riya Sharma (Primary)",
+    "7850\t760\tDecision maker",
+    "7850\t1310\tDecision maker",
+    "7861\t625\tRS",
+    "7861\t1081\tRS",
+    "7874\t663\tHead of purchasing",
+    "7874\t1119\tHead of purchasing",
+    "7876\t281\tTitle: the name, nothing else",
+    "7910\t627\t\"Riya Sharma\".",
+    "7910\t1083\tHonorifics and notes crowd the name.",
+    "7969\t663\tRiya Sharma",
+    "7969\t1119\tRiya Sharma",
+    "7971\t760\tDecision maker",
+    "7971\t1216\tDECISION MAKER – PRIMARY",
+    "7982\t625\tRS",
+    "7982\t1081\tRS",
+    "7995\t663\tHead of purchasing",
+    "7995\t1119\tHead of purchasing",
+    "7997\t281\tBadge: one or two words",
+    "8031\t627\t\"Decision maker\".",
+    "8031\t1083\tCaps and extra words; it truncates.",
+    "8092\t599\tBrass House Traders",
+    "8092\t1055\tBrass House Traders",
+    "8094\t989\tNew",
+    "8094\t1445\tNew",
+    "8116\t669\tLast order 3 days ago",
+    "8116\t1125\tLast order 3 days ago",
+    "8117\t609\t8 orders",
+    "8117\t987\t27 Jul",
+    "8117\t1065\t8 orders",
+    "8117\t1445\t07/27",
+    "8120\t281\tDate: DS format",
+    "8156\t627\t\"27 Jul\" this year.",
+    "8156\t1083\tNumeric dates read differently by region.",
+    "8338\t264\t08",
+    "8360\t808\tUse WizListItem for lists of people and records. Rows stack flush, one Format per list, and pickers pair Selected with a radio.",
+    "8368\t264\tUsage",
+    "8456\t264\tWhich control",
+    "8513\t281\tSituation",
+    "8513\t761\tUse",
+    "8556\t281\tPeople to browse or pick from",
+    "8556\t761\tWizListItem, Format=Person",
+    "8601\t281\tRecords with a status",
+    "8601\t761\tWizListItem, Format=Status",
+    "8646\t281\tA customer summary with actions",
+    "8646\t761\tWizCustomerCard",
+    "8691\t281\tA saved card at checkout",
+    "8691\t761\tWizPaymentMethod",
+    "8736\t281\tPast WizPilot chats",
+    "8736\t761\tWizChatHistoryItem",
+    "8809\t264\tDo and don't",
+    "8917\t1173\tRiya Sharma",
+    "8920\t493\tRiya Sharma",
+    "8926\t1146\tRS",
+    "8931\t463\tRS",
+    "8934\t1173\tHead of purchasing",
+    "8940\t493\tHead of purchasing",
+    "8968\t493\tArjun Mehta",
+    "8971\t1173\tArjun Mehta",
+    "8979\t461\tAM",
+    "8980\t1145\tAM",
+    "8987\t1173\tStore manager",
+    "8988\t493\tStore manager",
+    "9016\t493\tMira Joshi",
+    "9024\t1173\tMira Joshi",
+    "9027\t462\tMJ",
+    "9033\t1145\tMJ",
+    "9036\t493\tAccounts",
+    "9041\t1173\tAccounts",
+    "9131\t313\tDo",
+    "9131\t981\tDon't",
+    "9159\t289\tStack rows flush",
+    "9159\t957\tDon't space rows like cards",
+    "9191\t289\tThey read as one list.",
+    "9191\t957\tGaps break the list into pieces.",
+    "9328\t1167\tRiya Sharma",
+    "9338\t424\tPriya Raman",
+    "9338\t1139\tRS",
+    "9341\t712\tActive",
+    "9346\t1167\tHead of purchasing",
+    "9373\t1119\tEthan Cole",
+    "9374\t424\tEthan Cole",
+    "9376\t1359\tActive",
+    "9378\t712\tActive",
+    "9406\t1119\tBrass House Traders",
+    "9407\t1367\tNew",
+    "9410\t424\tSophia Nguyen",
+    "9414\t712\tActive",
+    "9424\t1119\tQuote sent",
+    "9424\t1365\t27 Jul",
+    "9530\t313\tDo",
+    "9530\t981\tDon't",
+    "9558\t289\tOne Format per list",
+    "9558\t957\tDon't mix Formats",
+    "9590\t289\tRows line up and scan the same way.",
+    "9590\t957\tDifferent layouts in one list look broken.",
+    "9718\t493\tRiya Sharma",
+    "9718\t1161\tRiya Sharma",
+    "9729\t463\tRS",
+    "9729\t1131\tRS",
+    "9738\t493\tHead of purchasing",
+    "9738\t1161\tHead of purchasing",
+    "9766\t493\tArjun Mehta",
+    "9766\t1161\tArjun Mehta",
+    "9777\t461\tAM",
+    "9777\t1129\tAM",
+    "9786\t493\tStore manager",
+    "9786\t1161\tStore manager",
+    "9814\t493\tMira Joshi",
+    "9814\t1161\tMira Joshi",
+    "9825\t462\tMJ",
+    "9825\t1130\tMJ",
+    "9834\t493\tAccounts",
+    "9834\t1161\tAccounts",
+    "9929\t313\tDo",
+    "9929\t981\tDon't",
+    "9957\t289\tPair Selected with a radio",
+    "9957\t957\tDon't rely on the fill alone",
+    "9989\t289\tThe choice is clear without colour.",
+    "9989\t957\tThe selected row is hard to spot.",
+    "10117\t493\tRiya Sharma",
+    "10117\t1161\tRiya Sharma",
+    "10128\t463\tRS",
+    "10128\t1131\tRS",
+    "10137\t493\tHead of purchasing",
+    "10137\t1161\tHead of purchasing",
+    "10165\t493\tArjun Mehta",
+    "10165\t1123\tArjun Mehta",
+    "10176\t461\tAM",
+    "10185\t493\tStore manager",
+    "10185\t1123\tStore manager",
+    "10213\t493\tMira Joshi",
+    "10213\t1161\tMira Joshi",
+    "10224\t462\tMJ",
+    "10224\t1130\tMJ",
+    "10233\t493\tAccounts",
+    "10233\t1161\tAccounts",
+    "10328\t313\tDo",
+    "10328\t981\tDon't",
+    "10356\t289\tShow avatars for every person",
+    "10356\t957\tDon't mix rows with and without avatars",
+    "10388\t289\tThe list scans by face and initials.",
+    "10388\t957\tNames stop lining up.",
+    "10578\t264\tChangelog",
+    "10635\t281\tDate",
+    "10635\t461\tChange",
+    "10677\t461\tSplit: Customer → WizCustomerCard, Payment method → WizPaymentMethod, Chat history → WizChatHistoryItem; every instance moved with them. WizListItem keeps Person (was General), Detail (was List) and Status, now × Default, Hover, Selected. Properties renamed (Title, Subtitle, Show avatar, Avatar, Show badge, Show radio) and Tag, Date, Show divider added; every instance kept its text. Status border replaced by Show divider. Docs v2 created.",
+    "10697\t281\t25 Nov, 2026",
+    "10762\t281\t17 Nov, 2026",
+    "10762\t461\tDocs v1. Six Formats in one set with mixed properties."
+  ]
+}

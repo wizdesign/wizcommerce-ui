@@ -1,0 +1,83 @@
+[
+  {
+    "variant": "Format=Person, State=Default",
+    "nodeId": "53579:577335",
+    "file": "format-person-state-default.png",
+    "story": {
+      "title": "Molecules/WizListItem/Figma variants",
+      "name": "Format=Person, State=Default"
+    }
+  },
+  {
+    "variant": "Format=Person, State=Hover",
+    "nodeId": "60625:524387",
+    "file": "format-person-state-hover.png",
+    "story": {
+      "title": "Molecules/WizListItem/Figma variants",
+      "name": "Format=Person, State=Hover"
+    }
+  },
+  {
+    "variant": "Format=Person, State=Selected",
+    "nodeId": "60625:524404",
+    "file": "format-person-state-selected.png",
+    "story": {
+      "title": "Molecules/WizListItem/Figma variants",
+      "name": "Format=Person, State=Selected"
+    }
+  },
+  {
+    "variant": "Format=Detail, State=Default",
+    "nodeId": "54435:33457",
+    "file": "format-detail-state-default.png",
+    "story": {
+      "title": "Molecules/WizListItem/Figma variants",
+      "name": "Format=Detail, State=Default"
+    }
+  },
+  {
+    "variant": "Format=Detail, State=Hover",
+    "nodeId": "60625:524421",
+    "file": "format-detail-state-hover.png",
+    "story": {
+      "title": "Molecules/WizListItem/Figma variants",
+      "name": "Format=Detail, State=Hover"
+    }
+  },
+  {
+    "variant": "Format=Detail, State=Selected",
+    "nodeId": "60625:524439",
+    "file": "format-detail-state-selected.png",
+    "story": {
+      "title": "Molecules/WizListItem/Figma variants",
+      "name": "Format=Detail, State=Selected"
+    }
+  },
+  {
+    "variant": "Format=Status, State=Default",
+    "nodeId": "53579:577386",
+    "file": "format-status-state-default.png",
+    "story": {
+      "title": "Molecules/WizListItem/Figma variants",
+      "name": "Format=Status, State=Default"
+    }
+  },
+  {
+    "variant": "Format=Status, State=Hover",
+    "nodeId": "60625:524457",
+    "file": "format-status-state-hover.png",
+    "story": {
+      "title": "Molecules/WizListItem/Figma variants",
+      "name": "Format=Status, State=Hover"
+    }
+  },
+  {
+    "variant": "Format=Status, State=Selected",
+    "nodeId": "60625:524467",
+    "file": "format-status-state-selected.png",
+    "story": {
+      "title": "Molecules/WizListItem/Figma variants",
+      "name": "Format=Status, State=Selected"
+    }
+  }
+]
