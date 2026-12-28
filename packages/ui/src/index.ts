@@ -13,6 +13,7 @@ export * from "./WizCardBrand";
 export * from "./WizCalendarDay";
 export * from "./WizCategoryPill";
 export * from "./WizCheckbox";
+export * from "./WizColumnListItem";
 export * from "./WizDivider";
 export * from "./WizDropdownMenu";
 export * from "./WizFilterDropdown";

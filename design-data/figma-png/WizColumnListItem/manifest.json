@@ -1,0 +1,83 @@
+[
+  {
+    "variant": "Checked=On, State=Default",
+    "nodeId": "53321:434869",
+    "file": "state-on-default.png",
+    "story": {
+      "title": "Molecules/WizColumnListItem/Figma variants",
+      "name": "Checked=On, State=Default"
+    }
+  },
+  {
+    "variant": "Checked=On, State=Hover",
+    "nodeId": "60627:29345",
+    "file": "state-on-hover.png",
+    "story": {
+      "title": "Molecules/WizColumnListItem/Figma variants",
+      "name": "Checked=On, State=Hover"
+    }
+  },
+  {
+    "variant": "Checked=On, State=Focus",
+    "nodeId": "60627:29368",
+    "file": "state-on-focus.png",
+    "story": {
+      "title": "Molecules/WizColumnListItem/Figma variants",
+      "name": "Checked=On, State=Focus"
+    }
+  },
+  {
+    "variant": "Checked=On, State=Dragging",
+    "nodeId": "60627:29392",
+    "file": "state-on-dragging.png",
+    "story": {
+      "title": "Molecules/WizColumnListItem/Figma variants",
+      "name": "Checked=On, State=Dragging"
+    }
+  },
+  {
+    "variant": "Checked=Off, State=Default",
+    "nodeId": "53321:434868",
+    "file": "state-off-default.png",
+    "story": {
+      "title": "Molecules/WizColumnListItem/Figma variants",
+      "name": "Checked=Off, State=Default"
+    }
+  },
+  {
+    "variant": "Checked=Off, State=Hover",
+    "nodeId": "60627:29284",
+    "file": "state-off-hover.png",
+    "story": {
+      "title": "Molecules/WizColumnListItem/Figma variants",
+      "name": "Checked=Off, State=Hover"
+    }
+  },
+  {
+    "variant": "Checked=Off, State=Focus",
+    "nodeId": "60627:29304",
+    "file": "state-off-focus.png",
+    "story": {
+      "title": "Molecules/WizColumnListItem/Figma variants",
+      "name": "Checked=Off, State=Focus"
+    }
+  },
+  {
+    "variant": "Checked=Off, State=Dragging",
+    "nodeId": "60627:29325",
+    "file": "state-off-dragging.png",
+    "story": {
+      "title": "Molecules/WizColumnListItem/Figma variants",
+      "name": "Checked=Off, State=Dragging"
+    }
+  },
+  {
+    "variant": "Checked=Locked, State=Default",
+    "nodeId": "53321:434870",
+    "file": "state-locked-default.png",
+    "story": {
+      "title": "Molecules/WizColumnListItem/Figma variants",
+      "name": "Checked=Locked, State=Default"
+    }
+  }
+]

@@ -8,10 +8,11 @@ export type FigmaProps = Record<string, string | boolean>;
 
 /** Forced CSS state for Figma's Hover / Pressed / Focus variants (storybook-addon-pseudo-states). */
 export interface ForcedState {
-  hover?: boolean;
-  active?: boolean;
-  focusVisible?: boolean;
-  focusWithin?: boolean;
+  /** true forces the state on every element; a CSS selector (or list) forces it only on those. */
+  hover?: boolean | string | string[];
+  active?: boolean | string | string[];
+  focusVisible?: boolean | string | string[];
+  focusWithin?: boolean | string | string[];
 }
 
 export interface FigmaMapping {
