@@ -10,6 +10,7 @@ import {
   WizBadge,
   WizButton,
   WizCardBrand,
+  WizFilterTree,
   WizGraphLines,
   WizGroupHeader,
   WizInput,
@@ -17,6 +18,7 @@ import {
   WizMenuItem,
   WizProgressBar,
   WizSelectionBar,
+  WizQuantityStepper,
   WizSearchBar,
   WizStatusIcon,
   WizStepperDot,
@@ -32,6 +34,13 @@ const cases: [string, ReactElement][] = [
   ["WizAvatar", <WizAvatar name="Tanya Thomas" size={bad} color={bad} />],
   ["WizActionChip", <WizActionChip action={bad} size={bad} />],
   ["WizCardBrand", <WizCardBrand brand={bad} />],
+  [
+    "WizFilterTree",
+    <WizFilterTree
+      label="Category"
+      items={[{ id: "a", label: "A", count: bad, children: bad }]}
+    />,
+  ],
   ["WizGraphLines", <WizGraphLines trend={bad} tone={bad} />],
   ["WizInput", <WizInput label="Company" variant={bad} size={bad} labelPlacement={bad} />],
   [
@@ -50,6 +59,17 @@ const cases: [string, ReactElement][] = [
   ],
   ["WizProgressBar", <WizProgressBar value={50} variant={bad} size={bad} aria-label="Done" />],
   ["WizSelectionBar", <WizSelectionBar layout={bad} count={Number.NaN} />],
+  [
+    "WizQuantityStepper",
+    <WizQuantityStepper
+      value={3}
+      productName="Sofa"
+      size={bad}
+      shape={bad}
+      min={-2}
+      step={0}
+    />,
+  ],
   [
     "WizAccordion",
     <WizAccordion
