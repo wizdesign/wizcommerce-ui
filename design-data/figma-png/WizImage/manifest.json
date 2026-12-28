@@ -1,0 +1,128 @@
+[
+  {
+    "variant": "Type=Thumbnail, Product=Lighting-1",
+    "nodeId": "1103:54",
+    "file": "type-thumbnail-product-lighting-1.png",
+    "story": {
+      "title": "Atoms/WizImage/Figma variants",
+      "name": "Type=Thumbnail, Product=Lighting-1"
+    }
+  },
+  {
+    "variant": "Type=Thumbnail, Product=Logo",
+    "nodeId": "54971:261534",
+    "file": "type-thumbnail-product-logo.png",
+    "story": {
+      "title": "Atoms/WizImage/Figma variants",
+      "name": "Type=Thumbnail, Product=Logo"
+    }
+  },
+  {
+    "variant": "Type=Row, Product=Lighting-1",
+    "nodeId": "1288:2",
+    "file": "type-row-product-lighting-1.png",
+    "story": {
+      "title": "Atoms/WizImage/Figma variants",
+      "name": "Type=Row, Product=Lighting-1"
+    }
+  },
+  {
+    "variant": "Type=Row, Product=Logo",
+    "nodeId": "54971:261535",
+    "file": "type-row-product-logo.png",
+    "story": {
+      "title": "Atoms/WizImage/Figma variants",
+      "name": "Type=Row, Product=Logo"
+    }
+  },
+  {
+    "variant": "Type=Category Card, Product=Lighting-1",
+    "nodeId": "52593:8479",
+    "file": "type-category-card-product-lighting-1.png",
+    "story": {
+      "title": "Atoms/WizImage/Figma variants",
+      "name": "Type=Category Card, Product=Lighting-1"
+    }
+  },
+  {
+    "variant": "Type=Category Card, Product=Logo",
+    "nodeId": "54971:261532",
+    "file": "type-category-card-product-logo.png",
+    "story": {
+      "title": "Atoms/WizImage/Figma variants",
+      "name": "Type=Category Card, Product=Logo"
+    }
+  },
+  {
+    "variant": "Type=Card, Product=Lighting-1",
+    "nodeId": "1103:2",
+    "file": "type-card-product-lighting-1.png",
+    "story": {
+      "title": "Atoms/WizImage/Figma variants",
+      "name": "Type=Card, Product=Lighting-1"
+    }
+  },
+  {
+    "variant": "Type=Card, Product=Logo",
+    "nodeId": "54971:261530",
+    "file": "type-card-product-logo.png",
+    "story": {
+      "title": "Atoms/WizImage/Figma variants",
+      "name": "Type=Card, Product=Logo"
+    }
+  },
+  {
+    "variant": "Type=WizPilot Card, Product=Lighting-1",
+    "nodeId": "52579:34857",
+    "file": "type-wiz-pilot-card-product-lighting-1.png",
+    "story": {
+      "title": "Atoms/WizImage/Figma variants",
+      "name": "Type=WizPilot Card, Product=Lighting-1"
+    }
+  },
+  {
+    "variant": "Type=WizPilot Card, Product=Logo",
+    "nodeId": "54971:261531",
+    "file": "type-wiz-pilot-card-product-logo.png",
+    "story": {
+      "title": "Atoms/WizImage/Figma variants",
+      "name": "Type=WizPilot Card, Product=Logo"
+    }
+  },
+  {
+    "variant": "Type=Main, Product=Lighting-1",
+    "nodeId": "1103:28",
+    "file": "type-main-product-lighting-1.png",
+    "story": {
+      "title": "Atoms/WizImage/Figma variants",
+      "name": "Type=Main, Product=Lighting-1"
+    }
+  },
+  {
+    "variant": "Type=Main, Product=Logo",
+    "nodeId": "54971:261533",
+    "file": "type-main-product-logo.png",
+    "story": {
+      "title": "Atoms/WizImage/Figma variants",
+      "name": "Type=Main, Product=Logo"
+    }
+  },
+  {
+    "variant": "Empty (Row)",
+    "nodeId": "60530:317883",
+    "file": "empty-row.png",
+    "story": {
+      "title": "Atoms/WizImage",
+      "name": "Empty"
+    }
+  },
+  {
+    "variant": "Border (Row)",
+    "nodeId": "60530:302747",
+    "file": "border-row.png",
+    "story": {
+      "title": "Atoms/WizImage",
+      "name": "Border"
+    }
+  }
+]

@@ -13,6 +13,7 @@ import {
   WizFilterTree,
   WizGraphLines,
   WizGroupHeader,
+  WizImage,
   WizInput,
   WizDropdownMenu,
   WizMenuItem,
@@ -41,6 +42,7 @@ const cases: [string, ReactElement][] = [
     />,
   ],
   ["WizGraphLines", <WizGraphLines trend={bad} tone={bad} />],
+  ["WizImage", <WizImage alt="Lamp" src="/x.jpg" type={bad} fit={bad} />],
   ["WizInput", <WizInput label="Company" variant={bad} size={bad} labelPlacement={bad} />],
   [
     "WizDropdownMenu",
