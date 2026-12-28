@@ -1,6 +1,6 @@
 # 1. How components are built: hand-built atoms, MUI behaviour for the hard parts
 
-- **Status:** proposed
+- **Status:** accepted (18 December 2026)
 - **Date:** 15 December 2026
 - **Deciders:** Toshib (engineering), Siddharth (design), Immanuel
 
