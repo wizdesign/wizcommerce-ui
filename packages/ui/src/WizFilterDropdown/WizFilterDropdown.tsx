@@ -1,7 +1,7 @@
 "use client";
 
 import { forwardRef, useId, useState } from "react";
-import { styled } from "@mui/material/styles";
+import { styled, useTheme } from "@mui/material/styles";
 import { useForkRef } from "@mui/material/utils";
 import {
   color as c,
@@ -10,6 +10,7 @@ import {
   focusRing,
   omitProps,
   space,
+  spaceValue,
   stroke,
   strokeLayer,
   textStyle,
@@ -17,7 +18,6 @@ import {
 import type { SpaceToken, TextStyleName } from "../theme";
 import { ChevronDownIcon } from "@wizdesign/icons/ChevronDownIcon";
 import { ChevronUpIcon } from "@wizdesign/icons/ChevronUpIcon";
-import { baseSpacing } from "@wizdesign/tokens";
 import { WizDropdownMenu } from "../WizDropdownMenu";
 import type {
   WizFilterDropdownOpenReason,
@@ -51,10 +51,6 @@ const SIZE: Record<
     icon: 20,
   },
 };
-
-// Figma: the menu sits spacing/2 (8 px) below the trigger. Read from the token so the gap
-// follows it if spacing/2 changes.
-const MENU_GAP = baseSpacing.desktop[2] ?? 8;
 
 const Wrap = styled("span")({ position: "relative", display: "inline-flex", flexShrink: 0 });
 const Trigger = styled("button", { shouldForwardProp: omitProps("size", "shape", "isOpen") })<{
@@ -113,12 +109,14 @@ const Trigger = styled("button", { shouldForwardProp: omitProps("size", "shape",
     },
   };
 });
-const Menu = styled("div")(({ theme }) => ({
-  position: "absolute",
-  top: `calc(100% + ${space(theme, "desktop", "component/sm")})`,
-  left: 0,
-  zIndex: theme.zIndex.modal,
-}));
+const Menu = styled("div", { shouldForwardProp: omitProps("gap") })<{ gap: number }>(
+  ({ theme, gap }) => ({
+    position: "absolute",
+    top: `calc(100% + ${gap}px)`,
+    left: 0,
+    zIndex: theme.zIndex.modal,
+  }),
+);
 
 /**
  * A filter trigger for toolbars and filter rows: a button that opens a WizDropdownMenu
@@ -157,6 +155,10 @@ export const WizFilterDropdown = forwardRef<HTMLButtonElement, WizFilterDropdown
     const [anchor, setAnchor] = useState<HTMLButtonElement | null>(null);
     const buttonRef = useForkRef(ref, setAnchor);
     const menuId = useId();
+    // The menu sits component/sm below the trigger. Figma places it by hand (no variable binds
+    // that gap), so this follows the semantic spacing token, read once for both menu paths.
+    const theme = useTheme();
+    const menuGap = spaceValue(theme, "desktop", "component/sm");
     const hasRows = children != null;
 
     const setOpen = (next: boolean, reason: WizFilterDropdownOpenReason) => {
@@ -200,13 +202,13 @@ export const WizFilterDropdown = forwardRef<HTMLButtonElement, WizFilterDropdown
             {...menuProps}
             open={open}
             anchorEl={anchor}
-            offset={MENU_GAP}
+            offset={menuGap}
             onClose={(reason) => setOpen(false, reason)}
           >
             {typeof children === "function" ? children(close) : children}
           </WizDropdownMenu>
         ) : open && menu ? (
-          <Menu>{menu}</Menu>
+          <Menu gap={menuGap}>{menu}</Menu>
         ) : null}
       </Wrap>
     );
