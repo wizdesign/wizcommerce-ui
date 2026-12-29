@@ -2,16 +2,7 @@
 
 import { forwardRef } from "react";
 import { styled } from "@mui/material/styles";
-import {
-  color as c,
-  corner,
-  ease,
-  focusRing,
-  omitProps,
-  space,
-  textStyle,
-  wizSpace,
-} from "../theme";
+import { color as c, corner, ease, focusRing, omitProps, space, textStyle } from "../theme";
 import { WizAvatar } from "../WizAvatar";
 import { WizBadge } from "../WizBadge";
 import { WizRadio } from "../WizRadio";
@@ -136,7 +127,7 @@ const Row = styled("li", {
       display: "flex",
       alignItems: "center",
       // Figma: a plain 10 px gap between the inline badge and the subtitle (not a token).
-      gap: `calc(${wizSpace(2)} + 2px)`,
+      gap: `calc(${space(theme, "desktop", "component/sm")} + 2px)`,
       minWidth: 0,
     },
     "& .subtitle": {
