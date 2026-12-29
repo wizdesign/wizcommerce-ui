@@ -78,10 +78,11 @@ export const WizWeekStrip = forwardRef<HTMLDivElement, WizWeekStripProps>(functi
   );
   const disabled = days.map((d) => !!isDayDisabled?.(d));
   const picked = days.findIndex((d) => sameDay(d, selected));
-  // One Tab stop: the selected day, else today, else the first day that can be picked.
+  // One Tab stop: the selected day if it can be picked, else today if it can be, else the first
+  // day that can be. A disabled button can't take focus, so Tab would skip the whole week.
   const todayAt = days.findIndex((d) => sameDay(d, today));
   const stop =
-    picked >= 0
+    picked >= 0 && !disabled[picked]
       ? picked
       : todayAt >= 0 && !disabled[todayAt]
         ? todayAt
@@ -100,6 +101,8 @@ export const WizWeekStrip = forwardRef<HTMLDivElement, WizWeekStripProps>(functi
     if (i !== picked) onSelect?.(days[i]!);
   };
   const onKeyDown = (e: KeyboardEvent<HTMLDivElement>) => {
+    // Alt/Cmd + arrow is the browser's back and forward; leave modified keys alone.
+    if (e.altKey || e.ctrlKey || e.metaKey) return;
     const from = cells.current.findIndex((c) => c === document.activeElement);
     if (from < 0) return;
     const open = (i: number) => i >= 0 && i < 7 && !disabled[i];
@@ -126,7 +129,7 @@ export const WizWeekStrip = forwardRef<HTMLDivElement, WizWeekStripProps>(functi
     <Root ref={ref} {...rest}>
       {pager ? (
         <WizNavIconButton
-          size="sm"
+          size="xs"
           icon={ChevronLeftIcon}
           aria-label="Previous week"
           onClick={onPreviousWeek}
@@ -157,7 +160,7 @@ export const WizWeekStrip = forwardRef<HTMLDivElement, WizWeekStripProps>(functi
       </Days>
       {pager ? (
         <WizNavIconButton
-          size="sm"
+          size="xs"
           icon={ChevronRightIcon}
           aria-label="Next week"
           onClick={onNextWeek}

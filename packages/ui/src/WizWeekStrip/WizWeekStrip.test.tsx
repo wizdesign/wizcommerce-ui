@@ -72,6 +72,36 @@ describe("WizWeekStrip", () => {
     expect(days.filter((d) => d.tabIndex === 0)).toEqual([days[3]]);
   });
 
+  it("skips a selected day that can't be picked when choosing the Tab stop", () => {
+    const sunday = (d: Date) => d.getDay() === 0;
+    const { rerender } = render(
+      <WizWeekStrip weekStart={start} today={today} selected={start} isDayDisabled={sunday} />,
+    );
+    let days = screen.getAllByRole("option");
+    expect(days.filter((d) => d.tabIndex === 0)).toEqual([days[3]]);
+    rerender(
+      <WizWeekStrip weekStart={start} today={start} selected={start} isDayDisabled={sunday} />,
+    );
+    days = screen.getAllByRole("option");
+    expect(days.filter((d) => d.tabIndex === 0)).toEqual([days[1]]);
+  });
+
+  it("leaves Alt, Ctrl and Cmd + arrow to the browser", async () => {
+    const user = userEvent.setup();
+    const onSelect = vi.fn();
+    render(
+      <WizWeekStrip weekStart={start} today={today} selected={today} onSelect={onSelect} />,
+    );
+    await user.tab();
+    for (const mod of ["Alt", "Control", "Meta"]) {
+      await user.keyboard(`{${mod}>}{ArrowRight}{/${mod}}`);
+      await user.keyboard(`{${mod}>}{ArrowLeft}{/${mod}}`);
+    }
+    expect(onSelect).not.toHaveBeenCalled();
+    await user.keyboard("{ArrowRight}");
+    expect(onSelect).toHaveBeenCalledTimes(1);
+  });
+
   it("shows the pager only when asked, outside the listbox", async () => {
     const user = userEvent.setup();
     const prev = vi.fn();
