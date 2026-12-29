@@ -1,0 +1,137 @@
+[
+  {
+    "variant": "Color=Success, State=Default",
+    "nodeId": "53551:571976",
+    "file": "color-success-state-default.png",
+    "story": {
+      "title": "Molecules/WizStatCard/Figma variants",
+      "name": "Color=Success, State=Default"
+    }
+  },
+  {
+    "variant": "Color=Warning, State=Default",
+    "nodeId": "53551:572128",
+    "file": "color-warning-state-default.png",
+    "story": {
+      "title": "Molecules/WizStatCard/Figma variants",
+      "name": "Color=Warning, State=Default"
+    }
+  },
+  {
+    "variant": "Color=Info, State=Default",
+    "nodeId": "53551:572129",
+    "file": "color-info-state-default.png",
+    "story": {
+      "title": "Molecules/WizStatCard/Figma variants",
+      "name": "Color=Info, State=Default"
+    }
+  },
+  {
+    "variant": "Color=Primary, State=Default",
+    "nodeId": "53551:572130",
+    "file": "color-primary-state-default.png",
+    "story": {
+      "title": "Molecules/WizStatCard/Figma variants",
+      "name": "Color=Primary, State=Default"
+    }
+  },
+  {
+    "variant": "Color=Secondary, State=Default",
+    "nodeId": "53551:572131",
+    "file": "color-secondary-state-default.png",
+    "story": {
+      "title": "Molecules/WizStatCard/Figma variants",
+      "name": "Color=Secondary, State=Default"
+    }
+  },
+  {
+    "variant": "Color=Success, State=Hover",
+    "nodeId": "60626:411135",
+    "file": "color-success-state-hover.png",
+    "story": {
+      "title": "Molecules/WizStatCard/Figma variants",
+      "name": "Color=Success, State=Hover"
+    }
+  },
+  {
+    "variant": "Color=Warning, State=Hover",
+    "nodeId": "60626:411160",
+    "file": "color-warning-state-hover.png",
+    "story": {
+      "title": "Molecules/WizStatCard/Figma variants",
+      "name": "Color=Warning, State=Hover"
+    }
+  },
+  {
+    "variant": "Color=Info, State=Hover",
+    "nodeId": "60626:411185",
+    "file": "color-info-state-hover.png",
+    "story": {
+      "title": "Molecules/WizStatCard/Figma variants",
+      "name": "Color=Info, State=Hover"
+    }
+  },
+  {
+    "variant": "Color=Primary, State=Hover",
+    "nodeId": "60626:411210",
+    "file": "color-primary-state-hover.png",
+    "story": {
+      "title": "Molecules/WizStatCard/Figma variants",
+      "name": "Color=Primary, State=Hover"
+    }
+  },
+  {
+    "variant": "Color=Secondary, State=Hover",
+    "nodeId": "60626:411235",
+    "file": "color-secondary-state-hover.png",
+    "story": {
+      "title": "Molecules/WizStatCard/Figma variants",
+      "name": "Color=Secondary, State=Hover"
+    }
+  },
+  {
+    "variant": "Color=Success, State=Focus",
+    "nodeId": "60626:411147",
+    "file": "color-success-state-focus.png",
+    "story": {
+      "title": "Molecules/WizStatCard/Figma variants",
+      "name": "Color=Success, State=Focus"
+    }
+  },
+  {
+    "variant": "Color=Warning, State=Focus",
+    "nodeId": "60626:411172",
+    "file": "color-warning-state-focus.png",
+    "story": {
+      "title": "Molecules/WizStatCard/Figma variants",
+      "name": "Color=Warning, State=Focus"
+    }
+  },
+  {
+    "variant": "Color=Info, State=Focus",
+    "nodeId": "60626:411197",
+    "file": "color-info-state-focus.png",
+    "story": {
+      "title": "Molecules/WizStatCard/Figma variants",
+      "name": "Color=Info, State=Focus"
+    }
+  },
+  {
+    "variant": "Color=Primary, State=Focus",
+    "nodeId": "60626:411222",
+    "file": "color-primary-state-focus.png",
+    "story": {
+      "title": "Molecules/WizStatCard/Figma variants",
+      "name": "Color=Primary, State=Focus"
+    }
+  },
+  {
+    "variant": "Color=Secondary, State=Focus",
+    "nodeId": "60626:411247",
+    "file": "color-secondary-state-focus.png",
+    "story": {
+      "title": "Molecules/WizStatCard/Figma variants",
+      "name": "Color=Secondary, State=Focus"
+    }
+  }
+]

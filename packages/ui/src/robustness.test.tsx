@@ -3,6 +3,7 @@
 import { render } from "@testing-library/react";
 import type { ReactElement } from "react";
 import MenuList from "@mui/material/MenuList";
+import { CurrencyDollarIcon } from "@wizdesign/icons/CurrencyDollarIcon";
 import {
   WizAccordion,
   WizActionChip,
@@ -22,6 +23,7 @@ import {
   WizQuantityStepper,
   WizSearchBar,
   WizSearchFilter,
+  WizStatCard,
   WizStatusIcon,
   WizStepperDot,
   WizTooltip,
@@ -93,6 +95,16 @@ const cases: [string, ReactElement][] = [
   ["WizSearchBar", <WizSearchBar placeholder="Search" size={bad} />],
   ["WizSearchFilter", <WizSearchFilter filtersApplied={-3} placeholder="Search" />],
   ["WizMultiCartButton", <WizMultiCartButton count={-1} />],
+  [
+    "WizStatCard",
+    <WizStatCard
+      label="Total revenue"
+      value="₹4.24L"
+      icon={CurrencyDollarIcon}
+      color={bad}
+      href="#"
+    />,
+  ],
   ["WizStatusIcon", <WizStatusIcon state={bad} />],
   ["WizStepperDot", <WizStepperDot state={bad} color={bad} />],
   [
