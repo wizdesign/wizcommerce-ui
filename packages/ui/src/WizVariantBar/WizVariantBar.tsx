@@ -4,22 +4,23 @@ import { forwardRef } from "react";
 import { styled } from "@mui/material/styles";
 import { CheckIcon } from "@wizdesign/icons/CheckIcon";
 import { ChevronRightIcon } from "@wizdesign/icons/ChevronRightIcon";
-import { color, focusRing, omitProps, textStyle, visuallyHidden, wizSpace } from "../theme";
+import { color, focusRing, omitProps, space, textStyle, visuallyHidden } from "../theme";
+import type { Theme } from "@mui/material/styles";
 import type { WizVariantBarProps } from "./WizVariantBar.types";
 
 type Layout = NonNullable<WizVariantBarProps["layout"]>;
 
 // Measured from the Figma variants (56067:395314). Web: 48 px, padding 12 / 16, stretches.
 // Mobile: 36 px, padding 8 / 16, hugs. success/bg fill, no radius, no hover or pressed style.
-const bar = (layout: Layout) =>
+const bar = (theme: Theme, layout: Layout) =>
   ({
     display: layout === "web" ? "flex" : "inline-flex",
     alignItems: "center",
-    gap: wizSpace(2),
+    gap: space(theme, "desktop", "component/sm"),
     boxSizing: "border-box",
     width: layout === "web" ? "100%" : undefined,
     minHeight: layout === "web" ? 48 : 36,
-    padding: `${wizSpace(layout === "web" ? 3 : 2)} ${wizSpace(4)}`,
+    padding: `${space(theme, "desktop", layout === "web" ? "component/md" : "component/sm")} ${space(theme, "desktop", "component/lg")}`,
     margin: 0,
     border: 0,
     borderRadius: 0,
@@ -27,7 +28,7 @@ const bar = (layout: Layout) =>
 
 const Root = styled("div", { shouldForwardProp: omitProps("layout") })<{ layout: Layout }>(
   ({ theme, layout }) => ({
-    ...bar(layout),
+    ...bar(theme, layout),
     background: color(theme, "success/bg"),
     color: color(theme, "text/primary"),
     "& .sr": visuallyHidden,
@@ -39,7 +40,7 @@ const Root = styled("div", { shouldForwardProp: omitProps("layout") })<{ layout:
 const BarAction = styled("button", { shouldForwardProp: omitProps("layout") })<{
   layout: Layout;
 }>(({ theme, layout }) => ({
-  ...bar(layout),
+  ...bar(theme, layout),
   ...focusRing(theme),
   appearance: "none",
   font: "inherit",
@@ -66,7 +67,7 @@ const Link = styled("a")(({ theme }) => ({
   ...focusRing(theme),
   display: "inline-flex",
   alignItems: "center",
-  gap: wizSpace(1),
+  gap: space(theme, "desktop", "component/xs"),
   flexShrink: 0,
   appearance: "none",
   border: 0,
