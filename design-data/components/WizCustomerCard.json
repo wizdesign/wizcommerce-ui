@@ -1,0 +1,1297 @@
+{
+  "name": "WizCustomerCard",
+  "id": "54062:3552",
+  "page": "2589:29905",
+  "docsId": "60625:525150",
+  "description": "A customer summary card for pickers and lists: avatar, name and code, address, order stats, a Cart chip and a View link.",
+  "defs": {
+    "Name": {
+      "type": "TEXT",
+      "default": "Brass House Traders"
+    },
+    "Code": {
+      "type": "TEXT",
+      "default": "CUS-10482"
+    },
+    "Show avatar": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "Show cart": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "Show badge": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "Address": {
+      "type": "TEXT",
+      "default": "14, 2nd Cross, Indiranagar, Bengaluru"
+    },
+    "Orders": {
+      "type": "TEXT",
+      "default": "8 orders"
+    },
+    "Quotes": {
+      "type": "TEXT",
+      "default": "12 quotes"
+    },
+    "Drafts": {
+      "type": "TEXT",
+      "default": "1 draft"
+    }
+  },
+  "variants": [
+    {
+      "name": "Default",
+      "id": "54062:3552",
+      "props": {},
+      "tree": {
+        "n": "WizCustomerCard",
+        "t": "COMPONENT",
+        "w": 380,
+        "h": 128,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "gap": 12,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/layout/xs",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/layout/xs",
+          "itemSpacing": "spacing/component/md",
+          "topLeftRadius": "shape/radius/sm",
+          "topRightRadius": "shape/radius/sm",
+          "bottomLeftRadius": "shape/radius/sm",
+          "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#e2e2e0",
+            "v": "palette/border/default"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "Avatar",
+            "t": "INSTANCE",
+            "w": 36,
+            "h": 36,
+            "x": 16,
+            "y": 16,
+            "props": {
+              "visible": "Show avatar"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/FIXED",
+            "bound": {
+              "topLeftRadius": "shape/radius/full",
+              "topRightRadius": "shape/radius/full",
+              "bottomLeftRadius": "shape/radius/full",
+              "bottomRightRadius": "shape/radius/full"
+            },
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#b9e3d2",
+                "v": "palette/success/bg"
+              }
+            ],
+            "main": "WizAvatar / Size=md, Type=initials, Color=Green",
+            "c": [
+              {
+                "n": "Initials",
+                "t": "TEXT",
+                "w": 17,
+                "h": 18,
+                "x": 25.5,
+                "y": 25,
+                "props": {
+                  "characters": "Initials"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#1a4331",
+                    "v": "palette/success/dark"
+                  }
+                ],
+                "text": "BH",
+                "style": "Text/XS/Medium",
+                "align": "LEFT",
+                "resize": "WIDTH_AND_HEIGHT"
+              }
+            ]
+          },
+          {
+            "n": "Content",
+            "t": "FRAME",
+            "w": 300,
+            "h": 96,
+            "x": 64,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "SPACE_BETWEEN",
+              "cross": "MAX"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "clip": true,
+            "c": [
+              {
+                "n": "Details",
+                "t": "FRAME",
+                "w": 230,
+                "h": 96,
+                "x": 64,
+                "y": 16,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "c": [
+                  {
+                    "n": "Name Row",
+                    "t": "FRAME",
+                    "w": 210,
+                    "h": 24,
+                    "x": 64,
+                    "y": 16,
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "gap": 8,
+                      "main": "MIN",
+                      "cross": "CENTER"
+                    },
+                    "sizing": "HUG/HUG",
+                    "bound": {
+                      "itemSpacing": "spacing/component/sm"
+                    },
+                    "clip": true,
+                    "c": [
+                      {
+                        "n": "Name",
+                        "t": "TEXT",
+                        "w": 135,
+                        "h": 20,
+                        "x": 64,
+                        "y": 18,
+                        "props": {
+                          "characters": "Name"
+                        },
+                        "sizing": "HUG/HUG",
+                        "fills": [
+                          {
+                            "c": "#0a0a0a",
+                            "v": "palette/text/primary"
+                          }
+                        ],
+                        "text": "Brass House Traders",
+                        "style": "Text/SM/Medium",
+                        "align": "LEFT",
+                        "resize": "WIDTH_AND_HEIGHT"
+                      },
+                      {
+                        "n": "Badge",
+                        "t": "INSTANCE",
+                        "w": 67,
+                        "h": 24,
+                        "x": 207,
+                        "y": 16,
+                        "props": {
+                          "visible": "Show badge"
+                        },
+                        "layout": {
+                          "mode": "HORIZONTAL",
+                          "pad": [
+                            4,
+                            8,
+                            4,
+                            8
+                          ],
+                          "gap": 4,
+                          "main": "CENTER",
+                          "cross": "CENTER"
+                        },
+                        "sizing": "HUG/FIXED",
+                        "bound": {
+                          "paddingTop": "spacing/component/xs",
+                          "paddingRight": "spacing/component/sm",
+                          "paddingBottom": "spacing/component/xs",
+                          "paddingLeft": "spacing/component/sm",
+                          "itemSpacing": "spacing/component/xs",
+                          "topLeftRadius": "shape/radius/full",
+                          "topRightRadius": "shape/radius/full",
+                          "bottomLeftRadius": "shape/radius/full",
+                          "bottomRightRadius": "shape/radius/full"
+                        },
+                        "radius": 999,
+                        "strokes": [
+                          {
+                            "c": "#49a479",
+                            "v": "palette/success/main"
+                          }
+                        ],
+                        "stroke": {
+                          "w": 1,
+                          "align": "INSIDE"
+                        },
+                        "main": "WizBadge / Type=Outlined, Size=sm, Color=Green, Shape=Rounded, Icon Position=Trailing",
+                        "c": [
+                          {
+                            "n": "Label",
+                            "t": "TEXT",
+                            "w": 51,
+                            "h": 16,
+                            "x": 215,
+                            "y": 20,
+                            "props": {
+                              "characters": "Label"
+                            },
+                            "sizing": "HUG/HUG",
+                            "maxW": 200,
+                            "fills": [
+                              {
+                                "c": "#146a47",
+                                "v": "palette/success/text"
+                              }
+                            ],
+                            "text": "Customer",
+                            "style": "Text/2XS/Medium",
+                            "align": "LEFT",
+                            "resize": "WIDTH_AND_HEIGHT",
+                            "truncate": 1
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "n": "Code",
+                    "t": "TEXT",
+                    "w": 70,
+                    "h": 20,
+                    "x": 64,
+                    "y": 44,
+                    "props": {
+                      "characters": "Code"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "CUS-10482",
+                    "style": "Text/SM/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Address",
+                    "t": "TEXT",
+                    "w": 230,
+                    "h": 20,
+                    "x": 64,
+                    "y": 68,
+                    "props": {
+                      "characters": "Address"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#6f6f6d",
+                        "v": "palette/text/tertiary"
+                      }
+                    ],
+                    "text": "14, 2nd Cross, Indiranagar, Bengaluru",
+                    "style": "Text/SM/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT",
+                    "truncate": 1
+                  },
+                  {
+                    "n": "Stats",
+                    "t": "FRAME",
+                    "w": 191,
+                    "h": 20,
+                    "x": 64,
+                    "y": 92,
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "gap": 8,
+                      "main": "CENTER",
+                      "cross": "CENTER"
+                    },
+                    "sizing": "HUG/HUG",
+                    "bound": {
+                      "itemSpacing": "spacing/component/sm"
+                    },
+                    "c": [
+                      {
+                        "n": "Orders",
+                        "t": "TEXT",
+                        "w": 53,
+                        "h": 20,
+                        "x": 64,
+                        "y": 92,
+                        "props": {
+                          "characters": "Orders"
+                        },
+                        "sizing": "HUG/HUG",
+                        "fills": [
+                          {
+                            "c": "#0a0a0a",
+                            "v": "palette/text/primary"
+                          }
+                        ],
+                        "text": "8 orders",
+                        "style": "Text/SM/Regular",
+                        "align": "LEFT",
+                        "resize": "WIDTH_AND_HEIGHT"
+                      },
+                      {
+                        "n": "status-dot",
+                        "t": "ELLIPSE",
+                        "w": 4,
+                        "h": 4,
+                        "x": 125,
+                        "y": 100,
+                        "sizing": "FIXED/FIXED",
+                        "fills": [
+                          {
+                            "c": "#b4b4b2",
+                            "v": "palette/icon/disabled"
+                          }
+                        ]
+                      },
+                      {
+                        "n": "Quotes",
+                        "t": "TEXT",
+                        "w": 59,
+                        "h": 20,
+                        "x": 137,
+                        "y": 92,
+                        "props": {
+                          "characters": "Quotes"
+                        },
+                        "sizing": "HUG/HUG",
+                        "fills": [
+                          {
+                            "c": "#0a0a0a",
+                            "v": "palette/text/primary"
+                          }
+                        ],
+                        "text": "12 quotes",
+                        "style": "Text/SM/Regular",
+                        "align": "LEFT",
+                        "resize": "WIDTH_AND_HEIGHT"
+                      },
+                      {
+                        "n": "status-dot",
+                        "t": "ELLIPSE",
+                        "w": 4,
+                        "h": 4,
+                        "x": 204,
+                        "y": 100,
+                        "sizing": "FIXED/FIXED",
+                        "fills": [
+                          {
+                            "c": "#b4b4b2",
+                            "v": "palette/icon/disabled"
+                          }
+                        ]
+                      },
+                      {
+                        "n": "Drafts",
+                        "t": "TEXT",
+                        "w": 39,
+                        "h": 20,
+                        "x": 216,
+                        "y": 92,
+                        "props": {
+                          "characters": "Drafts"
+                        },
+                        "sizing": "HUG/HUG",
+                        "fills": [
+                          {
+                            "c": "#0a0a0a",
+                            "v": "palette/text/primary"
+                          }
+                        ],
+                        "text": "1 draft",
+                        "style": "Text/SM/Regular",
+                        "align": "LEFT",
+                        "resize": "WIDTH_AND_HEIGHT"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "n": "Actions",
+                "t": "FRAME",
+                "w": 63,
+                "h": 96,
+                "x": 301,
+                "y": 16,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "SPACE_BETWEEN",
+                  "cross": "MAX"
+                },
+                "sizing": "HUG/FILL",
+                "c": [
+                  {
+                    "n": "Cart",
+                    "t": "INSTANCE",
+                    "w": 63,
+                    "h": 24,
+                    "x": 301,
+                    "y": 16,
+                    "props": {
+                      "visible": "Show cart"
+                    },
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        4,
+                        8,
+                        4,
+                        8
+                      ],
+                      "gap": 4,
+                      "main": "MIN",
+                      "cross": "CENTER"
+                    },
+                    "sizing": "HUG/FIXED",
+                    "bound": {
+                      "paddingTop": "spacing/component/xs",
+                      "paddingRight": "spacing/component/sm",
+                      "paddingBottom": "spacing/component/xs",
+                      "paddingLeft": "spacing/component/sm",
+                      "itemSpacing": "spacing/component/xs",
+                      "topLeftRadius": "shape/radius/full",
+                      "topRightRadius": "shape/radius/full",
+                      "bottomLeftRadius": "shape/radius/full",
+                      "bottomRightRadius": "shape/radius/full"
+                    },
+                    "radius": 999,
+                    "fills": [
+                      {
+                        "c": "#ffffff",
+                        "v": "palette/background/surface"
+                      }
+                    ],
+                    "strokes": [
+                      {
+                        "c": "#8c8c8a",
+                        "v": "palette/border/strong"
+                      }
+                    ],
+                    "stroke": {
+                      "w": 1,
+                      "align": "INSIDE"
+                    },
+                    "effects": "elevation/2",
+                    "main": "WizActionChip / Action=ViewSimilar, Size=sm, State=Default, Leading Icon=True, Trailing Icon=False, Icon Only=False",
+                    "c": [
+                      {
+                        "n": "cart",
+                        "t": "INSTANCE",
+                        "w": 16,
+                        "h": 16,
+                        "x": 309,
+                        "y": 20,
+                        "sizing": "FIXED/FIXED",
+                        "main": "cart"
+                      },
+                      {
+                        "n": "View similar label",
+                        "t": "TEXT",
+                        "w": 27,
+                        "h": 18,
+                        "x": 329,
+                        "y": 19,
+                        "props": {
+                          "characters": "View similar label"
+                        },
+                        "sizing": "HUG/HUG",
+                        "fills": [
+                          {
+                            "c": "#0a0a0a",
+                            "v": "palette/text/primary"
+                          }
+                        ],
+                        "text": "Cart",
+                        "style": "Text/XS/Medium",
+                        "align": "LEFT",
+                        "resize": "WIDTH_AND_HEIGHT"
+                      }
+                    ]
+                  },
+                  {
+                    "n": "View",
+                    "t": "INSTANCE",
+                    "w": 56,
+                    "h": 18,
+                    "x": 308,
+                    "y": 94,
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        0,
+                        4,
+                        0,
+                        4
+                      ],
+                      "gap": 4,
+                      "main": "CENTER",
+                      "cross": "CENTER"
+                    },
+                    "sizing": "HUG/FIXED",
+                    "bound": {
+                      "paddingRight": "spacing/component/xs",
+                      "paddingLeft": "spacing/component/xs",
+                      "itemSpacing": "spacing/component/xs",
+                      "topLeftRadius": "shape/radius/xs",
+                      "topRightRadius": "shape/radius/xs",
+                      "bottomLeftRadius": "shape/radius/xs",
+                      "bottomRightRadius": "shape/radius/xs"
+                    },
+                    "radius": 2,
+                    "main": "WizButton / Type=Tertiary, Surface=Default, Size=sm, State=Default, Icon only=False",
+                    "c": [
+                      {
+                        "n": "Label",
+                        "t": "TEXT",
+                        "w": 28,
+                        "h": 18,
+                        "x": 312,
+                        "y": 94,
+                        "props": {
+                          "characters": "Label"
+                        },
+                        "sizing": "HUG/HUG",
+                        "fills": [
+                          {
+                            "c": "#b94100",
+                            "v": "palette/primary/text"
+                          }
+                        ],
+                        "text": "View",
+                        "style": "Text/XS/Medium",
+                        "align": "CENTER",
+                        "resize": "WIDTH_AND_HEIGHT"
+                      },
+                      {
+                        "n": "icon-right",
+                        "t": "INSTANCE",
+                        "w": 16,
+                        "h": 16,
+                        "x": 344,
+                        "y": 95,
+                        "props": {
+                          "visible": "Icon right",
+                          "mainComponent": "Right icon"
+                        },
+                        "sizing": "FIXED/FIXED",
+                        "clip": true,
+                        "main": "chevron-right"
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "docs": [
+    "200\t1840\tMAIN COMPONENT",
+    "248\t1904\tBrass House Traders",
+    "249\t2169\tCart",
+    "250\t2055\tCustomer",
+    "255\t1866\tBH",
+    "256\t280\tComposed › Cards",
+    "274\t1904\tCUS-10482",
+    "286\t995\tChoose a customer",
+    "289\t1152\tNew order",
+    "298\t1904\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "322\t1904\t8 orders",
+    "322\t1977\t12 quotes",
+    "322\t2056\t1 draft",
+    "324\t2152\tView",
+    "358\t264\tWizCustomerCard",
+    "364\t1055\tBrass House Traders",
+    "365\t1518\tCart",
+    "366\t1206\tCustomer",
+    "371\t1017\tBH",
+    "390\t1055\tCUS-10482",
+    "414\t1055\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "438\t1055\t8 orders",
+    "438\t1128\t12 quotes",
+    "438\t1207\t1 draft",
+    "440\t1501\tView",
+    "444\t264\tA customer summary: name and code, address, order stats, with Cart and View actions.",
+    "502\t1055\tOak & Iron Co.",
+    "505\t1518\tCart",
+    "511\t1018\tOI",
+    "526\t1055\tCUS-10511",
+    "550\t1055\tPlot 22, KIADB Industrial Area, Hoskote",
+    "574\t1055\t3 orders",
+    "574\t1128\t5 quotes",
+    "574\t1203\tNo drafts",
+    "576\t1501\tView",
+    "602\t264\tVariants",
+    "602\t368\tUses",
+    "602\t445\tMUI",
+    "602\t526\tUpdated",
+    "624\t264\t1",
+    "624\t368\t20",
+    "624\t445\tCard",
+    "624\t526\t25 Nov, 2026",
+    "765\t264\t01",
+    "787\t808\tWizCustomerCard sums up one customer: who they are, where they are, how much they buy, and quick actions to start a cart or open the customer.",
+    "795\t264\tOverview",
+    "979\t996\tOak & Iron Co.",
+    "981\t572\tBrass House Traders",
+    "982\t857\tCart",
+    "982\t1281\tCart",
+    "983\t723\tCustomer",
+    "988\t534\tBH",
+    "988\t959\tOI",
+    "1003\t996\tCUS-10511",
+    "1007\t572\tCUS-10482",
+    "1027\t996\tPlot 22, KIADB Industrial Area, Hoskote",
+    "1031\t572\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "1051\t996\t3 orders",
+    "1051\t1069\t5 quotes",
+    "1051\t1144\tNo drafts",
+    "1053\t1264\tView",
+    "1055\t572\t8 orders",
+    "1055\t645\t12 quotes",
+    "1055\t724\t1 draft",
+    "1057\t840\tView",
+    "1184\t288\tReal WizCustomerCard instances at 1×: two customers in a picker, the second without the Customer badge.",
+    "1289\t297\tUse it when",
+    "1289\t965\tDon't use it for",
+    "1337\t325\tPicking a customer before starting an order or quote.",
+    "1337\t993\tA long list of contacts: use WizListItem (Person).",
+    "1381\t325\tA customer summary at the top of a sales flow.",
+    "1381\t993\tThe customer's billing or shipping address: use WizAddressCard.",
+    "1425\t325\tShowing order, quote and draft counts at a glance.",
+    "1425\t993\tA single headline number: use WizStatCard.",
+    "1469\t325\tStarting a cart for that customer straight from the card.",
+    "1469\t993\tFull customer details: open the customer page.",
+    "1582\t316\tSplit out of WizListItem",
+    "1606\t316\tThis was WizListItem Format=Customer until 25 Nov, 2026. Its 45 instances moved here with their text.",
+    "1787\t264\t02",
+    "1809\t808\tNo variants. Three booleans show or hide the avatar, the badge and the Cart chip; every text is a property.",
+    "1817\t264\tVariants",
+    "1961\t288\tDefault",
+    "1961\t720\tShow badge=Off",
+    "1961\t1152\tShow cart=Off",
+    "2007\t784\tBrass House Traders",
+    "2009\t352\tBrass House Traders",
+    "2009\t1216\tBrass House Traders",
+    "2010\t637\tCart",
+    "2010\t1069\tCart",
+    "2011\t503\tCustomer",
+    "2011\t1367\tCustomer",
+    "2016\t314\tBH",
+    "2016\t746\tBH",
+    "2016\t1178\tBH",
+    "2031\t784\tCUS-10482",
+    "2035\t352\tCUS-10482",
+    "2035\t1216\tCUS-10482",
+    "2046\t1484\tView",
+    "2055\t784\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "2059\t352\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "2059\t1216\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "2079\t784\t8 orders",
+    "2079\t857\t12 quotes",
+    "2079\t936\t1 draft",
+    "2081\t1052\tView",
+    "2083\t352\t8 orders",
+    "2083\t425\t12 quotes",
+    "2083\t504\t1 draft",
+    "2083\t1216\t8 orders",
+    "2083\t1289\t12 quotes",
+    "2083\t1368\t1 draft",
+    "2085\t620\tView",
+    "2188\t288\tAt 1×. Turn the badge off when every card in the list is a customer; turn Cart off where carts can't be started.",
+    "2316\t504\tShow avatar=Off",
+    "2316\t936\tLong address truncates",
+    "2364\t520\tBrass House Traders",
+    "2364\t1000\tBrass House Traders",
+    "2365\t853\tCart",
+    "2365\t1285\tCart",
+    "2366\t671\tCustomer",
+    "2366\t1151\tCustomer",
+    "2371\t962\tBH",
+    "2390\t520\tCUS-10482",
+    "2390\t1000\tCUS-10482",
+    "2414\t520\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "2414\t1000\tUnit 4, Brass House, 14, 2nd Cross, HAL 2nd Stage, Indiranagar, Bengaluru",
+    "2438\t520\t8 orders",
+    "2438\t593\t12 quotes",
+    "2438\t672\t1 draft",
+    "2438\t1000\t8 orders",
+    "2438\t1073\t12 quotes",
+    "2438\t1152\t1 draft",
+    "2440\t836\tView",
+    "2440\t1268\tView",
+    "2543\t288\tAt 1×. Without the avatar the text starts at the card edge. The address is one line and ends in \"…\".",
+    "2720\t264\t03",
+    "2742\t808\tA bordered card: avatar, then the name with a badge, the code, the address and a stats line; on the right, a Cart chip and a View link.",
+    "2750\t264\tAnatomy",
+    "2915\t814\t2",
+    "2915\t977\t3",
+    "3011\t716\tBrass House Traders",
+    "3013\t1144\tCart",
+    "3014\t942\tCustomer",
+    "3017\t1265\t7",
+    "3022\t658\tBH",
+    "3026\t570\t1",
+    "3050\t716\tCUS-10482",
+    "3056\t568\t4",
+    "3086\t716\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "3092\t569\t5",
+    "3122\t716\t8 orders",
+    "3122\t825\t12 quotes",
+    "3122\t943\t1 draft",
+    "3125\t1118\tView",
+    "3128\t569\t6",
+    "3130\t1264\t8",
+    "3219\t917\t9",
+    "3345\t288\tWizCustomerCard at 1.5× with every part on.",
+    "3442\t289\tWIZCUSTOMERCARD · PARTS",
+    "3478\t325\tAvatar",
+    "3479\t377\tOptional",
+    "3481\t299\t1",
+    "3502\t325\tWizAvatar md (36). Show avatar.",
+    "3542\t325\tName",
+    "3543\t373\tRequired",
+    "3545\t298\t2",
+    "3566\t325\tText/SM/Medium, text/primary. The business name.",
+    "3606\t325\tBadge",
+    "3607\t376\tOptional",
+    "3609\t298\t3",
+    "3630\t325\tWizBadge Outlined sm, \"Customer\". Show badge.",
+    "3670\t325\tCode",
+    "3671\t370\tRequired",
+    "3673\t297\t4",
+    "3694\t325\tText/SM/Regular, text/secondary. Customer code: \"CUS-10482\".",
+    "3734\t325\tAddress",
+    "3735\t390\tRequired",
+    "3737\t298\t5",
+    "3758\t325\tText/SM/Regular, text/tertiary. One line, ends in \"…\".",
+    "3798\t325\tStats",
+    "3799\t370\tRequired",
+    "3801\t298\t6",
+    "3822\t325\tOrders · Quotes · Drafts, Text/SM/Regular, text/primary, dots in icon/disabled.",
+    "3862\t325\tCart",
+    "3863\t364\tOptional",
+    "3865\t298\t7",
+    "3886\t325\tWizActionChip sm: starts a cart for this customer. Show cart.",
+    "3926\t325\tView",
+    "3927\t366\tRequired",
+    "3929\t297\t8",
+    "3950\t325\tWizButton Tertiary sm with chevron: opens the customer.",
+    "3990\t325\tCard",
+    "3991\t367\tRequired",
+    "3993\t298\t9",
+    "4014\t325\tbackground/surface, 1 px border/default, padding 16, gap 12.",
+    "4204\t264\t04",
+    "4226\t808\tNine properties: six texts and three booleans. Cart and View are actions; turn off the cart chip where there is no cart.",
+    "4234\t264\tProperties",
+    "4335\t281\tProperty",
+    "4335\t501\tDefault",
+    "4335\t741\tWhat it does",
+    "4381\t281\tName",
+    "4381\t741\tBusiness name.",
+    "4382\t509\tBrass House Traders",
+    "4432\t281\tCode",
+    "4432\t741\tCustomer code.",
+    "4433\t509\tCUS-10482",
+    "4483\t281\tAddress",
+    "4483\t741\tOne line: street, area, city.",
+    "4484\t509\t14, 2nd Cross, Indiranagar…",
+    "4534\t281\tOrders",
+    "4534\t741\tCount with its noun.",
+    "4535\t509\t8 orders",
+    "4585\t281\tQuotes",
+    "4585\t741\tCount with its noun.",
+    "4586\t509\t12 quotes",
+    "4636\t281\tDrafts",
+    "4636\t741\tCount, or \"No drafts\".",
+    "4637\t509\t1 draft",
+    "4686\t281\tShow avatar",
+    "4686\t741\tAvatar with initials or logo.",
+    "4687\t509\tOn",
+    "4736\t281\tShow badge",
+    "4736\t741\t\"Customer\" badge.",
+    "4737\t509\tOn",
+    "4786\t281\tShow cart",
+    "4786\t741\tCart chip: starts a cart for this customer.",
+    "4787\t509\tOn",
+    "4967\t264\t05",
+    "4989\t808\tMeasured from the component. Every colour, radius, padding and gap is bound to a semantic token or spacing variable.",
+    "4997\t264\tSpecs",
+    "5085\t264\tSize",
+    "5142\t281\tPart",
+    "5142\t521\tSize",
+    "5142\t741\tPadding",
+    "5142\t961\tGap",
+    "5142\t1161\tText",
+    "5185\t961\t12 avatar to content; 4 between lines; 8 between stats",
+    "5195\t521\tFills its column (380 in the component), hugs height",
+    "5205\t281\tCard",
+    "5205\t741\t16",
+    "5205\t1161\tName Text/SM/Medium; lines Text/SM/Regular",
+    "5270\t521\tRight column, top and bottom aligned",
+    "5280\t281\tActions",
+    "5280\t741\t—",
+    "5280\t961\tCart top, View bottom",
+    "5280\t1161\tWizActionChip sm; WizButton Tertiary sm",
+    "5363\t264\tColours",
+    "5420\t281\tPart",
+    "5420\t521\tToken",
+    "5420\t789\tOn",
+    "5420\t1057\tRatio",
+    "5420\t1325\tNote",
+    "5463\t281\tName, stats",
+    "5463\t537\ttext/primary",
+    "5463\t789\tbackground/surface",
+    "5463\t1057\t19.80 : 1",
+    "5463\t1325\t—",
+    "5508\t281\tCode",
+    "5508\t537\ttext/secondary",
+    "5508\t789\tbackground/surface",
+    "5508\t1057\t7.80 : 1",
+    "5508\t1325\t—",
+    "5553\t281\tAddress",
+    "5553\t537\ttext/tertiary",
+    "5553\t789\tbackground/surface",
+    "5553\t1057\t5.04 : 1",
+    "5553\t1325\t—",
+    "5598\t281\tView link",
+    "5598\t537\tprimary/text",
+    "5598\t789\tbackground/surface",
+    "5598\t1057\t5.50 : 1",
+    "5598\t1325\tWizButton Tertiary",
+    "5643\t281\tCard border",
+    "5643\t537\tborder/default",
+    "5643\t789\tbackground/surface",
+    "5643\t1057\t1.30 : 1",
+    "5643\t1325\tDecorative",
+    "5716\t264\tParts",
+    "5773\t281\tPart",
+    "5773\t541\tSpec",
+    "5816\t281\tRadius",
+    "5816\t541\tCard radius from the component (shape/radius/sm).",
+    "5861\t281\tStats",
+    "5861\t541\tThree counts separated by 4 px dots in icon/disabled. Keep the noun with each number.",
+    "5906\t281\tCart",
+    "5906\t541\tWizActionChip sm with the cart icon; hidden with Show cart off.",
+    "5951\t281\tView",
+    "5951\t541\tWizButton Tertiary sm with a trailing chevron, bottom-right.",
+    "6024\t264\tColour tokens",
+    "6084\t325\tbackground/surface",
+    "6084\t657\tborder/default",
+    "6084\t989\ttext/secondary",
+    "6084\t1321\ttext/tertiary",
+    "6106\t325\tCard fill",
+    "6106\t657\tCard border",
+    "6106\t989\tCode",
+    "6106\t1321\tAddress",
+    "6285\t264\t06",
+    "6315\t264\tAccessibility",
+    "6335\t808\tAll text passes. The card holds two separate actions, Cart and View, each with its own name.",
+    "6403\t264\tContrast",
+    "6460\t281\tPair",
+    "6460\t593\tForeground",
+    "6460\t813\tBackground",
+    "6460\t1033\tRatio",
+    "6460\t1193\tNeeds",
+    "6460\t1353\tResult",
+    "6506\t281\tName, stats",
+    "6506\t1033\t19.80 : 1",
+    "6506\t1193\t4.5 : 1",
+    "6507\t601\ttext/primary",
+    "6507\t821\tbackground/surface",
+    "6507\t1377\tPass",
+    "6555\t281\tCode",
+    "6555\t1033\t7.80 : 1",
+    "6555\t1193\t4.5 : 1",
+    "6556\t601\ttext/secondary",
+    "6556\t821\tbackground/surface",
+    "6556\t1377\tPass",
+    "6604\t281\tAddress",
+    "6604\t1033\t5.04 : 1",
+    "6604\t1193\t4.5 : 1",
+    "6605\t601\ttext/tertiary",
+    "6605\t821\tbackground/surface",
+    "6605\t1377\tPass",
+    "6653\t281\tView link",
+    "6653\t1033\t5.50 : 1",
+    "6653\t1193\t4.5 : 1",
+    "6654\t601\tprimary/text",
+    "6654\t821\tbackground/surface",
+    "6654\t1377\tPass",
+    "6702\t281\tCart chip border",
+    "6702\t1033\t3.37 : 1",
+    "6702\t1193\t3 : 1",
+    "6703\t601\tborder/strong",
+    "6703\t821\tbackground/surface",
+    "6703\t1377\tPass",
+    "6751\t281\tCard border",
+    "6751\t1033\t1.30 : 1",
+    "6751\t1193\t—",
+    "6752\t601\tborder/default",
+    "6752\t821\tbackground/surface",
+    "6752\t1377\tDecorative",
+    "6825\t264\tTarget size",
+    "6882\t281\tTarget",
+    "6882\t593\tSize",
+    "6882\t853\tNeeds (2.5.8)",
+    "6882\t1113\tResult",
+    "6882\t1353\tNote",
+    "6927\t281\tCart",
+    "6927\t593\t24 tall chip",
+    "6927\t853\t24 × 24",
+    "6927\t1353\tWizActionChip sm",
+    "6929\t1137\tPass",
+    "6974\t1353\tInline link exception; add padding to reach 24",
+    "6978\t1137\tCheck",
+    "6984\t281\tView",
+    "6984\t593\t18 tall link",
+    "6984\t853\t24 × 24",
+    "7051\t264\tScreen readers and keyboard",
+    "7120\t289\tName the actions.",
+    "7120\t623\tA heading per card.",
+    "7120\t957\tStats read in order.",
+    "7120\t1291\tNo nested links.",
+    "7152\t289\tCart: \"Start a cart for Brass House Traders\". View: \"Open Brass House Traders\".",
+    "7152\t623\tThe name is the card's heading, so screen readers can jump between customers.",
+    "7152\t957\t\"8 orders, 12 quotes, 1 draft\". The dots are decorative and hidden.",
+    "7152\t1291\tThe card isn't a link; Cart and View are the only controls inside it.",
+    "7382\t264\t07",
+    "7412\t264\tContent",
+    "7432\t808\tName is the business, the address is one short line, and each stat keeps its noun.",
+    "7513\t281\tRule",
+    "7513\t599\tDo",
+    "7513\t1055\tDon’t",
+    "7574\t663\tBrass House Traders",
+    "7574\t1119\tMr. Rajesh – BRASS HOUSE TRADERS PVT LTD",
+    "7575\t968\tCart",
+    "7575\t1424\tCart",
+    "7576\t814\tCustomer",
+    "7576\t1438\tCustomer",
+    "7581\t625\tBH",
+    "7581\t1081\tBH",
+    "7600\t663\tCUS-10482",
+    "7600\t1119\tCUS-10482",
+    "7624\t663\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "7624\t1119\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "7626\t281\tName: the business name",
+    "7648\t663\t8 orders",
+    "7648\t736\t12 quotes",
+    "7648\t815\t1 draft",
+    "7648\t1119\t8 orders",
+    "7648\t1192\t12 quotes",
+    "7648\t1271\t1 draft",
+    "7650\t951\tView",
+    "7650\t1407\tView",
+    "7692\t627\t\"Brass House Traders\".",
+    "7692\t1083\tContact names and caps belong elsewhere.",
+    "7759\t663\tBrass House Traders",
+    "7759\t1119\tBrass House Traders",
+    "7760\t968\tCart",
+    "7760\t1424\tCart",
+    "7761\t814\tCustomer",
+    "7761\t1270\tCustomer",
+    "7766\t625\tBH",
+    "7766\t1081\tBH",
+    "7785\t663\tCUS-10482",
+    "7785\t1119\tCUS-10482",
+    "7809\t663\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "7809\t1119\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "7811\t281\tStats: number and noun",
+    "7833\t663\t8 orders",
+    "7833\t736\t12 quotes",
+    "7833\t815\t1 draft",
+    "7833\t1119\t8",
+    "7833\t1148\t12",
+    "7833\t1180\t1",
+    "7835\t951\tView",
+    "7835\t1407\tView",
+    "7877\t627\t\"8 orders · 12 quotes · 1 draft\".",
+    "7877\t1083\tBare numbers mean nothing.",
+    "7944\t663\tBrass House Traders",
+    "7944\t1119\tBrass House Traders",
+    "7945\t968\tCart",
+    "7945\t1424\tCart",
+    "7946\t814\tCustomer",
+    "7946\t1270\tCustomer",
+    "7951\t625\tBH",
+    "7951\t1081\tBH",
+    "7970\t663\tCUS-10482",
+    "7970\t1119\tCUS-10482",
+    "7994\t663\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "7994\t1119\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "7996\t281\tDrafts: say \"No drafts\"",
+    "8018\t663\t8 orders",
+    "8018\t736\t12 quotes",
+    "8018\t815\tNo drafts",
+    "8018\t1119\t8 orders",
+    "8018\t1192\t12 quotes",
+    "8018\t1271\t0 Draft",
+    "8020\t951\tView",
+    "8020\t1407\tView",
+    "8062\t627\tReads naturally.",
+    "8062\t1083\tZero and wrong plural.",
+    "8244\t264\t08",
+    "8266\t808\tUse WizCustomerCard to pick or summarise a customer. Keep cards the same width, and turn Cart off where a cart can't be started.",
+    "8274\t264\tUsage",
+    "8362\t264\tWhich control",
+    "8419\t281\tSituation",
+    "8419\t761\tUse",
+    "8462\t281\tPicking a customer for an order",
+    "8462\t761\tWizCustomerCard",
+    "8507\t281\tA plain list of contacts",
+    "8507\t761\tWizListItem, Format=Person",
+    "8552\t281\tBilling or shipping address",
+    "8552\t761\tWizAddressCard",
+    "8597\t281\tOne headline number",
+    "8597\t761\tWizStatCard",
+    "8642\t281\tMany customers with columns",
+    "8642\t761\tData Table",
+    "8715\t264\tDo and don't",
+    "8828\t506\tBrass House Traders",
+    "8828\t1174\tBrass House Traders",
+    "8829\t589\tCustomer",
+    "8829\t673\tCart",
+    "8829\t1257\tCustomer",
+    "8829\t1341\tCart",
+    "8832\t484\tBH",
+    "8832\t1152\tBH",
+    "8843\t506\tCUS-10482",
+    "8843\t1174\tCUS-10482",
+    "8856\t506\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "8856\t1174\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "8869\t506\t8 orders",
+    "8869\t546\t12 quotes",
+    "8869\t590\t1 draft",
+    "8869\t1174\t8 orders",
+    "8869\t1214\t12 quotes",
+    "8869\t1258\t1 draft",
+    "8870\t663\tView",
+    "8870\t1331\tView",
+    "8905\t506\tOak & Iron Co.",
+    "8905\t1174\tOak & Iron Co.",
+    "8906\t566\tCustomer",
+    "8906\t673\tCart",
+    "8906\t1234\tCustomer",
+    "8906\t1297\tCart",
+    "8909\t485\tOI",
+    "8909\t1153\tOI",
+    "8920\t506\tCUS-10482",
+    "8920\t1174\tCUS-10482",
+    "8933\t506\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "8933\t1174\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "8946\t506\t8 orders",
+    "8946\t546\t12 quotes",
+    "8946\t590\t1 draft",
+    "8946\t1174\t8 orders",
+    "8946\t1214\t12 quotes",
+    "8946\t1258\t1 draft",
+    "8947\t663\tView",
+    "8947\t1287\tView",
+    "9037\t313\tDo",
+    "9037\t981\tDon't",
+    "9065\t289\tKeep cards the same width",
+    "9065\t957\tDon't let cards size to content",
+    "9097\t289\tThe list scans in straight lines.",
+    "9097\t957\tRagged edges look broken.",
+    "9254\t469\tBrass House Traders",
+    "9254\t1137\tBrass House Traders",
+    "9255\t1381\tCart",
+    "9256\t590\tCustomer",
+    "9256\t1258\tCustomer",
+    "9260\t438\tBH",
+    "9260\t1106\tBH",
+    "9275\t469\tCUS-10482",
+    "9275\t1137\tCUS-10482",
+    "9284\t699\tView",
+    "9294\t469\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "9294\t1137\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "9313\t469\t8 orders",
+    "9313\t527\t12 quotes",
+    "9313\t590\t1 draft",
+    "9313\t1137\t8 orders",
+    "9313\t1195\t12 quotes",
+    "9313\t1258\t1 draft",
+    "9315\t1367\tView",
+    "9436\t313\tDo",
+    "9436\t981\tDon't",
+    "9464\t289\tHide Cart where it can't be used",
+    "9464\t957\tDon't show Cart that does nothing",
+    "9496\t289\tRead-only screens show View only.",
+    "9496\t957\tA dead chip erodes trust.",
+    "9626\t1174\tBrass House Traders",
+    "9627\t506\tBrass House Traders",
+    "9627\t1257\tCustomer",
+    "9627\t1341\tCart",
+    "9628\t589\tCustomer",
+    "9628\t673\tCart",
+    "9630\t1152\tBH",
+    "9631\t484\tBH",
+    "9641\t1174\tCUS-10482",
+    "9642\t506\tCUS-10482",
+    "9654\t1174\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "9655\t506\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "9667\t1174\t8 orders",
+    "9667\t1214\t12 quotes",
+    "9667\t1258\t1 draft",
+    "9668\t506\t8 orders",
+    "9668\t546\t12 quotes",
+    "9668\t590\t1 draft",
+    "9668\t1331\tView",
+    "9669\t663\tView",
+    "9703\t506\tOak & Iron Co.",
+    "9703\t1174\tOak & Iron Co.",
+    "9704\t1234\tCustomer",
+    "9704\t1341\tCart",
+    "9705\t673\tCart",
+    "9707\t1153\tOI",
+    "9708\t485\tOI",
+    "9716\t506\tCUS-10482",
+    "9718\t1174\tCUS-10482",
+    "9730\t506\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "9731\t1174\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "9743\t506\t8 orders",
+    "9743\t546\t12 quotes",
+    "9743\t590\t1 draft",
+    "9744\t663\tView",
+    "9744\t1174\t8 orders",
+    "9744\t1214\t12 quotes",
+    "9744\t1258\t1 draft",
+    "9745\t1331\tView",
+    "9835\t313\tDo",
+    "9835\t981\tDon't",
+    "9863\t289\tUse the badge only to tell types apart",
+    "9863\t957\tDon't badge every card the same",
+    "9895\t289\tProspects vs customers in one list.",
+    "9895\t957\tIdentical badges add noise.",
+    "10052\t469\tBrass House Traders",
+    "10052\t1137\tBrass House Traders",
+    "10053\t713\tCart",
+    "10053\t1381\tCart",
+    "10054\t590\tCustomer",
+    "10054\t1258\tCustomer",
+    "10058\t438\tBH",
+    "10058\t1106\tBH",
+    "10073\t469\tCUS-10482",
+    "10073\t1137\tCUS-10482",
+    "10092\t469\t14, 2nd Cross, Indiranagar, Bengaluru",
+    "10092\t1137\tUnit 4, Brass House, 14, 2nd Cross, HAL 2nd Stage, Indiranagar, Bengaluru 560038",
+    "10111\t469\t8 orders",
+    "10111\t527\t12 quotes",
+    "10111\t590\t1 draft",
+    "10111\t1137\t8 orders",
+    "10111\t1195\t12 quotes",
+    "10111\t1258\t1 draft",
+    "10113\t699\tView",
+    "10113\t1367\tView",
+    "10234\t313\tDo",
+    "10234\t981\tDon't",
+    "10262\t289\tKeep the address short",
+    "10262\t957\tDon't paste the full postal address",
+    "10294\t289\tArea and city are enough here.",
+    "10294\t957\tIt truncates and hides the city.",
+    "10484\t264\tChangelog",
+    "10541\t281\tDate",
+    "10541\t461\tChange",
+    "10583\t461\tSplit out of WizListItem (Format=Customer) as its own component; all 45 instances moved with their text. Properties: Name, Code, Address, Orders, Quotes, Drafts, Show avatar, Show badge, Show cart. Layers named, fictional sample data, address truncates. Docs v2 created.",
+    "10593\t281\t25 Nov, 2026",
+    "10648\t281\t17 Nov, 2026",
+    "10648\t461\tWas WizListItem Format=Customer (Docs v1)."
+  ]
+}
