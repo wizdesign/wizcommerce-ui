@@ -42,6 +42,7 @@ export * from "./WizTimelineStep";
 export * from "./WizTooltip";
 export * from "./WizTreeNode";
 export * from "./WizUsageMeter";
+export * from "./WizVariantBar";
 export * from "./WizVariantSwatch";
 export * from "./WizViewToggle";
 export * from "./WizWaveform";

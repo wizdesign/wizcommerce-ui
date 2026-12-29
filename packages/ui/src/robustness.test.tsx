@@ -10,13 +10,13 @@ import {
   WizBadge,
   WizButton,
   WizCardBrand,
+  WizDropdownMenu,
   WizFilterTree,
   WizGraphLines,
   WizGroupHeader,
   WizInput,
   WizPipelineStepper,
   WizStepper,
-  WizDropdownMenu,
   WizMenuItem,
   WizProgressBar,
   WizMultiCartButton,
@@ -28,6 +28,7 @@ import {
   WizStepperDot,
   WizTimelineStep,
   WizTooltip,
+  WizVariantBar,
 } from "./index";
 
 // eslint-disable-next-line @typescript-eslint/no-explicit-any
@@ -102,6 +103,7 @@ const cases: [string, ReactElement][] = [
   ["WizSearchFilter", <WizSearchFilter filtersApplied={-3} placeholder="Search" />],
   ["WizMultiCartButton", <WizMultiCartButton count={-1} />],
   ["WizStatusIcon", <WizStatusIcon state={bad} />],
+  ["WizVariantBar", <WizVariantBar count="0/3" layout={bad} status={bad} />],
   ["WizStepperDot", <WizStepperDot state={bad} color={bad} />],
   [
     "WizTimelineStep",
