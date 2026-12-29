@@ -1,0 +1,20 @@
+[
+  {
+    "variant": "State=Default",
+    "nodeId": "53579:577395",
+    "file": "state-default.png",
+    "story": {
+      "title": "Molecules/WizPaymentMethod/Figma variants",
+      "name": "State=Default"
+    }
+  },
+  {
+    "variant": "State=Selected",
+    "nodeId": "60625:524380",
+    "file": "state-selected.png",
+    "story": {
+      "title": "Molecules/WizPaymentMethod/Figma variants",
+      "name": "State=Selected"
+    }
+  }
+]

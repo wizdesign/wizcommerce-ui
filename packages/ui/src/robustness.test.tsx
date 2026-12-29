@@ -16,6 +16,7 @@ import {
   WizInput,
   WizDropdownMenu,
   WizMenuItem,
+  WizPaymentMethod,
   WizProgressBar,
   WizQuantityStepper,
   WizSearchBar,
@@ -56,6 +57,7 @@ const cases: [string, ReactElement][] = [
       </WizMenuItem>
     </MenuList>,
   ],
+  ["WizPaymentMethod", <WizPaymentMethod last4="0940" brand={bad} name="pay" />],
   ["WizProgressBar", <WizProgressBar value={50} variant={bad} size={bad} aria-label="Done" />],
   [
     "WizQuantityStepper",
