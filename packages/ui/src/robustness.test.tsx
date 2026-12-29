@@ -6,6 +6,7 @@ import MenuList from "@mui/material/MenuList";
 import {
   WizAccordion,
   WizActionChip,
+  WizAddressCard,
   WizAvatar,
   WizBadge,
   WizButton,
@@ -89,6 +90,10 @@ const cases: [string, ReactElement][] = [
       headingLevel={bad}
       action={{ label: "Edit", onClick: () => {} }}
     />,
+  ],
+  [
+    "WizAddressCard",
+    <WizAddressCard type={bad} headingLevel={bad} title="Billing address" name="Riya Sharma" />,
   ],
   ["WizGroupHeader", <WizGroupHeader label="Today" count={bad} headingLevel={bad} />],
   ["WizSearchBar", <WizSearchBar placeholder="Search" size={bad} />],
