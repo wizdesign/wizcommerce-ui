@@ -25,6 +25,7 @@ import {
   WizStatusIcon,
   WizStepperDot,
   WizSummaryCard,
+  WizTimelineStep,
   WizTooltip,
 } from "./index";
 
@@ -105,6 +106,12 @@ const cases: [string, ReactElement][] = [
       badgeColor={bad}
       legend={[{ label: "Paid", value: "₹4.24M", tone: bad }]}
     />,
+  ],
+  [
+    "WizTimelineStep",
+    <ol>
+      <WizTimelineStep position={bad} label="Shipped" />
+    </ol>,
   ],
   [
     "WizTooltip",
