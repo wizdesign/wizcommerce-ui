@@ -1,0 +1,1543 @@
+{
+  "name": "WizToast",
+  "id": "59850:433",
+  "page": "54691:4081",
+  "docsId": "60103:639878",
+  "description": "WizToast \u2014 short, temporary message about something that just happened.\nType: Error, Success. Platform: Web (hugs, message wraps at 400 px), Mobile (343 px, fill the screen width minus margins).\nText: Message. Boolean: Action (Retry / Undo \u2014 WizButton Inverse), Dismissible (close \u2014 WizButton Inverse icon-only).",
+  "defs": {
+    "Message": {
+      "type": "TEXT",
+      "default": "Toast message"
+    },
+    "Action": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "Dismissible": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "Type": {
+      "type": "VARIANT",
+      "default": "Error",
+      "options": [
+        "Error",
+        "Success"
+      ]
+    },
+    "Platform": {
+      "type": "VARIANT",
+      "default": "Web",
+      "options": [
+        "Web",
+        "Mobile"
+      ]
+    }
+  },
+  "variants": [
+    {
+      "name": "Type=Error, Platform=Web",
+      "id": "59850:358",
+      "props": {
+        "Type": "Error",
+        "Platform": "Web"
+      },
+      "tree": {
+        "n": "Type=Error, Platform=Web",
+        "t": "COMPONENT",
+        "w": 258,
+        "h": 48,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            8,
+            8,
+            8,
+            16
+          ],
+          "gap": 12,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/sm",
+          "paddingRight": "spacing/component/sm",
+          "paddingBottom": "spacing/component/sm",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/md",
+          "topLeftRadius": "shape/radius/xl",
+          "topRightRadius": "shape/radius/xl",
+          "bottomLeftRadius": "shape/radius/xl",
+          "bottomRightRadius": "shape/radius/xl"
+        },
+        "radius": 16,
+        "fills": [
+          {
+            "c": "#333333",
+            "v": "palette/background/tooltip"
+          }
+        ],
+        "effects": "elevation/3",
+        "c": [
+          {
+            "n": "Lead",
+            "t": "FRAME",
+            "w": 127,
+            "h": 32,
+            "x": 16,
+            "y": 8,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                6,
+                0,
+                6,
+                0
+              ],
+              "gap": 12,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/md"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Status icon",
+                "t": "INSTANCE",
+                "w": 18,
+                "h": 18,
+                "x": 16,
+                "y": 15,
+                "sizing": "FIXED/FIXED",
+                "clip": true,
+                "main": "alert-circle"
+              },
+              {
+                "n": "Message",
+                "t": "TEXT",
+                "w": 97,
+                "h": 20,
+                "x": 46,
+                "y": 14,
+                "props": {
+                  "characters": "Message"
+                },
+                "sizing": "HUG/HUG",
+                "maxW": 400,
+                "fills": [
+                  {
+                    "c": "#ffffff",
+                    "v": "palette/text/inverse"
+                  }
+                ],
+                "text": "Toast message",
+                "style": "Text/SM/Regular",
+                "align": "LEFT",
+                "resize": "WIDTH_AND_HEIGHT"
+              }
+            ]
+          },
+          {
+            "n": "Actions",
+            "t": "FRAME",
+            "w": 95,
+            "h": 32,
+            "x": 155,
+            "y": 8,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Action",
+                "t": "INSTANCE",
+                "w": 59,
+                "h": 24,
+                "x": 155,
+                "y": 12,
+                "props": {
+                  "visible": "Action"
+                },
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    4,
+                    0,
+                    4
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/FIXED",
+                "bound": {
+                  "paddingRight": "spacing/component/xs",
+                  "paddingLeft": "spacing/component/xs",
+                  "itemSpacing": "spacing/component/xs",
+                  "topLeftRadius": "shape/radius/xs",
+                  "topRightRadius": "shape/radius/xs",
+                  "bottomLeftRadius": "shape/radius/xs",
+                  "bottomRightRadius": "shape/radius/xs"
+                },
+                "radius": 2,
+                "main": "WizButton / Type=Tertiary, Surface=Inverse, Size=sm, State=Default, Icon only=False",
+                "c": [
+                  {
+                    "n": "icon-left",
+                    "t": "INSTANCE",
+                    "w": 16,
+                    "h": 16,
+                    "x": 159,
+                    "y": 16,
+                    "props": {
+                      "visible": "Icon left",
+                      "mainComponent": "Left icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "clip": true,
+                    "main": "rotate"
+                  },
+                  {
+                    "n": "label",
+                    "t": "TEXT",
+                    "w": 31,
+                    "h": 18,
+                    "x": 179,
+                    "y": 15,
+                    "props": {
+                      "characters": "Label"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#ffffff",
+                        "v": "palette/text/inverse"
+                      }
+                    ],
+                    "text": "Retry",
+                    "style": "Text/XS/Medium",
+                    "align": "CENTER",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              },
+              {
+                "n": "Close",
+                "t": "INSTANCE",
+                "w": 32,
+                "h": 32,
+                "x": 218,
+                "y": 8,
+                "props": {
+                  "visible": "Dismissible"
+                },
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "itemSpacing": "spacing/component/xs",
+                  "topLeftRadius": "shape/radius/none",
+                  "topRightRadius": "shape/radius/none",
+                  "bottomLeftRadius": "shape/radius/none",
+                  "bottomRightRadius": "shape/radius/none"
+                },
+                "main": "WizButton / Type=Tertiary, Surface=Inverse, Size=sm, State=Default, Icon only=True",
+                "c": [
+                  {
+                    "n": "icon-left",
+                    "t": "INSTANCE",
+                    "w": 16,
+                    "h": 16,
+                    "x": 226,
+                    "y": 16,
+                    "props": {
+                      "mainComponent": "Left icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "clip": true,
+                    "main": "x"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Type=Error, Platform=Mobile",
+      "id": "59850:409",
+      "props": {
+        "Type": "Error",
+        "Platform": "Mobile"
+      },
+      "tree": {
+        "n": "Type=Error, Platform=Mobile",
+        "t": "COMPONENT",
+        "w": 343,
+        "h": 72,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            8,
+            8,
+            8,
+            16
+          ],
+          "gap": 0,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/sm",
+          "paddingRight": "spacing/component/sm",
+          "paddingBottom": "spacing/component/sm",
+          "paddingLeft": "spacing/component/lg",
+          "topLeftRadius": "shape/radius/xl",
+          "topRightRadius": "shape/radius/xl",
+          "bottomLeftRadius": "shape/radius/xl",
+          "bottomRightRadius": "shape/radius/xl"
+        },
+        "radius": 16,
+        "fills": [
+          {
+            "c": "#333333",
+            "v": "palette/background/tooltip"
+          }
+        ],
+        "effects": "elevation/3",
+        "c": [
+          {
+            "n": "Top",
+            "t": "FRAME",
+            "w": 319,
+            "h": 32,
+            "x": 16,
+            "y": 8,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 12,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/md"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Icon slot",
+                "t": "FRAME",
+                "w": 18,
+                "h": 32,
+                "x": 16,
+                "y": 8,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    7,
+                    0,
+                    7,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "HUG/HUG",
+                "clip": true,
+                "c": [
+                  {
+                    "n": "Status icon",
+                    "t": "INSTANCE",
+                    "w": 18,
+                    "h": 18,
+                    "x": 16,
+                    "y": 15,
+                    "sizing": "FIXED/FIXED",
+                    "clip": true,
+                    "main": "alert-circle"
+                  }
+                ]
+              },
+              {
+                "n": "Body",
+                "t": "FRAME",
+                "w": 245,
+                "h": 32,
+                "x": 46,
+                "y": 8,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    6,
+                    0,
+                    6,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "clip": true,
+                "c": [
+                  {
+                    "n": "Message",
+                    "t": "TEXT",
+                    "w": 245,
+                    "h": 20,
+                    "x": 46,
+                    "y": 14,
+                    "props": {
+                      "characters": "Message"
+                    },
+                    "sizing": "FILL/HUG",
+                    "grow": 1,
+                    "fills": [
+                      {
+                        "c": "#ffffff",
+                        "v": "palette/text/inverse"
+                      }
+                    ],
+                    "text": "Toast message",
+                    "style": "Text/SM/Regular",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  }
+                ]
+              },
+              {
+                "n": "Close",
+                "t": "INSTANCE",
+                "w": 32,
+                "h": 32,
+                "x": 303,
+                "y": 8,
+                "props": {
+                  "visible": "Dismissible"
+                },
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "itemSpacing": "spacing/component/xs",
+                  "topLeftRadius": "shape/radius/none",
+                  "topRightRadius": "shape/radius/none",
+                  "bottomLeftRadius": "shape/radius/none",
+                  "bottomRightRadius": "shape/radius/none"
+                },
+                "main": "WizButton / Type=Tertiary, Surface=Inverse, Size=sm, State=Default, Icon only=True",
+                "c": [
+                  {
+                    "n": "icon-left",
+                    "t": "INSTANCE",
+                    "w": 16,
+                    "h": 16,
+                    "x": 311,
+                    "y": 16,
+                    "props": {
+                      "mainComponent": "Left icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "clip": true,
+                    "main": "x"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "n": "Footer",
+            "t": "FRAME",
+            "w": 319,
+            "h": 24,
+            "x": 16,
+            "y": 40,
+            "props": {
+              "visible": "Action"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "MAX",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "clip": true,
+            "c": [
+              {
+                "n": "Action",
+                "t": "INSTANCE",
+                "w": 59,
+                "h": 24,
+                "x": 276,
+                "y": 40,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    4,
+                    0,
+                    4
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/FIXED",
+                "bound": {
+                  "paddingRight": "spacing/component/xs",
+                  "paddingLeft": "spacing/component/xs",
+                  "itemSpacing": "spacing/component/xs",
+                  "topLeftRadius": "shape/radius/xs",
+                  "topRightRadius": "shape/radius/xs",
+                  "bottomLeftRadius": "shape/radius/xs",
+                  "bottomRightRadius": "shape/radius/xs"
+                },
+                "radius": 2,
+                "main": "WizButton / Type=Tertiary, Surface=Inverse, Size=sm, State=Default, Icon only=False",
+                "c": [
+                  {
+                    "n": "icon-left",
+                    "t": "INSTANCE",
+                    "w": 16,
+                    "h": 16,
+                    "x": 280,
+                    "y": 44,
+                    "props": {
+                      "visible": "Icon left",
+                      "mainComponent": "Left icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "clip": true,
+                    "main": "rotate"
+                  },
+                  {
+                    "n": "label",
+                    "t": "TEXT",
+                    "w": 31,
+                    "h": 18,
+                    "x": 300,
+                    "y": 43,
+                    "props": {
+                      "characters": "Label"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#ffffff",
+                        "v": "palette/text/inverse"
+                      }
+                    ],
+                    "text": "Retry",
+                    "style": "Text/XS/Medium",
+                    "align": "CENTER",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Type=Success, Platform=Web",
+      "id": "59850:434",
+      "props": {
+        "Type": "Success",
+        "Platform": "Web"
+      },
+      "tree": {
+        "n": "Type=Success, Platform=Web",
+        "t": "COMPONENT",
+        "w": 258,
+        "h": 48,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            8,
+            8,
+            8,
+            16
+          ],
+          "gap": 12,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/sm",
+          "paddingRight": "spacing/component/sm",
+          "paddingBottom": "spacing/component/sm",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/md",
+          "topLeftRadius": "shape/radius/xl",
+          "topRightRadius": "shape/radius/xl",
+          "bottomLeftRadius": "shape/radius/xl",
+          "bottomRightRadius": "shape/radius/xl"
+        },
+        "radius": 16,
+        "fills": [
+          {
+            "c": "#333333",
+            "v": "palette/background/tooltip"
+          }
+        ],
+        "effects": "elevation/3",
+        "c": [
+          {
+            "n": "Lead",
+            "t": "FRAME",
+            "w": 127,
+            "h": 32,
+            "x": 16,
+            "y": 8,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                6,
+                0,
+                6,
+                0
+              ],
+              "gap": 12,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/md"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Status icon",
+                "t": "INSTANCE",
+                "w": 18,
+                "h": 18,
+                "x": 16,
+                "y": 15,
+                "sizing": "FIXED/FIXED",
+                "clip": true,
+                "main": "check"
+              },
+              {
+                "n": "Message",
+                "t": "TEXT",
+                "w": 97,
+                "h": 20,
+                "x": 46,
+                "y": 14,
+                "props": {
+                  "characters": "Message"
+                },
+                "sizing": "HUG/HUG",
+                "maxW": 400,
+                "fills": [
+                  {
+                    "c": "#ffffff",
+                    "v": "palette/text/inverse"
+                  }
+                ],
+                "text": "Toast message",
+                "style": "Text/SM/Regular",
+                "align": "LEFT",
+                "resize": "WIDTH_AND_HEIGHT"
+              }
+            ]
+          },
+          {
+            "n": "Actions",
+            "t": "FRAME",
+            "w": 95,
+            "h": 32,
+            "x": 155,
+            "y": 8,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Action",
+                "t": "INSTANCE",
+                "w": 59,
+                "h": 24,
+                "x": 155,
+                "y": 12,
+                "props": {
+                  "visible": "Action"
+                },
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    4,
+                    0,
+                    4
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/FIXED",
+                "bound": {
+                  "paddingRight": "spacing/component/xs",
+                  "paddingLeft": "spacing/component/xs",
+                  "itemSpacing": "spacing/component/xs",
+                  "topLeftRadius": "shape/radius/xs",
+                  "topRightRadius": "shape/radius/xs",
+                  "bottomLeftRadius": "shape/radius/xs",
+                  "bottomRightRadius": "shape/radius/xs"
+                },
+                "radius": 2,
+                "main": "WizButton / Type=Tertiary, Surface=Inverse, Size=sm, State=Default, Icon only=False",
+                "c": [
+                  {
+                    "n": "icon-left",
+                    "t": "INSTANCE",
+                    "w": 16,
+                    "h": 16,
+                    "x": 159,
+                    "y": 16,
+                    "props": {
+                      "visible": "Icon left",
+                      "mainComponent": "Left icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "clip": true,
+                    "main": "arrow-back-up"
+                  },
+                  {
+                    "n": "label",
+                    "t": "TEXT",
+                    "w": 31,
+                    "h": 18,
+                    "x": 179,
+                    "y": 15,
+                    "props": {
+                      "characters": "Label"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#ffffff",
+                        "v": "palette/text/inverse"
+                      }
+                    ],
+                    "text": "Undo",
+                    "style": "Text/XS/Medium",
+                    "align": "CENTER",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              },
+              {
+                "n": "Close",
+                "t": "INSTANCE",
+                "w": 32,
+                "h": 32,
+                "x": 218,
+                "y": 8,
+                "props": {
+                  "visible": "Dismissible"
+                },
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "itemSpacing": "spacing/component/xs",
+                  "topLeftRadius": "shape/radius/none",
+                  "topRightRadius": "shape/radius/none",
+                  "bottomLeftRadius": "shape/radius/none",
+                  "bottomRightRadius": "shape/radius/none"
+                },
+                "main": "WizButton / Type=Tertiary, Surface=Inverse, Size=sm, State=Default, Icon only=True",
+                "c": [
+                  {
+                    "n": "icon-left",
+                    "t": "INSTANCE",
+                    "w": 16,
+                    "h": 16,
+                    "x": 226,
+                    "y": 16,
+                    "props": {
+                      "mainComponent": "Left icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "clip": true,
+                    "main": "x"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Type=Success, Platform=Mobile",
+      "id": "59850:386",
+      "props": {
+        "Type": "Success",
+        "Platform": "Mobile"
+      },
+      "tree": {
+        "n": "Type=Success, Platform=Mobile",
+        "t": "COMPONENT",
+        "w": 343,
+        "h": 72,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            8,
+            8,
+            8,
+            16
+          ],
+          "gap": 0,
+          "main": "SPACE_BETWEEN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/sm",
+          "paddingRight": "spacing/component/sm",
+          "paddingBottom": "spacing/component/sm",
+          "paddingLeft": "spacing/component/lg",
+          "topLeftRadius": "shape/radius/xl",
+          "topRightRadius": "shape/radius/xl",
+          "bottomLeftRadius": "shape/radius/xl",
+          "bottomRightRadius": "shape/radius/xl"
+        },
+        "radius": 16,
+        "fills": [
+          {
+            "c": "#333333",
+            "v": "palette/background/tooltip"
+          }
+        ],
+        "effects": "elevation/3",
+        "c": [
+          {
+            "n": "Top",
+            "t": "FRAME",
+            "w": 319,
+            "h": 32,
+            "x": 16,
+            "y": 8,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 12,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/md"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Icon slot",
+                "t": "FRAME",
+                "w": 18,
+                "h": 32,
+                "x": 16,
+                "y": 8,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    7,
+                    0,
+                    7,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "HUG/HUG",
+                "clip": true,
+                "c": [
+                  {
+                    "n": "Status icon",
+                    "t": "INSTANCE",
+                    "w": 18,
+                    "h": 18,
+                    "x": 16,
+                    "y": 15,
+                    "sizing": "FIXED/FIXED",
+                    "clip": true,
+                    "main": "check"
+                  }
+                ]
+              },
+              {
+                "n": "Body",
+                "t": "FRAME",
+                "w": 245,
+                "h": 32,
+                "x": 46,
+                "y": 8,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    6,
+                    0,
+                    6,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "clip": true,
+                "c": [
+                  {
+                    "n": "Message",
+                    "t": "TEXT",
+                    "w": 245,
+                    "h": 20,
+                    "x": 46,
+                    "y": 14,
+                    "props": {
+                      "characters": "Message"
+                    },
+                    "sizing": "FILL/HUG",
+                    "grow": 1,
+                    "fills": [
+                      {
+                        "c": "#ffffff",
+                        "v": "palette/text/inverse"
+                      }
+                    ],
+                    "text": "Toast message",
+                    "style": "Text/SM/Regular",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  }
+                ]
+              },
+              {
+                "n": "Close",
+                "t": "INSTANCE",
+                "w": 32,
+                "h": 32,
+                "x": 303,
+                "y": 8,
+                "props": {
+                  "visible": "Dismissible"
+                },
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "itemSpacing": "spacing/component/xs",
+                  "topLeftRadius": "shape/radius/none",
+                  "topRightRadius": "shape/radius/none",
+                  "bottomLeftRadius": "shape/radius/none",
+                  "bottomRightRadius": "shape/radius/none"
+                },
+                "main": "WizButton / Type=Tertiary, Surface=Inverse, Size=sm, State=Default, Icon only=True",
+                "c": [
+                  {
+                    "n": "icon-left",
+                    "t": "INSTANCE",
+                    "w": 16,
+                    "h": 16,
+                    "x": 311,
+                    "y": 16,
+                    "props": {
+                      "mainComponent": "Left icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "clip": true,
+                    "main": "x"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "n": "Footer",
+            "t": "FRAME",
+            "w": 319,
+            "h": 24,
+            "x": 16,
+            "y": 40,
+            "props": {
+              "visible": "Action"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "MAX",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "clip": true,
+            "c": [
+              {
+                "n": "Action",
+                "t": "INSTANCE",
+                "w": 59,
+                "h": 24,
+                "x": 276,
+                "y": 40,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    4,
+                    0,
+                    4
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/FIXED",
+                "bound": {
+                  "paddingRight": "spacing/component/xs",
+                  "paddingLeft": "spacing/component/xs",
+                  "itemSpacing": "spacing/component/xs",
+                  "topLeftRadius": "shape/radius/xs",
+                  "topRightRadius": "shape/radius/xs",
+                  "bottomLeftRadius": "shape/radius/xs",
+                  "bottomRightRadius": "shape/radius/xs"
+                },
+                "radius": 2,
+                "main": "WizButton / Type=Tertiary, Surface=Inverse, Size=sm, State=Default, Icon only=False",
+                "c": [
+                  {
+                    "n": "icon-left",
+                    "t": "INSTANCE",
+                    "w": 16,
+                    "h": 16,
+                    "x": 280,
+                    "y": 44,
+                    "props": {
+                      "visible": "Icon left",
+                      "mainComponent": "Left icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "clip": true,
+                    "main": "rotate"
+                  },
+                  {
+                    "n": "label",
+                    "t": "TEXT",
+                    "w": 31,
+                    "h": 18,
+                    "x": 300,
+                    "y": 43,
+                    "props": {
+                      "characters": "Label"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#ffffff",
+                        "v": "palette/text/inverse"
+                      }
+                    ],
+                    "text": "Undo",
+                    "style": "Text/XS/Medium",
+                    "align": "CENTER",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "docs": [
+    "200\t1840\tMAIN COMPONENT",
+    "256\t280\tComposed \u203a Alerts",
+    "285\t1927\tToast message",
+    "286\t2060\tRetry",
+    "334\t1126\tCouldn\u2019t index price-list.xlsx.",
+    "336\t1393\tRetry",
+    "344\t264\tWizToast",
+    "365\t1927\tToast message",
+    "394\t2181\tRetry",
+    "423\t1139\tshowroom-follow-up turned off",
+    "425\t1424\tUndo",
+    "430\t264\tShort, temporary message about something that just happened: Error with Retry or Success with Undo, on web or mobile.",
+    "469\t1927\tToast message",
+    "470\t2060\tUndo",
+    "512\t1115\tCouldn\u2019t index price-list.xlsx.",
+    "548\t1448\tRetry",
+    "549\t1927\tToast message",
+    "578\t2181\tUndo",
+    "602\t264\tVariants",
+    "602\t368\tUses",
+    "602\t445\tMUI",
+    "602\t555\tUpdated",
+    "624\t264\t4",
+    "624\t368\t36",
+    "624\t445\tSnackbar",
+    "624\t555\t25 Nov, 2026",
+    "765\t808\tWizToast is a short, temporary message about something that just happened, like a file that failed to index or a skill that was turned off. It floats over the page, never blocks work and offers one action at most.",
+    "771\t264\t01",
+    "801\t264\tOverview",
+    "971\t563\tERROR \u00b7 RETRY AND CLOSE",
+    "971\t955\tSUCCESS \u00b7 UNDO",
+    "1013\t609\tCouldn\u2019t index price-list.xlsx.",
+    "1013\t1001\tshowroom-follow-up turned off",
+    "1014\t828\tRetry",
+    "1014\t1234\tUndo",
+    "1142\t288\tReal WizToast instances at 1\u00d7. Error offers Retry; Success offers Undo. Both sit on background/tooltip with text/inverse.",
+    "1247\t297\tUse it when",
+    "1247\t965\tDon't use it for",
+    "1295\t325\tConfirming something that just happened: a skill turned off, an order saved.",
+    "1295\t993\tErrors people must fix to continue: use an inline error next to the field.",
+    "1339\t325\tA background task failed and can be tried again (Retry).",
+    "1339\t993\tAnything that needs a decision: use a dialog.",
+    "1383\t325\tThe change can be undone for a few seconds (Undo).",
+    "1383\t993\tTeaching a feature: use Coachmark.",
+    "1427\t325\tThe message fits in one short sentence.",
+    "1427\t993\tStatus that must stay on screen: use AgentStatusBanner.",
+    "1540\t316\tOne toast, one action",
+    "1564\t316\tShow one toast at a time, bottom-centre on web and above the bottom bar on mobile. Give it one action at most, Retry or Undo, plus close when it matters.",
+    "1745\t808\tTwo variant properties, Type (Error, Success) and Platform (Web, Mobile), plus Action and Dismissible switches. There is one dark style; dark mode flips it automatically. No hover or focus on the toast itself; its buttons have their own.",
+    "1751\t264\t02",
+    "1781\t264\tVariants",
+    "1925\t546\tType=Error \u00b7 Platform=Web",
+    "1925\t952\tType=Error \u00b7 Platform=Mobile",
+    "1969\t592\tCouldn\u2019t index price-list.xlsx.",
+    "1969\t998\tCouldn\u2019t index price-list.xlsx.",
+    "1970\t811\tRetry",
+    "1998\t1252\tRetry",
+    "2035\t546\tType=Success \u00b7 Platform=Web",
+    "2059\t952\tType=Success \u00b7 Platform=Mobile",
+    "2079\t592\tshowroom-follow-up turned off",
+    "2080\t825\tUndo",
+    "2103\t998\tshowroom-follow-up turned off",
+    "2132\t1252\tUndo",
+    "2230\t288\tAll four variants at 1\u00d7. Web hugs its content and wraps the message at 400 px; Mobile is 343 px wide and fills the screen minus 16 px margins.",
+    "2358\t584\tAction + Dismissible (default)",
+    "2358\t976\tDismissible only",
+    "2402\t630\tCouldn\u2019t index price-list.xlsx.",
+    "2402\t1022\tCouldn\u2019t index price-list.xlsx.",
+    "2403\t849\tRetry",
+    "2468\t584\tAction only",
+    "2468\t976\tMessage only",
+    "2512\t630\tCouldn\u2019t index price-list.xlsx.",
+    "2512\t1022\tCouldn\u2019t index price-list.xlsx.",
+    "2513\t849\tRetry",
+    "2615\t288\tAction and Dismissible on Error \u00b7 Web at 1\u00d7. Keep at least one way out: a toast with neither must time out on its own.",
+    "2792\t264\t03",
+    "2814\t808\tA dark container with a status icon, the message, one optional action and an optional close. Every part is a real component: the buttons are WizButton Tertiary \u00b7 Inverse.",
+    "2822\t264\tAnatomy",
+    "2985\t623\t2",
+    "2985\t848\t3",
+    "2985\t1051\t1",
+    "3082\t669\tCouldn\u2019t index price-list.xlsx.",
+    "3084\t1106\tRetry",
+    "3201\t1093\t4",
+    "3201\t1172\t5",
+    "3307\t288\tWizToast Type=Error \u00b7 Platform=Web at 2\u00d7.",
+    "3404\t289\tWIZTOAST \u00b7 PARTS",
+    "3440\t325\tContainer",
+    "3441\t401\tRequired",
+    "3443\t299\t1",
+    "3464\t325\tbackground/tooltip, shape/radius/xl (16), elevation/3. Padding 8 \u00b7 8 \u00b7 8 \u00b7 16, gap 12. Web hugs the message (max 400 px); Mobile is 343 px wide.",
+    "3504\t325\tStatus icon",
+    "3505\t409\tRequired",
+    "3507\t298\t2",
+    "3528\t325\t18 px, icon/inverse. alert-circle for Error, check for Success. Decorative: the message carries the meaning.",
+    "3568\t325\tMessage",
+    "3569\t394\tRequired",
+    "3571\t298\t3",
+    "3592\t325\tText/SM/Regular, text/inverse (12.63 : 1). One short sentence; wraps on web at 400 px.",
+    "3632\t325\tAction",
+    "3633\t378\tOptional \u00b7 Action",
+    "3635\t297\t4",
+    "3656\t325\tWizButton Tertiary \u00b7 Inverse \u00b7 sm, unmodified. Retry for Error, Undo for Success. Edit the label on the nested button.",
+    "3696\t325\tClose",
+    "3697\t372\tOptional \u00b7 Dismissible",
+    "3699\t298\t5",
+    "3720\t325\tWizButton Tertiary \u00b7 Inverse \u00b7 Icon only \u00b7 sm (32 \u00d7 32) with the x icon. Needs aria-label=\"Dismiss\".",
+    "3910\t264\t04",
+    "3932\t808\tTwo variant properties, one text property and two switches. The action label lives on the nested WizButton, so it stays a real, unmodified button.",
+    "3940\t264\tProperties",
+    "4041\t281\tProperty",
+    "4041\t501\tDefault",
+    "4041\t741\tWhat it does",
+    "4087\t281\tType",
+    "4087\t741\tError shows alert-circle; Success shows check. Same colours for both.",
+    "4088\t509\tError",
+    "4138\t281\tPlatform",
+    "4138\t741\tWeb hugs the message (max 400 px). Mobile is 343 px wide, action under the message.",
+    "4139\t509\tWeb",
+    "4189\t281\tMessage",
+    "4189\t741\tThe text. One short sentence: what happened, not how.",
+    "4190\t509\tToast message",
+    "4240\t281\tAction",
+    "4240\t741\tShows the action button. Set its label on the nested WizButton: Retry or Undo.",
+    "4241\t509\tTrue",
+    "4291\t281\tDismissible",
+    "4291\t741\tShows the close button. Turn off for short confirmations that time out.",
+    "4292\t509\tTrue",
+    "4473\t264\t05",
+    "4495\t808\tMeasured from the component. Every colour, radius, padding and gap is bound to a semantic token or spacing variable.",
+    "4503\t264\tSpecs",
+    "4591\t264\tSize",
+    "4648\t281\tPlatform",
+    "4648\t521\tSize",
+    "4648\t741\tPadding",
+    "4648\t961\tGap",
+    "4648\t1161\tText",
+    "4691\t521\tHugs; min 48 tall, message max 400 px wide",
+    "4701\t281\tWeb",
+    "4701\t741\t8 \u00b7 8 \u00b7 8 \u00b7 16",
+    "4701\t961\t12 (buttons 4)",
+    "4701\t1161\tMessage Text/SM/Regular 14/20, wraps at 400 px",
+    "4756\t521\t343 wide (screen \u2212 2 \u00d7 16), hugs height",
+    "4756\t1161\tMessage fills the width and wraps; the action sits right-aligned below",
+    "4766\t281\tMobile",
+    "4766\t741\t8 \u00b7 8 \u00b7 8 \u00b7 16",
+    "4766\t961\t12",
+    "4849\t264\tColours",
+    "4906\t281\tPart",
+    "4906\t521\tToken",
+    "4906\t789\tOn the toast",
+    "4906\t1057\tRatio",
+    "4906\t1325\tNote",
+    "4949\t281\tContainer",
+    "4949\t537\tbackground/tooltip",
+    "4949\t789\t\u2014",
+    "4949\t1057\t\u2014",
+    "4949\t1325\t#333 in light, gray/200 in dark mode",
+    "4994\t281\tMessage",
+    "4994\t537\ttext/inverse",
+    "4994\t789\tbackground/tooltip",
+    "4994\t1057\t12.63 : 1",
+    "4994\t1325\t\u2014",
+    "5039\t281\tStatus icon",
+    "5039\t537\ticon/inverse",
+    "5039\t789\tbackground/tooltip",
+    "5039\t1057\t12.63 : 1",
+    "5039\t1325\tNon-text, needs 3 : 1",
+    "5084\t1325\tWizButton Tertiary \u00b7 Inverse; Hover inverse/hover, Pressed inverse/pressed",
+    "5104\t281\tAction, close",
+    "5104\t537\ttext/inverse",
+    "5104\t789\tbackground/tooltip",
+    "5104\t1057\t12.63 : 1",
+    "5169\t281\tFocus ring",
+    "5169\t537\tborder/focus",
+    "5169\t789\tbackground/tooltip",
+    "5169\t1057\t1.87 : 1",
+    "5169\t1325\tFails 3 : 1, see Accessibility",
+    "5242\t264\tParts",
+    "5299\t281\tPart",
+    "5299\t541\tSpec",
+    "5342\t281\tRadius",
+    "5342\t541\tshape/radius/xl (16) on the container. Buttons keep their own radius.",
+    "5387\t281\tShadow",
+    "5387\t541\televation/3: 0 \u00b7 4 \u00b7 16, black 12 %.",
+    "5432\t281\tPlacement",
+    "5432\t541\tWeb: bottom-centre, 24 px above the viewport edge. Mobile: 16 px side margins, 16 px above the bottom bar.",
+    "5477\t281\tStacking",
+    "5477\t541\tOne at a time. A new toast replaces the old one; no queue on screen.",
+    "5550\t264\tColour tokens",
+    "5610\t325\tbackground/tooltip",
+    "5610\t657\ttext/inverse",
+    "5610\t989\ticon/inverse",
+    "5610\t1321\tborder/focus",
+    "5632\t325\tContainer",
+    "5632\t657\tMessage, action, close",
+    "5632\t989\tStatus icon",
+    "5632\t1321\tFocus ring",
+    "5811\t808\tText, icon and buttons pass on the dark toast. The blue focus ring does not; that is a system-wide issue with Inverse buttons. Toasts are announced, never focused, and stay long enough to act on.",
+    "5817\t264\t06",
+    "5847\t264\tAccessibility",
+    "5935\t264\tContrast",
+    "5992\t281\tPair",
+    "5992\t593\tForeground",
+    "5992\t813\tBackground",
+    "5992\t1033\tRatio",
+    "5992\t1193\tNeeds",
+    "5992\t1353\tResult",
+    "6038\t281\tMessage",
+    "6038\t1033\t12.63 : 1",
+    "6038\t1193\t4.5 : 1",
+    "6039\t601\ttext/inverse",
+    "6039\t821\tbackground/tooltip",
+    "6039\t1377\tPass",
+    "6087\t281\tStatus icon",
+    "6087\t1033\t12.63 : 1",
+    "6087\t1193\t3 : 1",
+    "6088\t601\ticon/inverse",
+    "6088\t821\tbackground/tooltip",
+    "6088\t1377\tPass",
+    "6136\t281\tRetry, Undo, close",
+    "6136\t1033\t12.63 : 1",
+    "6136\t1193\t4.5 : 1",
+    "6137\t601\ttext/inverse",
+    "6137\t821\tbackground/tooltip",
+    "6137\t1377\tPass",
+    "6185\t281\tRetry, Undo, close \u00b7 Pressed",
+    "6185\t1033\t7.57 : 1",
+    "6185\t1193\t4.5 : 1",
+    "6186\t601\ttext/inverse",
+    "6186\t821\tinverse/pressed",
+    "6186\t1377\tPass",
+    "6234\t281\tFocus ring",
+    "6234\t1033\t1.87 : 1",
+    "6234\t1193\t3 : 1",
+    "6235\t601\tborder/focus",
+    "6235\t821\tbackground/tooltip",
+    "6235\t1377\tFail",
+    "6308\t264\tTarget size",
+    "6365\t281\tTarget",
+    "6365\t593\tSize",
+    "6365\t853\tNeeds (2.5.8)",
+    "6365\t1113\tResult",
+    "6365\t1353\tNote",
+    "6410\t281\tRetry, Undo (Tertiary \u00b7 Inverse \u00b7 sm)",
+    "6410\t593\t39 \u00d7 24 (Retry)",
+    "6410\t853\t24 \u00d7 24",
+    "6410\t1353\tMeets 24 px height",
+    "6412\t1137\tPass",
+    "6459\t281\tClose (Icon only \u00b7 sm)",
+    "6459\t593\t32 \u00d7 32",
+    "6459\t853\t24 \u00d7 24",
+    "6459\t1353\t4 px from the action",
+    "6461\t1137\tPass",
+    "6534\t264\tScreen readers and keyboard",
+    "6603\t289\tAnnounced, not focused.",
+    "6603\t623\tTime to act.",
+    "6603\t957\tReachable by keyboard.",
+    "6603\t1291\tNever the only way.",
+    "6635\t289\tError uses role=\"alert\", Success role=\"status\". Focus stays where the person was working.",
+    "6635\t623\tShow for at least 6 s and pause while hovered or focused. With an action, allow 10 s or keep it until dismissed (WCAG 2.2.1).",
+    "6635\t957\tTab reaches the action and close; Escape dismisses. Close needs aria-label=\"Dismiss\"; the status icon is aria-hidden.",
+    "6635\t1291\tThe toast goes away, so Undo and Retry must also be possible elsewhere, for example from the item itself.",
+    "6885\t264\t07",
+    "6907\t808\tSay what happened in one short sentence. Name the thing (the file, the skill, the order), skip the tech, and give the action one plain verb.",
+    "6915\t264\tContent",
+    "7016\t281\tRule",
+    "7016\t599\tDo",
+    "7016\t1055\tDon\u2019t",
+    "7073\t645\tCouldn\u2019t index price-list.xlsx.",
+    "7073\t1101\tError 500: INDEX_SERVICE_TIMEOUT",
+    "7074\t864\tRetry",
+    "7074\t1374\tRetry",
+    "7089\t281\tSay what happened",
+    "7115\t627\tNames the file. Retry is clear.",
+    "7115\t1083\tA code tells people nothing.",
+    "7178\t1101\tYour order has been saved successfully and you can find it any time on the Orders page.",
+    "7188\t645\tOrder #1042 saved.",
+    "7204\t281\tOne short sentence",
+    "7230\t627\tFits on one line.",
+    "7240\t1083\tLong messages wrap and get skipped.",
+    "7303\t645\tshowroom-follow-up turned off",
+    "7303\t1101\tshowroom-follow-up turned off",
+    "7304\t878\tUndo",
+    "7304\t1334\tClick here to undo",
+    "7319\t281\tAction: one verb",
+    "7345\t627\tOne plain verb.",
+    "7345\t1083\tWordy labels crowd the toast.",
+    "7527\t264\t08",
+    "7549\t808\tUse a toast for news that needs no reply. Show one at a time, keep it short and never make it the only way to undo or retry.",
+    "7557\t264\tUsage",
+    "7645\t264\tWhich control",
+    "7702\t281\tSituation",
+    "7702\t761\tUse",
+    "7745\t281\tSomething just happened and needs no reply",
+    "7745\t761\tWizToast",
+    "7790\t281\tA decision or a risky action to confirm",
+    "7790\t761\tDialog",
+    "7835\t281\tA field or form has a problem to fix",
+    "7835\t761\tInline error",
+    "7880\t281\tWizPilot is working, or a person needs to take over",
+    "7880\t761\tAgentStatusBanner",
+    "7925\t281\tTeaching a feature the first time",
+    "7925\t761\tCoachmark",
+    "7998\t264\tDo and don't",
+    "8109\t1191\tOrder #1042 saved.",
+    "8165\t523\tOrder #1042 saved.",
+    "8165\t1128\tCouldn\u2019t index price-list.xlsx.",
+    "8166\t1347\tRetry",
+    "8221\t1121\tshowroom-follow-up turned off",
+    "8222\t1354\tUndo",
+    "8320\t313\tDo",
+    "8320\t981\tDon't",
+    "8348\t289\tShow one toast at a time.",
+    "8348\t957\tDon\u2019t stack toasts.",
+    "8380\t289\tA new toast replaces the last one.",
+    "8380\t957\tA pile hides the page and nobody reads it.",
+    "8564\t505\t12 products archived",
+    "8564\t1155\tDelete 12 products?",
+    "8565\t670\tUndo",
+    "8565\t1314\tDelete",
+    "8719\t313\tDo",
+    "8719\t981\tDon't",
+    "8747\t289\tOffer Undo for reversible changes.",
+    "8747\t957\tDon\u2019t ask for confirmation in a toast.",
+    "8779\t289\tAct first, then give a few seconds to take it back.",
+    "8779\t957\tIt disappears; a decision needs a dialog.",
+    "8963\t460\tCouldn\u2019t index price-list.xlsx.",
+    "8963\t1101\tError 500: INDEX_SERVICE_TIMEOUT",
+    "8964\t679\tRetry",
+    "8964\t1374\tRetry",
+    "9118\t313\tDo",
+    "9118\t981\tDon't",
+    "9146\t289\tName what happened.",
+    "9146\t957\tDon\u2019t show raw errors.",
+    "9178\t289\tThe file, the skill or the order, in plain words.",
+    "9178\t957\tCodes mean nothing to buyers or reps.",
+    "9350\t461\tCouldn\u2019t index price-list.xlsx.",
+    "9362\t1150\tCouldn\u2019t index price-list.xlsx. Try again in a few minutes.",
+    "9363\t1537\tRetry",
+    "9379\t715\tRetry",
+    "9517\t313\tDo",
+    "9517\t981\tDon't",
+    "9545\t289\tUse Mobile on small screens.",
+    "9545\t957\tDon\u2019t squeeze the Web toast.",
+    "9577\t289\tFull width minus 16 px; the action sits under the message.",
+    "9577\t957\tSqueezed, the message is cut off and the action falls out of view.",
+    "9767\t264\tChangelog",
+    "9824\t281\tDate",
+    "9824\t461\tChange",
+    "9866\t461\tRestructured. State (Error / Dark, Error / Light, Mobile, Skill) is now Type (Error, Success) and Platform (Web, Mobile). One Message property; Action and Dismissible switches. Retry, Undo and close are now WizButton Tertiary \u00b7 Inverse, so they pass contrast and have focus states. Error icon is alert-circle. Error / Light removed; its 4 uses moved to the dark toast. Docs v2 created.",
+    "9886\t281\t25 Nov, 2026",
+    "9951\t281\t17 Nov, 2026",
+    "9951\t461\tComponent created with four States and a Show Undo switch."
+  ],
+  "renderOverflow": {
+    "Type=Error, Platform=Web": {
+      "dx": -16,
+      "dy": -12,
+      "w": 290,
+      "h": 80
+    },
+    "Type=Error, Platform=Mobile": {
+      "dx": -16,
+      "dy": -12,
+      "w": 375,
+      "h": 104
+    },
+    "Type=Success, Platform=Web": {
+      "dx": -16,
+      "dy": -12,
+      "w": 290,
+      "h": 80
+    },
+    "Type=Success, Platform=Mobile": {
+      "dx": -16,
+      "dy": -12,
+      "w": 375,
+      "h": 104
+    }
+  }
+}
