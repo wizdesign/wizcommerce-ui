@@ -1,0 +1,20 @@
+[
+  {
+    "variant": "State=Collapsed",
+    "nodeId": "56132:407923",
+    "file": "state-collapsed.png",
+    "story": {
+      "title": "Molecules/WizFilterTree/Figma variants",
+      "name": "State=Collapsed"
+    }
+  },
+  {
+    "variant": "State=Expanded",
+    "nodeId": "56119:404921",
+    "file": "state-expanded.png",
+    "story": {
+      "title": "Molecules/WizFilterTree/Figma variants",
+      "name": "State=Expanded"
+    }
+  }
+]

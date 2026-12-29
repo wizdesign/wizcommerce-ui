@@ -7,7 +7,7 @@ const mapping: FigmaMapping = {
     <WizNavIconButton
       icon={HeartIcon}
       aria-label="Wishlist"
-      size={p.Size as "sm" | "md"}
+      size={p.Size as "xs" | "sm" | "md"}
       active={p.State === "active"}
     />
   ),
