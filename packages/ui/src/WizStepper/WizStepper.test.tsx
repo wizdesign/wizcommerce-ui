@@ -8,6 +8,8 @@ describe("WizStepper", () => {
     render(<WizStepper label="Checkout" steps={steps} current={2} />);
     const list = screen.getByRole("list", { name: "Checkout, step 2 of 4: Instructions" });
     expect(within(list).getAllByRole("listitem")).toHaveLength(4);
+    // Explicit, so Safari keeps the list (and its name) despite list-style: none.
+    expect(list).toHaveAttribute("role", "list");
   });
 
   it("marks only the current step with aria-current=step", () => {

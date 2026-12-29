@@ -2,8 +2,8 @@ import type { OlHTMLAttributes } from "react";
 
 export interface WizStepperProps extends Omit<OlHTMLAttributes<HTMLOListElement>, "children"> {
   /**
-   * Figma `Step 1–4 label`: one or two words naming each step's outcome, in Title Case
-   * ("Card Details", "Address"). Figma has two-step and four-step flows (Step 4 off for three);
+   * Figma `Step 1–4 label`: one or two words naming each step's outcome, in sentence
+   * case like WizButton ("Card details", "Address"). Figma has two-step and four-step flows (Step 4 off for three);
    * keep it to four steps at most.
    */
   steps: string[];

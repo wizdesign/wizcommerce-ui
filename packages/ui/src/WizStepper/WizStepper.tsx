@@ -72,7 +72,9 @@ export const WizStepper = forwardRef<HTMLOListElement, WizStepperProps>(function
   const at = Math.min(Math.max(Math.round(Number(current)) || 1, 1), Math.max(count, 1));
   const name = count ? `${label}, step ${at} of ${count}: ${steps[at - 1]}` : label;
   return (
-    <Root ref={ref} aria-label={name} {...rest}>
+    // role="list" isn't redundant: Safari with VoiceOver drops list semantics from an <ol> with
+    // list-style: none, and with them the list's name ("Checkout, step 2 of 4: …"). Keep it.
+    <Root ref={ref} role="list" aria-label={name} {...rest}>
       {steps.map((step, i) => {
         const n = i + 1;
         const state: StepState = n < at ? "completed" : n === at ? "active" : "upcoming";

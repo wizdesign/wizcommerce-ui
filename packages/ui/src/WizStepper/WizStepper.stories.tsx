@@ -21,7 +21,7 @@ export const Playground: Story = {};
 
 /** Two steps: the shortest flow Figma draws. */
 export const TwoSteps: Story = {
-  args: { steps: ["Card Details", "Address"], current: 2 },
+  args: { steps: ["Card details", "Address"], current: 2 },
 };
 
 /** Three steps: Figma's four-step frame with Step 4 turned off. */
