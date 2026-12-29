@@ -15,6 +15,7 @@ import {
   WizGroupHeader,
   WizImage,
   WizInput,
+  WizStepper,
   WizDropdownMenu,
   WizMenuItem,
   WizProgressBar,
@@ -47,6 +48,7 @@ const cases: [string, ReactElement][] = [
   ],
   ["WizGraphLines", <WizGraphLines trend={bad} tone={bad} />],
   ["WizImage", <WizImage alt="Lamp" src="/x.jpg" type={bad} fit={bad} />],
+  ["WizStepper", <WizStepper label="Checkout" steps={["Details", "Review"]} current={bad} />],
   ["WizInput", <WizInput label="Company" variant={bad} size={bad} labelPlacement={bad} />],
   [
     "WizDropdownMenu",
