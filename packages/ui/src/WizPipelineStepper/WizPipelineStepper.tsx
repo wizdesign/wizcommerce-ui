@@ -50,19 +50,20 @@ const Stage = styled("li", { shouldForwardProp: omitProps("last") })<{ last: boo
   }),
 );
 
-const Dot = styled(WizStepperDot, { shouldForwardProp: omitProps("size", "lost") })<{
-  size: Size;
-  lost: boolean;
-}>(({ theme, size, lost }) => ({
-  width: DOT[size],
-  height: DOT[size],
-  ...(lost
-    ? {
-        "&::after": { boxShadow: `inset 0 0 0 3px ${color(theme, "error/main")}` },
-        "& > i": { background: color(theme, "error/main") },
-      }
-    : {}),
-}));
+const Dot = styled(WizStepperDot, { shouldForwardProp: omitProps("size") })<{ size: Size }>(
+  ({ theme, size, state, color: tone }) => ({
+    width: DOT[size],
+    height: DOT[size],
+    // Compact's 16 px current stage gets a 2 px ring so a gap shows round its 10 px dot.
+    ...(size === "compact" && state === "active"
+      ? {
+          "&::after": {
+            boxShadow: `inset 0 0 0 2px ${color(theme, tone === "success" ? "success/main" : "primary/main")}`,
+          },
+        }
+      : {}),
+  }),
+);
 
 const SkippedDot = styled("span")(({ theme }) => ({
   flexShrink: 0,
@@ -186,12 +187,13 @@ export const WizPipelineStepper = forwardRef<HTMLDivElement, WizPipelineStepperP
                 ) : (
                   <Dot
                     size={size}
-                    lost={state === "current" && result === "lost"}
                     state={
                       state === "completed"
                         ? "completed"
                         : state === "current"
-                          ? "active"
+                          ? result === "lost"
+                            ? "lost"
+                            : "active"
                           : "upcoming"
                     }
                     color={allWon ? "success" : "brand"}

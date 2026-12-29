@@ -20,12 +20,11 @@ const mapping: FigmaMapping = {
         ? 6
         : 4;
     const stages = [...BASE];
-    // The variants override the label text directly (Won=False reads "Quote Sent"), so the
-    // property's default ("Current stage: Won") only applies to Won=True.
-    const named =
-      won === "False"
-        ? "Quote Sent"
-        : String(p["Current Stage Label"] ?? "").replace(/^Current stage:\s*/, "");
+    // Won=False reads its own text property ("Current stage: Quote sent"); Won=True reads
+    // "Current Stage Label" ("Current stage: Won").
+    const named = String(
+      (won === "False" ? p["Current Stage Label · Not won"] : p["Current Stage Label"]) ?? "",
+    ).replace(/^Current stage:\s*/, "");
     if (named && !compact) stages[current - 1] = named;
     // Stage 7, then Stage 6, trim the pipeline from the end.
     const count = p["Stage 6"] === false ? 5 : p["Stage 7"] === false ? 6 : 7;
