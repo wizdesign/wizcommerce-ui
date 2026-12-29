@@ -12,7 +12,7 @@ const mapping: FigmaMapping = {
   render: (p) => {
     const position = p.Position as WizTimelineStepPosition;
     return (
-      <ol style={{ margin: 0, padding: 0, width: "100%" }}>
+      <ol role="list" style={{ margin: 0, padding: 0, width: "100%" }}>
         <WizTimelineStep position={position} label={String(p[LABEL_PROP[position]])} />
       </ol>
     );

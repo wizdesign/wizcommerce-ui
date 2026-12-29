@@ -84,8 +84,9 @@ const Label = styled("div", { shouldForwardProp: omitProps("position") })<{
 
 /**
  * One event in a vertical timeline: a dot-and-line rail beside a label. Steps render as `<li>`,
- * so put them in an `<ol>` with no gap and no list styling, newest first. The rail is decoration
- * and hidden from screen readers; the label carries the event and its date.
+ * so put them in an `<ol role="list">` with no gap and no list styling, newest first. Keep the
+ * role: Safari with VoiceOver drops list semantics from a list without markers. The rail is
+ * decoration and hidden from screen readers; the label carries the event and its date.
  *
  * If the label wraps, the line below the dot grows with it, so the rail stays joined, and a
  * 16 px gap stays below the label.

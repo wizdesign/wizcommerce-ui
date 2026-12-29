@@ -13,9 +13,16 @@ const meta: Meta<typeof WizTimelineStep> = {
 };
 export default meta;
 
-/** Steps go in an `<ol>` with no gap and no list styling, so the rail joins up. */
+/**
+ * Steps go in an `<ol>` with no gap and no list styling, so the rail joins up. `role="list"`
+ * keeps it a list in Safari, which drops list semantics from lists without markers.
+ */
 function Timeline({ width = 480, children }: { width?: number; children: ReactNode }) {
-  return <ol style={{ margin: 0, padding: 0, width }}>{children}</ol>;
+  return (
+    <ol role="list" style={{ margin: 0, padding: 0, width }}>
+      {children}
+    </ol>
+  );
 }
 
 /** First on top, last at the bottom, middles in between. */
@@ -131,7 +138,7 @@ export const LiveFeed: StoryObj = {
     const next = NEW_EVENTS[NEW_EVENTS.length - 1 - (events.length - 3)];
     return (
       <div style={{ display: "flex", flexDirection: "column", gap: 16, width: 480 }}>
-        <ol aria-live="polite" style={{ margin: 0, padding: 0 }}>
+        <ol role="list" aria-live="polite" style={{ margin: 0, padding: 0 }}>
           {events.map((e, i) => (
             <WizTimelineStep key={e} position={positionOf(i, events.length)} label={e} />
           ))}
