@@ -1,0 +1,20 @@
+[
+  {
+    "variant": "Type=Contact",
+    "nodeId": "2634:30144",
+    "file": "type-contact.png",
+    "story": {
+      "title": "Molecules/WizAddressCard/Figma variants",
+      "name": "Type=Contact"
+    }
+  },
+  {
+    "variant": "Type=Address",
+    "nodeId": "2634:30145",
+    "file": "type-address.png",
+    "story": {
+      "title": "Molecules/WizAddressCard/Figma variants",
+      "name": "Type=Address"
+    }
+  }
+]

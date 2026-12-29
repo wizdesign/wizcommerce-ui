@@ -6,6 +6,7 @@ export * from "@wizdesign/icons";
 // Atoms
 export * from "./WizAccordion";
 export * from "./WizActionChip";
+export * from "./WizAddressCard";
 export * from "./WizAvatar";
 export * from "./WizBadge";
 export * from "./WizButton";

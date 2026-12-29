@@ -1,0 +1,1071 @@
+{
+  "name": "WizAddressCard",
+  "id": "59864:10749",
+  "description": "A bordered card with a person or an address: name, contact lines or a postal address, and an edit button. Type Contact or Address; the title above the card is optional.",
+  "defs": {
+    "Contact title": {
+      "type": "TEXT",
+      "default": "Customer details"
+    },
+    "Address title": {
+      "type": "TEXT",
+      "default": "Billing address"
+    },
+    "Show title": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "Name": {
+      "type": "TEXT",
+      "default": "Riya Sharma"
+    },
+    "Role": {
+      "type": "TEXT",
+      "default": "Head of purchasing"
+    },
+    "Email": {
+      "type": "TEXT",
+      "default": "riya@brasshouse.in"
+    },
+    "Address": {
+      "type": "TEXT",
+      "default": "Brass House Traders\n14, 2nd Cross, Indiranagar\nBengaluru, Karnataka 560038"
+    },
+    "Phone": {
+      "type": "TEXT",
+      "default": "+91 98765 43210"
+    },
+    "Show edit": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "Type": {
+      "type": "VARIANT",
+      "default": "Contact",
+      "options": [
+        "Contact",
+        "Address"
+      ]
+    }
+  },
+  "variants": [
+    {
+      "name": "Type=Contact",
+      "id": "2634:30144",
+      "props": {
+        "Type": "Contact"
+      },
+      "tree": {
+        "n": "Type=Contact",
+        "t": "COMPONENT",
+        "w": 421,
+        "h": 172,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "itemSpacing": "spacing/component/sm"
+        },
+        "c": [
+          {
+            "n": "Title",
+            "t": "TEXT",
+            "w": 421,
+            "h": 20,
+            "x": 0,
+            "y": 0,
+            "props": {
+              "visible": "Show title",
+              "characters": "Contact title"
+            },
+            "sizing": "FILL/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "Customer details",
+            "style": "Text/SM/Semibold",
+            "align": "LEFT",
+            "resize": "HEIGHT"
+          },
+          {
+            "n": "Card",
+            "t": "FRAME",
+            "w": 421,
+            "h": 144,
+            "x": 0,
+            "y": 28,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                16,
+                16,
+                16,
+                16
+              ],
+              "gap": 12,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "paddingTop": "spacing/component/lg",
+              "paddingRight": "spacing/component/lg",
+              "paddingBottom": "spacing/component/lg",
+              "paddingLeft": "spacing/component/lg",
+              "itemSpacing": "spacing/component/md",
+              "topLeftRadius": "shape/radius/sm",
+              "topRightRadius": "shape/radius/sm",
+              "bottomLeftRadius": "shape/radius/sm",
+              "bottomRightRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "fills": [
+              {
+                "c": "#ffffff",
+                "v": "palette/background/surface"
+              }
+            ],
+            "strokes": [
+              {
+                "c": "#e2e2e0",
+                "v": "palette/border/default"
+              }
+            ],
+            "stroke": {
+              "w": 1,
+              "align": "INSIDE"
+            },
+            "c": [
+              {
+                "n": "Header",
+                "t": "FRAME",
+                "w": 389,
+                "h": 32,
+                "x": 16,
+                "y": 44,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 16,
+                  "main": "MIN",
+                  "cross": "CENTER"
+                },
+                "sizing": "FILL/HUG",
+                "clip": true,
+                "c": [
+                  {
+                    "n": "Name",
+                    "t": "TEXT",
+                    "w": 341,
+                    "h": 20,
+                    "x": 16,
+                    "y": 50,
+                    "props": {
+                      "characters": "Name"
+                    },
+                    "sizing": "FILL/HUG",
+                    "grow": 1,
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Riya Sharma",
+                    "style": "Text/SM/Semibold",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  },
+                  {
+                    "n": "Edit",
+                    "t": "INSTANCE",
+                    "w": 32,
+                    "h": 32,
+                    "x": 373,
+                    "y": 44,
+                    "props": {
+                      "visible": "Show edit"
+                    },
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "gap": 4,
+                      "main": "CENTER",
+                      "cross": "CENTER"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "bound": {
+                      "itemSpacing": "spacing/component/xs",
+                      "topLeftRadius": "shape/radius/none",
+                      "topRightRadius": "shape/radius/none",
+                      "bottomLeftRadius": "shape/radius/none",
+                      "bottomRightRadius": "shape/radius/none"
+                    },
+                    "main": "WizButton / Type=Primary, Surface=Inverse, Size=sm, State=Default, Icon only=True",
+                    "c": [
+                      {
+                        "n": "icon-left",
+                        "t": "INSTANCE",
+                        "w": 16,
+                        "h": 16,
+                        "x": 381,
+                        "y": 52,
+                        "props": {
+                          "mainComponent": "Left icon"
+                        },
+                        "sizing": "FIXED/FIXED",
+                        "clip": true,
+                        "main": "pencil"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "n": "Details",
+                "t": "FRAME",
+                "w": 389,
+                "h": 68,
+                "x": 16,
+                "y": 88,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "FILL/HUG",
+                "bound": {
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "c": [
+                  {
+                    "n": "Role",
+                    "t": "TEXT",
+                    "w": 389,
+                    "h": 20,
+                    "x": 16,
+                    "y": 88,
+                    "props": {
+                      "characters": "Role"
+                    },
+                    "sizing": "FILL/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "Head of purchasing",
+                    "style": "Text/SM/Regular",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  },
+                  {
+                    "n": "Email",
+                    "t": "TEXT",
+                    "w": 389,
+                    "h": 20,
+                    "x": 16,
+                    "y": 112,
+                    "props": {
+                      "characters": "Email"
+                    },
+                    "sizing": "FILL/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "riya@brasshouse.in",
+                    "style": "Text/SM/Regular",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  },
+                  {
+                    "n": "Phone",
+                    "t": "TEXT",
+                    "w": 389,
+                    "h": 20,
+                    "x": 16,
+                    "y": 136,
+                    "props": {
+                      "characters": "Phone"
+                    },
+                    "sizing": "FILL/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "+91 98765 43210",
+                    "style": "Text/SM/Regular",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Type=Address",
+      "id": "2634:30145",
+      "props": {
+        "Type": "Address"
+      },
+      "tree": {
+        "n": "Type=Address",
+        "t": "COMPONENT",
+        "w": 421,
+        "h": 188,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "itemSpacing": "spacing/component/sm"
+        },
+        "c": [
+          {
+            "n": "Title",
+            "t": "TEXT",
+            "w": 421,
+            "h": 20,
+            "x": 0,
+            "y": 0,
+            "props": {
+              "visible": "Show title",
+              "characters": "Address title"
+            },
+            "sizing": "FILL/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "Billing address",
+            "style": "Text/SM/Semibold",
+            "align": "LEFT",
+            "resize": "HEIGHT"
+          },
+          {
+            "n": "Card",
+            "t": "FRAME",
+            "w": 421,
+            "h": 160,
+            "x": 0,
+            "y": 28,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                16,
+                16,
+                16,
+                16
+              ],
+              "gap": 12,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "paddingTop": "spacing/component/lg",
+              "paddingRight": "spacing/component/lg",
+              "paddingBottom": "spacing/component/lg",
+              "paddingLeft": "spacing/component/lg",
+              "itemSpacing": "spacing/component/md",
+              "topLeftRadius": "shape/radius/sm",
+              "topRightRadius": "shape/radius/sm",
+              "bottomLeftRadius": "shape/radius/sm",
+              "bottomRightRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "fills": [
+              {
+                "c": "#ffffff",
+                "v": "palette/background/surface"
+              }
+            ],
+            "strokes": [
+              {
+                "c": "#e2e2e0",
+                "v": "palette/border/default"
+              }
+            ],
+            "stroke": {
+              "w": 1,
+              "align": "INSIDE"
+            },
+            "c": [
+              {
+                "n": "Header",
+                "t": "FRAME",
+                "w": 389,
+                "h": 32,
+                "x": 16,
+                "y": 44,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 16,
+                  "main": "MIN",
+                  "cross": "CENTER"
+                },
+                "sizing": "FILL/HUG",
+                "clip": true,
+                "c": [
+                  {
+                    "n": "Name",
+                    "t": "TEXT",
+                    "w": 341,
+                    "h": 20,
+                    "x": 16,
+                    "y": 50,
+                    "props": {
+                      "characters": "Name"
+                    },
+                    "sizing": "FILL/HUG",
+                    "grow": 1,
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Riya Sharma",
+                    "style": "Text/SM/Semibold",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  },
+                  {
+                    "n": "Edit",
+                    "t": "INSTANCE",
+                    "w": 32,
+                    "h": 32,
+                    "x": 373,
+                    "y": 44,
+                    "props": {
+                      "visible": "Show edit"
+                    },
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        0,
+                        0,
+                        0,
+                        0
+                      ],
+                      "gap": 4,
+                      "main": "CENTER",
+                      "cross": "CENTER"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "bound": {
+                      "itemSpacing": "spacing/component/xs",
+                      "topLeftRadius": "shape/radius/none",
+                      "topRightRadius": "shape/radius/none",
+                      "bottomLeftRadius": "shape/radius/none",
+                      "bottomRightRadius": "shape/radius/none"
+                    },
+                    "main": "WizButton / Type=Primary, Surface=Inverse, Size=sm, State=Default, Icon only=True",
+                    "c": [
+                      {
+                        "n": "icon-left",
+                        "t": "INSTANCE",
+                        "w": 16,
+                        "h": 16,
+                        "x": 381,
+                        "y": 52,
+                        "props": {
+                          "mainComponent": "Left icon"
+                        },
+                        "sizing": "FIXED/FIXED",
+                        "clip": true,
+                        "main": "pencil"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "n": "Details",
+                "t": "FRAME",
+                "w": 389,
+                "h": 84,
+                "x": 16,
+                "y": 88,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "FILL/HUG",
+                "bound": {
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "c": [
+                  {
+                    "n": "Address",
+                    "t": "TEXT",
+                    "w": 389,
+                    "h": 60,
+                    "x": 16,
+                    "y": 88,
+                    "props": {
+                      "characters": "Address"
+                    },
+                    "sizing": "FILL/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "Brass House Traders\n14, 2nd Cross, Indiranagar\nBengaluru, Karnataka 560038",
+                    "style": "Text/SM/Regular",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  },
+                  {
+                    "n": "Phone",
+                    "t": "TEXT",
+                    "w": 389,
+                    "h": 20,
+                    "x": 16,
+                    "y": 152,
+                    "props": {
+                      "characters": "Phone"
+                    },
+                    "sizing": "FILL/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "+91 98765 43210",
+                    "style": "Text/SM/Regular",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "docs": [
+    "200\t1840\tMAIN COMPONENT",
+    "250\t1860\tCustomer details",
+    "250\t2321\tBilling address",
+    "256\t280\tComposed › Cards",
+    "300\t1876\tRiya Sharma",
+    "300\t2337\tRiya Sharma",
+    "320\t995\tOrder #SO-24817",
+    "323\t1132\tBrass House Traders · 24 Nov, 2026",
+    "338\t1876\tHead of purchasing",
+    "338\t2337\tBrass House Traders ⏎ 14, 2nd Cross, Indiranagar ⏎ Bengaluru, Karnataka 560038",
+    "358\t264\tWizAddressCard",
+    "362\t1876\triya@brasshouse.in",
+    "384\t995\tBilling address",
+    "384\t1288\tShipping address",
+    "386\t1876\t+91 98765 43210",
+    "402\t2337\t+91 98765 43210",
+    "434\t1011\tRiya Sharma",
+    "434\t1304\tArjun Mehta",
+    "444\t264\tA person or a postal address in a bordered card, with an optional title and an edit button.",
+    "472\t1011\tBrass House Traders ⏎ 14, 2nd Cross, Indiranagar ⏎ Bengaluru, Karnataka 560038",
+    "472\t1304\tBrass House Warehouse ⏎ Plot 22, KIADB Industrial Area ⏎ Hoskote, Karnataka 562114",
+    "536\t1011\t+91 98765 43210",
+    "536\t1304\t+91 99001 22334",
+    "602\t264\tVariants",
+    "602\t368\tUses",
+    "602\t445\tMUI",
+    "602\t526\tUpdated",
+    "624\t264\t2",
+    "624\t368\t122",
+    "624\t445\tCard",
+    "624\t526\t25 Nov, 2026",
+    "765\t808\tWizAddressCard shows a person or a postal address in a bordered card, with an optional title above it and an edit button. Use it on order, quote and customer pages, usually in a row of two or three.",
+    "771\t264\t01",
+    "801\t264\tOverview",
+    "969\t386\tCustomer details",
+    "969\t750\tBilling address",
+    "969\t1114\tShipping address",
+    "1019\t402\tRiya Sharma",
+    "1019\t766\tRiya Sharma",
+    "1019\t1130\tArjun Mehta",
+    "1057\t402\tHead of purchasing",
+    "1057\t766\tBrass House Traders ⏎ 14, 2nd Cross, Indiranagar ⏎ Bengaluru, Karnataka 560038",
+    "1057\t1130\tBrass House Warehouse ⏎ Plot 22, KIADB Industrial Area ⏎ Hoskote, Karnataka 562114",
+    "1081\t402\triya@brasshouse.in",
+    "1105\t402\t+91 98765 43210",
+    "1121\t766\t+91 98765 43210",
+    "1121\t1130\t+91 99001 22334",
+    "1250\t288\tReal WizAddressCard instances at 1×: the customer, billing and shipping blocks of an order.",
+    "1355\t297\tUse it when",
+    "1355\t965\tDon't use it for",
+    "1403\t325\tShowing who the customer is on an order, quote or customer page.",
+    "1403\t993\tPicking one of several saved addresses: wrap the cards in a radio list.",
+    "1447\t325\tShowing the billing or shipping address on checkout review and order details.",
+    "1447\t993\tEntering or changing an address: use a form.",
+    "1491\t993\tA long list of contacts: use WizListItem.",
+    "1515\t325\tBill-to and ship-to blocks side by side, each editable.",
+    "1535\t993\tLabel and value pairs like GSTIN or payment terms: use Key Value Row.",
+    "1559\t325\tA read-only summary: turn Show edit off.",
+    "1672\t316\tThe title sits outside the card",
+    "1696\t316\tTurn Show title off when the page already has a heading for this block. The edit button edits this card only; the card itself isn't clickable.",
+    "1877\t264\t02",
+    "1899\t808\tOne variant property, Type (Contact, Address), plus Show title and Show edit. Every line of text is a text property.",
+    "1907\t264\tVariants",
+    "2051\t540\tType=Contact",
+    "2051\t940\tType=Address",
+    "2081\t540\tCustomer details",
+    "2081\t940\tBilling address",
+    "2131\t556\tRiya Sharma",
+    "2131\t956\tRiya Sharma",
+    "2169\t556\tHead of purchasing",
+    "2169\t956\tBrass House Traders ⏎ 14, 2nd Cross, Indiranagar ⏎ Bengaluru, Karnataka 560038",
+    "2193\t556\triya@brasshouse.in",
+    "2217\t556\t+91 98765 43210",
+    "2233\t956\t+91 98765 43210",
+    "2338\t288\tBoth Types at 1×. Contact lists role, email and phone; Address lists a multi-line postal address and phone. Billing and shipping are both Type=Address with a different title.",
+    "2466\t346\tShow title=Off",
+    "2466\t750\tShow edit=Off",
+    "2466\t1154\tAddress title=\"Shipping address\"",
+    "2496\t750\tBilling address",
+    "2496\t1154\tShipping address",
+    "2518\t362\tRiya Sharma",
+    "2540\t766\tRiya Sharma",
+    "2546\t1170\tArjun Mehta",
+    "2556\t362\tHead of purchasing",
+    "2572\t766\tBrass House Traders ⏎ 14, 2nd Cross, Indiranagar ⏎ Bengaluru, Karnataka 560038",
+    "2580\t362\triya@brasshouse.in",
+    "2584\t1170\tBrass House Warehouse ⏎ Plot 22, KIADB Industrial Area ⏎ Hoskote, Karnataka 562114",
+    "2604\t362\t+91 98765 43210",
+    "2636\t766\t+91 98765 43210",
+    "2648\t1170\t+91 99001 22334",
+    "2753\t288\tBooleans and title at 1×. Show title off drops the heading; Show edit off makes the card read-only.",
+    "2930\t264\t03",
+    "2952\t808\tA title above a bordered card. Inside, a header row holds the name and the edit button; the details below are contact lines (Contact) or a postal address (Address), then the phone.",
+    "2960\t264\tAnatomy",
+    "3128\t620\tCustomer details",
+    "3134\t570\t1",
+    "3203\t644\tRiya Sharma",
+    "3209\t569\t3",
+    "3209\t1264\t4",
+    "3260\t644\tHead of purchasing",
+    "3266\t569\t5",
+    "3296\t644\triya@brasshouse.in",
+    "3302\t569\t6",
+    "3323\t1265\t2",
+    "3332\t644\t+91 98765 43210",
+    "3338\t569\t7",
+    "3458\t620\tBilling address",
+    "3533\t644\tRiya Sharma",
+    "3590\t644\tBrass House Traders ⏎ 14, 2nd Cross, Indiranagar ⏎ Bengaluru, Karnataka 560038",
+    "3626\t568\t8",
+    "3686\t644\t+91 98765 43210",
+    "3833\t288\tWizAddressCard at 1.5×: Type=Contact (top) and Type=Address (bottom).",
+    "3930\t289\tWIZADDRESSCARD · PARTS",
+    "3966\t325\tTitle",
+    "3967\t364\tOptional",
+    "3969\t299\t1",
+    "3990\t325\tText/SM/Semibold, text/primary. Sentence case: \"Billing address\". Sits 8 above the card.",
+    "4030\t325\tCard",
+    "4031\t367\tRequired",
+    "4033\t298\t2",
+    "4054\t325\tbackground/surface, 1 px border/default, shape/radius/sm, padding 16. Fills its column.",
+    "4094\t325\tName",
+    "4095\t373\tRequired",
+    "4097\t298\t3",
+    "4118\t325\tText/SM/Semibold, text/primary. Person or company; no honorifics.",
+    "4158\t325\tEdit",
+    "4159\t360\tOptional",
+    "4161\t297\t4",
+    "4182\t325\tWizButton Primary Inverse icon-only sm, edit icon (text/primary on background/surface). Opens the edit form for this card.",
+    "4222\t325\tRole",
+    "4223\t363\tContact",
+    "4225\t298\t5",
+    "4246\t325\tText/SM/Regular, text/secondary. Job title.",
+    "4286\t325\tEmail",
+    "4287\t370\tContact",
+    "4289\t298\t6",
+    "4310\t325\tText/SM/Regular, text/secondary.",
+    "4350\t325\tPhone",
+    "4351\t376\tRequired",
+    "4353\t298\t7",
+    "4374\t325\tText/SM/Regular, text/secondary. With country code: \"+91 98765 43210\".",
+    "4414\t325\tAddress",
+    "4415\t390\tAddress",
+    "4417\t297\t8",
+    "4438\t325\tText/SM/Regular, text/secondary. Multi-line: company, street, city, state and PIN.",
+    "4628\t264\t04",
+    "4650\t808\tType picks the layout; everything else is text from your data. Turn off Show title and Show edit when there is no title or no edit action.",
+    "4658\t264\tProperties",
+    "4759\t281\tProperty",
+    "4759\t501\tDefault",
+    "4759\t741\tWhat it does",
+    "4805\t281\tType",
+    "4805\t741\tContact: role, email, phone. Address: postal address and phone.",
+    "4806\t509\tContact",
+    "4856\t281\tContact title",
+    "4856\t741\tHeading above a Contact card. Sentence case.",
+    "4857\t509\tCustomer details",
+    "4907\t281\tAddress title",
+    "4907\t741\tHeading above an Address card: \"Billing address\", \"Shipping address\".",
+    "4908\t509\tBilling address",
+    "4958\t281\tShow title",
+    "4958\t741\tOff when the page already has a heading for this block.",
+    "4959\t509\tOn",
+    "5009\t281\tName",
+    "5009\t741\tPerson or company. No honorifics.",
+    "5010\t509\tRiya Sharma",
+    "5060\t281\tRole",
+    "5060\t741\tContact only. Job title.",
+    "5061\t509\tHead of purchasing",
+    "5110\t281\tEmail",
+    "5110\t741\tContact only.",
+    "5111\t509\triya@brasshouse.in",
+    "5160\t281\tAddress",
+    "5160\t741\tAddress only. One line each: company, street, city, state and PIN.",
+    "5161\t509\tBrass House Traders…",
+    "5210\t281\tPhone",
+    "5210\t741\tWith country code.",
+    "5211\t509\t+91 98765 43210",
+    "5260\t281\tShow edit",
+    "5260\t741\tEdit button for this card. Off for read-only views.",
+    "5261\t509\tOn",
+    "5441\t264\t05",
+    "5463\t808\tMeasured from the component. Every colour, radius, padding and gap is bound to a semantic token or spacing variable.",
+    "5471\t264\tSpecs",
+    "5559\t264\tSize",
+    "5616\t281\tPart",
+    "5616\t521\tSize",
+    "5616\t741\tPadding",
+    "5616\t961\tGap",
+    "5616\t1161\tText",
+    "5659\t521\tFills its column (421 in the component). Height hugs the content.",
+    "5669\t961\t12 header to details; 4 between lines",
+    "5679\t281\tCard",
+    "5679\t741\t16 (spacing/component/lg)",
+    "5679\t1161\tName Text/SM/Semibold; lines Text/SM/Regular",
+    "5744\t281\tTitle + card",
+    "5744\t521\tSame width as the card",
+    "5744\t741\t—",
+    "5744\t961\t8 title to card",
+    "5744\t1161\tTitle Text/SM/Semibold",
+    "5817\t264\tColours",
+    "5874\t281\tPart",
+    "5874\t521\tToken",
+    "5874\t789\tOn",
+    "5874\t1057\tRatio",
+    "5874\t1325\tNote",
+    "5917\t281\tTitle, Name",
+    "5917\t537\ttext/primary",
+    "5917\t789\tbackground/surface",
+    "5917\t1057\t19.80 : 1",
+    "5917\t1325\t18.96 on background/canvas",
+    "5962\t281\tRole, Email, Address, Phone",
+    "5962\t537\ttext/secondary",
+    "5962\t789\tbackground/surface",
+    "5962\t1057\t7.80 : 1",
+    "5962\t1325\t—",
+    "6007\t1325\tPrimary Inverse: white button, dark icon",
+    "6017\t281\tEdit icon",
+    "6017\t537\ttext/primary",
+    "6017\t789\tbackground/surface",
+    "6017\t1057\t19.80 : 1",
+    "6072\t1325\tDecorative: the title and text carry the card",
+    "6082\t281\tCard border",
+    "6082\t537\tborder/default",
+    "6082\t789\tbackground/surface",
+    "6082\t1057\t1.30 : 1",
+    "6137\t281\tCard fill",
+    "6137\t537\tbackground/surface",
+    "6137\t789\t—",
+    "6137\t1057\t—",
+    "6137\t1325\tSits on background/canvas pages",
+    "6210\t264\tParts",
+    "6267\t281\tPart",
+    "6267\t541\tSpec",
+    "6310\t281\tRadius",
+    "6310\t541\tCard shape/radius/sm. The title has no box.",
+    "6355\t281\tEdit",
+    "6355\t541\tWizButton Primary Inverse icon-only sm (32 × 32), edit icon, centred on the name. Hidden with Show edit off.",
+    "6400\t281\tLine breaks",
+    "6400\t541\tAddress is one text with line breaks: company, street, city, state and PIN. Long lines wrap inside the card.",
+    "6445\t281\tRow of cards",
+    "6445\t541\tTwo or three cards side by side, gap 24, aligned to the top. Stack them on mobile.",
+    "6518\t264\tColour tokens",
+    "6578\t325\tbackground/surface",
+    "6578\t657\tborder/default",
+    "6578\t989\ttext/secondary",
+    "6578\t1321\ttext/primary",
+    "6600\t325\tCard fill",
+    "6600\t657\tCard border",
+    "6600\t989\tDetails",
+    "6600\t1321\tEdit icon",
+    "6779\t264\t06",
+    "6801\t808\tAll text and the edit icon pass. The title is a real heading, the address is real text in reading order, and the edit button says which card it edits.",
+    "6809\t264\tAccessibility",
+    "6897\t264\tContrast",
+    "6954\t281\tPair",
+    "6954\t593\tForeground",
+    "6954\t813\tBackground",
+    "6954\t1033\tRatio",
+    "6954\t1193\tNeeds",
+    "6954\t1353\tResult",
+    "7000\t281\tTitle",
+    "7000\t1033\t18.96 : 1",
+    "7000\t1193\t4.5 : 1",
+    "7001\t601\ttext/primary",
+    "7001\t821\tbackground/canvas",
+    "7001\t1377\tPass",
+    "7049\t281\tName",
+    "7049\t1033\t19.80 : 1",
+    "7049\t1193\t4.5 : 1",
+    "7050\t601\ttext/primary",
+    "7050\t821\tbackground/surface",
+    "7050\t1377\tPass",
+    "7098\t281\tRole, Email, Address, Phone",
+    "7098\t1033\t7.80 : 1",
+    "7098\t1193\t4.5 : 1",
+    "7099\t601\ttext/secondary",
+    "7099\t821\tbackground/surface",
+    "7099\t1377\tPass",
+    "7147\t281\tEdit icon",
+    "7147\t1033\t19.80 : 1",
+    "7147\t1193\t3 : 1",
+    "7148\t601\ttext/primary",
+    "7148\t821\tbackground/surface",
+    "7148\t1377\tPass",
+    "7196\t281\tEdit focus ring",
+    "7196\t1033\t6.77 : 1",
+    "7196\t1193\t3 : 1",
+    "7197\t601\tborder/focus",
+    "7197\t821\tbackground/surface",
+    "7197\t1377\tPass",
+    "7245\t281\tCard border",
+    "7245\t1033\t1.30 : 1",
+    "7245\t1193\t—",
+    "7246\t601\tborder/default",
+    "7246\t821\tbackground/surface",
+    "7246\t1377\tDecorative",
+    "7319\t264\tTarget size",
+    "7376\t281\tTarget",
+    "7376\t593\tSize",
+    "7376\t853\tNeeds (2.5.8)",
+    "7376\t1113\tResult",
+    "7376\t1353\tNote",
+    "7421\t281\tEdit",
+    "7421\t593\t32 × 32",
+    "7421\t853\t24 × 24",
+    "7421\t1353\tWizButton icon-only sm",
+    "7423\t1137\tPass",
+    "7468\t1353\tText links in a list are exempt; keep 4 between lines",
+    "7472\t1137\tPass",
+    "7478\t281\tEmail, Phone links",
+    "7478\t593\tLine height 20",
+    "7478\t853\tInline exception",
+    "7545\t264\tScreen readers and keyboard",
+    "7614\t289\tA real heading.",
+    "7614\t623\tName the edit button.",
+    "7614\t957\tAddress as text.",
+    "7614\t1291\tTap to call or mail.",
+    "7646\t289\tThe title is a heading (h3) for its block. With Show title off, give the card an aria-label like \"Billing address\".",
+    "7646\t623\taria-label says what it edits: \"Edit billing address\", not just \"Edit\".",
+    "7646\t957\tPut the address in an <address> element as real text, so it reads in order and can be copied.",
+    "7646\t1291\tPhone and Email can be tel: and mailto: links. They keep the text colour and underline on focus.",
+    "7876\t264\t07",
+    "7898\t808\tName is the person or company as they write it, the address puts one part on each line, and titles are sentence case.",
+    "7906\t264\tContent",
+    "8007\t281\tRule",
+    "8007\t599\tDo",
+    "8007\t1055\tDon’t",
+    "8050\t599\tCustomer details",
+    "8050\t1055\tCustomer details",
+    "8100\t615\tRiya Sharma",
+    "8100\t1071\tMrs. Riya Sharma",
+    "8138\t615\tHead of purchasing",
+    "8138\t1071\tHead of purchasing",
+    "8142\t281\tName: no honorifics",
+    "8162\t615\triya@brasshouse.in",
+    "8162\t1071\triya@brasshouse.in",
+    "8186\t615\t+91 98765 43210",
+    "8186\t1071\t+91 98765 43210",
+    "8230\t627\tJust the name.",
+    "8230\t1083\tHonorifics add noise and guess at gender.",
+    "8279\t599\tBilling address",
+    "8289\t1055\tBilling address",
+    "8329\t615\tRiya Sharma",
+    "8339\t1071\tRiya Sharma",
+    "8367\t615\tBrass House Traders ⏎ 14, 2nd Cross, Indiranagar ⏎ Bengaluru, Karnataka 560038",
+    "8377\t1071\tBrass House Traders, 14, 2nd Cross, Indiranagar, Bengaluru, Karnataka 560038",
+    "8379\t281\tAddress: one part per line",
+    "8421\t1071\t+91 98765 43210",
+    "8431\t615\t+91 98765 43210",
+    "8465\t1083\tOne long line wraps at random points.",
+    "8475\t627\tCompany, street, city, state and PIN.",
+    "8524\t599\tBilling address",
+    "8524\t1055\tBilling Address",
+    "8574\t615\tRiya Sharma",
+    "8574\t1071\tRiya Sharma",
+    "8612\t615\tBrass House Traders ⏎ 14, 2nd Cross, Indiranagar ⏎ Bengaluru, Karnataka 560038",
+    "8612\t1071\tBrass House Traders ⏎ 14, 2nd Cross, Indiranagar ⏎ Bengaluru, Karnataka 560038",
+    "8624\t281\tTitle: sentence case",
+    "8676\t615\t+91 98765 43210",
+    "8676\t1071\t+91 98765 43210",
+    "8720\t627\t\"Billing address\".",
+    "8720\t1083\tTitle case; the DS uses sentence case.",
+    "8902\t264\t08",
+    "8924\t808\tUse WizAddressCard to show the customer and their addresses on orders, quotes and customer pages. Cards in a row share a width, and read-only screens turn edit off.",
+    "8932\t264\tUsage",
+    "9020\t264\tWhich control",
+    "9077\t281\tSituation",
+    "9077\t761\tUse",
+    "9120\t281\tWho the customer is on an order or quote",
+    "9120\t761\tWizAddressCard, Type=Contact",
+    "9165\t281\tA billing or shipping address",
+    "9165\t761\tWizAddressCard, Type=Address",
+    "9210\t281\tPicking one of several saved addresses",
+    "9210\t761\tA radio list around WizAddressCards",
+    "9255\t281\tEntering or changing an address",
+    "9255\t761\tA form with WizInputField",
+    "9300\t281\tMany contacts in a list",
+    "9300\t761\tWizListItem",
+    "9373\t264\tDo and don't",
+    "9494\t363\tBilling address",
+    "9494\t593\tShipping address",
+    "9494\t1017\tBilling address",
+    "9494\t1201\tShipping address",
+    "9524\t372\tRiya Sharma",
+    "9524\t603\tArjun Mehta",
+    "9524\t1026\tRiya Sharma",
+    "9524\t1211\tArjun Mehta",
+    "9546\t372\tBrass House Traders ⏎ 14, 2nd Cross, Indiranagar ⏎ Bengaluru, Karnataka 560038",
+    "9546\t603\tBrass House Warehouse ⏎ Plot 22, KIADB Industrial Area ⏎ Hoskote, Karnataka 562114",
+    "9546\t1026\tBrass House Traders ⏎ 14, 2nd Cross, Indiranagar ⏎ Bengaluru, Karnataka 560038",
+    "9546\t1211\tBrass House Warehouse ⏎ Plot 22, KIADB Industrial Area ⏎ Hoskote, Karnataka 562114",
+    "9585\t372\t+91 98765 43210",
+    "9585\t603\t+91 99001 22334",
+    "9585\t1026\t+91 98765 43210",
+    "9585\t1211\t+91 99001 22334",
+    "9695\t313\tDo",
+    "9695\t981\tDon't",
+    "9723\t289\tKeep cards in a row the same width",
+    "9723\t957\tDon't let widths follow the content",
+    "9755\t289\tThey read as one block and line up with the grid.",
+    "9755\t957\tRagged edges make the row look broken.",
+    "9879\t1104\tBilling address",
+    "9883\t436\tBilling address",
+    "9916\t448\tRiya Sharma",
+    "9916\t1116\tRiya Sharma",
+    "9940\t448\tBrass House Traders ⏎ 14, 2nd Cross, Indiranagar ⏎ Bengaluru, Karnataka 560038",
+    "9945\t1116\tBrass House Traders ⏎ 14, 2nd Cross, Indiranagar ⏎ Bengaluru, Karnataka 560038",
+    "9988\t448\t+91 98765 43210",
+    "9993\t1116\t+91 98765 43210",
+    "10094\t313\tDo",
+    "10094\t981\tDon't",
+    "10122\t289\tTurn edit off on read-only screens",
+    "10122\t957\tDon't offer edit where nothing can change",
+    "10154\t289\tInvoices and shipped orders can't change, so no pencil.",
+    "10154\t957\tThe button leads nowhere or to an error.",
+    "10284\t436\tCustomer details",
+    "10284\t1104\tCustomer details",
+    "10321\t448\tRiya Sharma",
+    "10321\t1116\tRiya Sharma, Arjun Mehta",
+    "10350\t448\tHead of purchasing",
+    "10350\t1116\tHead of purchasing",
+    "10368\t448\triya@brasshouse.in",
+    "10368\t1116\triya@brasshouse.in, arjun@brasshouse.in",
+    "10386\t448\t+91 98765 43210",
+    "10386\t1116\t+91 98765 43210",
+    "10493\t313\tDo",
+    "10493\t981\tDon't",
+    "10521\t289\tOne person per Contact card",
+    "10521\t957\tDon't squeeze two people into one card",
+    "10553\t289\tEach card has one name, one email, one phone.",
+    "10553\t957\tUse a card for each contact instead.",
+    "10677\t436\tShipping address",
+    "10683\t1104\tShipping address",
+    "10714\t448\tArjun Mehta",
+    "10720\t1116\tArjun Mehta",
+    "10743\t448\tBrass House Warehouse ⏎ Plot 22, KIADB Industrial Area ⏎ Hoskote, Karnataka 562114",
+    "10749\t1116\tPlot 22, KIADB Industrial Area, Hoskote",
+    "10767\t1116\tKarnataka 562114",
+    "10785\t1116\t+91 98765 43210",
+    "10791\t448\t+91 99001 22334",
+    "10892\t313\tDo",
+    "10892\t981\tDon't",
+    "10920\t289\tUse Type=Address for addresses",
+    "10920\t957\tDon't put an address in a Contact card",
+    "10952\t289\tThe address gets its own lines and wraps cleanly.",
+    "10952\t957\tRole and Email aren't built for a postal address.",
+    "11142\t264\tChangelog",
+    "11199\t281\tDate",
+    "11199\t461\tChange",
+    "11241\t461\tBilling and Shipping merged into Type=Address; Type is now Contact or Address and every instance kept its title and text. New text properties (Contact title, Address title, Name, Role, Email, Address, Phone) and Show title and Show edit booleans. Edit is now WizButton Primary Inverse icon-only. Name is Semibold and Role text/secondary. Sentence-case titles and fictional sample data. Layers named, description added. Docs v2 created.",
+    "11261\t281\t25 Nov, 2026",
+    "11326\t281\t17 Nov, 2026",
+    "11326\t461\tDocs v1. Three Types (Contact, Billing, Shipping) with hardcoded text."
+  ]
+}
