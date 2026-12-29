@@ -1,8 +1,8 @@
 import { describe, expect, it } from "vitest";
 import pixelmatch from "pixelmatch";
-import { forgiveHorizontalShift, SHIFT_COLOR } from "./visual-shift";
+import { bestShift, forgiveHorizontalShift, SHIFT_COLOR } from "./visual-shift";
 
-const W = 40;
+const W = 60;
 const H = 4;
 
 /** A white W×H image; `ink(x)` gives the grey level (0 black … 255 white) of column x. */
@@ -40,8 +40,26 @@ describe("forgiveHorizontalShift", () => {
     expect(r.forgiven).toBe(r.raw);
   });
 
-  it("forgives a whole-pixel shift up to the radius", () => {
-    expect(compare(image(bar(10)), image(bar(12))).remaining).toBe(0);
+  it("forgives a fractional shift up to just under 1 CSS px (2 device px)", () => {
+    expect(compare(image(bar(10)), image(bar(11.75))).remaining).toBe(0);
+    expect(compare(image(bar(10)), image(bar(8.5))).remaining).toBe(0);
+  });
+
+  it("counts padding that's 1 CSS px too small or too big (a whole 2 device px shift)", () => {
+    for (const start of [8, 12]) {
+      const r = compare(image(bar(10)), image(bar(start)));
+      expect(r.raw).toBeGreaterThan(0);
+      expect(r.remaining).toBe(r.raw);
+    }
+  });
+
+  it("counts a 2 px border drawn where Figma has 1 px (2 vs 4 device px)", () => {
+    // A card's left border, then its text 16 CSS px in; the thicker border pushes the text over.
+    const card = (border: number) => (x: number) =>
+      x < border ? 120 : bar(border + 32 - 2 * 1, 6)(x);
+    const r = compare(image(card(2)), image(card(4)));
+    expect(r.raw).toBeGreaterThan(0);
+    expect(r.remaining).toBe(r.raw);
   });
 
   it("counts a shift bigger than the radius", () => {
@@ -83,5 +101,11 @@ describe("forgiveHorizontalShift", () => {
       (p) => on.diff[p * 4] === SHIFT_COLOR[0] && on.diff[p * 4 + 1] === SHIFT_COLOR[1],
     ).length;
     expect(painted).toBe(on.forgiven);
+  });
+
+  it("measures a run's shift in quarter device pixels", () => {
+    expect(bestShift(image(bar(10)), image(bar(11.75)), W, 0, 6, 22, 2)).toBe(1.75);
+    expect(bestShift(image(bar(10)), image(bar(12)), W, 0, 6, 22, 2)).toBe(2);
+    expect(bestShift(image(bar(10)), image(bar(10)), W, 0, 6, 22, 2)).toBe(0);
   });
 });

@@ -10,9 +10,10 @@
  * STORYBOOK_URL to change), screenshots the rendered component at deviceScaleFactor 2 and
  * diffs it against the Figma PNG with pixelmatch.
  *
- * Differing pixels that a horizontal shift of up to --shift CSS px explains (Figma rounds
+ * Differing pixels that a horizontal shift of under --shift CSS px explains (Figma rounds
  * auto-width text up to whole pixels, so what follows a label sits a fraction of a pixel off) are
- * forgiven and listed separately; see scripts/visual-shift.ts. --shift 0 turns that off.
+ * forgiven and listed separately; a shift of a whole CSS px (a padding, gap or border 1 px off)
+ * still counts. See scripts/visual-shift.ts. --shift 0 turns that off.
  *
  * Output: reports/visual/<Component>/{actual,diff}/*.png and reports/visual/<Component>/report.md.
  * In diff images red pixels count, orange ones are forgiven shifts, yellow ones anti-aliasing.
@@ -70,7 +71,8 @@ const threshold = flag("--threshold", 0.1);
 // on an icon. Up to 0.1% of pixels may differ by default; the report always lists exact counts.
 const maxDiffPercent = flag("--max-diff-percent", 0.1);
 // Figma rounds auto-width text up to whole pixels, so content after a label can sit up to 1 px
-// off horizontally. Exports and screenshots are 2×, so 1 CSS px is 2 device pixels.
+// off horizontally (always a fraction: a whole-pixel shift is still counted, see visual-shift.ts).
+// Exports and screenshots are 2×, so 1 CSS px is 2 device pixels.
 const SCALE = 2;
 const shift = flag("--shift", 1);
 const shiftRadius = Math.round(shift * SCALE);
