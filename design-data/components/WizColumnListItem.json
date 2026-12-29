@@ -1,0 +1,1580 @@
+{
+  "name": "WizColumnListItem",
+  "id": "53321:434872",
+  "page": "53321:435626",
+  "docsId": "60103:640863",
+  "description": "One row in a table&#39;s column picker: drag handle, checkbox, column name and pin. Checked = On, Off or Locked (always shown).",
+  "defs": {
+    "Show pin": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "Column name": {
+      "type": "TEXT",
+      "default": "Customer"
+    },
+    "Pinned": {
+      "type": "BOOLEAN",
+      "default": false
+    },
+    "Checked": {
+      "type": "VARIANT",
+      "default": "On",
+      "options": [
+        "Off",
+        "On",
+        "Locked"
+      ]
+    },
+    "State": {
+      "type": "VARIANT",
+      "default": "Default",
+      "options": [
+        "Default",
+        "Hover",
+        "Focus",
+        "Dragging"
+      ]
+    }
+  },
+  "variants": [
+    {
+      "name": "Checked=On, State=Default",
+      "id": "53321:434869",
+      "props": {
+        "Checked": "On",
+        "State": "Default"
+      },
+      "tree": {
+        "n": "Checked=On, State=Default",
+        "t": "COMPONENT",
+        "w": 480,
+        "h": 60,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            16,
+            32,
+            16,
+            24
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/layout/md",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/layout/sm",
+          "itemSpacing": "spacing/component/lg"
+        },
+        "c": [
+          {
+            "n": "Drag Handle",
+            "t": "INSTANCE",
+            "w": 24,
+            "h": 24,
+            "x": 24,
+            "y": 18,
+            "sizing": "FIXED/FIXED",
+            "main": "grip-vertical"
+          },
+          {
+            "n": "Checkbox",
+            "t": "INSTANCE",
+            "w": 28,
+            "h": 28,
+            "x": 64,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                4,
+                4,
+                4,
+                4
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "paddingTop": "spacing/component/xs",
+              "paddingRight": "spacing/component/xs",
+              "paddingBottom": "spacing/component/xs",
+              "paddingLeft": "spacing/component/xs",
+              "itemSpacing": "spacing/component/sm"
+            },
+            "main": "WizCheckbox / Checked=Checked, State=Default, Label=false, Color=Orange"
+          },
+          {
+            "n": "Column name",
+            "t": "TEXT",
+            "w": 300,
+            "h": 24,
+            "x": 108,
+            "y": 18,
+            "props": {
+              "characters": "Column name"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "Customer",
+            "style": "Text/MD/Regular",
+            "truncate": 1
+          },
+          {
+            "n": "Pin slot",
+            "t": "FRAME",
+            "w": 24,
+            "h": 24,
+            "x": 424,
+            "y": 18,
+            "sizing": "FIXED/FIXED",
+            "c": [
+              {
+                "n": "Pinned",
+                "t": "INSTANCE",
+                "hidden": true,
+                "w": 24,
+                "h": 24,
+                "x": 424,
+                "y": 18,
+                "props": {
+                  "visible": "Pinned"
+                },
+                "sizing": "FIXED/FIXED",
+                "main": "pin"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Checked=On, State=Hover",
+      "id": "60627:29345",
+      "props": {
+        "Checked": "On",
+        "State": "Hover"
+      },
+      "tree": {
+        "n": "Checked=On, State=Hover",
+        "t": "COMPONENT",
+        "w": 480,
+        "h": 60,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            16,
+            32,
+            16,
+            24
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/layout/md",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/layout/sm",
+          "itemSpacing": "spacing/component/lg"
+        },
+        "fills": [
+          {
+            "c": "#f0f0ef",
+            "v": "palette/background/hover"
+          }
+        ],
+        "c": [
+          {
+            "n": "Drag Handle",
+            "t": "INSTANCE",
+            "w": 24,
+            "h": 24,
+            "x": 24,
+            "y": 18,
+            "sizing": "FIXED/FIXED",
+            "main": "grip-vertical"
+          },
+          {
+            "n": "Checkbox",
+            "t": "INSTANCE",
+            "w": 28,
+            "h": 28,
+            "x": 64,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                4,
+                4,
+                4,
+                4
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "paddingTop": "spacing/component/xs",
+              "paddingRight": "spacing/component/xs",
+              "paddingBottom": "spacing/component/xs",
+              "paddingLeft": "spacing/component/xs",
+              "itemSpacing": "spacing/component/sm"
+            },
+            "main": "WizCheckbox / Checked=Checked, State=Default, Label=false, Color=Orange"
+          },
+          {
+            "n": "Column name",
+            "t": "TEXT",
+            "w": 300,
+            "h": 24,
+            "x": 108,
+            "y": 18,
+            "props": {
+              "characters": "Column name"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "Customer",
+            "style": "Text/MD/Regular",
+            "truncate": 1
+          },
+          {
+            "n": "Pin slot",
+            "t": "FRAME",
+            "w": 24,
+            "h": 24,
+            "x": 424,
+            "y": 18,
+            "sizing": "FIXED/FIXED",
+            "c": [
+              {
+                "n": "Pin",
+                "t": "INSTANCE",
+                "w": 24,
+                "h": 24,
+                "x": 424,
+                "y": 18,
+                "props": {
+                  "visible": "Show pin"
+                },
+                "sizing": "FIXED/FIXED",
+                "main": "pin"
+              },
+              {
+                "n": "Pinned",
+                "t": "INSTANCE",
+                "hidden": true,
+                "w": 24,
+                "h": 24,
+                "x": 424,
+                "y": 18,
+                "props": {
+                  "visible": "Pinned"
+                },
+                "sizing": "FIXED/FIXED",
+                "main": "pin"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Checked=On, State=Focus",
+      "id": "60627:29368",
+      "props": {
+        "Checked": "On",
+        "State": "Focus"
+      },
+      "tree": {
+        "n": "Checked=On, State=Focus",
+        "t": "COMPONENT",
+        "w": 480,
+        "h": 60,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            16,
+            32,
+            16,
+            24
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/layout/md",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/layout/sm",
+          "itemSpacing": "spacing/component/lg"
+        },
+        "c": [
+          {
+            "n": "Drag Handle",
+            "t": "INSTANCE",
+            "w": 24,
+            "h": 24,
+            "x": 24,
+            "y": 18,
+            "sizing": "FIXED/FIXED",
+            "main": "grip-vertical"
+          },
+          {
+            "n": "Checkbox",
+            "t": "INSTANCE",
+            "w": 28,
+            "h": 28,
+            "x": 64,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                4,
+                4,
+                4,
+                4
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "paddingTop": "spacing/component/xs",
+              "paddingRight": "spacing/component/xs",
+              "paddingBottom": "spacing/component/xs",
+              "paddingLeft": "spacing/component/xs",
+              "itemSpacing": "spacing/component/sm"
+            },
+            "main": "WizCheckbox / Checked=Checked, State=Default, Label=false, Color=Orange"
+          },
+          {
+            "n": "Column name",
+            "t": "TEXT",
+            "w": 300,
+            "h": 24,
+            "x": 108,
+            "y": 18,
+            "props": {
+              "characters": "Column name"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "Customer",
+            "style": "Text/MD/Regular",
+            "truncate": 1
+          },
+          {
+            "n": "Pin slot",
+            "t": "FRAME",
+            "w": 24,
+            "h": 24,
+            "x": 424,
+            "y": 18,
+            "sizing": "FIXED/FIXED",
+            "c": [
+              {
+                "n": "Pin",
+                "t": "INSTANCE",
+                "w": 24,
+                "h": 24,
+                "x": 424,
+                "y": 18,
+                "props": {
+                  "visible": "Show pin"
+                },
+                "sizing": "FIXED/FIXED",
+                "main": "pin"
+              },
+              {
+                "n": "Pinned",
+                "t": "INSTANCE",
+                "hidden": true,
+                "w": 24,
+                "h": 24,
+                "x": 424,
+                "y": 18,
+                "props": {
+                  "visible": "Pinned"
+                },
+                "sizing": "FIXED/FIXED",
+                "main": "pin"
+              }
+            ]
+          },
+          {
+            "n": "focus-ring",
+            "t": "RECTANGLE",
+            "w": 488,
+            "h": 68,
+            "x": -4,
+            "y": -4,
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "bound": {
+              "topLeftRadius": "shape/radius/xs"
+            },
+            "radius": 2,
+            "strokes": [
+              {
+                "c": "#1450d2",
+                "v": "palette/border/focus"
+              }
+            ],
+            "stroke": {
+              "w": 2,
+              "align": "INSIDE"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Checked=On, State=Dragging",
+      "id": "60627:29392",
+      "props": {
+        "Checked": "On",
+        "State": "Dragging"
+      },
+      "tree": {
+        "n": "Checked=On, State=Dragging",
+        "t": "COMPONENT",
+        "w": 480,
+        "h": 60,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            16,
+            32,
+            16,
+            24
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/layout/md",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/layout/sm",
+          "itemSpacing": "spacing/component/lg"
+        },
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "effects": "elevation/2",
+        "c": [
+          {
+            "n": "Drag Handle",
+            "t": "INSTANCE",
+            "w": 24,
+            "h": 24,
+            "x": 24,
+            "y": 18,
+            "sizing": "FIXED/FIXED",
+            "main": "grip-vertical"
+          },
+          {
+            "n": "Checkbox",
+            "t": "INSTANCE",
+            "w": 28,
+            "h": 28,
+            "x": 64,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                4,
+                4,
+                4,
+                4
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "paddingTop": "spacing/component/xs",
+              "paddingRight": "spacing/component/xs",
+              "paddingBottom": "spacing/component/xs",
+              "paddingLeft": "spacing/component/xs",
+              "itemSpacing": "spacing/component/sm"
+            },
+            "main": "WizCheckbox / Checked=Checked, State=Default, Label=false, Color=Orange"
+          },
+          {
+            "n": "Column name",
+            "t": "TEXT",
+            "w": 300,
+            "h": 24,
+            "x": 108,
+            "y": 18,
+            "props": {
+              "characters": "Column name"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "Customer",
+            "style": "Text/MD/Regular",
+            "truncate": 1
+          },
+          {
+            "n": "Pin slot",
+            "t": "FRAME",
+            "w": 24,
+            "h": 24,
+            "x": 424,
+            "y": 18,
+            "sizing": "FIXED/FIXED",
+            "c": [
+              {
+                "n": "Pinned",
+                "t": "INSTANCE",
+                "hidden": true,
+                "w": 24,
+                "h": 24,
+                "x": 424,
+                "y": 18,
+                "props": {
+                  "visible": "Pinned"
+                },
+                "sizing": "FIXED/FIXED",
+                "main": "pin"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Checked=Off, State=Default",
+      "id": "53321:434868",
+      "props": {
+        "Checked": "Off",
+        "State": "Default"
+      },
+      "tree": {
+        "n": "Checked=Off, State=Default",
+        "t": "COMPONENT",
+        "w": 480,
+        "h": 60,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            16,
+            32,
+            16,
+            24
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/layout/md",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/layout/sm",
+          "itemSpacing": "spacing/component/lg"
+        },
+        "c": [
+          {
+            "n": "Drag Handle",
+            "t": "INSTANCE",
+            "w": 24,
+            "h": 24,
+            "x": 24,
+            "y": 18,
+            "sizing": "FIXED/FIXED",
+            "main": "grip-vertical"
+          },
+          {
+            "n": "Checkbox",
+            "t": "INSTANCE",
+            "w": 28,
+            "h": 28,
+            "x": 64,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                4,
+                4,
+                4,
+                4
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "paddingTop": "spacing/component/xs",
+              "paddingRight": "spacing/component/xs",
+              "paddingBottom": "spacing/component/xs",
+              "paddingLeft": "spacing/component/xs",
+              "itemSpacing": "spacing/component/sm"
+            },
+            "main": "WizCheckbox / Checked=Unchecked, State=Default, Label=false, Color=Orange"
+          },
+          {
+            "n": "Column name",
+            "t": "TEXT",
+            "w": 300,
+            "h": 24,
+            "x": 108,
+            "y": 18,
+            "props": {
+              "characters": "Column name"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "Customer",
+            "style": "Text/MD/Regular",
+            "truncate": 1
+          },
+          {
+            "n": "Pin slot",
+            "t": "FRAME",
+            "w": 24,
+            "h": 24,
+            "x": 424,
+            "y": 18,
+            "sizing": "FIXED/FIXED",
+            "c": [
+              {
+                "n": "Pinned",
+                "t": "INSTANCE",
+                "hidden": true,
+                "w": 24,
+                "h": 24,
+                "x": 424,
+                "y": 18,
+                "props": {
+                  "visible": "Pinned"
+                },
+                "sizing": "FIXED/FIXED",
+                "main": "pin"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Checked=Off, State=Hover",
+      "id": "60627:29284",
+      "props": {
+        "Checked": "Off",
+        "State": "Hover"
+      },
+      "tree": {
+        "n": "Checked=Off, State=Hover",
+        "t": "COMPONENT",
+        "w": 480,
+        "h": 60,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            16,
+            32,
+            16,
+            24
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/layout/md",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/layout/sm",
+          "itemSpacing": "spacing/component/lg"
+        },
+        "fills": [
+          {
+            "c": "#f0f0ef",
+            "v": "palette/background/hover"
+          }
+        ],
+        "c": [
+          {
+            "n": "Drag Handle",
+            "t": "INSTANCE",
+            "w": 24,
+            "h": 24,
+            "x": 24,
+            "y": 18,
+            "sizing": "FIXED/FIXED",
+            "main": "grip-vertical"
+          },
+          {
+            "n": "Checkbox",
+            "t": "INSTANCE",
+            "w": 28,
+            "h": 28,
+            "x": 64,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                4,
+                4,
+                4,
+                4
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "paddingTop": "spacing/component/xs",
+              "paddingRight": "spacing/component/xs",
+              "paddingBottom": "spacing/component/xs",
+              "paddingLeft": "spacing/component/xs",
+              "itemSpacing": "spacing/component/sm"
+            },
+            "main": "WizCheckbox / Checked=Unchecked, State=Default, Label=false, Color=Orange"
+          },
+          {
+            "n": "Column name",
+            "t": "TEXT",
+            "w": 300,
+            "h": 24,
+            "x": 108,
+            "y": 18,
+            "props": {
+              "characters": "Column name"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "Customer",
+            "style": "Text/MD/Regular",
+            "truncate": 1
+          },
+          {
+            "n": "Pin slot",
+            "t": "FRAME",
+            "w": 24,
+            "h": 24,
+            "x": 424,
+            "y": 18,
+            "sizing": "FIXED/FIXED",
+            "c": [
+              {
+                "n": "Pin",
+                "t": "INSTANCE",
+                "w": 24,
+                "h": 24,
+                "x": 424,
+                "y": 18,
+                "props": {
+                  "visible": "Show pin"
+                },
+                "sizing": "FIXED/FIXED",
+                "main": "pin"
+              },
+              {
+                "n": "Pinned",
+                "t": "INSTANCE",
+                "hidden": true,
+                "w": 24,
+                "h": 24,
+                "x": 424,
+                "y": 18,
+                "props": {
+                  "visible": "Pinned"
+                },
+                "sizing": "FIXED/FIXED",
+                "main": "pin"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Checked=Off, State=Focus",
+      "id": "60627:29304",
+      "props": {
+        "Checked": "Off",
+        "State": "Focus"
+      },
+      "tree": {
+        "n": "Checked=Off, State=Focus",
+        "t": "COMPONENT",
+        "w": 480,
+        "h": 60,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            16,
+            32,
+            16,
+            24
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/layout/md",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/layout/sm",
+          "itemSpacing": "spacing/component/lg"
+        },
+        "c": [
+          {
+            "n": "Drag Handle",
+            "t": "INSTANCE",
+            "w": 24,
+            "h": 24,
+            "x": 24,
+            "y": 18,
+            "sizing": "FIXED/FIXED",
+            "main": "grip-vertical"
+          },
+          {
+            "n": "Checkbox",
+            "t": "INSTANCE",
+            "w": 28,
+            "h": 28,
+            "x": 64,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                4,
+                4,
+                4,
+                4
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "paddingTop": "spacing/component/xs",
+              "paddingRight": "spacing/component/xs",
+              "paddingBottom": "spacing/component/xs",
+              "paddingLeft": "spacing/component/xs",
+              "itemSpacing": "spacing/component/sm"
+            },
+            "main": "WizCheckbox / Checked=Unchecked, State=Default, Label=false, Color=Orange"
+          },
+          {
+            "n": "Column name",
+            "t": "TEXT",
+            "w": 300,
+            "h": 24,
+            "x": 108,
+            "y": 18,
+            "props": {
+              "characters": "Column name"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "Customer",
+            "style": "Text/MD/Regular",
+            "truncate": 1
+          },
+          {
+            "n": "Pin slot",
+            "t": "FRAME",
+            "w": 24,
+            "h": 24,
+            "x": 424,
+            "y": 18,
+            "sizing": "FIXED/FIXED",
+            "c": [
+              {
+                "n": "Pin",
+                "t": "INSTANCE",
+                "w": 24,
+                "h": 24,
+                "x": 424,
+                "y": 18,
+                "props": {
+                  "visible": "Show pin"
+                },
+                "sizing": "FIXED/FIXED",
+                "main": "pin"
+              },
+              {
+                "n": "Pinned",
+                "t": "INSTANCE",
+                "hidden": true,
+                "w": 24,
+                "h": 24,
+                "x": 424,
+                "y": 18,
+                "props": {
+                  "visible": "Pinned"
+                },
+                "sizing": "FIXED/FIXED",
+                "main": "pin"
+              }
+            ]
+          },
+          {
+            "n": "focus-ring",
+            "t": "RECTANGLE",
+            "w": 488,
+            "h": 68,
+            "x": -4,
+            "y": -4,
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "bound": {
+              "topLeftRadius": "shape/radius/xs"
+            },
+            "radius": 2,
+            "strokes": [
+              {
+                "c": "#1450d2",
+                "v": "palette/border/focus"
+              }
+            ],
+            "stroke": {
+              "w": 2,
+              "align": "INSIDE"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Checked=Off, State=Dragging",
+      "id": "60627:29325",
+      "props": {
+        "Checked": "Off",
+        "State": "Dragging"
+      },
+      "tree": {
+        "n": "Checked=Off, State=Dragging",
+        "t": "COMPONENT",
+        "w": 480,
+        "h": 60,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            16,
+            32,
+            16,
+            24
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/layout/md",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/layout/sm",
+          "itemSpacing": "spacing/component/lg"
+        },
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "effects": "elevation/2",
+        "c": [
+          {
+            "n": "Drag Handle",
+            "t": "INSTANCE",
+            "w": 24,
+            "h": 24,
+            "x": 24,
+            "y": 18,
+            "sizing": "FIXED/FIXED",
+            "main": "grip-vertical"
+          },
+          {
+            "n": "Checkbox",
+            "t": "INSTANCE",
+            "w": 28,
+            "h": 28,
+            "x": 64,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                4,
+                4,
+                4,
+                4
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "paddingTop": "spacing/component/xs",
+              "paddingRight": "spacing/component/xs",
+              "paddingBottom": "spacing/component/xs",
+              "paddingLeft": "spacing/component/xs",
+              "itemSpacing": "spacing/component/sm"
+            },
+            "main": "WizCheckbox / Checked=Unchecked, State=Default, Label=false, Color=Orange"
+          },
+          {
+            "n": "Column name",
+            "t": "TEXT",
+            "w": 300,
+            "h": 24,
+            "x": 108,
+            "y": 18,
+            "props": {
+              "characters": "Column name"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "Customer",
+            "style": "Text/MD/Regular",
+            "truncate": 1
+          },
+          {
+            "n": "Pin slot",
+            "t": "FRAME",
+            "w": 24,
+            "h": 24,
+            "x": 424,
+            "y": 18,
+            "sizing": "FIXED/FIXED",
+            "c": [
+              {
+                "n": "Pinned",
+                "t": "INSTANCE",
+                "hidden": true,
+                "w": 24,
+                "h": 24,
+                "x": 424,
+                "y": 18,
+                "props": {
+                  "visible": "Pinned"
+                },
+                "sizing": "FIXED/FIXED",
+                "main": "pin"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Checked=Locked, State=Default",
+      "id": "53321:434870",
+      "props": {
+        "Checked": "Locked",
+        "State": "Default"
+      },
+      "tree": {
+        "n": "Checked=Locked, State=Default",
+        "t": "COMPONENT",
+        "w": 480,
+        "h": 60,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            16,
+            32,
+            16,
+            24
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/layout/md",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/layout/sm",
+          "itemSpacing": "spacing/component/lg"
+        },
+        "c": [
+          {
+            "n": "Drag Handle",
+            "t": "INSTANCE",
+            "w": 24,
+            "h": 24,
+            "x": 24,
+            "y": 18,
+            "opacity": 0,
+            "sizing": "FIXED/FIXED",
+            "main": "grip-vertical"
+          },
+          {
+            "n": "Checkbox",
+            "t": "INSTANCE",
+            "w": 28,
+            "h": 28,
+            "x": 64,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                4,
+                4,
+                4,
+                4
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "paddingTop": "spacing/component/xs",
+              "paddingRight": "spacing/component/xs",
+              "paddingBottom": "spacing/component/xs",
+              "paddingLeft": "spacing/component/xs",
+              "itemSpacing": "spacing/component/sm"
+            },
+            "main": "WizCheckbox / Checked=Checked, State=Disabled, Label=false, Color=Orange"
+          },
+          {
+            "n": "Column name",
+            "t": "TEXT",
+            "w": 264,
+            "h": 24,
+            "x": 108,
+            "y": 18,
+            "props": {
+              "characters": "Column name"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "Customer",
+            "style": "Text/MD/Regular",
+            "truncate": 1
+          },
+          {
+            "n": "Lock",
+            "t": "INSTANCE",
+            "w": 20,
+            "h": 20,
+            "x": 388,
+            "y": 20,
+            "sizing": "FIXED/FIXED",
+            "main": "lock"
+          },
+          {
+            "n": "Pin slot",
+            "t": "FRAME",
+            "w": 24,
+            "h": 24,
+            "x": 424,
+            "y": 18,
+            "sizing": "FIXED/FIXED",
+            "c": [
+              {
+                "n": "Pinned",
+                "t": "INSTANCE",
+                "hidden": true,
+                "w": 24,
+                "h": 24,
+                "x": 424,
+                "y": 18,
+                "props": {
+                  "visible": "Pinned"
+                },
+                "sizing": "FIXED/FIXED",
+                "main": "pin"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "docs": [
+    "200\t1840\tMAIN COMPONENT",
+    "256\t280\tComposed › Column Lists",
+    "358\t264\tWizColumnListItem",
+    "378\t1148\tOrder value",
+    "438\t1148\tCreated on",
+    "444\t264\tOne row in a table's column picker: drag handle, checkbox, column name and pin. On, Off or Locked.",
+    "498\t1148\tFulfilment status",
+    "558\t1148\tPO number",
+    "602\t264\tVariants",
+    "602\t368\tUses",
+    "602\t547\tUpdated",
+    "624\t445\tListItem",
+    "624\t547\t25 Nov, 2026",
+    "787\t808\tWizColumnListItem is one row in the column picker. People tick the columns they want, drag to reorder and pin the ones that should stay on the left.",
+    "795\t264\tOverview",
+    "1050\t788\tOrder value",
+    "1110\t788\tCreated on",
+    "1170\t788\tFulfilment status",
+    "1230\t788\tPO number",
+    "1290\t788\tLast sync status",
+    "1434\t288\tSix WizColumnListItems in the orders table's column picker at 1×. Customer is locked; Customer and Order value are pinned.",
+    "1539\t297\tUse it when",
+    "1539\t965\tDon't use it for",
+    "1587\t325\tPeople choose which columns a table shows.",
+    "1587\t993\tPicking filters or values: use WizCheckbox in a list.",
+    "1631\t325\tThe order of columns can change.",
+    "1631\t993\tReordering anything that isn't a column: use a drag list.",
+    "1675\t325\tSome columns can be pinned to the left.",
+    "1675\t993\tSorting a table: use the column header.",
+    "1719\t325\tSome columns must always show.",
+    "1719\t993\tShowing or hiding a single panel: use WizSwitch.",
+    "1832\t316\tLocked means always shown",
+    "1856\t316\tA locked column is ticked and can't be hidden or moved. Use it for the column that identifies the row, like Customer or Order ID.",
+    "2059\t808\tChecked (On, Off, Locked) × State (Default, Hover, Focus, Dragging). Locked has Default only. Column name, Show pin and Pinned are properties.",
+    "2067\t264\tVariants",
+    "2211\t270\tChecked=On",
+    "2211\t782\tChecked=Off",
+    "2333\t270\tChecked=Locked",
+    "2492\t288\tEach Checked value at 1×.",
+    "2620\t270\tState=Hover",
+    "2620\t782\tState=Focus",
+    "2742\t270\tState=Dragging",
+    "2742\t782\tPinned=On",
+    "2864\t270\tShow pin=Off",
+    "3023\t288\tStates and pin at 1×. The pin shows on Hover and Focus, or always when Pinned is on. Turn Show pin off for columns that can't be pinned.",
+    "3230\t264\tAnatomy",
+    "3250\t808\tFive parts. The pin is optional; everything else is always there.",
+    "3693\t288\tWizColumnListItem at 1.5×: Checked=On, State=Hover, Pinned=On.",
+    "3790\t289\tWIZCOLUMNLISTITEM · PARTS",
+    "3827\t362\tRequired",
+    "3850\t325\t480 in the component; fills the picker. Padding 16 / 32 / 16 / 24, 16 between parts. background/hover on Hover; background/surface and elevation/2 while Dragging.",
+    "3890\t325\tDrag handle",
+    "3891\t413\tRequired",
+    "3914\t325\t24px drag icon in icon/secondary (icon/primary while Dragging). Invisible on Locked rows so names still line up.",
+    "3954\t325\tCheckbox",
+    "3955\t402\tRequired",
+    "3978\t325\tWizCheckbox sm. On, Off, or On and disabled when Locked.",
+    "4018\t325\tColumn name",
+    "4019\t426\tRequired",
+    "4042\t325\tText/MD/Regular, text/primary. One line; truncates with \"…\". Locked rows add a 20px lock icon.",
+    "4083\t355\tOptional",
+    "4106\t325\t24px pin. icon/primary when Pinned; icon/secondary on Hover and Focus otherwise. Show pin turns it off for columns that can't be pinned.",
+    "4326\t264\tProperties",
+    "4346\t808\tEvery Figma property and what it does. State follows interaction.",
+    "4427\t281\tProperty",
+    "4427\t501\tDefault",
+    "4427\t741\tWhat it does",
+    "4473\t281\tChecked",
+    "4473\t741\tOn shows the column; Off hides it; Locked always shows it and can't be changed.",
+    "4524\t281\tState",
+    "4524\t741\tHover, Focus and Dragging. Set by the component.",
+    "4525\t509\tDefault",
+    "4575\t281\tColumn name",
+    "4575\t741\tThe column's header text.",
+    "4626\t281\tPinned",
+    "4626\t741\tPins the column to the left of the table.",
+    "4677\t281\tShow pin",
+    "4677\t741\tOff for columns that can't be pinned.",
+    "4728\t281\tDrag handle",
+    "4728\t741\tDrag, or Space then arrow keys, to reorder.",
+    "4940\t264\tSpecs",
+    "4960\t808\tSizes, spacing and colour tokens. The row has no fill until Hover or Dragging.",
+    "5028\t264\tSize",
+    "5085\t281\tPart",
+    "5085\t521\tSize",
+    "5085\t741\tPadding",
+    "5085\t1161\tText",
+    "5128\t521\t480 in the component; fills the picker. Hugs its height (60).",
+    "5148\t741\t16 / 32 / 16 / 24",
+    "5148\t961\t16 between parts",
+    "5148\t1161\tColumn name Text/MD/Regular",
+    "5213\t281\tHandle, pin",
+    "5213\t521\t24 × 24",
+    "5257\t281\tLock",
+    "5257\t521\t20 × 20",
+    "5330\t264\tColours",
+    "5387\t281\tPart",
+    "5387\t521\tToken",
+    "5387\t1057\tRatio",
+    "5387\t1325\tNote",
+    "5430\t281\tColumn name",
+    "5430\t537\ttext/primary",
+    "5430\t789\tbackground/surface",
+    "5430\t1057\t19.80 : 1",
+    "5430\t1325\t17.36 on Hover; also on Locked rows",
+    "5475\t281\tDrag handle",
+    "5475\t537\ticon/secondary",
+    "5475\t789\tbackground/surface",
+    "5475\t1057\t7.80 : 1",
+    "5475\t1325\t6.84 on Hover",
+    "5520\t281\tPin, unpinned",
+    "5520\t537\ticon/secondary",
+    "5520\t789\tbackground/hover",
+    "5520\t1057\t6.84 : 1",
+    "5520\t1325\tShows on Hover and Focus",
+    "5565\t281\tPin, pinned",
+    "5565\t537\ticon/primary",
+    "5565\t789\tbackground/surface",
+    "5565\t1057\t19.80 : 1",
+    "5610\t281\tLock",
+    "5610\t537\ticon/secondary",
+    "5610\t789\tbackground/surface",
+    "5610\t1057\t7.80 : 1",
+    "5683\t264\tParts",
+    "5740\t281\tPart",
+    "5740\t541\tSpec",
+    "5783\t281\tHover",
+    "5783\t541\tbackground/hover fill. Pointer only, inside @media (hover: hover).",
+    "5828\t281\tFocus",
+    "5828\t541\t2px border/focus ring, 4px outside the row, radius shape/radius/xs.",
+    "5873\t281\tDragging",
+    "5873\t541\tbackground/surface with elevation/2; the handle turns icon/primary.",
+    "5918\t281\tLocked",
+    "5918\t541\tCheckbox on and disabled, handle invisible (keeps alignment), lock icon after the name. No pin on hover.",
+    "5991\t264\tColour tokens",
+    "6051\t325\tbackground/hover",
+    "6051\t657\tbackground/surface",
+    "6051\t989\ticon/primary",
+    "6051\t1321\tborder/focus",
+    "6073\t325\tHover fill",
+    "6073\t657\tDragging fill",
+    "6073\t989\tPinned pin",
+    "6073\t1321\tFocus ring",
+    "6274\t808\tText passes AA in every state, including Locked. Reordering works with the keyboard, not just by dragging.",
+    "6282\t264\tAccessibility",
+    "6370\t264\tContrast",
+    "6427\t281\tPair",
+    "6427\t593\tForeground",
+    "6427\t813\tBackground",
+    "6427\t1033\tRatio",
+    "6427\t1193\tNeeds",
+    "6427\t1353\tResult",
+    "6473\t281\tColumn name",
+    "6473\t1033\t17.36 : 1",
+    "6473\t1193\t4.5 : 1",
+    "6474\t601\ttext/primary",
+    "6474\t821\tbackground/hover",
+    "6474\t1361\tPass",
+    "6522\t281\tColumn name, Locked",
+    "6522\t1033\t19.80 : 1",
+    "6522\t1193\t4.5 : 1",
+    "6523\t601\ttext/primary",
+    "6523\t821\tbackground/surface",
+    "6523\t1361\tPass",
+    "6571\t281\tDrag handle",
+    "6571\t1033\t6.84 : 1",
+    "6571\t1193\t3 : 1",
+    "6572\t601\ticon/secondary",
+    "6572\t821\tbackground/hover",
+    "6572\t1361\tPass",
+    "6620\t281\tPin, unpinned",
+    "6620\t1033\t6.84 : 1",
+    "6620\t1193\t3 : 1",
+    "6621\t601\ticon/secondary",
+    "6621\t821\tbackground/hover",
+    "6621\t1361\tPass",
+    "6669\t281\tFocus ring",
+    "6669\t1033\t6.77 : 1",
+    "6669\t1193\t3 : 1",
+    "6670\t601\tborder/focus",
+    "6670\t821\tbackground/surface",
+    "6670\t1361\tPass",
+    "6744\t264\tTarget size",
+    "6801\t281\tTarget",
+    "6801\t593\tSize",
+    "6801\t853\tNeeds (2.5.8)",
+    "6801\t1113\tResult",
+    "6801\t1353\tNote",
+    "6846\t281\tDrag handle",
+    "6846\t593\t24 × 24",
+    "6846\t853\t24 × 24",
+    "6846\t1353\tExactly the minimum; keep it",
+    "6848\t1121\tPass",
+    "6895\t281\tCheckbox",
+    "6895\t593\t28 × 28",
+    "6895\t853\t24 × 24",
+    "6895\t1353\tThe whole row also toggles it",
+    "6897\t1121\tPass",
+    "6944\t593\t24 × 24",
+    "6944\t853\t24 × 24",
+    "6946\t1121\tPass",
+    "7020\t264\tScreen readers and keyboard",
+    "7089\t289\tThe row is the checkbox.",
+    "7089\t623\tReorder with keys.",
+    "7089\t957\tSay why it's locked.",
+    "7089\t1291\tName the pin.",
+    "7121\t289\tClicking the name toggles the checkbox. Its label is the column name: \"Customer, shown\".",
+    "7121\t623\tSpace on the handle picks the row up, arrows move it, Space drops it, Escape cancels. Announce \"Customer, moved to position 2 of 6\".",
+    "7121\t957\tThe disabled checkbox reads \"Customer, always shown\". The lock icon is aria-hidden.",
+    "7121\t1291\tThe pin is a toggle button: \"Pin Customer\" / \"Unpin Customer\", with aria-pressed.",
+    "7401\t264\tContent",
+    "7421\t808\tUse the exact header text from the table, in sentence case.",
+    "7502\t281\tRule",
+    "7502\t1055\tDon’t",
+    "7563\t1163\torder_value",
+    "7565\t693\tOrder value",
+    "7581\t281\tName: the header people see",
+    "7609\t627\tMatches the table header.",
+    "7613\t1083\tField names mean nothing to buyers.",
+    "7680\t1163\tFULFILMENT STATUS",
+    "7682\t693\tFulfilment status",
+    "7698\t281\tCase: sentence case",
+    "7726\t627\tEasy to scan.",
+    "7730\t1083\tCaps are harder to read.",
+    "7797\t1163\tDate and time of the last sync with your ERP system",
+    "7799\t693\tLast sync",
+    "7815\t281\tLength: two or three words",
+    "7843\t627\tFits on one line.",
+    "7847\t1083\tGets cut off.",
+    "8059\t264\tUsage",
+    "8079\t808\tUse it inside the column picker for a table. Keep locked columns few and at the top.",
+    "8147\t264\tWhich control",
+    "8204\t281\tSituation",
+    "8247\t281\tChoosing which table columns show",
+    "8247\t761\tWizColumnListItem",
+    "8292\t281\tChoosing filter values",
+    "8292\t761\tWizCheckbox in a list",
+    "8337\t281\tTurning one setting on or off",
+    "8337\t761\tWizSwitch",
+    "8382\t281\tSorting a table",
+    "8382\t761\tThe column header",
+    "8456\t264\tDo and don't",
+    "8626\t504\tOrder value",
+    "8626\t1172\tOrder value",
+    "8663\t504\tPO number",
+    "8663\t1172\tCreated on",
+    "8778\t981\tDon't",
+    "8806\t289\tLock only the identifier",
+    "8806\t957\tDon't lock everything",
+    "8838\t289\tOne locked column that names the row.",
+    "8838\t957\tPeople can't make the table their own.",
+    "8987\t1172\tOrder value",
+    "9025\t504\tOrder value",
+    "9062\t504\tCreated on",
+    "9062\t1172\tCreated on",
+    "9177\t981\tDon't",
+    "9205\t289\tKeep locked rows at the top",
+    "9205\t957\tDon't bury a locked row",
+    "9237\t289\tThey can't move, so put them first.",
+    "9237\t957\tRows can't be dragged past it.",
+    "9424\t504\tOrder value",
+    "9424\t1172\tOrder value",
+    "9461\t504\tCreated on",
+    "9461\t1172\tCreated on",
+    "9576\t981\tDon't",
+    "9604\t289\tPin one or two columns",
+    "9604\t957\tDon't pin everything",
+    "9636\t289\tPinned columns stay visible while scrolling.",
+    "9636\t957\tNothing is left to scroll.",
+    "9826\t264\tChangelog",
+    "9883\t461\tChange",
+    "9925\t461\tState is now Checked (On, Off, Locked) × State (Default, Hover, Focus, Dragging). Locked is ticked with readable text and a lock icon. Added Column name and Pinned; Pin Icon is now Show pin, and an unpinned pin shows on Hover and Focus only. Docs v2.",
+    "9935\t281\t25 Nov, 2026",
+    "9990\t281\t17 Nov, 2026",
+    "9990\t461\tDocs v1."
+  ],
+  "renderOverflow": {
+    "Checked=On, State=Focus": {
+      "dx": -4,
+      "dy": -4,
+      "w": 488,
+      "h": 68
+    },
+    "Checked=On, State=Dragging": {
+      "dx": -8,
+      "dy": -6,
+      "w": 496,
+      "h": 76
+    },
+    "Checked=Off, State=Focus": {
+      "dx": -4,
+      "dy": -4,
+      "w": 488,
+      "h": 68
+    },
+    "Checked=Off, State=Dragging": {
+      "dx": -8,
+      "dy": -6,
+      "w": 496,
+      "h": 76
+    }
+  }
+}
