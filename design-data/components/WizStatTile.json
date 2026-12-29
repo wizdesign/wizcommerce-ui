@@ -1,0 +1,735 @@
+{
+  "name": "WizStatTile",
+  "id": "60626:410735",
+  "page": "2589:29905",
+  "docsId": "60626:415623",
+  "description": "A small count with a status dot. Use two to four together to show how a set splits by status.",
+  "defs": {
+    "Label": {
+      "type": "TEXT",
+      "default": "Completed"
+    },
+    "Value": {
+      "type": "TEXT",
+      "default": "39"
+    },
+    "Status": {
+      "type": "VARIANT",
+      "default": "Success",
+      "options": [
+        "Success",
+        "Warning",
+        "Error"
+      ]
+    }
+  },
+  "variants": [
+    {
+      "name": "Status=Success",
+      "id": "54403:31059",
+      "props": {
+        "Status": "Success"
+      },
+      "tree": {
+        "n": "Status=Success",
+        "t": "COMPONENT",
+        "w": 118.22,
+        "h": 104,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "gap": 12,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/md",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "Header",
+            "t": "FRAME",
+            "w": 84.22,
+            "h": 18,
+            "x": 17,
+            "y": 17,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "c": [
+              {
+                "n": "Dot",
+                "t": "ELLIPSE",
+                "w": 8,
+                "h": 8,
+                "x": 17,
+                "y": 22,
+                "sizing": "FIXED/FIXED",
+                "fills": [
+                  {
+                    "c": "#49a479",
+                    "v": "palette/success/main"
+                  }
+                ]
+              },
+              {
+                "n": "Label",
+                "t": "TEXT",
+                "w": 68.22,
+                "h": 18,
+                "x": 33,
+                "y": 17,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "FILL/HUG",
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "Completed",
+                "style": "Text/XS/Medium",
+                "truncate": 1
+              }
+            ]
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 37,
+            "h": 40,
+            "x": 17,
+            "y": 47,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "39",
+            "style": "Display/SM/Book"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Status=Warning",
+      "id": "54403:31060",
+      "props": {
+        "Status": "Warning"
+      },
+      "tree": {
+        "n": "Status=Warning",
+        "t": "COMPONENT",
+        "w": 82,
+        "h": 104,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "gap": 12,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/md",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "Header",
+            "t": "FRAME",
+            "w": 48,
+            "h": 18,
+            "x": 17,
+            "y": 17,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "c": [
+              {
+                "n": "Dot",
+                "t": "ELLIPSE",
+                "w": 8,
+                "h": 8,
+                "x": 17,
+                "y": 22,
+                "sizing": "FIXED/FIXED",
+                "fills": [
+                  {
+                    "c": "#f5ba20",
+                    "v": "palette/warning/main"
+                  }
+                ]
+              },
+              {
+                "n": "Label",
+                "t": "TEXT",
+                "w": 32,
+                "h": 18,
+                "x": 33,
+                "y": 17,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "FILL/HUG",
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "Completed",
+                "style": "Text/XS/Medium",
+                "truncate": 1
+              }
+            ]
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 37,
+            "h": 40,
+            "x": 17,
+            "y": 47,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "39",
+            "style": "Display/SM/Book"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Status=Error",
+      "id": "54403:31061",
+      "props": {
+        "Status": "Error"
+      },
+      "tree": {
+        "n": "Status=Error",
+        "t": "COMPONENT",
+        "w": 82,
+        "h": 104,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "gap": 12,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FILL/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/md",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "Header",
+            "t": "FRAME",
+            "w": 48,
+            "h": 18,
+            "x": 17,
+            "y": 17,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "c": [
+              {
+                "n": "Dot",
+                "t": "ELLIPSE",
+                "w": 8,
+                "h": 8,
+                "x": 17,
+                "y": 22,
+                "sizing": "FIXED/FIXED",
+                "fills": [
+                  {
+                    "c": "#d32020",
+                    "v": "palette/error/main"
+                  }
+                ]
+              },
+              {
+                "n": "Label",
+                "t": "TEXT",
+                "w": 32,
+                "h": 18,
+                "x": 33,
+                "y": 17,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "FILL/HUG",
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "Completed",
+                "style": "Text/XS/Medium",
+                "truncate": 1
+              }
+            ]
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 37,
+            "h": 40,
+            "x": 17,
+            "y": 47,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "39",
+            "style": "Display/SM/Book"
+          }
+        ]
+      }
+    }
+  ],
+  "docs": [
+    "780\t560\tCompleted",
+    "780\t694\tOpen",
+    "780\t828\tOverdue",
+    "810\t544\t39",
+    "810\t678\t5",
+    "810\t812\t52",
+    "960\t88\tThree WizStatTiles (Status=Success, Warning, Error) at 1×, as they sit above the orders list.",
+    "1065\t97\tUse it when",
+    "1065\t765\tDon't use it for",
+    "1113\t125\tA set of items splits by status: completed, open, overdue.",
+    "1113\t793\tOne number that links to its list: use WizStatCard.",
+    "1157\t125\tEach count needs only a word to explain it.",
+    "1157\t793\tA number with a change or a breakdown: use WizSummaryCard.",
+    "1201\t125\tThe counts are read together, not one by one.",
+    "1201\t793\tA status on a single item: use WizBadge.",
+    "1245\t125\tThe tiles sit above the list they summarise.",
+    "1245\t793\tA category, not a status: use WizStatCard's Color.",
+    "1358\t116\tThe dot means status",
+    "1382\t116\tSuccess, Warning and Error match the status colours used everywhere else. Don't use them for categories.",
+    "1563\t64\t02",
+    "1585\t608\tStatus (Success, Warning, Error). Label and Value are text properties. Tiles aren't interactive, so there are no states.",
+    "1593\t64\tVariants",
+    "1737\t527\tStatus=Success",
+    "1737\t661\tStatus=Warning",
+    "1737\t795\tStatus=Error",
+    "1784\t560\tCompleted",
+    "1784\t694\tOpen",
+    "1784\t828\tOverdue",
+    "1814\t544\t39",
+    "1814\t678\t5",
+    "1814\t812\t52",
+    "1940\t88\tEach Status at 1×.",
+    "2068\t496\tShort label",
+    "2068\t646\tLong label (truncates)",
+    "2068\t804\tBig value",
+    "2115\t529\tPaid",
+    "2115\t679\tAwaiting payment confirmation",
+    "2115\t837\tOverdue",
+    "2145\t513\t128",
+    "2145\t663\t14",
+    "2145\t821\t1,284",
+    "2271\t88\tText properties at 1×. Long labels end in \"…\"; the value never truncates.",
+    "2448\t64\t03",
+    "2478\t64\tAnatomy",
+    "2498\t608\tFour parts, all required.",
+    "2697\t655\tCompleted",
+    "2725\t349\t2",
+    "2744\t1085\t3",
+    "2772\t615\t39",
+    "2875\t1086\t1",
+    "2888\t348\t4",
+    "3015\t88\tWizStatTile at 2.5×: Status=Success.",
+    "3112\t89\tWIZSTATTILE · PARTS",
+    "3148\t125\tTile",
+    "3149\t158\tRequired",
+    "3151\t99\t1",
+    "3172\t125\tbackground/surface, border/hairline, shape/radius/sm, padding spacing/4, 12 between header and value. 118 wide in the component; stretches to share a row.",
+    "3212\t125\tDot",
+    "3213\t158\tRequired",
+    "3215\t98\t2",
+    "3236\t125\t8 round. success/main, warning/main or error/main, set by Status.",
+    "3276\t125\tLabel",
+    "3277\t170\tRequired",
+    "3279\t98\t3",
+    "3300\t125\tText/XS/Medium, text/secondary, 8 from the dot. One line; truncates with \"…\".",
+    "3340\t125\tValue",
+    "3341\t170\tRequired",
+    "3343\t97\t4",
+    "3364\t125\tDisplay/SM/Regular, text/primary. A whole number.",
+    "3554\t64\t04",
+    "3584\t64\tProperties",
+    "3604\t608\tThree properties. Status sets the dot colour.",
+    "3685\t81\tProperty",
+    "3685\t301\tDefault",
+    "3685\t541\tWhat it does",
+    "3731\t81\tStatus",
+    "3731\t541\tDot colour: Success, Warning or Error.",
+    "3732\t309\tSuccess",
+    "3782\t81\tLabel",
+    "3782\t541\tWhat's counted, in one or two words.",
+    "3783\t309\tCompleted",
+    "3833\t81\tValue",
+    "3833\t541\tThe count.",
+    "3834\t309\t39",
+    "4015\t64\t05",
+    "4045\t64\tSpecs",
+    "4065\t608\tSizes, spacing and colour tokens. Only the dot changes with Status.",
+    "4133\t64\tSize",
+    "4190\t81\tPart",
+    "4190\t321\tSize",
+    "4190\t541\tPadding",
+    "4190\t761\tGap",
+    "4190\t961\tText",
+    "4233\t321\t118 in the component; stretches to share a row. Hugs its height (104).",
+    "4243\t761\t12 header to value; 8 dot to label",
+    "4253\t81\tTile",
+    "4253\t541\tspacing/4 all sides",
+    "4253\t961\tLabel Text/XS/Medium; value Display/SM/Regular",
+    "4318\t81\tDot",
+    "4318\t321\t8 × 8, round",
+    "4318\t541\t—",
+    "4318\t761\t—",
+    "4318\t961\t—",
+    "4391\t64\tColours",
+    "4448\t81\tPart",
+    "4448\t321\tToken",
+    "4448\t589\tOn",
+    "4448\t857\tRatio",
+    "4448\t1125\tNote",
+    "4491\t81\tValue",
+    "4491\t337\ttext/primary",
+    "4491\t589\tbackground/surface",
+    "4491\t857\t19.80 : 1",
+    "4491\t1125\t",
+    "4536\t81\tLabel",
+    "4536\t337\ttext/secondary",
+    "4536\t589\tbackground/surface",
+    "4536\t857\t7.80 : 1",
+    "4536\t1125\t",
+    "4581\t1125\tDecorative: the label carries the status",
+    "4591\t81\tDot, Success",
+    "4591\t337\tsuccess/main",
+    "4591\t589\tbackground/surface",
+    "4591\t857\t3.06 : 1",
+    "4646\t1125\tDecorative: the label carries the status",
+    "4656\t81\tDot, Warning",
+    "4656\t337\twarning/main",
+    "4656\t589\tbackground/surface",
+    "4656\t857\t1.76 : 1",
+    "4711\t1125\tDecorative: the label carries the status",
+    "4721\t81\tDot, Error",
+    "4721\t337\terror/main",
+    "4721\t589\tbackground/surface",
+    "4721\t857\t5.25 : 1",
+    "4775\t81\tBorder",
+    "4775\t337\tborder/hairline",
+    "4775\t589\tbackground/surface",
+    "4775\t857\t1.19 : 1",
+    "4775\t1125\tDecorative",
+    "4848\t64\tParts",
+    "4905\t81\tPart",
+    "4905\t341\tSpec",
+    "4948\t81\tRadius",
+    "4948\t341\tTile shape/radius/sm. Dot shape/radius/full.",
+    "4993\t81\tNot interactive",
+    "4993\t341\tTiles aren't links and have no Hover or Focus. If people need to click through, use WizStatCard.",
+    "5038\t81\tTruncation",
+    "5038\t341\tLabel is one line and ends in \"…\". The value never truncates.",
+    "5112\t64\tColour tokens",
+    "5172\t125\tbackground/surface",
+    "5172\t457\tborder/hairline",
+    "5172\t789\tsuccess/main",
+    "5172\t1121\terror/main",
+    "5194\t125\tTile fill",
+    "5194\t457\tTile border",
+    "5194\t789\tSuccess dot",
+    "5194\t1121\tError dot",
+    "5373\t64\t06",
+    "5403\t64\tAccessibility",
+    "5423\t608\tText passes AA. The dot is decorative because the label says the status. Tiles aren't focusable.",
+    "5491\t64\tContrast",
+    "5548\t81\tPair",
+    "5548\t393\tForeground",
+    "5548\t613\tBackground",
+    "5548\t833\tRatio",
+    "5548\t993\tNeeds",
+    "5548\t1153\tResult",
+    "5594\t81\tValue",
+    "5594\t833\t19.80 : 1",
+    "5594\t993\t4.5 : 1",
+    "5595\t401\ttext/primary",
+    "5595\t621\tbackground/surface",
+    "5595\t1177\tPass",
+    "5643\t81\tLabel",
+    "5643\t833\t7.80 : 1",
+    "5643\t993\t4.5 : 1",
+    "5644\t401\ttext/secondary",
+    "5644\t621\tbackground/surface",
+    "5644\t1177\tPass",
+    "5692\t81\tDot, Warning",
+    "5692\t833\t1.76 : 1",
+    "5692\t993\t—",
+    "5693\t401\twarning/main",
+    "5693\t621\tbackground/surface",
+    "5693\t1177\tDecorative",
+    "5741\t81\tBorder",
+    "5741\t833\t1.19 : 1",
+    "5741\t993\t—",
+    "5742\t401\tborder/hairline",
+    "5742\t621\tbackground/surface",
+    "5742\t1177\tDecorative",
+    "5816\t64\tTarget size",
+    "5873\t81\tTarget",
+    "5873\t393\tSize",
+    "5873\t653\tNeeds (2.5.8)",
+    "5873\t913\tResult",
+    "5873\t1153\tNote",
+    "5918\t81\tTile",
+    "5918\t393\t—",
+    "5918\t653\t—",
+    "5918\t1153\tNot interactive",
+    "5920\t937\tN/A",
+    "5994\t64\tScreen readers and keyboard",
+    "6063\t89\tGroup them as a list.",
+    "6063\t423\tLabel, then value.",
+    "6063\t757\tHide the dot.",
+    "6063\t1091\tNot a link.",
+    "6095\t89\tWrap the tiles in a list labelled with what they split, like \"Orders by status\".",
+    "6095\t423\tEach tile reads \"Completed, 39\". Put the label first in the DOM.",
+    "6095\t757\tThe dot is aria-hidden. The label already says the status.",
+    "6095\t1091\tTiles aren't focusable. If people need to open the list, use WizStatCard.",
+    "6305\t64\t07",
+    "6335\t64\tContent",
+    "6355\t608\tA word for the status, a whole number for the count.",
+    "6436\t81\tRule",
+    "6436\t399\tDo",
+    "6436\t855\tDon’t",
+    "6496\t432\tCompleted",
+    "6496\t888\tOrders that are completed",
+    "6526\t416\t39",
+    "6526\t872\t39",
+    "6537\t81\tLabel: one or two words",
+    "6591\t427\tSays the status.",
+    "6591\t883\tToo long, so it gets cut off.",
+    "6657\t432\tOpen",
+    "6657\t888\tOpen",
+    "6687\t416\t5",
+    "6687\t872\t5.0",
+    "6698\t81\tValue: whole numbers",
+    "6752\t427\tA plain count.",
+    "6752\t883\tCounts don't have decimals.",
+    "6818\t432\tOverdue",
+    "6818\t888\tOverdue",
+    "6848\t416\t0",
+    "6848\t872\t—",
+    "6859\t81\tZero: show 0",
+    "6913\t427\t0 is a real answer.",
+    "6913\t883\tA dash reads as \"no data\".",
+    "7095\t64\t08",
+    "7125\t64\tUsage",
+    "7145\t608\tUse two to four tiles together to show how a set splits by status.",
+    "7213\t64\tWhich control",
+    "7270\t81\tSituation",
+    "7270\t561\tUse",
+    "7313\t81\tOne headline number that links to a list",
+    "7313\t561\tWizStatCard",
+    "7358\t81\tA group of small status counts",
+    "7358\t561\tWizStatTile",
+    "7403\t81\tA number with a change, a split or a footnote",
+    "7403\t561\tWizSummaryCard",
+    "7448\t81\tA small number next to a label, inline",
+    "7448\t561\tWizMetricChip",
+    "7493\t81\tSomething WizPilot found, with actions",
+    "7493\t561\tWizPilotInsightCard",
+    "7566\t64\tDo and don't",
+    "7708\t293\tCompleted",
+    "7708\t427\tOverdue",
+    "7708\t961\tCompleted",
+    "7708\t1095\tOverdue",
+    "7738\t277\t39",
+    "7738\t411\t52",
+    "7738\t945\t39",
+    "7738\t1079\t52",
+    "7888\t113\tDo",
+    "7888\t781\tDon't",
+    "7916\t89\tMatch the dot to the status",
+    "7916\t757\tDon't pick colours by taste",
+    "7948\t89\tOverdue is Error, everywhere.",
+    "7948\t757\tA green Overdue tells people nothing is wrong.",
+    "8108\t233\tCompleted",
+    "8108\t361\tOpen",
+    "8108\t489\tOverdue",
+    "8109\t1139\tCompleted",
+    "8112\t950\tTotal revenue",
+    "8132\t1127\t39",
+    "8137\t218\t39",
+    "8137\t346\t5",
+    "8137\t474\t52",
+    "8148\t916\t₹4.24L",
+    "8287\t113\tDo",
+    "8287\t781\tDon't",
+    "8315\t89\tGroup two to four tiles",
+    "8315\t757\tDon't mix tiles and cards",
+    "8347\t89\tTogether they show the split.",
+    "8347\t757\tDifferent heights and type sizes in one row.",
+    "8506\t360\tOpen",
+    "8506\t1028\tOpen orders this week",
+    "8536\t344\t5",
+    "8536\t1012\t5",
+    "8686\t113\tDo",
+    "8686\t781\tDon't",
+    "8714\t89\tKeep labels short",
+    "8714\t757\tDon't write a sentence",
+    "8746\t89\tOne word fits at 118.",
+    "8746\t757\tThe label gets cut off.",
+    "8936\t64\tChangelog",
+    "8993\t81\tDate",
+    "8993\t261\tChange",
+    "9035\t81\t25 Nov, 2026",
+    "9035\t261\tNew. Split out of WizStatCard (was Size=Small). Status (Success, Warning, Error) with Label and Value properties; spacing on tokens; label truncates. Docs v2."
+  ]
+}

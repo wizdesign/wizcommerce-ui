@@ -32,6 +32,7 @@ export * from "./WizRadio";
 export * from "./WizSearchBar";
 export * from "./WizSearchFilter";
 export * from "./WizSizePill";
+export * from "./WizStatTile";
 export * from "./WizStatusIcon";
 export * from "./WizStepperDot";
 export * from "./WizSwitch";
