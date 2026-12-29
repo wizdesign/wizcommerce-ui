@@ -18,8 +18,11 @@ import {
   WizMenuItem,
   WizProgressBar,
   WizSelectionBar,
+  WizMultiCartButton,
+  WizViewToggle,
   WizQuantityStepper,
   WizSearchBar,
+  WizSearchFilter,
   WizStatusIcon,
   WizStepperDot,
   WizTooltip,
@@ -60,6 +63,15 @@ const cases: [string, ReactElement][] = [
   ["WizProgressBar", <WizProgressBar value={50} variant={bad} size={bad} aria-label="Done" />],
   ["WizSelectionBar", <WizSelectionBar layout={bad} count={Number.NaN} />],
   [
+    "WizViewToggle",
+    <WizViewToggle
+      aria-label="View"
+      type={bad}
+      size={bad}
+      items={[{ value: "a", label: "A" }]}
+    />,
+  ],
+  [
     "WizQuantityStepper",
     <WizQuantityStepper
       value={3}
@@ -81,6 +93,8 @@ const cases: [string, ReactElement][] = [
   ],
   ["WizGroupHeader", <WizGroupHeader label="Today" count={bad} headingLevel={bad} />],
   ["WizSearchBar", <WizSearchBar placeholder="Search" size={bad} />],
+  ["WizSearchFilter", <WizSearchFilter filtersApplied={-3} placeholder="Search" />],
+  ["WizMultiCartButton", <WizMultiCartButton count={-1} />],
   ["WizStatusIcon", <WizStatusIcon state={bad} />],
   ["WizStepperDot", <WizStepperDot state={bad} color={bad} />],
   [
