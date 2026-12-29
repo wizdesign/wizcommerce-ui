@@ -3,7 +3,7 @@
 import { forwardRef, useId } from "react";
 import { styled } from "@mui/material/styles";
 import { PencilIcon } from "@wizdesign/icons/PencilIcon";
-import { color as c, corner, space, textStyle } from "../theme";
+import { color as c, corner, focusRing, space, textStyle } from "../theme";
 import { WizButton } from "../WizButton";
 import type { WizAddressCardProps } from "./WizAddressCard.types";
 
@@ -66,16 +66,23 @@ const Root = styled("div")(({ theme }) => ({
   "& .line a": {
     color: "inherit",
     textDecoration: "none",
-    borderRadius: corner(theme, "xs"),
+    ...focusRing(theme),
     "&:hover, &:focus-visible": { textDecoration: "underline" },
-    "&:focus-visible": {
-      outline: `2px solid ${c(theme, "border/focus")}`,
-      outlineOffset: 2,
-    },
   },
 }));
 
-const lowerFirst = (s: string) => s.charAt(0).toLowerCase() + s.slice(1);
+// "Billing address" → "billing address", but "VIP contact" and "PO address" stay as written.
+const lowerFirst = (s: string) =>
+  /^\p{Lu}\p{Ll}/u.test(s) ? s.charAt(0).toLowerCase() + s.slice(1) : s;
+
+// A dialable tel: URL. An extension ("ext. 12", "x12", "#12") goes after ";ext=" (RFC 3966)
+// instead of being glued onto the number.
+function telHref(phone: string): string | undefined {
+  const m = phone.match(/^(.*?)\s*(?:ext\.?|extension|x|#)\s*(\d+)\s*$/i);
+  const number = (m?.[1] ?? phone).replace(/[^\d+]/g, "");
+  if (!number) return undefined;
+  return `tel:${number}${m?.[2] ? `;ext=${m[2]}` : ""}`;
+}
 
 export const WizAddressCard = forwardRef<HTMLDivElement, WizAddressCardProps>(
   function WizAddressCard(
@@ -98,7 +105,7 @@ export const WizAddressCard = forwardRef<HTMLDivElement, WizAddressCardProps>(
     const titleId = useId();
     const Heading = `h${[2, 3, 4, 5, 6].includes(headingLevel) ? headingLevel : 3}` as const;
     const contact = type !== "address";
-    const tel = phone?.replace(/[^\d+]/g, "");
+    const tel = phone ? telHref(phone) : undefined;
 
     return (
       <Root
@@ -135,9 +142,7 @@ export const WizAddressCard = forwardRef<HTMLDivElement, WizAddressCardProps>(
             ) : null}
             {!contact && address ? <p className="line postal">{address}</p> : null}
             {phone ? (
-              <p className="line">
-                {links && tel ? <a href={`tel:${tel}`}>{phone}</a> : phone}
-              </p>
+              <p className="line">{links && tel ? <a href={tel}>{phone}</a> : phone}</p>
             ) : null}
           </address>
         </div>

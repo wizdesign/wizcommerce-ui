@@ -72,4 +72,24 @@ describe("WizAddressCard", () => {
     expect(screen.getByRole("group", { name: "Customer" })).toBeTruthy();
     expect(screen.getByRole("button", { name: "Edit Riya Sharma" })).toBeTruthy();
   });
+
+  it("keeps a phone extension out of the dialled number", () => {
+    const { rerender } = render(
+      <WizAddressCard name="Riya Sharma" phone="+1 (212) 555-0100 ext. 12" />,
+    );
+    expect(
+      screen.getByRole("link", { name: "+1 (212) 555-0100 ext. 12" }).getAttribute("href"),
+    ).toBe("tel:+12125550100;ext=12");
+    rerender(<WizAddressCard name="Riya Sharma" phone="212 555 0100 x7" />);
+    expect(screen.getByRole("link").getAttribute("href")).toBe("tel:2125550100;ext=7");
+  });
+
+  it("keeps acronyms in the edit button's name", () => {
+    const { rerender } = render(
+      <WizAddressCard title="VIP contact" name="Riya Sharma" onEdit={() => {}} />,
+    );
+    expect(screen.getByRole("button", { name: "Edit VIP contact" })).toBeTruthy();
+    rerender(<WizAddressCard title="PO address" name="Riya Sharma" onEdit={() => {}} />);
+    expect(screen.getByRole("button", { name: "Edit PO address" })).toBeTruthy();
+  });
 });
