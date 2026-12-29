@@ -15,7 +15,7 @@ export const Steps2Current1: StoryObj = {
     mapping,
     {
       "Step 4": true,
-      "Step 1 label": "Card Details",
+      "Step 1 label": "Card details",
       "Step 2 label": "Address",
       "Step 1 label · 4 steps": "Details",
       "Step 2 label · 4 steps": "Instructions",
@@ -24,7 +24,7 @@ export const Steps2Current1: StoryObj = {
       Steps: "2",
       Current: "1",
     },
-    { w: 308, h: 20 },
+    { w: 277, h: 20 },
   ),
   name: "Steps=2, Current=1",
 };
@@ -33,7 +33,7 @@ export const Steps2Current2: StoryObj = {
     mapping,
     {
       "Step 4": true,
-      "Step 1 label": "Card Details",
+      "Step 1 label": "Card details",
       "Step 2 label": "Address",
       "Step 1 label · 4 steps": "Details",
       "Step 2 label · 4 steps": "Instructions",
@@ -42,7 +42,7 @@ export const Steps2Current2: StoryObj = {
       Steps: "2",
       Current: "2",
     },
-    { w: 306, h: 20 },
+    { w: 276, h: 20 },
   ),
   name: "Steps=2, Current=2",
 };
@@ -51,7 +51,7 @@ export const Steps4Current1: StoryObj = {
     mapping,
     {
       "Step 4": true,
-      "Step 1 label": "Card Details",
+      "Step 1 label": "Card details",
       "Step 2 label": "Address",
       "Step 1 label · 4 steps": "Details",
       "Step 2 label · 4 steps": "Instructions",
@@ -69,7 +69,7 @@ export const Steps4Current2: StoryObj = {
     mapping,
     {
       "Step 4": true,
-      "Step 1 label": "Card Details",
+      "Step 1 label": "Card details",
       "Step 2 label": "Address",
       "Step 1 label · 4 steps": "Details",
       "Step 2 label · 4 steps": "Instructions",
@@ -87,7 +87,7 @@ export const Steps4Current3: StoryObj = {
     mapping,
     {
       "Step 4": true,
-      "Step 1 label": "Card Details",
+      "Step 1 label": "Card details",
       "Step 2 label": "Address",
       "Step 1 label · 4 steps": "Details",
       "Step 2 label · 4 steps": "Instructions",
@@ -105,7 +105,7 @@ export const Steps4Current4: StoryObj = {
     mapping,
     {
       "Step 4": true,
-      "Step 1 label": "Card Details",
+      "Step 1 label": "Card details",
       "Step 2 label": "Address",
       "Step 1 label · 4 steps": "Details",
       "Step 2 label · 4 steps": "Instructions",
