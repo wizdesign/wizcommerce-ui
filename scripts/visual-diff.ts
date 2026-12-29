@@ -10,10 +10,16 @@
  * STORYBOOK_URL to change), screenshots the rendered component at deviceScaleFactor 2 and
  * diffs it against the Figma PNG with pixelmatch.
  *
- * Output: reports/visual/<Component>/{actual,diff}/*.png and reports/visual/<Component>/report.md
+ * Differing pixels that a horizontal shift of under --shift CSS px explains (Figma rounds
+ * auto-width text up to whole pixels, so what follows a label sits a fraction of a pixel off) are
+ * forgiven and listed separately; a shift of a whole CSS px (a padding, gap or border 1 px off)
+ * still counts. See scripts/visual-shift.ts. --shift 0 turns that off.
+ *
+ * Output: reports/visual/<Component>/{actual,diff}/*.png and reports/visual/<Component>/report.md.
+ * In diff images red pixels count, orange ones are forgiven shifts, yellow ones anti-aliasing.
  * Exit code 1 when any variant differs, so it can gate CI.
  *
- * Usage: pnpm visual [ComponentName …] [--threshold 0.1] [--max-diff-percent 0.1]
+ * Usage: pnpm visual [ComponentName …] [--threshold 0.1] [--max-diff-percent 0.1] [--shift 1]
  */
 import { existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, resolve } from "node:path";
@@ -21,6 +27,7 @@ import { fileURLToPath } from "node:url";
 import { chromium, type Page } from "playwright";
 import pixelmatch from "pixelmatch";
 import { PNG } from "pngjs";
+import { DIFF_COLOR, forgiveHorizontalShift } from "./visual-shift";
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), "..");
 const FIGMA_DIR = resolve(root, "design-data/figma-png");
@@ -45,8 +52,11 @@ interface Result {
   variant: string;
   storyId: string;
   status: "match" | "diff" | "size" | "missing";
+  /** Differing pixels that count (after forgiving sub-pixel shifts). */
   diffPixels: number;
   diffPercent: number;
+  /** Differing pixels a ≤ --shift horizontal shift explains. */
+  shiftPixels: number;
   figmaSize: string;
   storySize: string;
 }
@@ -60,6 +70,14 @@ const threshold = flag("--threshold", 0.1);
 // Chrome and Figma rasterise stroke joins slightly differently, which shows up as 1–2 edge pixels
 // on an icon. Up to 0.1% of pixels may differ by default; the report always lists exact counts.
 const maxDiffPercent = flag("--max-diff-percent", 0.1);
+// Figma rounds auto-width text up to whole pixels, so content after a label can sit up to 1 px
+// off horizontally (always a fraction: a whole-pixel shift is still counted, see visual-shift.ts).
+// Exports and screenshots are 2×, so 1 CSS px is 2 device pixels.
+const SCALE = 2;
+const shift = flag("--shift", 1);
+const shiftRadius = Math.round(shift * SCALE);
+// Colour slack for the shift check, matched to pixelmatch's threshold (0.1 → 26 of 255).
+const shiftSlack = Math.round(threshold * 255);
 const only = args.filter((a, i) => !a.startsWith("--") && !args[i - 1]?.startsWith("--"));
 
 const components = existsSync(FIGMA_DIR)
@@ -147,6 +165,7 @@ for (const component of todo) {
         status: "missing",
         diffPixels: 0,
         diffPercent: 100,
+        shiftPixels: 0,
         figmaSize: `${figmaPng.width}×${figmaPng.height}`,
         storySize: "—",
       });
@@ -161,14 +180,30 @@ for (const component of todo) {
       storySize: `${story.width}×${story.height}`,
     };
     if (story.width !== figmaPng.width || story.height !== figmaPng.height) {
-      results.push({ ...base, status: "size", diffPixels: 0, diffPercent: 100 });
+      results.push({
+        ...base,
+        status: "size",
+        diffPixels: 0,
+        diffPercent: 100,
+        shiftPixels: 0,
+      });
       continue;
     }
     const diff = new PNG({ width: story.width, height: story.height });
-    const n = pixelmatch(figmaPng.data, story.data, diff.data, story.width, story.height, {
+    pixelmatch(figmaPng.data, story.data, diff.data, story.width, story.height, {
       threshold,
       includeAA: false,
+      diffColor: DIFF_COLOR,
     });
+    const { remaining: n, forgiven } = forgiveHorizontalShift(
+      figmaPng.data,
+      story.data,
+      diff.data,
+      story.width,
+      story.height,
+      shiftRadius,
+      shiftSlack,
+    );
     writeFileSync(resolve(outDir, "diff", e.file), PNG.sync.write(diff));
     const pct = (n / (story.width * story.height)) * 100;
     results.push({
@@ -176,6 +211,7 @@ for (const component of todo) {
       status: pct <= maxDiffPercent ? "match" : "diff",
       diffPixels: n,
       diffPercent: Math.round(pct * 1000) / 1000,
+      shiftPixels: forgiven,
     });
   }
 
@@ -184,13 +220,13 @@ for (const component of todo) {
   const md = [
     `# ${component}: Figma vs Storybook`,
     "",
-    `${results.length - bad.length}/${results.length} variants match (pixelmatch threshold ${threshold}, anti-aliasing ignored, max ${maxDiffPercent}% differing pixels).`,
+    `${results.length - bad.length}/${results.length} variants match (pixelmatch threshold ${threshold}, anti-aliasing ignored, ${shift ? `horizontal shifts up to ${shift} px forgiven, ` : ""}max ${maxDiffPercent}% differing pixels).`,
     "",
-    "| Variant | Result | Differing pixels | Figma size | Story size |",
-    "|---|---|---|---|---|",
+    "| Variant | Result | Differing pixels | Sub-pixel shift (forgiven) | Figma size | Story size |",
+    "|---|---|---|---|---|---|",
     ...results.map(
       (r) =>
-        `| ${r.variant} | ${{ match: "✅ match", diff: "❌ differs", size: "❌ size differs", missing: "❌ story missing" }[r.status]} | ${r.diffPixels} (${r.diffPercent}%) | ${r.figmaSize} | ${r.storySize} |`,
+        `| ${r.variant} | ${{ match: "✅ match", diff: "❌ differs", size: "❌ size differs", missing: "❌ story missing" }[r.status]} | ${r.diffPixels} (${r.diffPercent}%) | ${r.shiftPixels} | ${r.figmaSize} | ${r.storySize} |`,
     ),
     "",
   ].join("\n");
