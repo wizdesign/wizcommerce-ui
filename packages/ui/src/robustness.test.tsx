@@ -4,19 +4,27 @@ import { render } from "@testing-library/react";
 import type { ReactElement } from "react";
 import MenuList from "@mui/material/MenuList";
 import {
+  WizAccordion,
   WizActionChip,
   WizAvatar,
   WizBadge,
   WizButton,
   WizCardBrand,
+  WizFilterTree,
   WizGraphLines,
+  WizGroupHeader,
   WizInput,
   WizDropdownMenu,
   WizMenuItem,
   WizProgressBar,
+  WizMultiCartButton,
+  WizViewToggle,
+  WizQuantityStepper,
   WizSearchBar,
+  WizSearchFilter,
   WizStatusIcon,
   WizStepperDot,
+  WizTimelineStep,
   WizWeekStrip,
   WizTooltip,
 } from "./index";
@@ -30,6 +38,13 @@ const cases: [string, ReactElement][] = [
   ["WizAvatar", <WizAvatar name="Tanya Thomas" size={bad} color={bad} />],
   ["WizActionChip", <WizActionChip action={bad} size={bad} />],
   ["WizCardBrand", <WizCardBrand brand={bad} />],
+  [
+    "WizFilterTree",
+    <WizFilterTree
+      label="Category"
+      items={[{ id: "a", label: "A", count: bad, children: bad }]}
+    />,
+  ],
   ["WizGraphLines", <WizGraphLines trend={bad} tone={bad} />],
   ["WizInput", <WizInput label="Company" variant={bad} size={bad} labelPlacement={bad} />],
   [
@@ -47,10 +62,48 @@ const cases: [string, ReactElement][] = [
     </MenuList>,
   ],
   ["WizProgressBar", <WizProgressBar value={50} variant={bad} size={bad} aria-label="Done" />],
+  [
+    "WizViewToggle",
+    <WizViewToggle
+      aria-label="View"
+      type={bad}
+      size={bad}
+      items={[{ value: "a", label: "A" }]}
+    />,
+  ],
+  [
+    "WizQuantityStepper",
+    <WizQuantityStepper
+      value={3}
+      productName="Sofa"
+      size={bad}
+      shape={bad}
+      min={-2}
+      step={0}
+    />,
+  ],
+  [
+    "WizAccordion",
+    <WizAccordion
+      title="Shipping"
+      device={bad}
+      headingLevel={bad}
+      action={{ label: "Edit", onClick: () => {} }}
+    />,
+  ],
+  ["WizGroupHeader", <WizGroupHeader label="Today" count={bad} headingLevel={bad} />],
   ["WizSearchBar", <WizSearchBar placeholder="Search" size={bad} />],
+  ["WizSearchFilter", <WizSearchFilter filtersApplied={-3} placeholder="Search" />],
+  ["WizMultiCartButton", <WizMultiCartButton count={-1} />],
   ["WizStatusIcon", <WizStatusIcon state={bad} />],
   ["WizStepperDot", <WizStepperDot state={bad} color={bad} />],
   ["WizWeekStrip", <WizWeekStrip weekStart={bad} today={bad} selected={bad} />],
+  [
+    "WizTimelineStep",
+    <ol>
+      <WizTimelineStep position={bad} label="Shipped" />
+    </ol>,
+  ],
   [
     "WizTooltip",
     <WizTooltip text="Hint" size={bad} open>

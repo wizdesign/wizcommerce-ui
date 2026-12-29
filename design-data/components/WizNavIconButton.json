@@ -1,596 +1,883 @@
 {
- "name": "WizNavIconButton",
- "id": "1249:22",
- "description": "Inline icon button for navbar and toolbar contexts — 40×40, surface bg + border. State=default (surface bg, default border) / hover (elevated bg, strong border) / active (primary bg, primary border). Swap the icon-slot variant to any WizIconSet icon. Distinct from the icon-button component set (598:17326) which is tonal/filled/outlined style — this one is always surface-contained.",
- "defs": {
-  "State": {
-   "type": "VARIANT",
-   "default": "default",
-   "options": [
-    "default",
-    "hover",
-    "active",
-    "focus"
-   ]
+  "batch": "nib-data",
+  "page": "111:1817",
+  "docsId": null,
+  "name": "WizNavIconButton",
+  "id": "1249:22",
+  "description": "Inline icon button for navbar and toolbar contexts \u2014 surface bg + border. Size: xs 24 (16 px icon), sm 32 (24 px icon; table toolbars and row actions, e.g. next to a WizSearchBar sm), md 40 (24 px icon). Never scale or resize an instance to get another size \u2014 pick the Size. State=default (surface bg, default border) / hover (elevated bg, strong border) / active (primary bg, primary border) / focus. Swap the icon-slot variant to any WizIconSet icon. Distinct from the icon-button component set (598:17326) which is tonal/filled/outlined style \u2014 this one is always surface-contained. Sizes renamed 21 Dec 2026: old sm (24) is now xs; sm is the new 32.",
+  "defs": {
+    "State": {
+      "type": "VARIANT",
+      "default": "default",
+      "options": [
+        "default",
+        "hover",
+        "active",
+        "focus"
+      ]
+    },
+    "Size": {
+      "type": "VARIANT",
+      "default": "xs",
+      "options": [
+        "xs",
+        "md",
+        "sm"
+      ]
+    }
   },
-  "Size": {
-   "type": "VARIANT",
-   "default": "md",
-   "options": [
-    "sm",
-    "md"
-   ]
-  }
- },
- "variants": [
-  {
-   "name": "State=default, Size=md",
-   "id": "1249:10",
-   "props": {
-    "State": "default",
-    "Size": "md"
-   },
-   "tree": {
-    "n": "State=default, Size=md",
-    "t": "COMPONENT",
-    "w": 40,
-    "h": 40,
-    "layout": {
-     "mode": "HORIZONTAL",
-     "pad": [
-      0,
-      0,
-      0,
-      0
-     ],
-     "gap": 0,
-     "main": "CENTER",
-     "cross": "CENTER"
+  "variants": [
+    {
+      "name": "State=default, Size=xs",
+      "id": "2895:12399",
+      "props": {
+        "State": "default",
+        "Size": "xs"
+      },
+      "tree": {
+        "n": "State=default, Size=xs",
+        "t": "COMPONENT",
+        "w": 24,
+        "h": 24,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 0,
+          "main": "CENTER",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/none",
+          "paddingRight": "spacing/component/none",
+          "paddingBottom": "spacing/component/none",
+          "paddingLeft": "spacing/component/none",
+          "itemSpacing": "spacing/component/none",
+          "topLeftRadius": "shape/radius/xs",
+          "topRightRadius": "shape/radius/xs",
+          "bottomLeftRadius": "shape/radius/xs",
+          "bottomRightRadius": "shape/radius/xs"
+        },
+        "radius": 2,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "stroke": {
+          "w": 0.6,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "icon-slot (swap Icon= variant)",
+            "t": "INSTANCE",
+            "w": 16,
+            "h": 16,
+            "x": 4,
+            "y": 4,
+            "sizing": "FIXED/FIXED",
+            "main": "heart"
+          }
+        ]
+      }
     },
-    "sizing": "FIXED/FIXED",
-    "bound": {
-     "paddingTop": "spacing/component/none",
-     "paddingRight": "spacing/component/none",
-     "paddingBottom": "spacing/component/none",
-     "paddingLeft": "spacing/component/none",
-     "itemSpacing": "spacing/component/none",
-     "topLeftRadius": "shape/radius/md",
-     "topRightRadius": "shape/radius/md",
-     "bottomLeftRadius": "shape/radius/md",
-     "bottomRightRadius": "shape/radius/md"
+    {
+      "name": "State=hover, Size=xs",
+      "id": "2895:12722",
+      "props": {
+        "State": "hover",
+        "Size": "xs"
+      },
+      "tree": {
+        "n": "State=hover, Size=xs",
+        "t": "COMPONENT",
+        "w": 24,
+        "h": 24,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 0,
+          "main": "CENTER",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/none",
+          "paddingRight": "spacing/component/none",
+          "paddingBottom": "spacing/component/none",
+          "paddingLeft": "spacing/component/none",
+          "itemSpacing": "spacing/component/none",
+          "topLeftRadius": "shape/radius/xs",
+          "topRightRadius": "shape/radius/xs",
+          "bottomLeftRadius": "shape/radius/xs",
+          "bottomRightRadius": "shape/radius/xs"
+        },
+        "radius": 2,
+        "fills": [
+          {
+            "c": "#f0f0ef",
+            "v": "palette/background/hover"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "icon-slot (swap Icon= variant)",
+            "t": "INSTANCE",
+            "w": 16,
+            "h": 16,
+            "x": 4,
+            "y": 4,
+            "sizing": "FIXED/FIXED",
+            "main": "heart"
+          }
+        ]
+      }
     },
-    "radius": 8,
-    "fills": [
-     {
-      "c": "#ffffff",
-      "v": "palette/background/surface"
-     }
-    ],
-    "stroke": {
-     "w": 1,
-     "align": "INSIDE"
+    {
+      "name": "State=active, Size=xs",
+      "id": "2895:12730",
+      "props": {
+        "State": "active",
+        "Size": "xs"
+      },
+      "tree": {
+        "n": "State=active, Size=xs",
+        "t": "COMPONENT",
+        "w": 24,
+        "h": 24,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 0,
+          "main": "CENTER",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/none",
+          "paddingRight": "spacing/component/none",
+          "paddingBottom": "spacing/component/none",
+          "paddingLeft": "spacing/component/none",
+          "itemSpacing": "spacing/component/none",
+          "topLeftRadius": "shape/radius/xs",
+          "topRightRadius": "shape/radius/xs",
+          "bottomLeftRadius": "shape/radius/xs",
+          "bottomRightRadius": "shape/radius/xs"
+        },
+        "radius": 2,
+        "fills": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/background/selected"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#333333",
+            "v": "palette/border/bold"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "icon-slot (swap Icon= variant)",
+            "t": "INSTANCE",
+            "w": 16,
+            "h": 16,
+            "x": 4,
+            "y": 4,
+            "sizing": "FIXED/FIXED",
+            "main": "heart"
+          }
+        ]
+      }
     },
-    "c": [
-     {
-      "n": "icon-slot (swap Icon= variant)",
-      "t": "INSTANCE",
-      "w": 24,
-      "h": 24,
-      "x": 8,
-      "y": 8,
-      "sizing": "FIXED/FIXED",
-      "main": "heart"
-     }
-    ]
-   }
-  },
-  {
-   "name": "State=default, Size=sm",
-   "id": "2895:12399",
-   "props": {
-    "State": "default",
-    "Size": "sm"
-   },
-   "tree": {
-    "n": "State=default, Size=sm",
-    "t": "COMPONENT",
-    "w": 24,
-    "h": 24,
-    "layout": {
-     "mode": "HORIZONTAL",
-     "pad": [
-      0,
-      0,
-      0,
-      0
-     ],
-     "gap": 0,
-     "main": "CENTER",
-     "cross": "CENTER"
+    {
+      "name": "State=focus, Size=xs",
+      "id": "60635:912738",
+      "props": {
+        "State": "focus",
+        "Size": "xs"
+      },
+      "tree": {
+        "n": "State=focus, Size=xs",
+        "t": "COMPONENT",
+        "w": 24,
+        "h": 24,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 0,
+          "main": "CENTER",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/none",
+          "paddingRight": "spacing/component/none",
+          "paddingBottom": "spacing/component/none",
+          "paddingLeft": "spacing/component/none",
+          "itemSpacing": "spacing/component/none",
+          "topLeftRadius": "shape/radius/xs",
+          "topRightRadius": "shape/radius/xs",
+          "bottomLeftRadius": "shape/radius/xs",
+          "bottomRightRadius": "shape/radius/xs"
+        },
+        "radius": 2,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "stroke": {
+          "w": 0.6,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "icon-slot (swap Icon= variant)",
+            "t": "INSTANCE",
+            "w": 16,
+            "h": 16,
+            "x": 4,
+            "y": 4,
+            "sizing": "FIXED/FIXED",
+            "main": "heart"
+          },
+          {
+            "n": "focus-ring",
+            "t": "RECTANGLE",
+            "w": 32,
+            "h": 32,
+            "x": -4,
+            "y": -4,
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "bound": {
+              "topLeftRadius": "shape/radius/sm",
+              "topRightRadius": "shape/radius/sm",
+              "bottomLeftRadius": "shape/radius/sm",
+              "bottomRightRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "strokes": [
+              {
+                "c": "#1450d2",
+                "v": "palette/border/focus"
+              }
+            ],
+            "stroke": {
+              "w": 2,
+              "align": "INSIDE"
+            }
+          }
+        ]
+      }
     },
-    "sizing": "FIXED/FIXED",
-    "bound": {
-     "paddingTop": "spacing/component/none",
-     "paddingRight": "spacing/component/none",
-     "paddingBottom": "spacing/component/none",
-     "paddingLeft": "spacing/component/none",
-     "itemSpacing": "spacing/component/none",
-     "topLeftRadius": "shape/radius/md",
-     "topRightRadius": "shape/radius/md",
-     "bottomLeftRadius": "shape/radius/md",
-     "bottomRightRadius": "shape/radius/md"
+    {
+      "name": "State=default, Size=sm",
+      "id": "61631:36",
+      "props": {
+        "State": "default",
+        "Size": "sm"
+      },
+      "tree": {
+        "n": "State=default, Size=sm",
+        "t": "COMPONENT",
+        "w": 32,
+        "h": 32,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 0,
+          "main": "CENTER",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/none",
+          "paddingRight": "spacing/component/none",
+          "paddingBottom": "spacing/component/none",
+          "paddingLeft": "spacing/component/none",
+          "itemSpacing": "spacing/component/none",
+          "topLeftRadius": "shape/radius/xs",
+          "topRightRadius": "shape/radius/xs",
+          "bottomLeftRadius": "shape/radius/xs",
+          "bottomRightRadius": "shape/radius/xs"
+        },
+        "radius": 2,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "icon-slot (swap Icon= variant)",
+            "t": "INSTANCE",
+            "w": 24,
+            "h": 24,
+            "x": 4,
+            "y": 4,
+            "sizing": "FIXED/FIXED",
+            "main": "heart"
+          }
+        ]
+      }
     },
-    "radius": 8,
-    "fills": [
-     {
-      "c": "#ffffff",
-      "v": "palette/background/surface"
-     }
-    ],
-    "stroke": {
-     "w": 0.6000000238418579,
-     "align": "INSIDE"
+    {
+      "name": "State=hover, Size=sm",
+      "id": "61631:40",
+      "props": {
+        "State": "hover",
+        "Size": "sm"
+      },
+      "tree": {
+        "n": "State=hover, Size=sm",
+        "t": "COMPONENT",
+        "w": 32,
+        "h": 32,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 0,
+          "main": "CENTER",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/none",
+          "paddingRight": "spacing/component/none",
+          "paddingBottom": "spacing/component/none",
+          "paddingLeft": "spacing/component/none",
+          "itemSpacing": "spacing/component/none",
+          "topLeftRadius": "shape/radius/xs",
+          "topRightRadius": "shape/radius/xs",
+          "bottomLeftRadius": "shape/radius/xs",
+          "bottomRightRadius": "shape/radius/xs"
+        },
+        "radius": 2,
+        "fills": [
+          {
+            "c": "#f0f0ef",
+            "v": "palette/background/hover"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "icon-slot (swap Icon= variant)",
+            "t": "INSTANCE",
+            "w": 24,
+            "h": 24,
+            "x": 4,
+            "y": 4,
+            "sizing": "FIXED/FIXED",
+            "main": "heart"
+          }
+        ]
+      }
     },
-    "c": [
-     {
-      "n": "icon-slot (swap Icon= variant)",
-      "t": "INSTANCE",
-      "w": 16,
-      "h": 16,
-      "x": 4,
-      "y": 4,
-      "sizing": "FIXED/FIXED",
-      "main": "heart"
-     }
-    ]
-   }
-  },
-  {
-   "name": "State=hover, Size=sm",
-   "id": "2895:12722",
-   "props": {
-    "State": "hover",
-    "Size": "sm"
-   },
-   "tree": {
-    "n": "State=hover, Size=sm",
-    "t": "COMPONENT",
-    "w": 24,
-    "h": 24,
-    "layout": {
-     "mode": "HORIZONTAL",
-     "pad": [
-      0,
-      0,
-      0,
-      0
-     ],
-     "gap": 0,
-     "main": "CENTER",
-     "cross": "CENTER"
+    {
+      "name": "State=active, Size=sm",
+      "id": "61631:44",
+      "props": {
+        "State": "active",
+        "Size": "sm"
+      },
+      "tree": {
+        "n": "State=active, Size=sm",
+        "t": "COMPONENT",
+        "w": 32,
+        "h": 32,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 0,
+          "main": "CENTER",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/none",
+          "paddingRight": "spacing/component/none",
+          "paddingBottom": "spacing/component/none",
+          "paddingLeft": "spacing/component/none",
+          "itemSpacing": "spacing/component/none",
+          "topLeftRadius": "shape/radius/xs",
+          "topRightRadius": "shape/radius/xs",
+          "bottomLeftRadius": "shape/radius/xs",
+          "bottomRightRadius": "shape/radius/xs"
+        },
+        "radius": 2,
+        "fills": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/background/selected"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#333333",
+            "v": "palette/border/bold"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "icon-slot (swap Icon= variant)",
+            "t": "INSTANCE",
+            "w": 24,
+            "h": 24,
+            "x": 4,
+            "y": 4,
+            "sizing": "FIXED/FIXED",
+            "main": "heart"
+          }
+        ]
+      }
     },
-    "sizing": "FIXED/FIXED",
-    "bound": {
-     "paddingTop": "spacing/component/none",
-     "paddingRight": "spacing/component/none",
-     "paddingBottom": "spacing/component/none",
-     "paddingLeft": "spacing/component/none",
-     "itemSpacing": "spacing/component/none",
-     "topLeftRadius": "shape/radius/md",
-     "topRightRadius": "shape/radius/md",
-     "bottomLeftRadius": "shape/radius/md",
-     "bottomRightRadius": "shape/radius/md"
+    {
+      "name": "State=focus, Size=sm",
+      "id": "61631:48",
+      "props": {
+        "State": "focus",
+        "Size": "sm"
+      },
+      "tree": {
+        "n": "State=focus, Size=sm",
+        "t": "COMPONENT",
+        "w": 32,
+        "h": 32,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 0,
+          "main": "CENTER",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/none",
+          "paddingRight": "spacing/component/none",
+          "paddingBottom": "spacing/component/none",
+          "paddingLeft": "spacing/component/none",
+          "itemSpacing": "spacing/component/none",
+          "topLeftRadius": "shape/radius/xs",
+          "topRightRadius": "shape/radius/xs",
+          "bottomLeftRadius": "shape/radius/xs",
+          "bottomRightRadius": "shape/radius/xs"
+        },
+        "radius": 2,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "icon-slot (swap Icon= variant)",
+            "t": "INSTANCE",
+            "w": 24,
+            "h": 24,
+            "x": 4,
+            "y": 4,
+            "sizing": "FIXED/FIXED",
+            "main": "heart"
+          },
+          {
+            "n": "focus-ring",
+            "t": "RECTANGLE",
+            "w": 40,
+            "h": 40,
+            "x": -4,
+            "y": -4,
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "bound": {
+              "topLeftRadius": "shape/radius/sm",
+              "topRightRadius": "shape/radius/sm",
+              "bottomLeftRadius": "shape/radius/sm",
+              "bottomRightRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "strokes": [
+              {
+                "c": "#1450d2",
+                "v": "palette/border/focus"
+              }
+            ],
+            "stroke": {
+              "w": 2,
+              "align": "INSIDE"
+            }
+          }
+        ]
+      }
     },
-    "radius": 8,
-    "fills": [
-     {
-      "c": "#f0f0ef",
-      "v": "palette/background/hover"
-     }
-    ],
-    "stroke": {
-     "w": 1,
-     "align": "INSIDE"
+    {
+      "name": "State=default, Size=md",
+      "id": "1249:10",
+      "props": {
+        "State": "default",
+        "Size": "md"
+      },
+      "tree": {
+        "n": "State=default, Size=md",
+        "t": "COMPONENT",
+        "w": 40,
+        "h": 40,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 0,
+          "main": "CENTER",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/none",
+          "paddingRight": "spacing/component/none",
+          "paddingBottom": "spacing/component/none",
+          "paddingLeft": "spacing/component/none",
+          "itemSpacing": "spacing/component/none",
+          "topLeftRadius": "shape/radius/sm",
+          "topRightRadius": "shape/radius/sm",
+          "bottomLeftRadius": "shape/radius/sm",
+          "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "icon-slot (swap Icon= variant)",
+            "t": "INSTANCE",
+            "w": 24,
+            "h": 24,
+            "x": 8,
+            "y": 8,
+            "sizing": "FIXED/FIXED",
+            "main": "heart"
+          }
+        ]
+      }
     },
-    "c": [
-     {
-      "n": "icon-slot (swap Icon= variant)",
-      "t": "INSTANCE",
-      "w": 16,
-      "h": 16,
-      "x": 4,
-      "y": 4,
-      "sizing": "FIXED/FIXED",
-      "main": "heart"
-     }
-    ]
-   }
-  },
-  {
-   "name": "State=active, Size=sm",
-   "id": "2895:12730",
-   "props": {
-    "State": "active",
-    "Size": "sm"
-   },
-   "tree": {
-    "n": "State=active, Size=sm",
-    "t": "COMPONENT",
-    "w": 24,
-    "h": 24,
-    "layout": {
-     "mode": "HORIZONTAL",
-     "pad": [
-      0,
-      0,
-      0,
-      0
-     ],
-     "gap": 0,
-     "main": "CENTER",
-     "cross": "CENTER"
+    {
+      "name": "State=hover, Size=md",
+      "id": "1249:14",
+      "props": {
+        "State": "hover",
+        "Size": "md"
+      },
+      "tree": {
+        "n": "State=hover, Size=md",
+        "t": "COMPONENT",
+        "w": 40,
+        "h": 40,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 0,
+          "main": "CENTER",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/none",
+          "paddingRight": "spacing/component/none",
+          "paddingBottom": "spacing/component/none",
+          "paddingLeft": "spacing/component/none",
+          "itemSpacing": "spacing/component/none",
+          "topLeftRadius": "shape/radius/sm",
+          "topRightRadius": "shape/radius/sm",
+          "bottomLeftRadius": "shape/radius/sm",
+          "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#f0f0ef",
+            "v": "palette/background/hover"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "icon-slot (swap Icon= variant)",
+            "t": "INSTANCE",
+            "w": 24,
+            "h": 24,
+            "x": 8,
+            "y": 8,
+            "sizing": "FIXED/FIXED",
+            "main": "heart"
+          }
+        ]
+      }
     },
-    "sizing": "FIXED/FIXED",
-    "bound": {
-     "paddingTop": "spacing/component/none",
-     "paddingRight": "spacing/component/none",
-     "paddingBottom": "spacing/component/none",
-     "paddingLeft": "spacing/component/none",
-     "itemSpacing": "spacing/component/none",
-     "topLeftRadius": "shape/radius/md",
-     "topRightRadius": "shape/radius/md",
-     "bottomLeftRadius": "shape/radius/md",
-     "bottomRightRadius": "shape/radius/md"
+    {
+      "name": "State=active, Size=md",
+      "id": "1249:18",
+      "props": {
+        "State": "active",
+        "Size": "md"
+      },
+      "tree": {
+        "n": "State=active, Size=md",
+        "t": "COMPONENT",
+        "w": 40,
+        "h": 40,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 0,
+          "main": "CENTER",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/none",
+          "paddingRight": "spacing/component/none",
+          "paddingBottom": "spacing/component/none",
+          "paddingLeft": "spacing/component/none",
+          "itemSpacing": "spacing/component/none",
+          "topLeftRadius": "shape/radius/sm",
+          "topRightRadius": "shape/radius/sm",
+          "bottomLeftRadius": "shape/radius/sm",
+          "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/background/selected"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#333333",
+            "v": "palette/border/bold"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "icon-slot (swap Icon= variant)",
+            "t": "INSTANCE",
+            "w": 24,
+            "h": 24,
+            "x": 8,
+            "y": 8,
+            "sizing": "FIXED/FIXED",
+            "main": "heart"
+          }
+        ]
+      }
     },
-    "radius": 8,
-    "fills": [
-     {
-      "c": "#ebebe9",
-      "v": "palette/background/selected"
-     }
-    ],
-    "strokes": [
-     {
-      "c": "#333333",
-      "v": "palette/border/bold"
-     }
-    ],
-    "stroke": {
-     "w": 1,
-     "align": "INSIDE"
-    },
-    "c": [
-     {
-      "n": "icon-slot (swap Icon= variant)",
-      "t": "INSTANCE",
-      "w": 16,
-      "h": 16,
-      "x": 4,
-      "y": 4,
-      "sizing": "FIXED/FIXED",
-      "main": "heart"
-     }
-    ]
-   }
-  },
-  {
-   "name": "State=hover, Size=md",
-   "id": "1249:14",
-   "props": {
-    "State": "hover",
-    "Size": "md"
-   },
-   "tree": {
-    "n": "State=hover, Size=md",
-    "t": "COMPONENT",
-    "w": 40,
-    "h": 40,
-    "layout": {
-     "mode": "HORIZONTAL",
-     "pad": [
-      0,
-      0,
-      0,
-      0
-     ],
-     "gap": 0,
-     "main": "CENTER",
-     "cross": "CENTER"
-    },
-    "sizing": "FIXED/FIXED",
-    "bound": {
-     "paddingTop": "spacing/component/none",
-     "paddingRight": "spacing/component/none",
-     "paddingBottom": "spacing/component/none",
-     "paddingLeft": "spacing/component/none",
-     "itemSpacing": "spacing/component/none",
-     "topLeftRadius": "shape/radius/md",
-     "topRightRadius": "shape/radius/md",
-     "bottomLeftRadius": "shape/radius/md",
-     "bottomRightRadius": "shape/radius/md"
-    },
-    "radius": 8,
-    "fills": [
-     {
-      "c": "#f0f0ef",
-      "v": "palette/background/hover"
-     }
-    ],
-    "stroke": {
-     "w": 1,
-     "align": "INSIDE"
-    },
-    "c": [
-     {
-      "n": "icon-slot (swap Icon= variant)",
-      "t": "INSTANCE",
-      "w": 24,
-      "h": 24,
-      "x": 8,
-      "y": 8,
-      "sizing": "FIXED/FIXED",
-      "main": "heart"
-     }
-    ]
-   }
-  },
-  {
-   "name": "State=active, Size=md",
-   "id": "1249:18",
-   "props": {
-    "State": "active",
-    "Size": "md"
-   },
-   "tree": {
-    "n": "State=active, Size=md",
-    "t": "COMPONENT",
-    "w": 40,
-    "h": 40,
-    "layout": {
-     "mode": "HORIZONTAL",
-     "pad": [
-      0,
-      0,
-      0,
-      0
-     ],
-     "gap": 0,
-     "main": "CENTER",
-     "cross": "CENTER"
-    },
-    "sizing": "FIXED/FIXED",
-    "bound": {
-     "paddingTop": "spacing/component/none",
-     "paddingRight": "spacing/component/none",
-     "paddingBottom": "spacing/component/none",
-     "paddingLeft": "spacing/component/none",
-     "itemSpacing": "spacing/component/none",
-     "topLeftRadius": "shape/radius/md",
-     "topRightRadius": "shape/radius/md",
-     "bottomLeftRadius": "shape/radius/md",
-     "bottomRightRadius": "shape/radius/md"
-    },
-    "radius": 8,
-    "fills": [
-     {
-      "c": "#ebebe9",
-      "v": "palette/background/selected"
-     }
-    ],
-    "strokes": [
-     {
-      "c": "#333333",
-      "v": "palette/border/bold"
-     }
-    ],
-    "stroke": {
-     "w": 1,
-     "align": "INSIDE"
-    },
-    "c": [
-     {
-      "n": "icon-slot (swap Icon= variant)",
-      "t": "INSTANCE",
-      "w": 24,
-      "h": 24,
-      "x": 8,
-      "y": 8,
-      "sizing": "FIXED/FIXED",
-      "main": "heart"
-     }
-    ]
-   }
-  },
-  {
-   "name": "State=focus, Size=sm",
-   "id": "60635:912738",
-   "props": {
-    "State": "focus",
-    "Size": "sm"
-   },
-   "tree": {
-    "n": "State=focus, Size=sm",
-    "t": "COMPONENT",
-    "w": 24,
-    "h": 24,
-    "layout": {
-     "mode": "HORIZONTAL",
-     "pad": [
-      0,
-      0,
-      0,
-      0
-     ],
-     "gap": 0,
-     "main": "CENTER",
-     "cross": "CENTER"
-    },
-    "sizing": "FIXED/FIXED",
-    "bound": {
-     "paddingTop": "spacing/component/none",
-     "paddingRight": "spacing/component/none",
-     "paddingBottom": "spacing/component/none",
-     "paddingLeft": "spacing/component/none",
-     "itemSpacing": "spacing/component/none",
-     "topLeftRadius": "shape/radius/md",
-     "topRightRadius": "shape/radius/md",
-     "bottomLeftRadius": "shape/radius/md",
-     "bottomRightRadius": "shape/radius/md"
-    },
-    "radius": 8,
-    "fills": [
-     {
-      "c": "#ffffff",
-      "v": "palette/background/surface"
-     }
-    ],
-    "stroke": {
-     "w": 0.6000000238418579,
-     "align": "INSIDE"
-    },
-    "c": [
-     {
-      "n": "icon-slot (swap Icon= variant)",
-      "t": "INSTANCE",
-      "w": 16,
-      "h": 16,
-      "x": 4,
-      "y": 4,
-      "sizing": "FIXED/FIXED",
-      "main": "heart"
-     },
-     {
-      "n": "focus-ring",
-      "t": "RECTANGLE",
+    {
+      "name": "State=focus, Size=md",
+      "id": "60635:912741",
+      "props": {
+        "State": "focus",
+        "Size": "md"
+      },
+      "tree": {
+        "n": "State=focus, Size=md",
+        "t": "COMPONENT",
+        "w": 40,
+        "h": 40,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 0,
+          "main": "CENTER",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/none",
+          "paddingRight": "spacing/component/none",
+          "paddingBottom": "spacing/component/none",
+          "paddingLeft": "spacing/component/none",
+          "itemSpacing": "spacing/component/none",
+          "topLeftRadius": "shape/radius/sm",
+          "topRightRadius": "shape/radius/sm",
+          "bottomLeftRadius": "shape/radius/sm",
+          "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "icon-slot (swap Icon= variant)",
+            "t": "INSTANCE",
+            "w": 24,
+            "h": 24,
+            "x": 8,
+            "y": 8,
+            "sizing": "FIXED/FIXED",
+            "main": "heart"
+          },
+          {
+            "n": "focus-ring",
+            "t": "RECTANGLE",
+            "w": 48,
+            "h": 48,
+            "x": -4,
+            "y": -4,
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "bound": {
+              "topLeftRadius": "shape/radius/md",
+              "topRightRadius": "shape/radius/md",
+              "bottomLeftRadius": "shape/radius/md",
+              "bottomRightRadius": "shape/radius/md"
+            },
+            "radius": 8,
+            "strokes": [
+              {
+                "c": "#1450d2",
+                "v": "palette/border/focus"
+              }
+            ],
+            "stroke": {
+              "w": 2,
+              "align": "INSIDE"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "docs": null,
+  "renderOverflow": {
+    "State=focus, Size=xs": {
+      "dx": -4,
+      "dy": -4,
       "w": 32,
-      "h": 32,
-      "x": -4,
-      "y": -4,
-      "sizing": "FIXED/FIXED",
-      "abs": true,
-      "bound": {
-       "topLeftRadius": "shape/radius/md",
-       "topRightRadius": "shape/radius/md",
-       "bottomLeftRadius": "shape/radius/md",
-       "bottomRightRadius": "shape/radius/md"
-      },
-      "radius": 8,
-      "strokes": [
-       {
-        "c": "#1450d2",
-        "v": "palette/border/focus"
-       }
-      ],
-      "stroke": {
-       "w": 2,
-       "align": "INSIDE"
-      }
-     }
-    ]
-   }
-  },
-  {
-   "name": "State=focus, Size=md",
-   "id": "60635:912741",
-   "props": {
-    "State": "focus",
-    "Size": "md"
-   },
-   "tree": {
-    "n": "State=focus, Size=md",
-    "t": "COMPONENT",
-    "w": 40,
-    "h": 40,
-    "layout": {
-     "mode": "HORIZONTAL",
-     "pad": [
-      0,
-      0,
-      0,
-      0
-     ],
-     "gap": 0,
-     "main": "CENTER",
-     "cross": "CENTER"
+      "h": 32
     },
-    "sizing": "FIXED/FIXED",
-    "bound": {
-     "paddingTop": "spacing/component/none",
-     "paddingRight": "spacing/component/none",
-     "paddingBottom": "spacing/component/none",
-     "paddingLeft": "spacing/component/none",
-     "itemSpacing": "spacing/component/none",
-     "topLeftRadius": "shape/radius/md",
-     "topRightRadius": "shape/radius/md",
-     "bottomLeftRadius": "shape/radius/md",
-     "bottomRightRadius": "shape/radius/md"
+    "State=focus, Size=sm": {
+      "dx": -4,
+      "dy": -4,
+      "w": 40,
+      "h": 40
     },
-    "radius": 8,
-    "fills": [
-     {
-      "c": "#ffffff",
-      "v": "palette/background/surface"
-     }
-    ],
-    "stroke": {
-     "w": 1,
-     "align": "INSIDE"
-    },
-    "c": [
-     {
-      "n": "icon-slot (swap Icon= variant)",
-      "t": "INSTANCE",
-      "w": 24,
-      "h": 24,
-      "x": 8,
-      "y": 8,
-      "sizing": "FIXED/FIXED",
-      "main": "heart"
-     },
-     {
-      "n": "focus-ring",
-      "t": "RECTANGLE",
+    "State=focus, Size=md": {
+      "dx": -4,
+      "dy": -4,
       "w": 48,
-      "h": 48,
-      "x": -4,
-      "y": -4,
-      "sizing": "FIXED/FIXED",
-      "abs": true,
-      "bound": {
-       "topLeftRadius": "shape/radius/md",
-       "topRightRadius": "shape/radius/md",
-       "bottomLeftRadius": "shape/radius/md",
-       "bottomRightRadius": "shape/radius/md"
-      },
-      "radius": 8,
-      "strokes": [
-       {
-        "c": "#1450d2",
-        "v": "palette/border/focus"
-       }
-      ],
-      "stroke": {
-       "w": 2,
-       "align": "INSIDE"
-      }
-     }
-    ]
-   }
+      "h": 48
+    }
   }
- ],
- "docs": null,
- "renderOverflow": {
-  "State=focus, Size=sm": {
-   "dx": -4,
-   "dy": -4,
-   "w": 32,
-   "h": 32
-  },
-  "State=focus, Size=md": {
-   "dx": -4,
-   "dy": -4,
-   "w": 48,
-   "h": 48
-  }
- }
 }

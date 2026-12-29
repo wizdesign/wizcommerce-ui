@@ -6,12 +6,21 @@ import { color, corner, ease, focusRing, insideStroke, omitProps } from "../them
 
 import type { WizNavIconButtonProps } from "./WizNavIconButton.types";
 
+type Size = "xs" | "sm" | "md";
+
+// Figma Size: box, icon, corner and focus-ring radius (one step up from the corner).
+const SIZES = {
+  xs: { box: 24, icon: 16, r: "xs", ring: "sm" },
+  sm: { box: 32, icon: 24, r: "xs", ring: "sm" },
+  md: { box: 40, icon: 24, r: "sm", ring: "md" },
+} as const;
+
 const Root = styled("button", { shouldForwardProp: omitProps("size", "on") })<{
-  size: "sm" | "md";
+  size: Size;
   on: boolean;
 }>(({ theme, size, on }) => ({
   ...(on ? insideStroke(theme, "border/bold") : { position: "relative" }),
-  ...focusRing(theme, { radius: "md" }),
+  ...focusRing(theme, { radius: SIZES[size].ring }),
   appearance: "none",
   border: 0,
   margin: 0,
@@ -21,9 +30,9 @@ const Root = styled("button", { shouldForwardProp: omitProps("size", "on") })<{
   alignItems: "center",
   justifyContent: "center",
   flexShrink: 0,
-  width: size === "md" ? 40 : 24,
-  height: size === "md" ? 40 : 24,
-  borderRadius: corner(theme, "md"),
+  width: SIZES[size].box,
+  height: SIZES[size].box,
+  borderRadius: corner(theme, SIZES[size].r),
   color: color(theme, "icon/primary"),
   background: color(theme, on ? "background/selected" : "background/surface"),
   transition: ease(theme, "background-color"),
@@ -38,9 +47,10 @@ const Root = styled("button", { shouldForwardProp: omitProps("size", "on") })<{
 /** Icon button for navbars and toolbars. Name it with aria-label. */
 export const WizNavIconButton = forwardRef<HTMLButtonElement, WizNavIconButtonProps>(
   function WizNavIconButton(
-    { icon: Icon, size = "md", active, type = "button", ...rest },
+    { icon: Icon, size: sizeProp = "md", active, type = "button", ...rest },
     ref,
   ) {
+    const size: Size = sizeProp in SIZES ? sizeProp : "md";
     return (
       <Root
         ref={ref}
@@ -50,7 +60,7 @@ export const WizNavIconButton = forwardRef<HTMLButtonElement, WizNavIconButtonPr
         aria-pressed={active}
         {...rest}
       >
-        <Icon size={size === "md" ? 24 : 16} />
+        <Icon size={SIZES[size].icon} />
       </Root>
     );
   },
