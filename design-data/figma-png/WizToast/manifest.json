@@ -1,0 +1,38 @@
+[
+  {
+    "variant": "Type=Error, Platform=Web",
+    "nodeId": "59850:358",
+    "file": "type-error-platform-web.png",
+    "story": {
+      "title": "Molecules/WizToast/Figma variants",
+      "name": "Type=Error, Platform=Web"
+    }
+  },
+  {
+    "variant": "Type=Error, Platform=Mobile",
+    "nodeId": "59850:409",
+    "file": "type-error-platform-mobile.png",
+    "story": {
+      "title": "Molecules/WizToast/Figma variants",
+      "name": "Type=Error, Platform=Mobile"
+    }
+  },
+  {
+    "variant": "Type=Success, Platform=Web",
+    "nodeId": "59850:434",
+    "file": "type-success-platform-web.png",
+    "story": {
+      "title": "Molecules/WizToast/Figma variants",
+      "name": "Type=Success, Platform=Web"
+    }
+  },
+  {
+    "variant": "Type=Success, Platform=Mobile",
+    "nodeId": "59850:386",
+    "file": "type-success-platform-mobile.png",
+    "story": {
+      "title": "Molecules/WizToast/Figma variants",
+      "name": "Type=Success, Platform=Mobile"
+    }
+  }
+]

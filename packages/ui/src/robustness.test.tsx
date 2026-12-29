@@ -26,6 +26,7 @@ import {
   WizStatusIcon,
   WizStepperDot,
   WizTimelineStep,
+  WizToast,
   WizTooltip,
 } from "./index";
 
@@ -104,6 +105,7 @@ const cases: [string, ReactElement][] = [
       <WizTimelineStep position={bad} label="Shipped" />
     </ol>,
   ],
+  ["WizToast", <WizToast type={bad} platform={bad} message="Saved." />],
   [
     "WizTooltip",
     <WizTooltip text="Hint" size={bad} open>
