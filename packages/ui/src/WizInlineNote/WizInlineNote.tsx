@@ -10,9 +10,9 @@ import {
   focusRing,
   insideStroke,
   omitProps,
+  space,
   textStyle,
   visuallyHidden,
-  wizSpace,
 } from "../theme";
 import { WizButton } from "../WizButton";
 import type { WizInlineNoteProps } from "./WizInlineNote.types";
@@ -27,19 +27,19 @@ const Root = styled("div", { shouldForwardProp: omitProps("kind", "open") })<{
   kind: Kind;
   open: boolean;
 }>(({ theme, kind, open }) => {
-  const s = wizSpace;
+  const xs = space(theme, "desktop", "component/xs");
+  const sm = space(theme, "desktop", "component/sm");
+  const lg = space(theme, "desktop", "component/lg");
   const alert = kind === "alert";
   return {
     ...insideStroke(theme, alert ? "warning/light" : "border/hairline"),
     display: "flex",
     alignItems: open ? "flex-start" : "center",
-    gap: open ? 0 : s(2),
+    gap: open ? 0 : sm,
     boxSizing: "border-box",
     width: "100%",
     minHeight: 40,
-    padding: alert
-      ? `${s(2)} ${s(4)}`
-      : `${open ? s(2) : s(1)} ${s(2)} ${open ? s(2) : s(1)} ${s(4)}`,
+    padding: alert ? `${sm} ${lg}` : `${open ? sm : xs} ${sm} ${open ? sm : xs} ${lg}`,
     background: color(theme, alert ? "warning/bg" : "background/surface"),
     "& .sr": visuallyHidden,
     "& .lead > svg": {
@@ -50,23 +50,23 @@ const Root = styled("div", { shouldForwardProp: omitProps("kind", "open") })<{
 });
 
 const Content = styled("div", { shouldForwardProp: omitProps("open") })<{ open: boolean }>(
-  ({ open }) => ({
+  ({ theme, open }) => ({
     display: "flex",
     flex: "1 1 auto",
     minWidth: 0,
     alignItems: open ? "flex-start" : "center",
-    gap: wizSpace(2),
+    gap: space(theme, "desktop", "component/sm"),
   }),
 );
 
 const Body = styled("div", { shouldForwardProp: omitProps("open") })<{ open: boolean }>(
-  ({ open }) => ({
+  ({ theme, open }) => ({
     display: "flex",
     flex: "1 1 auto",
     minWidth: 0,
     flexDirection: open ? "column" : "row",
     alignItems: open ? "flex-start" : "center",
-    gap: wizSpace(open ? 1 : 2),
+    gap: space(theme, "desktop", open ? "component/xs" : "component/sm"),
   }),
 );
 
