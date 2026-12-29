@@ -1,0 +1,29 @@
+[
+  {
+    "variant": "State=Inline",
+    "nodeId": "54503:111881",
+    "file": "state-inline.png",
+    "story": {
+      "title": "Molecules/WizSelectionBar/Figma variants",
+      "name": "State=Inline"
+    }
+  },
+  {
+    "variant": "State=Web",
+    "nodeId": "55557:352464",
+    "file": "state-web.png",
+    "story": {
+      "title": "Molecules/WizSelectionBar/Figma variants",
+      "name": "State=Web"
+    }
+  },
+  {
+    "variant": "State=Mobile",
+    "nodeId": "55600:29336",
+    "file": "state-mobile.png",
+    "story": {
+      "title": "Molecules/WizSelectionBar/Figma variants",
+      "name": "State=Mobile"
+    }
+  }
+]

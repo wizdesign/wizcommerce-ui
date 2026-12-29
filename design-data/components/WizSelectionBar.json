@@ -1,0 +1,80 @@
+{
+ "name": "WizSelectionBar",
+ "id": "55557:352526",
+ "page": "55557:352527",
+ "docsId": "60103:663704",
+ "description": "Bulk-selection bar shown once rows or cards are selected. Web (64, table header), Inline (48, tinted, inside lists) and Mobile (64, compact). Count is a text property; actions are nested WizButtons.",
+ "defs": {
+  "Count · Inline": {
+   "type": "TEXT",
+   "default": "4 products selected"
+  },
+  "Count": {
+   "type": "TEXT",
+   "default": "2 selected"
+  },
+  "State": {
+   "type": "VARIANT",
+   "default": "Web",
+   "options": [
+    "Inline",
+    "Web",
+    "Mobile"
+   ]
+  }
+ },
+ "renderOverflow": {
+  "State=Web": {
+   "dx": -40,
+   "dy": -24,
+   "w": 680,
+   "h": 144
+  },
+  "State=Mobile": {
+   "dx": -40,
+   "dy": -24,
+   "w": 442,
+   "h": 144
+  }
+ },
+ "spec": {
+  "Web": "600×64 hug, padding 12/24, space-between, background/surface, border/hairline inside 1, radius 8, elevation/5. Left: Count Text/MD/Semibold text/primary, gap 12, WizDivider vertical 1×24, WizButton tertiary md 'Clear Selection' (no icon). Right gap 12: WizButton secondary md 'Cancel', WizButton primary md 'Add to cart' + chevron-down right.",
+  "Inline": "560×48 fixed, padding 12/16, space-between, primary/bg, radius 8, no stroke/shadow. Left gap 8: check icon 16 icon/primary, Count Text/SM/Medium text/primary. Right: WizButton tertiary md 'Clear Selection' + square-x left (primary/text, Text/SM/Medium).",
+  "Mobile": "362×64 hug, padding 12/12/12/20, surface, hairline, radius 8, elevation/5. Count Text/MD/Semibold; right gap 8: WizButton primary md 'Add to cart' + chevron-down, WizNavIconButton md 'Dismiss button' with x icon (icon/primary)."
+ },
+ "variants": [
+  {
+   "name": "State=Inline",
+   "id": "54503:111881",
+   "props": {
+    "State": "Inline"
+   },
+   "tree": {
+    "w": 560,
+    "h": 48
+   }
+  },
+  {
+   "name": "State=Web",
+   "id": "55557:352464",
+   "props": {
+    "State": "Web"
+   },
+   "tree": {
+    "w": 600,
+    "h": 64
+   }
+  },
+  {
+   "name": "State=Mobile",
+   "id": "55600:29336",
+   "props": {
+    "State": "Mobile"
+   },
+   "tree": {
+    "w": 362,
+    "h": 64
+   }
+  }
+ ]
+}

@@ -29,6 +29,7 @@ export * from "./WizNavIconButton";
 export * from "./WizProgressBar";
 export * from "./WizQuantityStepper";
 export * from "./WizRadio";
+export * from "./WizSelectionBar";
 export * from "./WizSearchBar";
 export * from "./WizSearchFilter";
 export * from "./WizSizePill";

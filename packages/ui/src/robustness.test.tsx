@@ -18,6 +18,7 @@ import {
   WizDropdownMenu,
   WizMenuItem,
   WizProgressBar,
+  WizSelectionBar,
   WizMultiCartButton,
   WizViewToggle,
   WizQuantityStepper,
@@ -63,6 +64,7 @@ const cases: [string, ReactElement][] = [
     </MenuList>,
   ],
   ["WizProgressBar", <WizProgressBar value={50} variant={bad} size={bad} aria-label="Done" />],
+  ["WizSelectionBar", <WizSelectionBar layout={bad} count={Number.NaN} />],
   [
     "WizViewToggle",
     <WizViewToggle
