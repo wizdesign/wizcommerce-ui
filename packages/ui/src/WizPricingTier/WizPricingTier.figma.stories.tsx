@@ -13,7 +13,7 @@ export default meta;
 export const StateDefault: StoryObj = {
   ...figmaStory(
     mapping,
-    { Range: "1–200", Price: "$12.00", State: "Default" },
+    { Range: "1–200", Price: "$12.00", "First tier": false, State: "Default" },
     { w: 72, h: 58 },
   ),
   name: "State=Default",
@@ -21,7 +21,7 @@ export const StateDefault: StoryObj = {
 export const StateActive: StoryObj = {
   ...figmaStory(
     mapping,
-    { Range: "1–200", Price: "$12.00", State: "Active" },
+    { Range: "1–200", Price: "$12.00", "First tier": false, State: "Active" },
     { w: 75, h: 58 },
   ),
   name: "State=Active",

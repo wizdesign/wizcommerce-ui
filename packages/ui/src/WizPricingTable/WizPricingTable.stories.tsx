@@ -51,6 +51,56 @@ export const Narrow: Story = {
   decorators: [(S) => <div style={{ width: 240 }}>{S()}</div>],
 };
 
+const SIX: [string, string][] = [
+  ["1–24", "$16.00"],
+  ["25–99", "$15.00"],
+  ["100–199", "$13.80"],
+  ["200–399", "$12.60"],
+  ["400–799", "$11.40"],
+  ["800+", "$10.20"],
+];
+
+/**
+ * A phone (375 px, 16 px page margins) with the last of six tiers active. The table scrolls the
+ * active tier into view; the page itself doesn't scroll sideways.
+ */
+export const LastTierOnPhone: Story = {
+  args: { quantity: 900 },
+  parameters: { layout: "fullscreen" },
+  decorators: [
+    (S) => <div style={{ width: 375, padding: 16, boxSizing: "border-box" }}>{S()}</div>,
+  ],
+  render: (args) => (
+    <WizPricingTable {...args}>
+      {SIX.map(([range, price]) => (
+        <WizPricingTier key={range} range={range} price={price} />
+      ))}
+    </WizPricingTable>
+  ),
+};
+
+/**
+ * Labels the table can't read ("1.000–1.999", "1k+") need a `min` on each tier. Without one,
+ * nothing is highlighted and development builds warn.
+ */
+export const WithMin: Story = {
+  args: { quantity: 1500 },
+  render: (args) => (
+    <WizPricingTable {...args}>
+      <WizPricingTier range="1–999" min={1} price="€12,00" />
+      <WizPricingTier range="1.000–1.999" min={1000} price="€11,00" />
+      <WizPricingTier range="2.000+" min={2000} price="€10,00" />
+    </WizPricingTable>
+  ),
+};
+
+/** Tiers as data, e.g. from your own components or a server component. */
+export const TiersProp: Story = {
+  render: (args) => (
+    <WizPricingTable {...args} tiers={TIERS.map(([range, price]) => ({ range, price }))} />
+  ),
+};
+
 /** The quantity changes the Active tier, and a polite live region says "Now $11.40 each". */
 export const FollowsTheQuantity: Story = {
   render: function Render() {

@@ -7,4 +7,9 @@ import type { WizPricingTierProps } from "./WizPricingTier.types";
  * tier: put it inside WizPricingTable, which lays the tiers out as one table. On its own it
  * renders nothing.
  */
-export const WizPricingTier: (props: WizPricingTierProps) => null = () => null;
+const describe: (props: WizPricingTierProps) => null = () => null;
+
+export const WizPricingTier = Object.assign(describe, {
+  /** Lets WizPricingTable recognise a tier even when two copies of this module are loaded. */
+  wizPricingTier: true as const,
+});
