@@ -1,6 +1,6 @@
 # WizFilterDropdown: Figma vs Storybook
 
-11/42 variants match (pixelmatch threshold 0.1, anti-aliasing ignored, max 0.1% differing pixels).
+17/42 variants match (pixelmatch threshold 0.1, anti-aliasing ignored, max 0.1% differing pixels).
 
 | Variant | Result | Differing pixels | Figma size | Story size |
 |---|---|---|---|---|
@@ -40,9 +40,9 @@
 | State=Pressed, Size=lg, Type=Round | ❌ differs | 289 (1.453%) | 226×88 | 226×88 |
 | State=Focus, Size=lg, Type=Round | ❌ differs | 268 (1.065%) | 242×104 | 242×104 |
 | State=Disabled, Size=lg, Type=Round | ❌ differs | 73 (0.367%) | 226×88 | 226×88 |
-| State=Open, Size=sm, Type=Square | ❌ differs | 32696 (3.798%) | 882×976 | 882×976 |
-| State=Open, Size=md, Type=Square | ❌ differs | 32994 (3.771%) | 882×992 | 882×992 |
-| State=Open, Size=lg, Type=Square | ❌ differs | 33029 (3.745%) | 882×1000 | 882×1000 |
-| State=Open, Size=sm, Type=Round | ❌ differs | 32697 (3.798%) | 882×976 | 882×976 |
-| State=Open, Size=md, Type=Round | ❌ differs | 32930 (3.764%) | 882×992 | 882×992 |
-| State=Open, Size=lg, Type=Round | ❌ differs | 32942 (3.735%) | 882×1000 | 882×1000 |
+| State=Open, Size=sm, Type=Square | ✅ match | 462 (0.054%) | 882×976 | 882×976 |
+| State=Open, Size=md, Type=Square | ✅ match | 760 (0.087%) | 882×992 | 882×992 |
+| State=Open, Size=lg, Type=Square | ✅ match | 792 (0.09%) | 882×1000 | 882×1000 |
+| State=Open, Size=sm, Type=Round | ✅ match | 463 (0.054%) | 882×976 | 882×976 |
+| State=Open, Size=md, Type=Round | ✅ match | 697 (0.08%) | 882×992 | 882×992 |
+| State=Open, Size=lg, Type=Round | ✅ match | 708 (0.08%) | 882×1000 | 882×1000 |
