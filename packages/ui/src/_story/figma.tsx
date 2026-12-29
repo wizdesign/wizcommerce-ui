@@ -33,15 +33,27 @@ export interface FigmaSize {
 /** Exactly the Figma frame size, so a size or position mismatch shows up in the pixel diff. */
 export function FigmaFrame({ w, h, outset, children }: FigmaSize & { children: ReactNode }) {
   const o = outset ?? { left: 0, top: 0, right: 0, bottom: 0 };
+  // Chrome snaps a box's position to whole CSS pixels, so a half-pixel outset (Figma's export
+  // of a centred stroke) is padded in whole pixels and the leftover moved with a transform.
+  const fx = o.left - Math.floor(o.left);
+  const fy = o.top - Math.floor(o.top);
   return (
     <div
       data-visual-target
       style={{
         width: "fit-content",
-        padding: `${o.top}px ${o.right}px ${o.bottom}px ${o.left}px`,
+        padding: `${Math.floor(o.top)}px ${o.right + fx}px ${o.bottom + fy}px ${Math.floor(o.left)}px`,
       }}
     >
-      <div style={{ width: w, height: h, display: "flex", alignItems: "flex-start" }}>
+      <div
+        style={{
+          width: w,
+          height: h,
+          display: "flex",
+          alignItems: "flex-start",
+          transform: fx || fy ? `translate(${fx}px, ${fy}px)` : undefined,
+        }}
+      >
         {children}
       </div>
     </div>

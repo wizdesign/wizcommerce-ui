@@ -1,0 +1,4246 @@
+{
+  "name": "WizMetricChip",
+  "id": "54170:418520",
+  "page": "2589:29905",
+  "docsId": "60131:517191",
+  "description": "WizMetricChip — a selectable metric tile for data panels: label, big value and a change line. Square corners by design.\nState: Inactive, Active (selected: background/canvas, orange top bar, label primary/text). Trend: Up (green ↑), Down (red ↓), Neutral (no icon, text/tertiary), Warning (no icon, warning/text). Interaction: Default, Hover (pointer only), Focus.\nText: Label, Value, Change.",
+  "defs": {
+    "Label": {
+      "type": "TEXT",
+      "default": "Gross revenue"
+    },
+    "Value": {
+      "type": "TEXT",
+      "default": "₹1.36M"
+    },
+    "Change": {
+      "type": "TEXT",
+      "default": "+12.4%"
+    },
+    "State": {
+      "type": "VARIANT",
+      "default": "Inactive",
+      "options": [
+        "Inactive",
+        "Active"
+      ]
+    },
+    "Trend": {
+      "type": "VARIANT",
+      "default": "Up",
+      "options": [
+        "Up",
+        "Down",
+        "Neutral",
+        "Warning"
+      ]
+    },
+    "Interaction": {
+      "type": "VARIANT",
+      "default": "Default",
+      "options": [
+        "Default",
+        "Hover",
+        "Focus"
+      ]
+    }
+  },
+  "variants": [
+    {
+      "name": "State=Inactive, Trend=Up, Interaction=Default",
+      "id": "54170:418521",
+      "props": {
+        "State": "Inactive",
+        "Trend": "Up",
+        "Interaction": "Default"
+      },
+      "tree": {
+        "n": "State=Inactive, Trend=Up, Interaction=Default",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 82,
+            "h": 18,
+            "x": 24,
+            "y": 16,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#535251",
+                "v": "palette/text/secondary"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Regular"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 42,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 59,
+            "h": 18,
+            "x": 24,
+            "y": 86,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "w": 12,
+                "h": 12,
+                "x": 24,
+                "y": 89,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up",
+                "iconColor": {
+                  "c": "#49a479",
+                  "v": "palette/icon/success"
+                }
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 40,
+                "y": 86,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#146a47",
+                    "v": "palette/success/text"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Inactive, Trend=Up, Interaction=Hover",
+      "id": "60623:449382",
+      "props": {
+        "State": "Inactive",
+        "Trend": "Up",
+        "Interaction": "Hover"
+      },
+      "tree": {
+        "n": "State=Inactive, Trend=Up, Interaction=Hover",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#f0f0ef",
+            "v": "palette/background/hover"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 82,
+            "h": 18,
+            "x": 24,
+            "y": 16,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#535251",
+                "v": "palette/text/secondary"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Regular"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 42,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 59,
+            "h": 18,
+            "x": 24,
+            "y": 86,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "w": 12,
+                "h": 12,
+                "x": 24,
+                "y": 89,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up",
+                "iconColor": {
+                  "c": "#49a479",
+                  "v": "palette/icon/success"
+                }
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 40,
+                "y": 86,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#146a47",
+                    "v": "palette/success/text"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Inactive, Trend=Up, Interaction=Focus",
+      "id": "60623:449392",
+      "props": {
+        "State": "Inactive",
+        "Trend": "Up",
+        "Interaction": "Focus"
+      },
+      "tree": {
+        "n": "State=Inactive, Trend=Up, Interaction=Focus",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 82,
+            "h": 18,
+            "x": 24,
+            "y": 16,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#535251",
+                "v": "palette/text/secondary"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Regular"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 42,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 59,
+            "h": 18,
+            "x": 24,
+            "y": 86,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "w": 12,
+                "h": 12,
+                "x": 24,
+                "y": 89,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up",
+                "iconColor": {
+                  "c": "#49a479",
+                  "v": "palette/icon/success"
+                }
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 40,
+                "y": 86,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#146a47",
+                    "v": "palette/success/text"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          },
+          {
+            "n": "focus-ring",
+            "t": "RECTANGLE",
+            "w": 228,
+            "h": 137,
+            "x": -4,
+            "y": -4,
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "bound": {
+              "topLeftRadius": "shape/radius/xs"
+            },
+            "radius": 2,
+            "strokes": [
+              {
+                "c": "#1450d2",
+                "v": "palette/border/focus"
+              }
+            ],
+            "stroke": {
+              "w": 2,
+              "align": "INSIDE"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Inactive, Trend=Down, Interaction=Default",
+      "id": "60623:449403",
+      "props": {
+        "State": "Inactive",
+        "Trend": "Down",
+        "Interaction": "Default"
+      },
+      "tree": {
+        "n": "State=Inactive, Trend=Down, Interaction=Default",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 82,
+            "h": 18,
+            "x": 24,
+            "y": 16,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#535251",
+                "v": "palette/text/secondary"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Regular"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 42,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 59,
+            "h": 18,
+            "x": 24,
+            "y": 86,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "w": 12,
+                "h": 12,
+                "x": 36,
+                "y": 101,
+                "rotation": 180,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up",
+                "iconColor": {
+                  "c": "#d32020",
+                  "v": "palette/icon/error"
+                }
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 40,
+                "y": 86,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#a81414",
+                    "v": "palette/error/text"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Inactive, Trend=Down, Interaction=Hover",
+      "id": "60623:449417",
+      "props": {
+        "State": "Inactive",
+        "Trend": "Down",
+        "Interaction": "Hover"
+      },
+      "tree": {
+        "n": "State=Inactive, Trend=Down, Interaction=Hover",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#f0f0ef",
+            "v": "palette/background/hover"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 82,
+            "h": 18,
+            "x": 24,
+            "y": 16,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#535251",
+                "v": "palette/text/secondary"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Regular"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 42,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 59,
+            "h": 18,
+            "x": 24,
+            "y": 86,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "w": 12,
+                "h": 12,
+                "x": 36,
+                "y": 101,
+                "rotation": 180,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up",
+                "iconColor": {
+                  "c": "#d32020",
+                  "v": "palette/icon/error"
+                }
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 40,
+                "y": 86,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#a81414",
+                    "v": "palette/error/text"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Inactive, Trend=Down, Interaction=Focus",
+      "id": "60623:449431",
+      "props": {
+        "State": "Inactive",
+        "Trend": "Down",
+        "Interaction": "Focus"
+      },
+      "tree": {
+        "n": "State=Inactive, Trend=Down, Interaction=Focus",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 82,
+            "h": 18,
+            "x": 24,
+            "y": 16,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#535251",
+                "v": "palette/text/secondary"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Regular"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 42,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 59,
+            "h": 18,
+            "x": 24,
+            "y": 86,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "w": 12,
+                "h": 12,
+                "x": 36,
+                "y": 101,
+                "rotation": 180,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up",
+                "iconColor": {
+                  "c": "#d32020",
+                  "v": "palette/icon/error"
+                }
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 40,
+                "y": 86,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#a81414",
+                    "v": "palette/error/text"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          },
+          {
+            "n": "focus-ring",
+            "t": "RECTANGLE",
+            "w": 228,
+            "h": 137,
+            "x": -4,
+            "y": -4,
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "bound": {
+              "topLeftRadius": "shape/radius/xs"
+            },
+            "radius": 2,
+            "strokes": [
+              {
+                "c": "#1450d2",
+                "v": "palette/border/focus"
+              }
+            ],
+            "stroke": {
+              "w": 2,
+              "align": "INSIDE"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Inactive, Trend=Neutral, Interaction=Default",
+      "id": "60623:449446",
+      "props": {
+        "State": "Inactive",
+        "Trend": "Neutral",
+        "Interaction": "Default"
+      },
+      "tree": {
+        "n": "State=Inactive, Trend=Neutral, Interaction=Default",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 82,
+            "h": 18,
+            "x": 24,
+            "y": 16,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#535251",
+                "v": "palette/text/secondary"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Regular"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 42,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 43,
+            "h": 18,
+            "x": 24,
+            "y": 86,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "hidden": true,
+                "w": 12,
+                "h": 12,
+                "x": 24,
+                "y": 89,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up"
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 24,
+                "y": 86,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#6f6f6d",
+                    "v": "palette/text/tertiary"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Inactive, Trend=Neutral, Interaction=Hover",
+      "id": "60623:449456",
+      "props": {
+        "State": "Inactive",
+        "Trend": "Neutral",
+        "Interaction": "Hover"
+      },
+      "tree": {
+        "n": "State=Inactive, Trend=Neutral, Interaction=Hover",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#f0f0ef",
+            "v": "palette/background/hover"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 82,
+            "h": 18,
+            "x": 24,
+            "y": 16,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#535251",
+                "v": "palette/text/secondary"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Regular"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 42,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 43,
+            "h": 18,
+            "x": 24,
+            "y": 86,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "hidden": true,
+                "w": 12,
+                "h": 12,
+                "x": 24,
+                "y": 89,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up"
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 24,
+                "y": 86,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#6f6f6d",
+                    "v": "palette/text/tertiary"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Inactive, Trend=Neutral, Interaction=Focus",
+      "id": "60623:449466",
+      "props": {
+        "State": "Inactive",
+        "Trend": "Neutral",
+        "Interaction": "Focus"
+      },
+      "tree": {
+        "n": "State=Inactive, Trend=Neutral, Interaction=Focus",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 82,
+            "h": 18,
+            "x": 24,
+            "y": 16,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#535251",
+                "v": "palette/text/secondary"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Regular"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 42,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 43,
+            "h": 18,
+            "x": 24,
+            "y": 86,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "hidden": true,
+                "w": 12,
+                "h": 12,
+                "x": 24,
+                "y": 89,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up"
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 24,
+                "y": 86,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#6f6f6d",
+                    "v": "palette/text/tertiary"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          },
+          {
+            "n": "focus-ring",
+            "t": "RECTANGLE",
+            "w": 228,
+            "h": 137,
+            "x": -4,
+            "y": -4,
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "bound": {
+              "topLeftRadius": "shape/radius/xs"
+            },
+            "radius": 2,
+            "strokes": [
+              {
+                "c": "#1450d2",
+                "v": "palette/border/focus"
+              }
+            ],
+            "stroke": {
+              "w": 2,
+              "align": "INSIDE"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Inactive, Trend=Warning, Interaction=Default",
+      "id": "60623:449477",
+      "props": {
+        "State": "Inactive",
+        "Trend": "Warning",
+        "Interaction": "Default"
+      },
+      "tree": {
+        "n": "State=Inactive, Trend=Warning, Interaction=Default",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 82,
+            "h": 18,
+            "x": 24,
+            "y": 16,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#535251",
+                "v": "palette/text/secondary"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Regular"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 42,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 43,
+            "h": 18,
+            "x": 24,
+            "y": 86,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "hidden": true,
+                "w": 12,
+                "h": 12,
+                "x": 24,
+                "y": 89,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up"
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 24,
+                "y": 86,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#7a5500",
+                    "v": "palette/warning/text"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Inactive, Trend=Warning, Interaction=Hover",
+      "id": "60623:449487",
+      "props": {
+        "State": "Inactive",
+        "Trend": "Warning",
+        "Interaction": "Hover"
+      },
+      "tree": {
+        "n": "State=Inactive, Trend=Warning, Interaction=Hover",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#f0f0ef",
+            "v": "palette/background/hover"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 82,
+            "h": 18,
+            "x": 24,
+            "y": 16,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#535251",
+                "v": "palette/text/secondary"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Regular"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 42,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 43,
+            "h": 18,
+            "x": 24,
+            "y": 86,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "hidden": true,
+                "w": 12,
+                "h": 12,
+                "x": 24,
+                "y": 89,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up"
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 24,
+                "y": 86,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#7a5500",
+                    "v": "palette/warning/text"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Inactive, Trend=Warning, Interaction=Focus",
+      "id": "60623:449497",
+      "props": {
+        "State": "Inactive",
+        "Trend": "Warning",
+        "Interaction": "Focus"
+      },
+      "tree": {
+        "n": "State=Inactive, Trend=Warning, Interaction=Focus",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 82,
+            "h": 18,
+            "x": 24,
+            "y": 16,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#535251",
+                "v": "palette/text/secondary"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Regular"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 42,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 43,
+            "h": 18,
+            "x": 24,
+            "y": 86,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "hidden": true,
+                "w": 12,
+                "h": 12,
+                "x": 24,
+                "y": 89,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up"
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 24,
+                "y": 86,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#7a5500",
+                    "v": "palette/warning/text"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          },
+          {
+            "n": "focus-ring",
+            "t": "RECTANGLE",
+            "w": 228,
+            "h": 137,
+            "x": -4,
+            "y": -4,
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "bound": {
+              "topLeftRadius": "shape/radius/xs"
+            },
+            "radius": 2,
+            "strokes": [
+              {
+                "c": "#1450d2",
+                "v": "palette/border/focus"
+              }
+            ],
+            "stroke": {
+              "w": 2,
+              "align": "INSIDE"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Active, Trend=Up, Interaction=Default",
+      "id": "54170:418581",
+      "props": {
+        "State": "Active",
+        "Trend": "Up",
+        "Interaction": "Default"
+      },
+      "tree": {
+        "n": "State=Active, Trend=Up, Interaction=Default",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#fafaf9",
+            "v": "palette/background/canvas"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Active bar",
+            "t": "RECTANGLE",
+            "w": 40,
+            "h": 3,
+            "x": 24,
+            "y": 16,
+            "sizing": "FIXED/FIXED",
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#fd691f",
+                "v": "palette/primary/main"
+              }
+            ]
+          },
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 87,
+            "h": 18,
+            "x": 24,
+            "y": 27,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#b94100",
+                "v": "palette/primary/text"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Semibold"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 53,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 59,
+            "h": 18,
+            "x": 24,
+            "y": 97,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "w": 12,
+                "h": 12,
+                "x": 24,
+                "y": 100,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up",
+                "iconColor": {
+                  "c": "#49a479",
+                  "v": "palette/icon/success"
+                }
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 40,
+                "y": 97,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#146a47",
+                    "v": "palette/success/text"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Active, Trend=Up, Interaction=Hover",
+      "id": "60623:449508",
+      "props": {
+        "State": "Active",
+        "Trend": "Up",
+        "Interaction": "Hover"
+      },
+      "tree": {
+        "n": "State=Active, Trend=Up, Interaction=Hover",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#f0f0ef",
+            "v": "palette/background/hover"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Active bar",
+            "t": "RECTANGLE",
+            "w": 40,
+            "h": 3,
+            "x": 24,
+            "y": 16,
+            "sizing": "FIXED/FIXED",
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#fd691f",
+                "v": "palette/primary/main"
+              }
+            ]
+          },
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 87,
+            "h": 18,
+            "x": 24,
+            "y": 27,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#b94100",
+                "v": "palette/primary/text"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Semibold"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 53,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 59,
+            "h": 18,
+            "x": 24,
+            "y": 97,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "w": 12,
+                "h": 12,
+                "x": 24,
+                "y": 100,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up",
+                "iconColor": {
+                  "c": "#49a479",
+                  "v": "palette/icon/success"
+                }
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 40,
+                "y": 97,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#146a47",
+                    "v": "palette/success/text"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Active, Trend=Up, Interaction=Focus",
+      "id": "60623:449519",
+      "props": {
+        "State": "Active",
+        "Trend": "Up",
+        "Interaction": "Focus"
+      },
+      "tree": {
+        "n": "State=Active, Trend=Up, Interaction=Focus",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#fafaf9",
+            "v": "palette/background/canvas"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Active bar",
+            "t": "RECTANGLE",
+            "w": 40,
+            "h": 3,
+            "x": 24,
+            "y": 16,
+            "sizing": "FIXED/FIXED",
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#fd691f",
+                "v": "palette/primary/main"
+              }
+            ]
+          },
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 87,
+            "h": 18,
+            "x": 24,
+            "y": 27,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#b94100",
+                "v": "palette/primary/text"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Semibold"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 53,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 59,
+            "h": 18,
+            "x": 24,
+            "y": 97,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "w": 12,
+                "h": 12,
+                "x": 24,
+                "y": 100,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up",
+                "iconColor": {
+                  "c": "#49a479",
+                  "v": "palette/icon/success"
+                }
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 40,
+                "y": 97,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#146a47",
+                    "v": "palette/success/text"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          },
+          {
+            "n": "focus-ring",
+            "t": "RECTANGLE",
+            "w": 228,
+            "h": 137,
+            "x": -4,
+            "y": -4,
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "bound": {
+              "topLeftRadius": "shape/radius/xs"
+            },
+            "radius": 2,
+            "strokes": [
+              {
+                "c": "#1450d2",
+                "v": "palette/border/focus"
+              }
+            ],
+            "stroke": {
+              "w": 2,
+              "align": "INSIDE"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Active, Trend=Down, Interaction=Default",
+      "id": "60623:449531",
+      "props": {
+        "State": "Active",
+        "Trend": "Down",
+        "Interaction": "Default"
+      },
+      "tree": {
+        "n": "State=Active, Trend=Down, Interaction=Default",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#fafaf9",
+            "v": "palette/background/canvas"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Active bar",
+            "t": "RECTANGLE",
+            "w": 40,
+            "h": 3,
+            "x": 24,
+            "y": 16,
+            "sizing": "FIXED/FIXED",
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#fd691f",
+                "v": "palette/primary/main"
+              }
+            ]
+          },
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 87,
+            "h": 18,
+            "x": 24,
+            "y": 27,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#b94100",
+                "v": "palette/primary/text"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Semibold"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 53,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 59,
+            "h": 18,
+            "x": 24,
+            "y": 97,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "w": 12,
+                "h": 12,
+                "x": 36,
+                "y": 112,
+                "rotation": 180,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up",
+                "iconColor": {
+                  "c": "#d32020",
+                  "v": "palette/icon/error"
+                }
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 40,
+                "y": 97,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#a81414",
+                    "v": "palette/error/text"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Active, Trend=Down, Interaction=Hover",
+      "id": "60623:449546",
+      "props": {
+        "State": "Active",
+        "Trend": "Down",
+        "Interaction": "Hover"
+      },
+      "tree": {
+        "n": "State=Active, Trend=Down, Interaction=Hover",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#f0f0ef",
+            "v": "palette/background/hover"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Active bar",
+            "t": "RECTANGLE",
+            "w": 40,
+            "h": 3,
+            "x": 24,
+            "y": 16,
+            "sizing": "FIXED/FIXED",
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#fd691f",
+                "v": "palette/primary/main"
+              }
+            ]
+          },
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 87,
+            "h": 18,
+            "x": 24,
+            "y": 27,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#b94100",
+                "v": "palette/primary/text"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Semibold"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 53,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 59,
+            "h": 18,
+            "x": 24,
+            "y": 97,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "w": 12,
+                "h": 12,
+                "x": 36,
+                "y": 112,
+                "rotation": 180,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up",
+                "iconColor": {
+                  "c": "#d32020",
+                  "v": "palette/icon/error"
+                }
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 40,
+                "y": 97,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#a81414",
+                    "v": "palette/error/text"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Active, Trend=Down, Interaction=Focus",
+      "id": "60623:449561",
+      "props": {
+        "State": "Active",
+        "Trend": "Down",
+        "Interaction": "Focus"
+      },
+      "tree": {
+        "n": "State=Active, Trend=Down, Interaction=Focus",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#fafaf9",
+            "v": "palette/background/canvas"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Active bar",
+            "t": "RECTANGLE",
+            "w": 40,
+            "h": 3,
+            "x": 24,
+            "y": 16,
+            "sizing": "FIXED/FIXED",
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#fd691f",
+                "v": "palette/primary/main"
+              }
+            ]
+          },
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 87,
+            "h": 18,
+            "x": 24,
+            "y": 27,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#b94100",
+                "v": "palette/primary/text"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Semibold"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 53,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 59,
+            "h": 18,
+            "x": 24,
+            "y": 97,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "w": 12,
+                "h": 12,
+                "x": 36,
+                "y": 112,
+                "rotation": 180,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up",
+                "iconColor": {
+                  "c": "#d32020",
+                  "v": "palette/icon/error"
+                }
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 40,
+                "y": 97,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#a81414",
+                    "v": "palette/error/text"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          },
+          {
+            "n": "focus-ring",
+            "t": "RECTANGLE",
+            "w": 228,
+            "h": 137,
+            "x": -4,
+            "y": -4,
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "bound": {
+              "topLeftRadius": "shape/radius/xs"
+            },
+            "radius": 2,
+            "strokes": [
+              {
+                "c": "#1450d2",
+                "v": "palette/border/focus"
+              }
+            ],
+            "stroke": {
+              "w": 2,
+              "align": "INSIDE"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Active, Trend=Neutral, Interaction=Default",
+      "id": "60623:449577",
+      "props": {
+        "State": "Active",
+        "Trend": "Neutral",
+        "Interaction": "Default"
+      },
+      "tree": {
+        "n": "State=Active, Trend=Neutral, Interaction=Default",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#fafaf9",
+            "v": "palette/background/canvas"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Active bar",
+            "t": "RECTANGLE",
+            "w": 40,
+            "h": 3,
+            "x": 24,
+            "y": 16,
+            "sizing": "FIXED/FIXED",
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#fd691f",
+                "v": "palette/primary/main"
+              }
+            ]
+          },
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 87,
+            "h": 18,
+            "x": 24,
+            "y": 27,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#b94100",
+                "v": "palette/primary/text"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Semibold"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 53,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 43,
+            "h": 18,
+            "x": 24,
+            "y": 97,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "hidden": true,
+                "w": 12,
+                "h": 12,
+                "x": 24,
+                "y": 100,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up"
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 24,
+                "y": 97,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#6f6f6d",
+                    "v": "palette/text/tertiary"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Active, Trend=Neutral, Interaction=Hover",
+      "id": "60623:449588",
+      "props": {
+        "State": "Active",
+        "Trend": "Neutral",
+        "Interaction": "Hover"
+      },
+      "tree": {
+        "n": "State=Active, Trend=Neutral, Interaction=Hover",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#f0f0ef",
+            "v": "palette/background/hover"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Active bar",
+            "t": "RECTANGLE",
+            "w": 40,
+            "h": 3,
+            "x": 24,
+            "y": 16,
+            "sizing": "FIXED/FIXED",
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#fd691f",
+                "v": "palette/primary/main"
+              }
+            ]
+          },
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 87,
+            "h": 18,
+            "x": 24,
+            "y": 27,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#b94100",
+                "v": "palette/primary/text"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Semibold"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 53,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 43,
+            "h": 18,
+            "x": 24,
+            "y": 97,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "hidden": true,
+                "w": 12,
+                "h": 12,
+                "x": 24,
+                "y": 100,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up"
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 24,
+                "y": 97,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#6f6f6d",
+                    "v": "palette/text/tertiary"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Active, Trend=Neutral, Interaction=Focus",
+      "id": "60623:449599",
+      "props": {
+        "State": "Active",
+        "Trend": "Neutral",
+        "Interaction": "Focus"
+      },
+      "tree": {
+        "n": "State=Active, Trend=Neutral, Interaction=Focus",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#fafaf9",
+            "v": "palette/background/canvas"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Active bar",
+            "t": "RECTANGLE",
+            "w": 40,
+            "h": 3,
+            "x": 24,
+            "y": 16,
+            "sizing": "FIXED/FIXED",
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#fd691f",
+                "v": "palette/primary/main"
+              }
+            ]
+          },
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 87,
+            "h": 18,
+            "x": 24,
+            "y": 27,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#b94100",
+                "v": "palette/primary/text"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Semibold"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 53,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 43,
+            "h": 18,
+            "x": 24,
+            "y": 97,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "hidden": true,
+                "w": 12,
+                "h": 12,
+                "x": 24,
+                "y": 100,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up"
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 24,
+                "y": 97,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#6f6f6d",
+                    "v": "palette/text/tertiary"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          },
+          {
+            "n": "focus-ring",
+            "t": "RECTANGLE",
+            "w": 228,
+            "h": 137,
+            "x": -4,
+            "y": -4,
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "bound": {
+              "topLeftRadius": "shape/radius/xs"
+            },
+            "radius": 2,
+            "strokes": [
+              {
+                "c": "#1450d2",
+                "v": "palette/border/focus"
+              }
+            ],
+            "stroke": {
+              "w": 2,
+              "align": "INSIDE"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Active, Trend=Warning, Interaction=Default",
+      "id": "60623:449611",
+      "props": {
+        "State": "Active",
+        "Trend": "Warning",
+        "Interaction": "Default"
+      },
+      "tree": {
+        "n": "State=Active, Trend=Warning, Interaction=Default",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#fafaf9",
+            "v": "palette/background/canvas"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Active bar",
+            "t": "RECTANGLE",
+            "w": 40,
+            "h": 3,
+            "x": 24,
+            "y": 16,
+            "sizing": "FIXED/FIXED",
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#fd691f",
+                "v": "palette/primary/main"
+              }
+            ]
+          },
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 87,
+            "h": 18,
+            "x": 24,
+            "y": 27,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#b94100",
+                "v": "palette/primary/text"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Semibold"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 53,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 43,
+            "h": 18,
+            "x": 24,
+            "y": 97,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "hidden": true,
+                "w": 12,
+                "h": 12,
+                "x": 24,
+                "y": 100,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up"
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 24,
+                "y": 97,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#7a5500",
+                    "v": "palette/warning/text"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Active, Trend=Warning, Interaction=Hover",
+      "id": "60623:449622",
+      "props": {
+        "State": "Active",
+        "Trend": "Warning",
+        "Interaction": "Hover"
+      },
+      "tree": {
+        "n": "State=Active, Trend=Warning, Interaction=Hover",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#f0f0ef",
+            "v": "palette/background/hover"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Active bar",
+            "t": "RECTANGLE",
+            "w": 40,
+            "h": 3,
+            "x": 24,
+            "y": 16,
+            "sizing": "FIXED/FIXED",
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#fd691f",
+                "v": "palette/primary/main"
+              }
+            ]
+          },
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 87,
+            "h": 18,
+            "x": 24,
+            "y": 27,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#b94100",
+                "v": "palette/primary/text"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Semibold"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 53,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 43,
+            "h": 18,
+            "x": 24,
+            "y": 97,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "hidden": true,
+                "w": 12,
+                "h": 12,
+                "x": 24,
+                "y": 100,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up"
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 24,
+                "y": 97,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#7a5500",
+                    "v": "palette/warning/text"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Active, Trend=Warning, Interaction=Focus",
+      "id": "60623:449633",
+      "props": {
+        "State": "Active",
+        "Trend": "Warning",
+        "Interaction": "Focus"
+      },
+      "tree": {
+        "n": "State=Active, Trend=Warning, Interaction=Focus",
+        "t": "COMPONENT",
+        "w": 220,
+        "h": 129,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            24,
+            16,
+            24
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/FIXED",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/xl",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/xl",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/none"
+        },
+        "fills": [
+          {
+            "c": "#fafaf9",
+            "v": "palette/background/canvas"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "CENTER"
+        },
+        "c": [
+          {
+            "n": "Active bar",
+            "t": "RECTANGLE",
+            "w": 40,
+            "h": 3,
+            "x": 24,
+            "y": 16,
+            "sizing": "FIXED/FIXED",
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#fd691f",
+                "v": "palette/primary/main"
+              }
+            ]
+          },
+          {
+            "n": "Label",
+            "t": "TEXT",
+            "w": 87,
+            "h": 18,
+            "x": 24,
+            "y": 27,
+            "props": {
+              "characters": "Label"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#b94100",
+                "v": "palette/primary/text"
+              }
+            ],
+            "text": "Gross revenue",
+            "style": "Text/XS/Semibold"
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 67,
+            "h": 36,
+            "x": 24,
+            "y": 53,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹1.36M",
+            "style": "Text/XL/Semibold"
+          },
+          {
+            "n": "Change",
+            "t": "FRAME",
+            "w": 43,
+            "h": 18,
+            "x": 24,
+            "y": 97,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "c": [
+              {
+                "n": "Trend icon",
+                "t": "INSTANCE",
+                "hidden": true,
+                "w": 12,
+                "h": 12,
+                "x": 24,
+                "y": 100,
+                "sizing": "FIXED/FIXED",
+                "main": "arrow-up"
+              },
+              {
+                "n": "Change text",
+                "t": "TEXT",
+                "w": 43,
+                "h": 18,
+                "x": 24,
+                "y": 97,
+                "props": {
+                  "characters": "Change"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#7a5500",
+                    "v": "palette/warning/text"
+                  }
+                ],
+                "text": "+12.4%",
+                "style": "Text/XS/Medium"
+              }
+            ]
+          },
+          {
+            "n": "focus-ring",
+            "t": "RECTANGLE",
+            "w": 228,
+            "h": 137,
+            "x": -4,
+            "y": -4,
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "bound": {
+              "topLeftRadius": "shape/radius/xs"
+            },
+            "radius": 2,
+            "strokes": [
+              {
+                "c": "#1450d2",
+                "v": "palette/border/focus"
+              }
+            ],
+            "stroke": {
+              "w": 2,
+              "align": "INSIDE"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "renderOverflow": {
+    "State=Inactive, Trend=Up, Interaction=Default": {
+      "dx": -0.5,
+      "dy": -0.5,
+      "w": 221,
+      "h": 130
+    },
+    "State=Inactive, Trend=Up, Interaction=Hover": {
+      "dx": -0.5,
+      "dy": -0.5,
+      "w": 221,
+      "h": 130
+    },
+    "State=Inactive, Trend=Up, Interaction=Focus": {
+      "dx": -4,
+      "dy": -4,
+      "w": 228,
+      "h": 137
+    },
+    "State=Inactive, Trend=Down, Interaction=Default": {
+      "dx": -0.5,
+      "dy": -0.5,
+      "w": 221,
+      "h": 130
+    },
+    "State=Inactive, Trend=Down, Interaction=Hover": {
+      "dx": -0.5,
+      "dy": -0.5,
+      "w": 221,
+      "h": 130
+    },
+    "State=Inactive, Trend=Down, Interaction=Focus": {
+      "dx": -4,
+      "dy": -4,
+      "w": 228,
+      "h": 137
+    },
+    "State=Inactive, Trend=Neutral, Interaction=Default": {
+      "dx": -0.5,
+      "dy": -0.5,
+      "w": 221,
+      "h": 130
+    },
+    "State=Inactive, Trend=Neutral, Interaction=Hover": {
+      "dx": -0.5,
+      "dy": -0.5,
+      "w": 221,
+      "h": 130
+    },
+    "State=Inactive, Trend=Neutral, Interaction=Focus": {
+      "dx": -4,
+      "dy": -4,
+      "w": 228,
+      "h": 137
+    },
+    "State=Inactive, Trend=Warning, Interaction=Default": {
+      "dx": -0.5,
+      "dy": -0.5,
+      "w": 221,
+      "h": 130
+    },
+    "State=Inactive, Trend=Warning, Interaction=Hover": {
+      "dx": -0.5,
+      "dy": -0.5,
+      "w": 221,
+      "h": 130
+    },
+    "State=Inactive, Trend=Warning, Interaction=Focus": {
+      "dx": -4,
+      "dy": -4,
+      "w": 228,
+      "h": 137
+    },
+    "State=Active, Trend=Up, Interaction=Default": {
+      "dx": -0.5,
+      "dy": -0.5,
+      "w": 221,
+      "h": 130
+    },
+    "State=Active, Trend=Up, Interaction=Hover": {
+      "dx": -0.5,
+      "dy": -0.5,
+      "w": 221,
+      "h": 130
+    },
+    "State=Active, Trend=Up, Interaction=Focus": {
+      "dx": -4,
+      "dy": -4,
+      "w": 228,
+      "h": 137
+    },
+    "State=Active, Trend=Down, Interaction=Default": {
+      "dx": -0.5,
+      "dy": -0.5,
+      "w": 221,
+      "h": 130
+    },
+    "State=Active, Trend=Down, Interaction=Hover": {
+      "dx": -0.5,
+      "dy": -0.5,
+      "w": 221,
+      "h": 130
+    },
+    "State=Active, Trend=Down, Interaction=Focus": {
+      "dx": -4,
+      "dy": -4,
+      "w": 228,
+      "h": 137
+    },
+    "State=Active, Trend=Neutral, Interaction=Default": {
+      "dx": -0.5,
+      "dy": -0.5,
+      "w": 221,
+      "h": 130
+    },
+    "State=Active, Trend=Neutral, Interaction=Hover": {
+      "dx": -0.5,
+      "dy": -0.5,
+      "w": 221,
+      "h": 130
+    },
+    "State=Active, Trend=Neutral, Interaction=Focus": {
+      "dx": -4,
+      "dy": -4,
+      "w": 228,
+      "h": 137
+    },
+    "State=Active, Trend=Warning, Interaction=Default": {
+      "dx": -0.5,
+      "dy": -0.5,
+      "w": 221,
+      "h": 130
+    },
+    "State=Active, Trend=Warning, Interaction=Hover": {
+      "dx": -0.5,
+      "dy": -0.5,
+      "w": 221,
+      "h": 130
+    },
+    "State=Active, Trend=Warning, Interaction=Focus": {
+      "dx": -4,
+      "dy": -4,
+      "w": 228,
+      "h": 137
+    }
+  }
+}
