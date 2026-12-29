@@ -25,3 +25,14 @@ export const Toolbar: StoryObj<typeof WizNavIconButton> = {
     </nav>
   ),
 };
+
+/** Figma Size: xs 24 px (16 px icon), sm 32 px and md 40 px (24 px icons). */
+export const Sizes: StoryObj<typeof WizNavIconButton> = {
+  render: () => (
+    <div style={{ display: "flex", gap: 8, alignItems: "center" }}>
+      <WizNavIconButton icon={HeartIcon} aria-label="Wishlist, extra small" size="xs" />
+      <WizNavIconButton icon={HeartIcon} aria-label="Wishlist, small" size="sm" />
+      <WizNavIconButton icon={HeartIcon} aria-label="Wishlist, medium" size="md" />
+    </div>
+  ),
+};
