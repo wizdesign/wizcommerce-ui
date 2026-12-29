@@ -30,6 +30,8 @@ describe("WizStatTile", () => {
     const list = screen.getByRole("list", { name: "Orders by status" });
     const items = within(list).getAllByRole("listitem");
     expect(items).toHaveLength(3);
+    // Explicit, so Safari keeps the list (and its name) despite list-style: none.
+    expect(list).toHaveAttribute("role", "list");
     expect(items[0]).toHaveTextContent("Completed, 39");
   });
 });

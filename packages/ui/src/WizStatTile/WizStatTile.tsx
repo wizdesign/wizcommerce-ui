@@ -105,7 +105,9 @@ const Group = styled("ul")(({ theme }) => ({
 export const WizStatTileGroup = forwardRef<HTMLUListElement, WizStatTileGroupProps>(
   function WizStatTileGroup({ label, children, ...rest }, ref) {
     return (
-      <Group ref={ref} aria-label={label} {...rest}>
+      // role="list" isn't redundant: Safari with VoiceOver drops list semantics from a <ul> with
+      // list-style: none, and with them the list's name. Keep it.
+      <Group ref={ref} role="list" aria-label={label} {...rest}>
         <InGroup.Provider value>{children}</InGroup.Provider>
       </Group>
     );
