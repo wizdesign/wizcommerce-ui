@@ -72,6 +72,7 @@ export const WizActionChip = forwardRef<HTMLButtonElement, WizActionChipProps>(
   function WizActionChip(
     {
       action,
+      icon,
       label,
       size = "sm",
       selected,
@@ -84,6 +85,7 @@ export const WizActionChip = forwardRef<HTMLButtonElement, WizActionChipProps>(
     ref,
   ) {
     const a = ACTION[action] ?? ACTION["view-similar"];
+    const Icon = icon ?? a.Icon;
     const text = label ?? a.label;
     return (
       <Root
@@ -96,7 +98,7 @@ export const WizActionChip = forwardRef<HTMLButtonElement, WizActionChipProps>(
         aria-label={iconOnly ? text : undefined}
         {...rest}
       >
-        {iconOnly || leadingIcon ? <a.Icon size={16} /> : null}
+        {iconOnly || leadingIcon ? <Icon size={16} /> : null}
         {iconOnly ? null : text}
         {!iconOnly && trailingIcon ? <ChevronDownIcon size={16} /> : null}
       </Root>

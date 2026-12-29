@@ -10,6 +10,7 @@ import {
   WizBadge,
   WizButton,
   WizCardBrand,
+  WizCustomerCard,
   WizFilterTree,
   WizGraphLines,
   WizGroupHeader,
@@ -92,6 +93,18 @@ const cases: [string, ReactElement][] = [
   ["WizGroupHeader", <WizGroupHeader label="Today" count={bad} headingLevel={bad} />],
   ["WizSearchBar", <WizSearchBar placeholder="Search" size={bad} />],
   ["WizSearchFilter", <WizSearchFilter filtersApplied={-3} placeholder="Search" />],
+  [
+    "WizCustomerCard",
+    <WizCustomerCard
+      name="Brass House Traders"
+      badge="Customer"
+      badgeColor={bad}
+      avatarColor={bad}
+      headingLevel={bad}
+      onCart={() => {}}
+      onView={() => {}}
+    />,
+  ],
   ["WizMultiCartButton", <WizMultiCartButton count={-1} />],
   ["WizStatusIcon", <WizStatusIcon state={bad} />],
   ["WizStepperDot", <WizStepperDot state={bad} color={bad} />],
