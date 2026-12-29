@@ -5,7 +5,7 @@ import { figmaStory } from "../_story/figma";
 import mapping from "./WizImage.figma";
 
 const PHOTO = "/figma-assets/wiz-image-photo.jpg";
-const LOGO = "/figma-assets/wiz-image-logo.png";
+const LOGO = "/figma-assets/wiz-image-sample-logo.png";
 
 const meta: Meta<typeof WizImage> = {
   title: "Atoms/WizImage",

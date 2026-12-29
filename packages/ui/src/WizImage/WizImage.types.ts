@@ -23,7 +23,10 @@ export interface WizImageProps extends Omit<HTMLAttributes<HTMLSpanElement>, "ch
   border?: boolean;
   /** Figma `Empty`: show the empty state even with a `src`. */
   empty?: boolean;
-  /** What screen readers hear for the empty state. Default "Image unavailable". */
+  /**
+   * What screen readers hear for the empty state. Default "Image unavailable". Not announced
+   * when `alt` is `""`: a decorative image stays silent with or without its picture.
+   */
   emptyLabel?: string;
   /** Passed to the `<img>`, e.g. `loading="lazy"`, `srcSet`, `sizes`. */
   imgProps?: Omit<ImgHTMLAttributes<HTMLImageElement>, "src" | "alt">;

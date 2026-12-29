@@ -17,7 +17,9 @@ const mapping: FigmaMapping = {
     return (
       <WizImage
         type={TYPE[String(p.Type)] ?? "row"}
-        src={logo ? "/figma-assets/wiz-image-logo.png" : "/figma-assets/wiz-image-photo.jpg"}
+        src={
+          logo ? "/figma-assets/wiz-image-sample-logo.png" : "/figma-assets/wiz-image-photo.jpg"
+        }
         alt={logo ? "Brand logo" : "Pendant lamp"}
         fit={logo ? "contain" : "cover"}
         empty={p.Empty === true}

@@ -68,7 +68,12 @@ export const WizImage = forwardRef<HTMLSpanElement, WizImageProps>(function WizI
       size={size}
       fit={fit === "contain" ? "contain" : "cover"}
       border={border}
-      {...(showImage ? {} : { role: "img", "aria-label": emptyLabel })}
+      {...(showImage
+        ? {}
+        : alt === ""
+          ? // Decorative (the name is written beside it): stay silent, like an <img alt="">.
+            { "aria-hidden": true }
+          : { role: "img", "aria-label": emptyLabel })}
       {...rest}
     >
       {showImage ? (

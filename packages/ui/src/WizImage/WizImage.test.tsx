@@ -27,6 +27,15 @@ describe("WizImage", () => {
     rerender(<WizImage src="/lamp.jpg" alt="Lamp" />);
     expect(screen.getByRole("img", { name: "Lamp" })).toHaveAttribute("src", "/lamp.jpg");
   });
+  it("keeps a decorative empty state silent, with no image or a failed one", () => {
+    const { container, rerender } = render(<WizImage alt="" />);
+    expect(screen.queryByRole("img")).toBeNull();
+    expect(container.firstElementChild).toHaveAttribute("aria-hidden", "true");
+    rerender(<WizImage src="/missing.jpg" alt="" />);
+    fireEvent.error(container.querySelector("img")!);
+    expect(screen.queryByRole("img")).toBeNull();
+    expect(container.firstElementChild).toHaveAttribute("aria-hidden", "true");
+  });
   it("forces the empty state and takes a custom label", () => {
     render(<WizImage src="/lamp.jpg" alt="Lamp" empty emptyLabel="No photo yet" />);
     expect(screen.getByRole("img", { name: "No photo yet" })).toBeInTheDocument();
