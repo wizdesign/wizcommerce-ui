@@ -19,9 +19,9 @@ import {
   insideStroke,
   omitProps,
   shadow,
+  space,
   textStyle,
   visuallyHidden,
-  wizSpace,
 } from "../theme";
 import { WizButton } from "../WizButton";
 import { WizDivider } from "../WizDivider";
@@ -35,13 +35,13 @@ const Root = styled("div", { shouldForwardProp: omitProps("layout") })<{
   display: "flex",
   alignItems: "center",
   justifyContent: "space-between",
-  gap: wizSpace(4),
+  gap: space(theme, "desktop", "component/lg"),
   borderRadius: corner(theme, "md"),
   color: c(theme, "text/primary"),
   ...(layout === "inline"
     ? {
         height: 48,
-        padding: `0 ${wizSpace(4)}`,
+        padding: `0 ${space(theme, "desktop", "component/lg")}`,
         background: c(theme, "primary/bg"),
       }
     : {
@@ -49,15 +49,16 @@ const Root = styled("div", { shouldForwardProp: omitProps("layout") })<{
         minHeight: 64,
         padding:
           layout === "web"
-            ? `${wizSpace(3)} ${wizSpace(6)}`
-            : `${wizSpace(3)} ${wizSpace(3)} ${wizSpace(3)} ${wizSpace(5)}`,
+            ? `${space(theme, "desktop", "component/md")} ${space(theme, "desktop", "component/xl")}`
+            : // Figma's Mobile bar uses the mobile density: component/xl is 20 px there.
+              `${space(theme, "mobile", "component/md")} ${space(theme, "mobile", "component/md")} ${space(theme, "mobile", "component/md")} ${space(theme, "mobile", "component/xl")}`,
         background: c(theme, "background/surface"),
         boxShadow: shadow(theme, "5"),
       }),
   "& .info": {
     display: "flex",
     alignItems: "center",
-    gap: wizSpace(layout === "inline" ? 2 : 3),
+    gap: space(theme, "desktop", layout === "inline" ? "component/sm" : "component/md"),
     minWidth: 0,
   },
   "& .info > hr": { height: 24, alignSelf: "center" },
@@ -73,7 +74,7 @@ const Root = styled("div", { shouldForwardProp: omitProps("layout") })<{
     display: "flex",
     alignItems: "center",
     flexShrink: 0,
-    gap: wizSpace(layout === "web" ? 3 : 2),
+    gap: space(theme, "desktop", layout === "web" ? "component/md" : "component/sm"),
   },
 }));
 
