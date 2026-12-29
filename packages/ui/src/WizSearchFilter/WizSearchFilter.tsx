@@ -3,7 +3,7 @@
 import { forwardRef, useId, useState } from "react";
 import { styled } from "@mui/material/styles";
 import { FilterIcon } from "@wizdesign/icons/FilterIcon";
-import { color as c, wizSpace } from "../theme";
+import { color as c, space } from "../theme";
 import { WizDropdownMenu } from "../WizDropdownMenu";
 import type { WizFilterDropdownOpenReason } from "../WizFilterDropdown";
 import { WizNavIconButton } from "../WizNavIconButton";
@@ -13,7 +13,7 @@ import type { WizSearchFilterProps } from "./WizSearchFilter.types";
 const Root = styled("div")(({ theme }) => ({
   display: "flex",
   alignItems: "center",
-  gap: wizSpace(1),
+  gap: space(theme, "desktop", "component/xs"),
   minWidth: 0,
   // The bar fills; the button keeps 32 px.
   "& > .bar": { flex: "1 1 auto", minWidth: 0 },

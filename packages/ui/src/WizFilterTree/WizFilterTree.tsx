@@ -10,14 +10,14 @@ import {
   type MouseEvent,
 } from "react";
 import { styled } from "@mui/material/styles";
-import { space, wizSpace } from "../theme";
+import { space } from "../theme";
 import { WizTreeNode } from "../WizTreeNode";
 import type { WizFilterTreeItem, WizFilterTreeProps } from "./WizFilterTree.types";
 
 const Box = styled("div")(({ theme }) => ({
   display: "flex",
   flexDirection: "column",
-  gap: wizSpace(3),
+  gap: space(theme, "desktop", "component/md"),
   width: "100%",
   boxSizing: "border-box",
   padding: space(theme, "desktop", "component/lg"),

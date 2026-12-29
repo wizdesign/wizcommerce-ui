@@ -13,7 +13,6 @@ import {
   space,
   textStyle,
   useDensity,
-  wizSpace,
 } from "../theme";
 import { WizDivider } from "../WizDivider";
 import type { WizAccordionProps } from "./WizAccordion.types";
@@ -28,7 +27,9 @@ const Root = styled("div", { shouldForwardProp: omitProps("open") })<{ open: boo
     boxSizing: "border-box",
     padding: `${space(theme, "desktop", "component/sm")} 0`,
     // Figma: 12 between title bar, content and divider when Expanded; 8 to the divider when Collapsed.
-    gap: open ? space(theme, "desktop", "component/md") : wizSpace(2),
+    gap: open
+      ? space(theme, "desktop", "component/md")
+      : space(theme, "desktop", "component/sm"),
     "& .content[hidden]": { display: "none" },
   }),
 );
@@ -42,7 +43,7 @@ const Bar = styled("div", { shouldForwardProp: omitProps("hoverable") })<{
   position: "relative",
   display: "flex",
   alignItems: "center",
-  gap: wizSpace(2),
+  gap: space(theme, "desktop", "component/sm"),
   minWidth: 0,
   borderRadius: corner(theme, "xs"),
   transition: ease(theme, "background-color"),
@@ -61,7 +62,7 @@ const Bar = styled("div", { shouldForwardProp: omitProps("hoverable") })<{
     position: "static",
     display: "flex",
     alignItems: "center",
-    gap: wizSpace(2),
+    gap: space(theme, "desktop", "component/sm"),
     minWidth: 0,
     padding: 0,
     border: 0,

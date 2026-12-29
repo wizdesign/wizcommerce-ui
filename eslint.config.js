@@ -3,6 +3,20 @@ import tseslint from "typescript-eslint";
 import reactHooks from "eslint-plugin-react-hooks";
 import globals from "globals";
 
+const ICONS_ROOT = {
+  regex: "^@wizdesign/icons$",
+  allowImportNames: ["WizIconComponent", "WizIconProps", "IconName"],
+  message: 'Import single icons from their own entry, e.g. "@wizdesign/icons/CheckIcon".',
+};
+
+// Figma components bind every gap and padding to a semantic token, so components use
+// space(theme, density, "component/…"). wizSpace(n) stays exported for app code.
+const WIZ_SPACE = {
+  name: "../theme",
+  importNames: ["wizSpace"],
+  message: 'Use space(theme, "desktop", "component/…"), the semantic token Figma binds.',
+};
+
 export default tseslint.config(
   {
     ignores: [
@@ -45,19 +59,13 @@ export default tseslint.config(
     files: ["packages/ui/src/Wiz*/**/*.tsx"],
     ignores: ["**/*.stories.tsx", "**/*.test.tsx", "**/*.figma.tsx"],
     rules: {
-      "no-restricted-imports": [
-        "error",
-        {
-          patterns: [
-            {
-              regex: "^@wizdesign/icons$",
-              allowImportNames: ["WizIconComponent", "WizIconProps", "IconName"],
-              message:
-                'Import single icons from their own entry, e.g. "@wizdesign/icons/CheckIcon".',
-            },
-          ],
-        },
-      ],
+      "no-restricted-imports": ["error", { patterns: [ICONS_ROOT], paths: [WIZ_SPACE] }],
     },
+  },
+  {
+    // TODO: remove once WizInput's padding tables move to semantic tokens (with the 20 → 16 px
+    // Filled lg change in #60).
+    files: ["packages/ui/src/WizInput/WizInput.tsx"],
+    rules: { "no-restricted-imports": ["error", { patterns: [ICONS_ROOT] }] },
   },
 );

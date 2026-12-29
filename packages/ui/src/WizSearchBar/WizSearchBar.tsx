@@ -5,16 +5,7 @@ import { styled } from "@mui/material/styles";
 import { SearchIcon } from "@wizdesign/icons/SearchIcon";
 import { XIcon } from "@wizdesign/icons/XIcon";
 import { PhotoSparkIcon } from "@wizdesign/icons/PhotoSparkIcon";
-import {
-  color as c,
-  corner,
-  ease,
-  focusRing,
-  omitProps,
-  space,
-  textStyle,
-  wizSpace,
-} from "../theme";
+import { color as c, corner, ease, focusRing, omitProps, space, textStyle } from "../theme";
 import type { PaletteToken } from "../theme";
 import type { WizSearchBarProps, WizSearchBarSize } from "./WizSearchBar.types";
 
@@ -54,7 +45,7 @@ const Root = styled("div", { shouldForwardProp: omitProps("size", "off") })<{
       minWidth: 0,
       display: "flex",
       alignItems: "center",
-      gap: wizSpace(3),
+      gap: space(theme, "desktop", "component/md"),
     },
     "& .content > svg": {
       flexShrink: 0,

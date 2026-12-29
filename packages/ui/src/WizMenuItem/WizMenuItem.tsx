@@ -5,7 +5,7 @@ import MenuItem from "@mui/material/MenuItem";
 import { styled } from "@mui/material/styles";
 import { CheckIcon } from "@wizdesign/icons/CheckIcon";
 import { ChevronRightIcon } from "@wizdesign/icons/ChevronRightIcon";
-import { color as c, corner, ease, omitProps, textStyle, wizSpace } from "../theme";
+import { color as c, corner, ease, omitProps, space, textStyle } from "../theme";
 import type { PaletteToken } from "../theme";
 import type {
   WizMenuItemLeading,
@@ -29,12 +29,12 @@ const Root = styled(MenuItem, { shouldForwardProp: omitProps("leading", "tone") 
     position: "relative",
     display: "flex",
     alignItems: tile ? "flex-start" : "center",
-    gap: wizSpace(6),
+    gap: space(theme, "desktop", "component/xl"),
     minHeight: 0,
     width: "100%",
     padding: tile
-      ? wizSpace(3)
-      : `${leading === "checkbox" ? wizSpace(3) : wizSpace(2)} ${wizSpace(4)}`,
+      ? space(theme, "desktop", "component/md")
+      : `${leading === "checkbox" ? space(theme, "desktop", "component/md") : space(theme, "desktop", "component/sm")} ${space(theme, "desktop", "component/lg")}`,
     background: "transparent",
     color: tok(danger ? "error/main" : "text/primary"),
     whiteSpace: "normal",
@@ -62,14 +62,17 @@ const Root = styled(MenuItem, { shouldForwardProp: omitProps("leading", "tone") 
       minWidth: 0,
       display: "flex",
       alignItems: "center",
-      gap: leading === "checkbox" ? wizSpace(1) : wizSpace(3),
+      gap:
+        leading === "checkbox"
+          ? space(theme, "desktop", "component/xs")
+          : space(theme, "desktop", "component/md"),
     },
     "& .text": {
       flex: 1,
       minWidth: 0,
       display: "flex",
       flexDirection: "column",
-      gap: wizSpace(1),
+      gap: space(theme, "desktop", "component/xs"),
     },
     "& .description, & .count": {
       ...textStyle(theme, "Text/XS/Regular"),

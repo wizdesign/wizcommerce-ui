@@ -12,9 +12,9 @@ import {
   ease,
   focusRing,
   omitProps,
+  space,
   textStyle,
   visuallyHidden,
-  wizSpace,
 } from "../theme";
 import type { WizQuantityStepperProps } from "./WizQuantityStepper.types";
 
@@ -120,10 +120,10 @@ const Root = styled("div", { shouldForwardProp: omitProps("size", "shape") })<{
 const ReadOnly = styled("div")(({ theme }) => ({
   display: "inline-flex",
   alignItems: "center",
-  gap: wizSpace(2),
+  gap: space(theme, "desktop", "component/sm"),
   boxSizing: "border-box",
   height: 32,
-  padding: `0 ${wizSpace(6)}`,
+  padding: `0 ${space(theme, "desktop", "component/xl")}`,
   borderRadius: corner(theme, "xs"),
   background: c(theme, "background/muted"),
   verticalAlign: "middle",

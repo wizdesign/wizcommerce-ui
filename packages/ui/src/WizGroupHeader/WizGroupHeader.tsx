@@ -4,7 +4,7 @@ import { forwardRef, useState } from "react";
 import { styled } from "@mui/material/styles";
 import { ChevronDownIcon } from "@wizdesign/icons/ChevronDownIcon";
 import { ChevronRightIcon } from "@wizdesign/icons/ChevronRightIcon";
-import { color as c, ease, focusRing, omitProps, space, textStyle, wizSpace } from "../theme";
+import { color as c, ease, focusRing, omitProps, space, textStyle } from "../theme";
 import { WizBadge } from "../WizBadge";
 import type { WizGroupHeaderProps } from "./WizGroupHeader.types";
 
@@ -24,7 +24,7 @@ const Toggle = styled("button")(({ theme }) => ({
   display: "flex",
   alignItems: "center",
   flex: "1 1 auto",
-  gap: wizSpace(2),
+  gap: space(theme, "desktop", "component/sm"),
   minHeight: 32,
   minWidth: 0,
   boxSizing: "border-box",
