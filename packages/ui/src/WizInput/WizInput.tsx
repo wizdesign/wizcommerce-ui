@@ -2,7 +2,8 @@
 
 import { forwardRef, useId, useImperativeHandle, useRef, type MouseEvent } from "react";
 import { styled, type CSSObject } from "@mui/material/styles";
-import { color as c, corner, ease, omitProps, textStyle, wizSpace } from "../theme";
+import type { SpaceToken } from "@wizdesign/tokens";
+import { color as c, corner, ease, omitProps, space, textStyle } from "../theme";
 import type { PaletteToken, TextStyleName } from "../theme";
 import type {
   WizInputLabelPlacement,
@@ -21,14 +22,22 @@ function pick<T extends string>(value: unknown, options: readonly T[], fallback:
 
 /** Field height, px. */
 const HEIGHT: Record<WizInputSize, number> = { sm: 40, md: 48, lg: 56 };
-/** Label to field and field to helper text, as spacing/n steps. Inline is always spacing/1. */
-const GAP_ABOVE: Record<WizInputSize, number> = { sm: 1, md: 1, lg: 2 };
-/** Icon to text, spacing/n. */
-const GAP_ICON: Record<WizInputSize, number> = { sm: 2, md: 3, lg: 3 };
-/** Padding X, spacing/n. */
-const PAD_X: Record<WizInputVariant, Record<WizInputSize, number>> = {
-  outlined: { sm: 3, md: 3, lg: 3 },
-  filled: { sm: 4, md: 4, lg: 5 },
+/** Label to field and field to helper text. Inline is always component/xs. */
+const GAP_ABOVE: Record<WizInputSize, SpaceToken> = {
+  sm: "component/xs",
+  md: "component/xs",
+  lg: "component/sm",
+};
+/** Icon to text. */
+const GAP_ICON: Record<WizInputSize, SpaceToken> = {
+  sm: "component/sm",
+  md: "component/md",
+  lg: "component/md",
+};
+/** Padding X. */
+const PAD_X: Record<WizInputVariant, Record<WizInputSize, SpaceToken>> = {
+  outlined: { sm: "component/md", md: "component/md", lg: "component/md" },
+  filled: { sm: "component/lg", md: "component/lg", lg: "component/lg" },
 };
 const TEXT: Record<WizInputSize, TextStyleName> = {
   sm: "Text/SM/Regular",
@@ -85,14 +94,15 @@ const Root = styled("div", {
       ? {}
       : { "&:focus-within .label": { color: c(theme, "text/primary") } };
 
+  const s = (token: SpaceToken) => space(theme, "desktop", token);
   return {
     position: "relative",
     display: "flex",
     flexDirection: "column",
-    gap: wizSpace(placement === "above" ? GAP_ABOVE[size] : 1),
+    gap: s(placement === "above" ? GAP_ABOVE[size] : "component/xs"),
     width: "100%",
     minWidth: 0,
-    paddingTop: notch ? wizSpace(2) : 0,
+    paddingTop: notch ? s("component/sm") : 0,
     "& .label": {
       ...textStyle(theme, LABEL[placement][size]),
       color: c(theme, label),
@@ -105,18 +115,18 @@ const Root = styled("div", {
       position: "absolute",
       zIndex: 1,
       top: 0,
-      left: wizSpace(3),
-      maxWidth: `calc(100% - ${wizSpace(6)})`,
-      padding: `0 ${wizSpace(1)}`,
+      left: s("component/md"),
+      maxWidth: `calc(100% - ${s("component/xl")})`,
+      padding: `0 ${s("component/xs")}`,
       background: c(theme, "background/surface"),
     },
     "& .field": {
       position: "relative",
       display: "flex",
       alignItems: "center",
-      gap: wizSpace(GAP_ICON[size]),
+      gap: s(GAP_ICON[size]),
       height: HEIGHT[size],
-      padding: `0 ${wizSpace(PAD_X[variant][size])}`,
+      padding: `0 ${s(PAD_X[variant][size])}`,
       borderRadius: filled
         ? `${corner(theme, "xs")} ${corner(theme, "xs")} 0 0`
         : corner(theme, "xs"),

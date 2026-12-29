@@ -114,11 +114,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -165,11 +165,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -306,11 +306,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -357,11 +357,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -498,11 +498,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -549,11 +549,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -716,11 +716,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -767,11 +767,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -906,11 +906,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -957,11 +957,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -1098,11 +1098,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -1149,11 +1149,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -1290,11 +1290,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -1341,11 +1341,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -1482,11 +1482,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -1533,11 +1533,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -1700,11 +1700,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -1751,11 +1751,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -1890,11 +1890,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -1941,11 +1941,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -2082,11 +2082,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/2"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/sm"
     },
     "c": [
      {
@@ -2133,11 +2133,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -2274,11 +2274,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/2"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/sm"
     },
     "c": [
      {
@@ -2325,11 +2325,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -2466,11 +2466,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/2"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/sm"
     },
     "c": [
      {
@@ -2517,11 +2517,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -2684,11 +2684,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/2"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/sm"
     },
     "c": [
      {
@@ -2735,11 +2735,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -2874,11 +2874,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/2"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/sm"
     },
     "c": [
      {
@@ -2925,11 +2925,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -3066,10 +3066,10 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -3116,11 +3116,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -3267,10 +3267,10 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -3317,11 +3317,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -3468,10 +3468,10 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -3518,11 +3518,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -3695,10 +3695,10 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -3745,11 +3745,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -3894,10 +3894,10 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -3944,11 +3944,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -4095,10 +4095,10 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -4145,11 +4145,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -4296,10 +4296,10 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -4346,11 +4346,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -4497,10 +4497,10 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -4547,11 +4547,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -4724,10 +4724,10 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -4774,11 +4774,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -4923,10 +4923,10 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -4973,11 +4973,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -5124,10 +5124,10 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/2"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/sm"
     },
     "c": [
      {
@@ -5164,9 +5164,9 @@
        "mode": "HORIZONTAL",
        "pad": [
         0,
-        20,
+        16,
         0,
-        20
+        16
        ],
        "gap": 12,
        "main": "CENTER",
@@ -5174,11 +5174,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/5",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/5",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -5232,9 +5232,9 @@
        {
         "n": "Input",
         "t": "TEXT",
-        "w": 240,
+        "w": 248,
         "h": 24,
-        "x": 20,
+        "x": 16,
         "y": 44,
         "props": {
          "characters": "Placeholder"
@@ -5325,10 +5325,10 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/2"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/sm"
     },
     "c": [
      {
@@ -5365,9 +5365,9 @@
        "mode": "HORIZONTAL",
        "pad": [
         0,
-        20,
+        16,
         0,
-        20
+        16
        ],
        "gap": 12,
        "main": "CENTER",
@@ -5375,11 +5375,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/5",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/5",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -5433,9 +5433,9 @@
        {
         "n": "Input",
         "t": "TEXT",
-        "w": 240,
+        "w": 248,
         "h": 24,
-        "x": 20,
+        "x": 16,
         "y": 44,
         "props": {
          "characters": "Value"
@@ -5526,10 +5526,10 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/2"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/sm"
     },
     "c": [
      {
@@ -5566,9 +5566,9 @@
        "mode": "HORIZONTAL",
        "pad": [
         0,
-        20,
+        16,
         0,
-        20
+        16
        ],
        "gap": 12,
        "main": "CENTER",
@@ -5576,11 +5576,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/5",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/5",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -5633,9 +5633,9 @@
        {
         "n": "Input",
         "t": "TEXT",
-        "w": 240,
+        "w": 248,
         "h": 24,
-        "x": 20,
+        "x": 16,
         "y": 44,
         "props": {
          "characters": "Value"
@@ -5753,10 +5753,10 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/2"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/sm"
     },
     "c": [
      {
@@ -5793,9 +5793,9 @@
        "mode": "HORIZONTAL",
        "pad": [
         0,
-        20,
+        16,
         0,
-        20
+        16
        ],
        "gap": 12,
        "main": "CENTER",
@@ -5803,11 +5803,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/5",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/5",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -5861,9 +5861,9 @@
        {
         "n": "Input",
         "t": "TEXT",
-        "w": 240,
+        "w": 248,
         "h": 24,
-        "x": 20,
+        "x": 16,
         "y": 44,
         "props": {
          "characters": "Value"
@@ -5952,10 +5952,10 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/2"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/sm"
     },
     "c": [
      {
@@ -5992,9 +5992,9 @@
        "mode": "HORIZONTAL",
        "pad": [
         0,
-        20,
+        16,
         0,
-        20
+        16
        ],
        "gap": 12,
        "main": "CENTER",
@@ -6002,11 +6002,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/5",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/5",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -6060,9 +6060,9 @@
        {
         "n": "Input",
         "t": "TEXT",
-        "w": 240,
+        "w": 248,
         "h": 24,
-        "x": 20,
+        "x": 16,
         "y": 44,
         "props": {
          "characters": "Value"
@@ -6153,11 +6153,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/2",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/sm",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -6181,11 +6181,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -6378,11 +6378,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/2",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/sm",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -6406,11 +6406,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -6603,11 +6603,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/2",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/sm",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -6631,11 +6631,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -6854,11 +6854,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/2",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/sm",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -6882,11 +6882,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -7078,11 +7078,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/2",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/sm",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -7106,11 +7106,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -7303,11 +7303,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/2",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/sm",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -7331,11 +7331,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -7528,11 +7528,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/2",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/sm",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -7556,11 +7556,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -7753,11 +7753,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/2",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/sm",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -7781,11 +7781,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -8004,11 +8004,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/2",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/sm",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -8032,11 +8032,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -8227,11 +8227,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/2",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/sm",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -8255,11 +8255,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -8452,11 +8452,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/2",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/sm",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -8480,11 +8480,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -8677,11 +8677,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/2",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/sm",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -8705,11 +8705,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -8902,11 +8902,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/2",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/sm",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -8930,11 +8930,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -9153,11 +9153,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/2",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/sm",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -9181,11 +9181,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -9376,11 +9376,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/2",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/sm",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -9404,11 +9404,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -9601,11 +9601,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -9629,11 +9629,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -9706,7 +9706,7 @@
         "sizing": "FILL/HUG",
         "grow": 1,
         "bound": {
-         "itemSpacing": "spacing/0"
+         "itemSpacing": "spacing/component/none"
         },
         "clip": true,
         "c": [
@@ -9830,11 +9830,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -9858,11 +9858,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -9935,7 +9935,7 @@
         "sizing": "FILL/HUG",
         "grow": 1,
         "bound": {
-         "itemSpacing": "spacing/0"
+         "itemSpacing": "spacing/component/none"
         },
         "clip": true,
         "c": [
@@ -10059,11 +10059,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -10087,11 +10087,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -10163,7 +10163,7 @@
         "sizing": "FILL/HUG",
         "grow": 1,
         "bound": {
-         "itemSpacing": "spacing/0"
+         "itemSpacing": "spacing/component/none"
         },
         "clip": true,
         "c": [
@@ -10314,11 +10314,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -10342,11 +10342,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -10419,7 +10419,7 @@
         "sizing": "FILL/HUG",
         "grow": 1,
         "bound": {
-         "itemSpacing": "spacing/0"
+         "itemSpacing": "spacing/component/none"
         },
         "clip": true,
         "c": [
@@ -10541,11 +10541,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -10569,11 +10569,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -10646,7 +10646,7 @@
         "sizing": "FILL/HUG",
         "grow": 1,
         "bound": {
-         "itemSpacing": "spacing/0"
+         "itemSpacing": "spacing/component/none"
         },
         "clip": true,
         "c": [
@@ -10770,11 +10770,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -10798,11 +10798,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -10875,7 +10875,7 @@
         "sizing": "FILL/HUG",
         "grow": 1,
         "bound": {
-         "itemSpacing": "spacing/0"
+         "itemSpacing": "spacing/component/none"
         },
         "clip": true,
         "c": [
@@ -10999,11 +10999,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -11027,11 +11027,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -11104,7 +11104,7 @@
         "sizing": "FILL/HUG",
         "grow": 1,
         "bound": {
-         "itemSpacing": "spacing/0"
+         "itemSpacing": "spacing/component/none"
         },
         "clip": true,
         "c": [
@@ -11228,11 +11228,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -11256,11 +11256,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -11332,7 +11332,7 @@
         "sizing": "FILL/HUG",
         "grow": 1,
         "bound": {
-         "itemSpacing": "spacing/0"
+         "itemSpacing": "spacing/component/none"
         },
         "clip": true,
         "c": [
@@ -11483,11 +11483,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -11511,11 +11511,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -11588,7 +11588,7 @@
         "sizing": "FILL/HUG",
         "grow": 1,
         "bound": {
-         "itemSpacing": "spacing/0"
+         "itemSpacing": "spacing/component/none"
         },
         "clip": true,
         "c": [
@@ -11710,11 +11710,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -11738,11 +11738,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -11815,7 +11815,7 @@
         "sizing": "FILL/HUG",
         "grow": 1,
         "bound": {
-         "itemSpacing": "spacing/0"
+         "itemSpacing": "spacing/component/none"
         },
         "clip": true,
         "c": [
@@ -11939,11 +11939,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -11957,9 +11957,9 @@
        "mode": "HORIZONTAL",
        "pad": [
         0,
-        20,
+        16,
         0,
-        20
+        16
        ],
        "gap": 12,
        "main": "MIN",
@@ -11967,11 +11967,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/5",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/5",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -12025,9 +12025,9 @@
        {
         "n": "Content",
         "t": "FRAME",
-        "w": 240,
+        "w": 248,
         "h": 42,
-        "x": 20,
+        "x": 16,
         "y": 7,
         "layout": {
          "mode": "VERTICAL",
@@ -12044,16 +12044,16 @@
         "sizing": "FILL/HUG",
         "grow": 1,
         "bound": {
-         "itemSpacing": "spacing/0"
+         "itemSpacing": "spacing/component/none"
         },
         "clip": true,
         "c": [
          {
           "n": "Label",
           "t": "TEXT",
-          "w": 240,
+          "w": 248,
           "h": 18,
-          "x": 20,
+          "x": 16,
           "y": 7,
           "props": {
            "visible": "Show label",
@@ -12074,9 +12074,9 @@
          {
           "n": "Input",
           "t": "TEXT",
-          "w": 240,
+          "w": 248,
           "h": 24,
-          "x": 20,
+          "x": 16,
           "y": 25,
           "props": {
            "characters": "Placeholder"
@@ -12168,11 +12168,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -12186,9 +12186,9 @@
        "mode": "HORIZONTAL",
        "pad": [
         0,
-        20,
+        16,
         0,
-        20
+        16
        ],
        "gap": 12,
        "main": "MIN",
@@ -12196,11 +12196,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/5",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/5",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -12254,9 +12254,9 @@
        {
         "n": "Content",
         "t": "FRAME",
-        "w": 240,
+        "w": 248,
         "h": 42,
-        "x": 20,
+        "x": 16,
         "y": 7,
         "layout": {
          "mode": "VERTICAL",
@@ -12273,16 +12273,16 @@
         "sizing": "FILL/HUG",
         "grow": 1,
         "bound": {
-         "itemSpacing": "spacing/0"
+         "itemSpacing": "spacing/component/none"
         },
         "clip": true,
         "c": [
          {
           "n": "Label",
           "t": "TEXT",
-          "w": 240,
+          "w": 248,
           "h": 18,
-          "x": 20,
+          "x": 16,
           "y": 7,
           "props": {
            "visible": "Show label",
@@ -12303,9 +12303,9 @@
          {
           "n": "Input",
           "t": "TEXT",
-          "w": 240,
+          "w": 248,
           "h": 24,
-          "x": 20,
+          "x": 16,
           "y": 25,
           "props": {
            "characters": "Value"
@@ -12397,11 +12397,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -12415,9 +12415,9 @@
        "mode": "HORIZONTAL",
        "pad": [
         0,
-        20,
+        16,
         0,
-        20
+        16
        ],
        "gap": 12,
        "main": "MIN",
@@ -12425,11 +12425,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/5",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/5",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -12482,9 +12482,9 @@
        {
         "n": "Content",
         "t": "FRAME",
-        "w": 240,
+        "w": 248,
         "h": 42,
-        "x": 20,
+        "x": 16,
         "y": 7,
         "layout": {
          "mode": "VERTICAL",
@@ -12501,16 +12501,16 @@
         "sizing": "FILL/HUG",
         "grow": 1,
         "bound": {
-         "itemSpacing": "spacing/0"
+         "itemSpacing": "spacing/component/none"
         },
         "clip": true,
         "c": [
          {
           "n": "Label",
           "t": "TEXT",
-          "w": 240,
+          "w": 248,
           "h": 18,
-          "x": 20,
+          "x": 16,
           "y": 7,
           "props": {
            "visible": "Show label",
@@ -12531,9 +12531,9 @@
          {
           "n": "Input",
           "t": "TEXT",
-          "w": 240,
+          "w": 248,
           "h": 24,
-          "x": 20,
+          "x": 16,
           "y": 25,
           "props": {
            "characters": "Value"
@@ -12652,11 +12652,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -12670,9 +12670,9 @@
        "mode": "HORIZONTAL",
        "pad": [
         0,
-        20,
+        16,
         0,
-        20
+        16
        ],
        "gap": 12,
        "main": "MIN",
@@ -12680,11 +12680,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/5",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/5",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -12738,9 +12738,9 @@
        {
         "n": "Content",
         "t": "FRAME",
-        "w": 240,
+        "w": 248,
         "h": 42,
-        "x": 20,
+        "x": 16,
         "y": 7,
         "layout": {
          "mode": "VERTICAL",
@@ -12757,16 +12757,16 @@
         "sizing": "FILL/HUG",
         "grow": 1,
         "bound": {
-         "itemSpacing": "spacing/0"
+         "itemSpacing": "spacing/component/none"
         },
         "clip": true,
         "c": [
          {
           "n": "Label",
           "t": "TEXT",
-          "w": 240,
+          "w": 248,
           "h": 18,
-          "x": 20,
+          "x": 16,
           "y": 7,
           "props": {
            "visible": "Show label",
@@ -12787,9 +12787,9 @@
          {
           "n": "Input",
           "t": "TEXT",
-          "w": 240,
+          "w": 248,
           "h": 24,
-          "x": 20,
+          "x": 16,
           "y": 25,
           "props": {
            "characters": "Value"
@@ -12879,11 +12879,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -12897,9 +12897,9 @@
        "mode": "HORIZONTAL",
        "pad": [
         0,
-        20,
+        16,
         0,
-        20
+        16
        ],
        "gap": 12,
        "main": "MIN",
@@ -12907,11 +12907,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/5",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/5",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -12965,9 +12965,9 @@
        {
         "n": "Content",
         "t": "FRAME",
-        "w": 240,
+        "w": 248,
         "h": 42,
-        "x": 20,
+        "x": 16,
         "y": 7,
         "layout": {
          "mode": "VERTICAL",
@@ -12984,16 +12984,16 @@
         "sizing": "FILL/HUG",
         "grow": 1,
         "bound": {
-         "itemSpacing": "spacing/0"
+         "itemSpacing": "spacing/component/none"
         },
         "clip": true,
         "c": [
          {
           "n": "Label",
           "t": "TEXT",
-          "w": 240,
+          "w": 248,
           "h": 18,
-          "x": 20,
+          "x": 16,
           "y": 7,
           "props": {
            "visible": "Show label",
@@ -13014,9 +13014,9 @@
          {
           "n": "Input",
           "t": "TEXT",
-          "w": 240,
+          "w": 248,
           "h": 24,
-          "x": 20,
+          "x": 16,
           "y": 25,
           "props": {
            "characters": "Value"
@@ -13108,11 +13108,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -13159,11 +13159,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -13300,11 +13300,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -13351,11 +13351,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -13492,11 +13492,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/2"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/sm"
     },
     "c": [
      {
@@ -13543,11 +13543,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -13684,10 +13684,10 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -13734,11 +13734,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -13885,10 +13885,10 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -13935,11 +13935,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -14086,10 +14086,10 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/2"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/sm"
     },
     "c": [
      {
@@ -14126,9 +14126,9 @@
        "mode": "HORIZONTAL",
        "pad": [
         0,
-        20,
+        16,
         0,
-        20
+        16
        ],
        "gap": 12,
        "main": "CENTER",
@@ -14136,11 +14136,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/5",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/5",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -14194,9 +14194,9 @@
        {
         "n": "Input",
         "t": "TEXT",
-        "w": 240,
+        "w": 248,
         "h": 24,
-        "x": 20,
+        "x": 16,
         "y": 44,
         "props": {
          "characters": "Value"
@@ -14287,11 +14287,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/2",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/sm",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -14315,11 +14315,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -14512,11 +14512,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/2",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/sm",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -14540,11 +14540,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -14737,11 +14737,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/2",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/sm",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -14765,11 +14765,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/3",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/3",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/md",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/md",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/xs",
@@ -14962,11 +14962,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -14990,11 +14990,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/2",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/sm",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -15067,7 +15067,7 @@
         "sizing": "FILL/HUG",
         "grow": 1,
         "bound": {
-         "itemSpacing": "spacing/0"
+         "itemSpacing": "spacing/component/none"
         },
         "clip": true,
         "c": [
@@ -15191,11 +15191,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -15219,11 +15219,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/4",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/4",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -15296,7 +15296,7 @@
         "sizing": "FILL/HUG",
         "grow": 1,
         "bound": {
-         "itemSpacing": "spacing/0"
+         "itemSpacing": "spacing/component/none"
         },
         "clip": true,
         "c": [
@@ -15420,11 +15420,11 @@
     },
     "sizing": "FIXED/HUG",
     "bound": {
-     "paddingTop": "spacing/0",
-     "paddingRight": "spacing/0",
-     "paddingBottom": "spacing/0",
-     "paddingLeft": "spacing/0",
-     "itemSpacing": "spacing/1"
+     "paddingTop": "spacing/component/none",
+     "paddingRight": "spacing/component/none",
+     "paddingBottom": "spacing/component/none",
+     "paddingLeft": "spacing/component/none",
+     "itemSpacing": "spacing/component/xs"
     },
     "c": [
      {
@@ -15438,9 +15438,9 @@
        "mode": "HORIZONTAL",
        "pad": [
         0,
-        20,
+        16,
         0,
-        20
+        16
        ],
        "gap": 12,
        "main": "MIN",
@@ -15448,11 +15448,11 @@
       },
       "sizing": "FILL/FIXED",
       "bound": {
-       "paddingTop": "spacing/0",
-       "paddingRight": "spacing/5",
-       "paddingBottom": "spacing/0",
-       "paddingLeft": "spacing/5",
-       "itemSpacing": "spacing/3",
+       "paddingTop": "spacing/component/none",
+       "paddingRight": "spacing/component/lg",
+       "paddingBottom": "spacing/component/none",
+       "paddingLeft": "spacing/component/lg",
+       "itemSpacing": "spacing/component/md",
        "topLeftRadius": "shape/radius/xs",
        "topRightRadius": "shape/radius/xs",
        "bottomLeftRadius": "shape/radius/none",
@@ -15506,9 +15506,9 @@
        {
         "n": "Content",
         "t": "FRAME",
-        "w": 240,
+        "w": 248,
         "h": 42,
-        "x": 20,
+        "x": 16,
         "y": 7,
         "layout": {
          "mode": "VERTICAL",
@@ -15525,16 +15525,16 @@
         "sizing": "FILL/HUG",
         "grow": 1,
         "bound": {
-         "itemSpacing": "spacing/0"
+         "itemSpacing": "spacing/component/none"
         },
         "clip": true,
         "c": [
          {
           "n": "Label",
           "t": "TEXT",
-          "w": 240,
+          "w": 248,
           "h": 18,
-          "x": 20,
+          "x": 16,
           "y": 7,
           "props": {
            "visible": "Show label",
@@ -15555,9 +15555,9 @@
          {
           "n": "Input",
           "t": "TEXT",
-          "w": 240,
+          "w": 248,
           "h": 24,
-          "x": 20,
+          "x": 16,
           "y": 25,
           "props": {
            "characters": "Value"

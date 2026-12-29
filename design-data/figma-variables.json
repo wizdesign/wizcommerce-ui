@@ -1,5 +1,5 @@
 {
- "extractedAt": "2026-12-14T12:56:21.181Z",
+ "extractedAt": "2026-12-29T08:28:46.735Z",
  "fileKey": "mYoU1DbajxHWwC58oSpPsS",
  "collections": [
   {
@@ -2914,23 +2914,6 @@
      }
     },
     {
-     "id": "VariableID:583:139",
-     "name": "typography/weight/book",
-     "type": "STRING",
-     "scopes": [
-      "FONT_STYLE"
-     ],
-     "description": "font-weight: 300. Use for large display text, decorative contexts.",
-     "codeSyntax": {
-      "WEB": "var(--wc-font-weight-book)"
-     },
-     "values": {
-      "Desktop": "Book",
-      "Mobile": "Book",
-      "Tablet": "Book"
-     }
-    },
-    {
      "id": "VariableID:128:5",
      "name": "typography/family/ui",
      "type": "STRING",
@@ -2945,6 +2928,23 @@
       "Desktop": "General Sans",
       "Mobile": "General Sans",
       "Tablet": "General Sans"
+     }
+    },
+    {
+     "id": "VariableID:583:139",
+     "name": "typography/weight/book",
+     "type": "STRING",
+     "scopes": [
+      "FONT_STYLE"
+     ],
+     "description": "font-weight: 300. Use for large display text, decorative contexts.",
+     "codeSyntax": {
+      "WEB": "var(--wc-font-weight-book)"
+     },
+     "values": {
+      "Desktop": "Book",
+      "Mobile": "Book",
+      "Tablet": "Book"
      }
     },
     {
@@ -3894,7 +3894,7 @@
      "scopes": [
       "GAP"
      ],
-     "description": "Extra-small internal gap (icon+label, chip padding)",
+     "description": "No internal spacing (0). Flush layouts.",
      "codeSyntax": {
       "WEB": "var(--wc-space-component-none)"
      },
@@ -3963,7 +3963,7 @@
      "scopes": [
       "GAP"
      ],
-     "description": "Large component padding (dialog, modal body)",
+     "description": "Medium internal gap (12): between related controls, compact padding.",
      "codeSyntax": {
       "WEB": "var(--wc-space-component-md)"
      },
@@ -4663,6 +4663,52 @@
       "Tablet": 200,
       "Mobile": 200
      }
+    },
+    {
+     "id": "VariableID:61765:10",
+     "name": "spacing/component/2xl",
+     "type": "FLOAT",
+     "scopes": [
+      "GAP"
+     ],
+     "description": "Extra-large internal spacing (32 desktop). E.g. second-level indent in tree rows.",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-component-2xl)"
+     },
+     "values": {
+      "Desktop": {
+       "alias": "spacing/7"
+      },
+      "Tablet": {
+       "alias": "spacing/7"
+      },
+      "Mobile": {
+       "alias": "spacing/7"
+      }
+     }
+    },
+    {
+     "id": "VariableID:61765:11",
+     "name": "spacing/component/3xl",
+     "type": "FLOAT",
+     "scopes": [
+      "GAP"
+     ],
+     "description": "Largest internal spacing (40 desktop). E.g. padding around empty states.",
+     "codeSyntax": {
+      "WEB": "var(--wc-space-component-3xl)"
+     },
+     "values": {
+      "Desktop": {
+       "alias": "spacing/8"
+      },
+      "Tablet": {
+       "alias": "spacing/8"
+      },
+      "Mobile": {
+       "alias": "spacing/8"
+      }
+     }
     }
    ]
   },
@@ -4865,6 +4911,65 @@
      },
      "values": {
       "Value": "200ms"
+     }
+    }
+   ]
+  },
+  {
+   "name": "Icon colour",
+   "modes": [
+    "Primary",
+    "Secondary",
+    "Brand",
+    "Inverse",
+    "Disabled",
+    "Inverse disabled",
+    "Error",
+    "Success",
+    "Warning",
+    "WizPilot"
+   ],
+   "variables": [
+    {
+     "id": "VariableID:61439:3",
+     "name": "icon/current",
+     "type": "COLOR",
+     "scopes": [],
+     "description": "The icon&#39;s current colour, like CSS currentColor. Icons bind their strokes to this; a component sets the Icon colour mode (Primary by default) and every icon inside follows, including after an icon swap. Don&#39;t pick it by hand. Code: currentColor.",
+     "codeSyntax": {
+      "WEB": "currentColor"
+     },
+     "values": {
+      "Primary": {
+       "alias": "palette/icon/primary"
+      },
+      "Secondary": {
+       "alias": "palette/icon/secondary"
+      },
+      "Brand": {
+       "alias": "palette/icon/brand"
+      },
+      "Inverse": {
+       "alias": "palette/icon/inverse"
+      },
+      "Disabled": {
+       "alias": "palette/icon/disabled"
+      },
+      "Inverse disabled": {
+       "alias": "palette/inverse/text-disabled"
+      },
+      "Error": {
+       "alias": "palette/icon/error"
+      },
+      "Success": {
+       "alias": "palette/icon/success"
+      },
+      "Warning": {
+       "alias": "palette/icon/warning"
+      },
+      "WizPilot": {
+       "alias": "palette/secondary/main"
+      }
      }
     }
    ]
