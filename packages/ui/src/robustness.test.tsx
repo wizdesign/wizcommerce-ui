@@ -22,6 +22,7 @@ import {
   WizQuantityStepper,
   WizSearchBar,
   WizSearchFilter,
+  WizMetricChip,
   WizStatusIcon,
   WizStepperDot,
   WizTooltip,
@@ -93,6 +94,7 @@ const cases: [string, ReactElement][] = [
   ["WizSearchBar", <WizSearchBar placeholder="Search" size={bad} />],
   ["WizSearchFilter", <WizSearchFilter filtersApplied={-3} placeholder="Search" />],
   ["WizMultiCartButton", <WizMultiCartButton count={-1} />],
+  ["WizMetricChip", <WizMetricChip label="Revenue" value="1" change="+1%" trend={bad} />],
   ["WizStatusIcon", <WizStatusIcon state={bad} />],
   ["WizStepperDot", <WizStepperDot state={bad} color={bad} />],
   [

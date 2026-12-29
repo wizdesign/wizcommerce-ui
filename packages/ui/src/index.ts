@@ -23,6 +23,7 @@ export * from "./WizGroupHeader";
 export * from "./WizInput";
 export * from "./WizKeyValueRow";
 export * from "./WizMenuItem";
+export * from "./WizMetricChip";
 export * from "./WizModeSwitch";
 export * from "./WizMultiCartButton";
 export * from "./WizNavIconButton";

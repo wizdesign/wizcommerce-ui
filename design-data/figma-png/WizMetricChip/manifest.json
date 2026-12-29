@@ -1,0 +1,218 @@
+[
+  {
+    "variant": "State=Inactive, Trend=Up, Interaction=Default",
+    "nodeId": "54170:418521",
+    "file": "state-inactive-trend-up-interaction-default.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Inactive, Trend=Up, Interaction=Default"
+    }
+  },
+  {
+    "variant": "State=Inactive, Trend=Up, Interaction=Hover",
+    "nodeId": "60623:449382",
+    "file": "state-inactive-trend-up-interaction-hover.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Inactive, Trend=Up, Interaction=Hover"
+    }
+  },
+  {
+    "variant": "State=Inactive, Trend=Up, Interaction=Focus",
+    "nodeId": "60623:449392",
+    "file": "state-inactive-trend-up-interaction-focus.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Inactive, Trend=Up, Interaction=Focus"
+    }
+  },
+  {
+    "variant": "State=Inactive, Trend=Down, Interaction=Default",
+    "nodeId": "60623:449403",
+    "file": "state-inactive-trend-down-interaction-default.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Inactive, Trend=Down, Interaction=Default"
+    }
+  },
+  {
+    "variant": "State=Inactive, Trend=Down, Interaction=Hover",
+    "nodeId": "60623:449417",
+    "file": "state-inactive-trend-down-interaction-hover.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Inactive, Trend=Down, Interaction=Hover"
+    }
+  },
+  {
+    "variant": "State=Inactive, Trend=Down, Interaction=Focus",
+    "nodeId": "60623:449431",
+    "file": "state-inactive-trend-down-interaction-focus.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Inactive, Trend=Down, Interaction=Focus"
+    }
+  },
+  {
+    "variant": "State=Inactive, Trend=Neutral, Interaction=Default",
+    "nodeId": "60623:449446",
+    "file": "state-inactive-trend-neutral-interaction-default.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Inactive, Trend=Neutral, Interaction=Default"
+    }
+  },
+  {
+    "variant": "State=Inactive, Trend=Neutral, Interaction=Hover",
+    "nodeId": "60623:449456",
+    "file": "state-inactive-trend-neutral-interaction-hover.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Inactive, Trend=Neutral, Interaction=Hover"
+    }
+  },
+  {
+    "variant": "State=Inactive, Trend=Neutral, Interaction=Focus",
+    "nodeId": "60623:449466",
+    "file": "state-inactive-trend-neutral-interaction-focus.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Inactive, Trend=Neutral, Interaction=Focus"
+    }
+  },
+  {
+    "variant": "State=Inactive, Trend=Warning, Interaction=Default",
+    "nodeId": "60623:449477",
+    "file": "state-inactive-trend-warning-interaction-default.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Inactive, Trend=Warning, Interaction=Default"
+    }
+  },
+  {
+    "variant": "State=Inactive, Trend=Warning, Interaction=Hover",
+    "nodeId": "60623:449487",
+    "file": "state-inactive-trend-warning-interaction-hover.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Inactive, Trend=Warning, Interaction=Hover"
+    }
+  },
+  {
+    "variant": "State=Inactive, Trend=Warning, Interaction=Focus",
+    "nodeId": "60623:449497",
+    "file": "state-inactive-trend-warning-interaction-focus.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Inactive, Trend=Warning, Interaction=Focus"
+    }
+  },
+  {
+    "variant": "State=Active, Trend=Up, Interaction=Default",
+    "nodeId": "54170:418581",
+    "file": "state-active-trend-up-interaction-default.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Active, Trend=Up, Interaction=Default"
+    }
+  },
+  {
+    "variant": "State=Active, Trend=Up, Interaction=Hover",
+    "nodeId": "60623:449508",
+    "file": "state-active-trend-up-interaction-hover.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Active, Trend=Up, Interaction=Hover"
+    }
+  },
+  {
+    "variant": "State=Active, Trend=Up, Interaction=Focus",
+    "nodeId": "60623:449519",
+    "file": "state-active-trend-up-interaction-focus.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Active, Trend=Up, Interaction=Focus"
+    }
+  },
+  {
+    "variant": "State=Active, Trend=Down, Interaction=Default",
+    "nodeId": "60623:449531",
+    "file": "state-active-trend-down-interaction-default.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Active, Trend=Down, Interaction=Default"
+    }
+  },
+  {
+    "variant": "State=Active, Trend=Down, Interaction=Hover",
+    "nodeId": "60623:449546",
+    "file": "state-active-trend-down-interaction-hover.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Active, Trend=Down, Interaction=Hover"
+    }
+  },
+  {
+    "variant": "State=Active, Trend=Down, Interaction=Focus",
+    "nodeId": "60623:449561",
+    "file": "state-active-trend-down-interaction-focus.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Active, Trend=Down, Interaction=Focus"
+    }
+  },
+  {
+    "variant": "State=Active, Trend=Neutral, Interaction=Default",
+    "nodeId": "60623:449577",
+    "file": "state-active-trend-neutral-interaction-default.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Active, Trend=Neutral, Interaction=Default"
+    }
+  },
+  {
+    "variant": "State=Active, Trend=Neutral, Interaction=Hover",
+    "nodeId": "60623:449588",
+    "file": "state-active-trend-neutral-interaction-hover.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Active, Trend=Neutral, Interaction=Hover"
+    }
+  },
+  {
+    "variant": "State=Active, Trend=Neutral, Interaction=Focus",
+    "nodeId": "60623:449599",
+    "file": "state-active-trend-neutral-interaction-focus.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Active, Trend=Neutral, Interaction=Focus"
+    }
+  },
+  {
+    "variant": "State=Active, Trend=Warning, Interaction=Default",
+    "nodeId": "60623:449611",
+    "file": "state-active-trend-warning-interaction-default.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Active, Trend=Warning, Interaction=Default"
+    }
+  },
+  {
+    "variant": "State=Active, Trend=Warning, Interaction=Hover",
+    "nodeId": "60623:449622",
+    "file": "state-active-trend-warning-interaction-hover.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Active, Trend=Warning, Interaction=Hover"
+    }
+  },
+  {
+    "variant": "State=Active, Trend=Warning, Interaction=Focus",
+    "nodeId": "60623:449633",
+    "file": "state-active-trend-warning-interaction-focus.png",
+    "story": {
+      "title": "Molecules/WizMetricChip/Figma variants",
+      "name": "State=Active, Trend=Warning, Interaction=Focus"
+    }
+  }
+]
