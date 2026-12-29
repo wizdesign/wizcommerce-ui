@@ -5,8 +5,9 @@ export interface WizPipelineStepperProps extends Omit<
   "children"
 > {
   /**
-   * The pipeline's stage names in order, in Title Case and matching the CRM ("Lead", "Proposal",
-   * "Quote Sent"). Figma draws five to seven; trim from the end, never from the middle.
+   * The pipeline's stage names in order. Our own names are sentence case ("Lead", "Proposal",
+   * "Quote sent"); names from a customer's CRM stay as they typed them. Figma draws five to
+   * seven; trim from the end, never from the middle. Long names wrap in the label.
    */
   stages: string[];
   /** The stage the deal is in, counting from 1. Out-of-range values are clamped. */

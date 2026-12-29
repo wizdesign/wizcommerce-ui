@@ -67,4 +67,9 @@ describe("WizPipelineStepper", () => {
     render(<WizPipelineStepper stages={stages} current={12} />);
     expect(screen.getByText("Current stage: Delivered")).toBeInTheDocument();
   });
+
+  it("keeps list semantics for Safari with role=list", () => {
+    render(<WizPipelineStepper stages={["Lead", "Proposal", "Won"]} current={2} />);
+    expect(screen.getByRole("list", { name: "Pipeline" })).toHaveAttribute("role", "list");
+  });
 });

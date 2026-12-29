@@ -98,7 +98,10 @@ const Label = styled("p", { shouldForwardProp: omitProps("won") })<{ won: boolea
   ({ theme, won }) => ({
     ...textStyle(theme, "Text/SM/Semibold"),
     margin: 0,
-    whiteSpace: "nowrap",
+    // Stage names can come from a customer's CRM, so long ones wrap, centred under the stages.
+    maxWidth: "100%",
+    textAlign: "center",
+    overflowWrap: "anywhere",
     color: color(theme, won ? "success/text" : "text/primary"),
   }),
 );
@@ -165,7 +168,9 @@ export const WizPipelineStepper = forwardRef<HTMLDivElement, WizPipelineStepperP
         ) : (
           <p className="sr">{summary}</p>
         )}
-        <Row size={size} aria-label={label}>
+        {/* role="list" isn't redundant: Safari with VoiceOver drops list semantics from an <ol>
+            with list-style: none, and with them the list's name ("Pipeline"). Keep it. */}
+        <Row size={size} role="list" aria-label={label}>
           {stages.map((stage, i) => {
             const n = i + 1;
             const state = stateOf(n);

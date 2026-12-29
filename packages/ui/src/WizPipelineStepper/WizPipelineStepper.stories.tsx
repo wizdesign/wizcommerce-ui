@@ -49,3 +49,18 @@ export const Wide: Story = {
   args: { current: 5, skipped: [3] },
   parameters: { width: 800 },
 };
+
+/** A long stage name from a customer's CRM wraps, centred, inside a 320 px card. */
+export const LongStageName: Story = {
+  args: {
+    stages: [
+      "Lead",
+      "Qualified",
+      "Waiting on regional buying committee approval",
+      "Proposal",
+      "Won",
+    ],
+    current: 3,
+  },
+  parameters: { width: 320 },
+};
