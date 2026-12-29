@@ -34,7 +34,7 @@ export const TypeNoteExpandedTrue: StoryObj = {
       Type: "Note",
       Expanded: "true",
     },
-    { w: 593, h: 80 },
+    { w: 593, h: 84 },
   ),
   name: "Type=Note, Expanded=true",
 };
@@ -48,7 +48,7 @@ export const TypeAlertExpandedFalse: StoryObj = {
       Type: "Alert",
       Expanded: "false",
     },
-    { w: 593, h: 40 },
+    { w: 593, h: 60 },
   ),
   name: "Type=Alert, Expanded=false",
 };
@@ -62,7 +62,7 @@ export const TypeAlertExpandedTrue: StoryObj = {
       Type: "Alert",
       Expanded: "true",
     },
-    { w: 593, h: 56 },
+    { w: 593, h: 60 },
   ),
   name: "Type=Alert, Expanded=true",
 };

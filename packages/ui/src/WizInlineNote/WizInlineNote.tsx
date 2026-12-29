@@ -1,6 +1,6 @@
 "use client";
 
-import { forwardRef, useState } from "react";
+import { forwardRef, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { styled } from "@mui/material/styles";
 import { AlertTriangleIcon } from "@wizdesign/icons/AlertTriangleIcon";
 import { FileIcon } from "@wizdesign/icons/FileIcon";
@@ -19,10 +19,12 @@ import type { WizInlineNoteProps } from "./WizInlineNote.types";
 
 type Kind = NonNullable<WizInlineNoteProps["type"]>;
 
-// Measured from the Figma variants (53776:42724). Note: 4 / 8 / 4 / 16 collapsed (the 32 px
-// delete button sets the 40 px row), 8 / 8 / 8 / 16 expanded. Alert: 8 / 16 / 8 / 16. Expanded
-// notes put the delete button straight after the text (Figma's 537 px content = no gap), so the
-// wrapped text gets those 8 px back.
+const useIsoLayoutEffect = typeof window === "undefined" ? useEffect : useLayoutEffect;
+
+// Measured from the Figma variants (53776:42724, republished 29 Dec). Nothing moves when a note
+// opens: icon at y 8, first line at y 10, delete button at y 4. Note: 4 / 8 / 4 / 16 collapsed
+// (40 px with the 32 px delete button), 4 / 8 / 8 / 16 open (84 px with two lines). Alert: 8 / 16
+// / 8 / 16 and always wraps (40 px for one line, 60 for two). 8 px before the delete button.
 const Root = styled("div", { shouldForwardProp: omitProps("kind", "open") })<{
   kind: Kind;
   open: boolean;
@@ -34,12 +36,12 @@ const Root = styled("div", { shouldForwardProp: omitProps("kind", "open") })<{
   return {
     ...insideStroke(theme, alert ? "warning/light" : "border/hairline"),
     display: "flex",
-    alignItems: open ? "flex-start" : "center",
-    gap: open ? 0 : sm,
+    alignItems: "flex-start",
+    gap: sm,
     boxSizing: "border-box",
     width: "100%",
     minHeight: 40,
-    padding: alert ? `${sm} ${lg}` : `${open ? sm : xs} ${sm} ${open ? sm : xs} ${lg}`,
+    padding: alert ? `${sm} ${lg}` : `${xs} ${sm} ${open ? sm : xs} ${lg}`,
     background: color(theme, alert ? "warning/bg" : "background/surface"),
     "& .sr": visuallyHidden,
     "& .lead > svg": {
@@ -49,13 +51,15 @@ const Root = styled("div", { shouldForwardProp: omitProps("kind", "open") })<{
   };
 });
 
-const Content = styled("div", { shouldForwardProp: omitProps("open") })<{ open: boolean }>(
-  ({ theme, open }) => ({
+const Content = styled("div", { shouldForwardProp: omitProps("kind") })<{ kind: Kind }>(
+  ({ theme, kind }) => ({
     display: "flex",
     flex: "1 1 auto",
     minWidth: 0,
-    alignItems: open ? "flex-start" : "center",
+    alignItems: "flex-start",
     gap: space(theme, "desktop", "component/sm"),
+    // Notes: the 24 px icon sits 4 px below the delete button's top, as in Figma.
+    paddingTop: kind === "note" ? space(theme, "desktop", "component/xs") : 0,
   }),
 );
 
@@ -67,20 +71,21 @@ const Body = styled("div", { shouldForwardProp: omitProps("open") })<{ open: boo
     flexDirection: open ? "column" : "row",
     alignItems: open ? "flex-start" : "center",
     gap: space(theme, "desktop", open ? "component/xs" : "component/sm"),
+    padding: "2px 0",
   }),
 );
 
 // The whole note is always in the DOM; collapsed, CSS cuts it to one line so screen readers still
-// read all of it.
-const Text = styled("p", { shouldForwardProp: omitProps("open") })<{ open: boolean }>(
-  ({ theme, open }) => ({
+// read all of it. Open notes and alerts keep the line breaks people typed.
+const Text = styled("p", { shouldForwardProp: omitProps("wrap") })<{ wrap: boolean }>(
+  ({ theme, wrap }) => ({
     ...textStyle(theme, "Text/SM/Medium"),
     flex: "1 1 auto",
     minWidth: 0,
     margin: 0,
     color: color(theme, "text/primary"),
-    ...(open
-      ? { overflowWrap: "anywhere" }
+    ...(wrap
+      ? { overflowWrap: "anywhere", whiteSpace: "pre-line" }
       : { overflow: "hidden", textOverflow: "ellipsis", whiteSpace: "nowrap" }),
   }),
 );
@@ -96,6 +101,10 @@ const Toggle = styled("button")(({ theme }) => ({
   background: "none",
   cursor: "pointer",
   color: color(theme, "primary/text"),
+  position: "relative",
+  // Looks 20 px tall; clicks land across the full 40 px row (More) or at least 24 px (Less).
+  "&::before": { content: '""', position: "absolute", inset: "-10px 0" },
+  '&[aria-expanded="true"]::before': { inset: "-2px 0" },
 }));
 
 /**
@@ -120,12 +129,34 @@ export const WizInlineNote = forwardRef<HTMLDivElement, WizInlineNoteProps>(
   ) {
     const kind: Kind = type === "alert" ? "alert" : "note";
     const [own, setOwn] = useState(defaultExpanded);
-    const open = !!(expanded ?? own);
+    // Alerts always show their full text and ignore expanded.
+    const open = kind === "note" && !!(expanded ?? own);
     const toggle = () => {
       if (expanded === undefined) setOwn(!open);
       onExpandedChange?.(!open);
     };
     const Icon = kind === "alert" ? AlertTriangleIcon : FileIcon;
+
+    // More appears only when the collapsed line is actually cut off. Re-measured when the width,
+    // the text or the fonts change; while open, Less stays.
+    const textRef = useRef<HTMLParagraphElement>(null);
+    const [overflowing, setOverflowing] = useState(false);
+    const measure = kind === "note" && showMore && !open;
+    useIsoLayoutEffect(() => {
+      const el = textRef.current;
+      if (!measure || !el) return;
+      const check = () => setOverflowing(el.scrollWidth > el.clientWidth);
+      check();
+      const ro = typeof ResizeObserver === "undefined" ? null : new ResizeObserver(check);
+      ro?.observe(el);
+      const fonts = typeof document === "undefined" ? undefined : document.fonts;
+      fonts?.addEventListener?.("loadingdone", check);
+      return () => {
+        ro?.disconnect();
+        fonts?.removeEventListener?.("loadingdone", check);
+      };
+    }, [measure, children]);
+    const showToggle = kind === "note" && showMore && (open || overflowing);
 
     return (
       <Root
@@ -135,11 +166,13 @@ export const WizInlineNote = forwardRef<HTMLDivElement, WizInlineNoteProps>(
         role={kind === "alert" ? "status" : undefined}
         {...rest}
       >
-        <Content className="lead" open={open}>
+        <Content className="lead" kind={kind}>
           <Icon size={24} aria-hidden />
-          <Body open={open}>
-            <Text open={open}>{children}</Text>
-            {kind === "note" && showMore ? (
+          <Body open={open || kind === "alert"}>
+            <Text ref={textRef} wrap={open || kind === "alert"}>
+              {children}
+            </Text>
+            {showToggle ? (
               // Named "Show more" / "Show less": it keeps the visible word, so voice control can say it.
               <Toggle type="button" aria-expanded={open} onClick={toggle}>
                 <span className="sr">Show </span>
