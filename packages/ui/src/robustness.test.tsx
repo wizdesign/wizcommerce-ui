@@ -24,6 +24,7 @@ import {
   WizSearchFilter,
   WizStatusIcon,
   WizStepperDot,
+  WizSummaryCard,
   WizTimelineStep,
   WizTooltip,
 } from "./index";
@@ -96,6 +97,16 @@ const cases: [string, ReactElement][] = [
   ["WizMultiCartButton", <WizMultiCartButton count={-1} />],
   ["WizStatusIcon", <WizStatusIcon state={bad} />],
   ["WizStepperDot", <WizStepperDot state={bad} color={bad} />],
+  [
+    "WizSummaryCard",
+    <WizSummaryCard
+      title="Outstanding balance"
+      value="₹202.4K"
+      badge="12 Overdue"
+      badgeColor={bad}
+      legend={[{ label: "Paid", value: "₹4.24M", tone: bad }]}
+    />,
+  ],
   [
     "WizTimelineStep",
     <ol>

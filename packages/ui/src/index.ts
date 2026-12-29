@@ -34,6 +34,7 @@ export * from "./WizSearchFilter";
 export * from "./WizSizePill";
 export * from "./WizStatusIcon";
 export * from "./WizStepperDot";
+export * from "./WizSummaryCard";
 export * from "./WizSwitch";
 export * from "./WizTab";
 export * from "./WizTimelineStep";

@@ -1,0 +1,1028 @@
+{
+  "name": "WizSummaryCard",
+  "id": "54403:31677",
+  "page": "2589:29905",
+  "docsId": "60626:411261",
+  "description": "One total with its change (badge), how it splits (legend) and a short footnote.",
+  "defs": {
+    "Title": {
+      "type": "TEXT",
+      "default": "Outstanding balance"
+    },
+    "Value": {
+      "type": "TEXT",
+      "default": "₹202.4K"
+    },
+    "Show legend": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "Show footer": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "Show badge": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "Legend 1 label": {
+      "type": "TEXT",
+      "default": "Paid"
+    },
+    "Legend 1 value": {
+      "type": "TEXT",
+      "default": "₹4.24M"
+    },
+    "Legend 2 label": {
+      "type": "TEXT",
+      "default": "Outstanding"
+    },
+    "Legend 2 value": {
+      "type": "TEXT",
+      "default": "₹202.4K"
+    },
+    "Legend 3 label": {
+      "type": "TEXT",
+      "default": "Overdue"
+    },
+    "Legend 3 value": {
+      "type": "TEXT",
+      "default": "12"
+    },
+    "Footer": {
+      "type": "TEXT",
+      "default": "312 confirmed · 14 unfulfilled"
+    }
+  },
+  "variants": [
+    {
+      "name": "Default",
+      "id": "54403:31677",
+      "props": {},
+      "tree": {
+        "n": "WizSummaryCard",
+        "t": "COMPONENT",
+        "w": 378.67,
+        "h": 172,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/lg",
+          "topLeftRadius": "shape/radius/sm",
+          "topRightRadius": "shape/radius/sm",
+          "bottomLeftRadius": "shape/radius/sm",
+          "bottomRightRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "Content",
+            "t": "FRAME",
+            "w": 198,
+            "h": 70,
+            "x": 17,
+            "y": 17,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 12,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/md"
+            },
+            "c": [
+              {
+                "n": "Title",
+                "t": "TEXT",
+                "w": 121,
+                "h": 18,
+                "x": 17,
+                "y": 17,
+                "props": {
+                  "characters": "Title"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "Outstanding balance",
+                "style": "Text/XS/Medium",
+                "align": "LEFT",
+                "resize": "WIDTH_AND_HEIGHT"
+              },
+              {
+                "n": "Value row",
+                "t": "FRAME",
+                "w": 198,
+                "h": 40,
+                "x": 17,
+                "y": 47,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 8,
+                  "main": "MIN",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "itemSpacing": "spacing/component/sm"
+                },
+                "c": [
+                  {
+                    "n": "Value",
+                    "t": "TEXT",
+                    "w": 118,
+                    "h": 40,
+                    "x": 17,
+                    "y": 47,
+                    "props": {
+                      "characters": "Value"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "₹202.4K",
+                    "style": "Display/SM/Book",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Badge",
+                    "t": "INSTANCE",
+                    "w": 72,
+                    "h": 24,
+                    "x": 143,
+                    "y": 55,
+                    "props": {
+                      "visible": "Show badge"
+                    },
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        4,
+                        8,
+                        4,
+                        8
+                      ],
+                      "gap": 4,
+                      "main": "CENTER",
+                      "cross": "CENTER"
+                    },
+                    "sizing": "HUG/FIXED",
+                    "bound": {
+                      "paddingTop": "spacing/component/xs",
+                      "paddingRight": "spacing/component/sm",
+                      "paddingBottom": "spacing/component/xs",
+                      "paddingLeft": "spacing/component/sm",
+                      "itemSpacing": "spacing/component/xs",
+                      "topLeftRadius": "shape/radius/full",
+                      "topRightRadius": "shape/radius/full",
+                      "bottomLeftRadius": "shape/radius/full",
+                      "bottomRightRadius": "shape/radius/full"
+                    },
+                    "radius": 999,
+                    "fills": [
+                      {
+                        "c": "#ffeaea",
+                        "v": "palette/error/bg"
+                      }
+                    ],
+                    "main": "WizBadge / Type=Filled, Size=sm, Color=Red, Shape=Rounded, Icon Position=Trailing",
+                    "c": [
+                      {
+                        "n": "Label",
+                        "t": "TEXT",
+                        "w": 56,
+                        "h": 16,
+                        "x": 151,
+                        "y": 59,
+                        "props": {
+                          "characters": "Label"
+                        },
+                        "sizing": "HUG/HUG",
+                        "maxW": 200,
+                        "fills": [
+                          {
+                            "c": "#a81414",
+                            "v": "palette/error/dark"
+                          }
+                        ],
+                        "text": "12 Overdue",
+                        "style": "Text/2XS/Medium",
+                        "align": "LEFT",
+                        "resize": "WIDTH_AND_HEIGHT",
+                        "truncate": 1
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "n": "Legend",
+            "t": "FRAME",
+            "w": 344.67,
+            "h": 18,
+            "x": 17,
+            "y": 103,
+            "props": {
+              "visible": "Show legend"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "MIN",
+              "wrap": "WRAP"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm",
+              "counterAxisSpacing": "spacing/component/sm"
+            },
+            "c": [
+              {
+                "n": "Legend 1",
+                "t": "FRAME",
+                "w": 92,
+                "h": 18,
+                "x": 17,
+                "y": 103,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 8,
+                  "main": "MIN",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "itemSpacing": "spacing/component/sm"
+                },
+                "c": [
+                  {
+                    "n": "Dot",
+                    "t": "ELLIPSE",
+                    "w": 8,
+                    "h": 8,
+                    "x": 17,
+                    "y": 108,
+                    "sizing": "FIXED/FIXED",
+                    "fills": [
+                      {
+                        "c": "#49a479",
+                        "v": "palette/success/main"
+                      }
+                    ]
+                  },
+                  {
+                    "n": "Label",
+                    "t": "TEXT",
+                    "w": 25,
+                    "h": 18,
+                    "x": 33,
+                    "y": 103,
+                    "props": {
+                      "characters": "Legend 1 label"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "Paid",
+                    "style": "Text/XS/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Value",
+                    "t": "TEXT",
+                    "w": 43,
+                    "h": 18,
+                    "x": 66,
+                    "y": 103,
+                    "props": {
+                      "characters": "Legend 1 value"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "₹4.24M",
+                    "style": "Text/XS/Semibold",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              },
+              {
+                "n": "Legend 2",
+                "t": "FRAME",
+                "w": 144,
+                "h": 18,
+                "x": 117,
+                "y": 103,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 8,
+                  "main": "MIN",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "itemSpacing": "spacing/component/sm"
+                },
+                "c": [
+                  {
+                    "n": "Dot",
+                    "t": "ELLIPSE",
+                    "w": 8,
+                    "h": 8,
+                    "x": 117,
+                    "y": 108,
+                    "sizing": "FIXED/FIXED",
+                    "fills": [
+                      {
+                        "c": "#f5ba20",
+                        "v": "palette/warning/main"
+                      }
+                    ]
+                  },
+                  {
+                    "n": "Label",
+                    "t": "TEXT",
+                    "w": 71,
+                    "h": 18,
+                    "x": 133,
+                    "y": 103,
+                    "props": {
+                      "characters": "Legend 2 label"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "Outstanding",
+                    "style": "Text/XS/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Value",
+                    "t": "TEXT",
+                    "w": 49,
+                    "h": 18,
+                    "x": 212,
+                    "y": 103,
+                    "props": {
+                      "characters": "Legend 2 value"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "₹202.4K",
+                    "style": "Text/XS/Semibold",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              },
+              {
+                "n": "Legend 3",
+                "t": "FRAME",
+                "w": 85,
+                "h": 18,
+                "x": 269,
+                "y": 103,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 8,
+                  "main": "MIN",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "itemSpacing": "spacing/component/sm"
+                },
+                "c": [
+                  {
+                    "n": "Dot",
+                    "t": "ELLIPSE",
+                    "w": 8,
+                    "h": 8,
+                    "x": 269,
+                    "y": 108,
+                    "sizing": "FIXED/FIXED",
+                    "fills": [
+                      {
+                        "c": "#d32020",
+                        "v": "palette/error/main"
+                      }
+                    ]
+                  },
+                  {
+                    "n": "Label",
+                    "t": "TEXT",
+                    "w": 49,
+                    "h": 18,
+                    "x": 285,
+                    "y": 103,
+                    "props": {
+                      "characters": "Legend 3 label"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "Overdue",
+                    "style": "Text/XS/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Value",
+                    "t": "TEXT",
+                    "w": 12,
+                    "h": 18,
+                    "x": 342,
+                    "y": 103,
+                    "props": {
+                      "characters": "Legend 3 value"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "12",
+                    "style": "Text/XS/Semibold",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "n": "Footer",
+            "t": "TEXT",
+            "w": 156,
+            "h": 18,
+            "x": 17,
+            "y": 137,
+            "props": {
+              "visible": "Show footer",
+              "characters": "Footer"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#535251",
+                "v": "palette/text/secondary"
+              }
+            ],
+            "text": "312 confirmed · 14 unfulfilled",
+            "style": "Text/XS/Regular",
+            "align": "LEFT",
+            "resize": "WIDTH_AND_HEIGHT"
+          }
+        ]
+      }
+    }
+  ],
+  "docs": [
+    "200\t1840\tMAIN COMPONENT",
+    "256\t280\tComposed › Cards",
+    "293\t1857\tOutstanding balance",
+    "323\t1857\t₹202.4K",
+    "335\t1991\t12 Overdue",
+    "359\t1029\tOutstanding balance",
+    "372\t264\tWizSummaryCard",
+    "379\t1873\tPaid",
+    "379\t1906\t₹4.24M",
+    "379\t1973\tOutstanding",
+    "379\t2052\t₹202.4K",
+    "379\t2125\tOverdue",
+    "379\t2182\t12",
+    "399\t1029\t₹202.4K",
+    "413\t1857\t312 confirmed · 14 unfulfilled",
+    "414\t1204\t12 Overdue",
+    "458\t264\tOne total with its change, how it splits and a short footnote.",
+    "472\t1050\tPaid",
+    "472\t1092\t₹4.24M",
+    "472\t1180\tOutstanding",
+    "472\t1283\t₹202.4K",
+    "472\t1378\tOverdue",
+    "472\t1452\t12",
+    "516\t1029\t312 confirmed · 14 unfulfilled",
+    "602\t264\tVariants",
+    "602\t368\tUses",
+    "602\t445\tMUI",
+    "602\t526\tUpdated",
+    "624\t264\t1",
+    "624\t368\t18",
+    "624\t445\tCard",
+    "624\t526\t25 Nov, 2026",
+    "765\t264\t01",
+    "787\t808\tWizSummaryCard shows one total with what changed, how it splits and a short footnote. Use it when a single number needs context.",
+    "795\t264\tOverview",
+    "980\t748\tOutstanding balance",
+    "1010\t748\t₹202.4K",
+    "1022\t882\t12 Overdue",
+    "1066\t764\tPaid",
+    "1066\t797\t₹4.24M",
+    "1066\t864\tOutstanding",
+    "1066\t943\t₹202.4K",
+    "1066\t1016\tOverdue",
+    "1066\t1073\t12",
+    "1100\t748\t312 confirmed · 14 unfulfilled",
+    "1228\t288\tA real WizSummaryCard at 1×: Outstanding balance, with the badge, legend and footer on.",
+    "1333\t297\tUse it when",
+    "1333\t965\tDon't use it for",
+    "1381\t325\tA total needs a change or a status beside it.",
+    "1381\t993\tJust a number that links to a list: use WizStatCard.",
+    "1425\t325\tThe total splits into two or three parts.",
+    "1425\t993\tCounts by status: use WizStatTile.",
+    "1469\t325\tA short footnote adds context.",
+    "1469\t993\tA trend over time: use a chart.",
+    "1513\t325\tIt sits on a dashboard or in a side panel.",
+    "1513\t993\tSomething WizPilot found: use WizPilotInsightCard.",
+    "1626\t316\tBadge colour means good or bad",
+    "1650\t316\tGreen when the change is good, red when it isn't, whatever the direction. More overdue is red; less overdue is green.",
+    "1831\t264\t02",
+    "1853\t808\tOne layout. Show badge, Show legend and Show footer turn the optional parts on and off; all copy is text properties.",
+    "1861\t264\tVariants",
+    "2005\t270\tAll on",
+    "2005\t681\tShow legend=Off",
+    "2005\t1091\tShow footer=Off · Show badge=Off",
+    "2052\t287\tOutstanding balance",
+    "2052\t698\tOutstanding balance",
+    "2052\t1108\tOutstanding balance",
+    "2082\t287\t₹202.4K",
+    "2082\t698\t₹202.4K",
+    "2082\t1108\t₹202.4K",
+    "2094\t421\t12 Overdue",
+    "2094\t832\t12 Overdue",
+    "2138\t303\tPaid",
+    "2138\t336\t₹4.24M",
+    "2138\t403\tOutstanding",
+    "2138\t482\t₹202.4K",
+    "2138\t555\tOverdue",
+    "2138\t612\t12",
+    "2138\t698\t312 confirmed · 14 unfulfilled",
+    "2138\t1124\tPaid",
+    "2138\t1157\t₹4.24M",
+    "2138\t1224\tOutstanding",
+    "2138\t1303\t₹202.4K",
+    "2138\t1376\tOverdue",
+    "2138\t1433\t12",
+    "2172\t287\t312 confirmed · 14 unfulfilled",
+    "2276\t288\tBooleans at 1×. Turn parts off rather than leaving them empty.",
+    "2404\t270\tBadge Color=Red",
+    "2404\t681\tBadge Color=Green",
+    "2451\t287\tOutstanding balance",
+    "2451\t698\tConfirmed order value",
+    "2481\t287\t₹202.4K",
+    "2481\t698\t₹4.24M",
+    "2493\t421\t12 overdue",
+    "2493\t821\t+3.5%",
+    "2537\t287\t12 invoices past due date",
+    "2537\t698\t312 confirmed · 14 unfulfilled",
+    "2641\t288\tThe Badge is an exposed WizBadge, so set its Label and Color on the card.",
+    "2818\t264\t03",
+    "2848\t264\tAnatomy",
+    "2868\t808\tSix parts. Title and value are always there; badge, legend and footer are optional.",
+    "3045\t1286\t1",
+    "3051\t644\tOutstanding balance",
+    "3065\t549\t2",
+    "3099\t644\t₹202.4K",
+    "3118\t859\t12 Overdue",
+    "3134\t1284\t4",
+    "3142\t549\t3",
+    "3189\t670\tPaid",
+    "3189\t722\t₹4.24M",
+    "3189\t829\tOutstanding",
+    "3189\t956\t₹202.4K",
+    "3189\t1072\tOverdue",
+    "3189\t1163\t12",
+    "3203\t549\t5",
+    "3244\t644\t312 confirmed · 14 unfulfilled",
+    "3258\t1285\t6",
+    "3401\t288\tWizSummaryCard at 1.6×, all parts on.",
+    "3498\t289\tWIZSUMMARYCARD · PARTS",
+    "3534\t325\tCard",
+    "3535\t367\tRequired",
+    "3537\t299\t1",
+    "3558\t325\tbackground/surface, border/hairline, shape/radius/sm, padding spacing/4, 16 between parts. 379 in the component; stretches to its column.",
+    "3598\t325\tTitle",
+    "3599\t364\tRequired",
+    "3601\t298\t2",
+    "3622\t325\tText/XS/Medium, text/secondary. What the total is.",
+    "3662\t325\tValue",
+    "3663\t370\tRequired",
+    "3665\t298\t3",
+    "3686\t325\tDisplay/SM/Regular, text/primary. The total.",
+    "3726\t325\tBadge",
+    "3727\t376\tOptional",
+    "3729\t297\t4",
+    "3750\t325\tShow badge. An exposed WizBadge (sm, Filled) 8 from the value: the change or a status.",
+    "3790\t325\tLegend",
+    "3791\t383\tOptional",
+    "3793\t298\t5",
+    "3814\t325\tShow legend. Up to three items, 16 apart: an 8px dot (success/main, warning/main, error/main), a label and a value.",
+    "3854\t325\tFooter",
+    "3855\t377\tOptional",
+    "3857\t298\t5",
+    "3878\t325\tShow footer. Text/XS/Regular, text/secondary. One line of context.",
+    "4068\t264\t04",
+    "4098\t264\tProperties",
+    "4118\t808\tEvery Figma property and what it does. The legend repeats for each series.",
+    "4199\t281\tProperty",
+    "4199\t501\tDefault",
+    "4199\t741\tWhat it does",
+    "4245\t281\tTitle",
+    "4245\t741\tWhat the total is.",
+    "4246\t509\tOutstanding balance",
+    "4296\t281\tValue",
+    "4296\t741\tThe total. Pass a number; the card formats it.",
+    "4297\t509\t₹202.4K",
+    "4347\t281\tShow badge",
+    "4347\t741\tShows the Badge.",
+    "4348\t509\tOn",
+    "4398\t281\tBadge",
+    "4398\t741\tExposed WizBadge. Set its Label and Color here.",
+    "4399\t509\tWizBadge: 12 Overdue, Red",
+    "4449\t281\tShow legend",
+    "4449\t741\tShows the legend.",
+    "4450\t509\tOn",
+    "4500\t281\tLegend 1–3 label",
+    "4500\t741\tOne word per part.",
+    "4501\t509\tPaid",
+    "4550\t281\tLegend 1–3 value",
+    "4550\t741\tThe part's amount or count.",
+    "4551\t509\t₹4.24M",
+    "4600\t281\tShow footer",
+    "4600\t741\tShows the footer.",
+    "4601\t509\tOn",
+    "4650\t281\tFooter",
+    "4650\t741\tOne line of context.",
+    "4651\t509\t312 confirmed · 14 unfulfilled",
+    "4831\t264\t05",
+    "4861\t264\tSpecs",
+    "4881\t808\tSizes, spacing and colour tokens. Legend dots are fixed: good, warning, bad.",
+    "4949\t264\tSize",
+    "5006\t281\tPart",
+    "5006\t521\tSize",
+    "5006\t741\tPadding",
+    "5006\t961\tGap",
+    "5006\t1161\tText",
+    "5049\t521\t379 in the component; stretches to its column. Hugs its height.",
+    "5059\t961\t16 between parts; 12 title to value",
+    "5069\t281\tCard",
+    "5069\t741\tspacing/4 all sides",
+    "5069\t1161\tTitle Text/XS/Medium; value Display/SM/Regular",
+    "5134\t281\tValue row",
+    "5134\t521\tHugs",
+    "5134\t741\t—",
+    "5134\t961\t8 value to badge",
+    "5134\t1161\tBadge: WizBadge sm",
+    "5178\t961\t16 between items; 8 inside an item",
+    "5188\t281\tLegend",
+    "5188\t521\tFills the card",
+    "5188\t741\t—",
+    "5188\t1161\tLabel Text/XS/Regular; value Text/XS/Semibold",
+    "5242\t281\tFooter",
+    "5242\t521\tFills the card",
+    "5242\t741\t—",
+    "5242\t961\t—",
+    "5242\t1161\tText/XS/Regular",
+    "5315\t264\tColours",
+    "5372\t281\tPart",
+    "5372\t521\tToken",
+    "5372\t789\tOn",
+    "5372\t1057\tRatio",
+    "5372\t1325\tNote",
+    "5415\t281\tValue",
+    "5415\t537\ttext/primary",
+    "5415\t789\tbackground/surface",
+    "5415\t1057\t19.80 : 1",
+    "5415\t1325\t",
+    "5460\t281\tTitle, footer, legend label",
+    "5460\t537\ttext/secondary",
+    "5460\t789\tbackground/surface",
+    "5460\t1057\t7.80 : 1",
+    "5460\t1325\t",
+    "5505\t281\tLegend value",
+    "5505\t537\ttext/primary",
+    "5505\t789\tbackground/surface",
+    "5505\t1057\t19.80 : 1",
+    "5505\t1325\t",
+    "5550\t281\tBadge, Red",
+    "5550\t537\terror/dark",
+    "5550\t789\terror/bg",
+    "5550\t1057\t6.56 : 1",
+    "5550\t1325\tWizBadge Filled",
+    "5595\t281\tBadge, Green",
+    "5595\t537\tsuccess/dark",
+    "5595\t789\tsuccess/bg",
+    "5595\t1057\t7.92 : 1",
+    "5595\t1325\tWizBadge Filled",
+    "5639\t281\tLegend dots",
+    "5639\t537\twarning/main",
+    "5639\t789\tbackground/surface",
+    "5639\t1057\t1.76 : 1",
+    "5639\t1325\tDecorative: the label says what it is",
+    "5712\t264\tParts",
+    "5769\t281\tPart",
+    "5769\t541\tSpec",
+    "5812\t281\tRadius",
+    "5812\t541\tCard shape/radius/sm. Dots shape/radius/full.",
+    "5857\t281\tNot interactive",
+    "5857\t541\tThe card isn't a link and has no Hover or Focus.",
+    "5902\t281\tLegend",
+    "5902\t541\tUp to three items. They wrap to a new line if the card is narrow.",
+    "5976\t264\tColour tokens",
+    "6036\t325\tbackground/surface",
+    "6036\t657\tborder/hairline",
+    "6036\t989\tsuccess/main",
+    "6036\t1321\terror/main",
+    "6058\t325\tCard fill",
+    "6058\t657\tCard border",
+    "6058\t989\tGood dot",
+    "6058\t1321\tBad dot",
+    "6237\t264\t06",
+    "6259\t808\tThe whole card is one link. Text passes AA in every state; the icon is decorative because the label says the same thing.",
+    "6267\t264\tAccessibility",
+    "6355\t264\tContrast",
+    "6412\t281\tPair",
+    "6412\t593\tForeground",
+    "6412\t813\tBackground",
+    "6412\t1033\tRatio",
+    "6412\t1193\tNeeds",
+    "6412\t1353\tResult",
+    "6458\t281\tValue",
+    "6458\t1033\t17.36 : 1",
+    "6458\t1193\t4.5 : 1",
+    "6459\t601\ttext/primary",
+    "6459\t821\tbackground/hover",
+    "6459\t1377\tPass",
+    "6507\t281\tLabel",
+    "6507\t1033\t6.84 : 1",
+    "6507\t1193\t4.5 : 1",
+    "6508\t601\ttext/secondary",
+    "6508\t821\tbackground/hover",
+    "6508\t1377\tPass",
+    "6556\t281\tChevron",
+    "6556\t1033\t6.84 : 1",
+    "6556\t1193\t3 : 1",
+    "6557\t601\ticon/secondary",
+    "6557\t821\tbackground/hover",
+    "6557\t1377\tPass",
+    "6605\t281\tFocus ring",
+    "6605\t1033\t6.77 : 1",
+    "6605\t1193\t3 : 1",
+    "6606\t601\tborder/focus",
+    "6606\t821\tbackground/surface",
+    "6606\t1377\tPass",
+    "6654\t281\tIcon, Info",
+    "6654\t1033\t3.57 : 1",
+    "6654\t1193\t3 : 1",
+    "6655\t601\tinfo/dark",
+    "6655\t821\tinfo/light",
+    "6655\t1377\tPass",
+    "6703\t281\tCard border",
+    "6703\t1033\t1.19 : 1",
+    "6703\t1193\t—",
+    "6704\t601\tborder/hairline",
+    "6704\t821\tbackground/surface",
+    "6704\t1377\tDecorative",
+    "6777\t264\tTarget size",
+    "6834\t281\tTarget",
+    "6834\t593\tSize",
+    "6834\t853\tNeeds (2.5.8)",
+    "6834\t1113\tResult",
+    "6834\t1353\tNote",
+    "6879\t281\tCard",
+    "6879\t593\t260 × 120",
+    "6879\t853\t24 × 24",
+    "6879\t1353\tThe whole card is the target",
+    "6881\t1137\tPass",
+    "6955\t264\tScreen readers and keyboard",
+    "7024\t289\tOne link, one name.",
+    "7024\t623\tHide the icon.",
+    "7024\t957\tSay the full number.",
+    "7024\t1291\tNo link, no chevron.",
+    "7056\t289\tThe card is a single link. Its name is the label and the value: \"Total revenue, ₹4.24 lakh\". Don't nest other buttons inside.",
+    "7056\t623\tThe icon tile is decorative (aria-hidden). The label already says what the number is.",
+    "7056\t957\tWrite the short form on screen and the full one for screen readers: \"₹4.24L\" reads as \"4.24 lakh rupees\".",
+    "7056\t1291\tIf the card doesn't open anything, hide the chevron and render it as plain text, not a link.",
+    "7286\t264\t07",
+    "7316\t264\tContent",
+    "7336\t808\tShort labels, short numbers, the account's currency. No em dashes in copy.",
+    "7417\t281\tRule",
+    "7417\t599\tDo",
+    "7417\t1055\tDon’t",
+    "7476\t1115\tNumber of orders placed (all time)",
+    "7488\t659\tTotal orders",
+    "7532\t281\tLabel: name what's counted",
+    "7534\t615\t128",
+    "7540\t1071\t128",
+    "7594\t627\tTwo or three words.",
+    "7600\t1083\tToo long, so it gets cut off.",
+    "7671\t659\tTotal revenue",
+    "7671\t1115\tTotal revenue",
+    "7715\t281\tValue: short Indian format",
+    "7717\t615\t₹4.24L",
+    "7717\t1071\t₹4,24,000.00",
+    "7777\t627\t₹ with L or Cr, two decimals at most.",
+    "7777\t1083\tToo long; the paise add noise.",
+    "7848\t659\tTotal revenue",
+    "7848\t1115\tTotal revenue",
+    "7892\t281\tCurrency: the account's",
+    "7894\t615\t₹656.68",
+    "7894\t1071\t$656.68",
+    "7954\t627\tUse the account's currency.",
+    "7954\t1083\tWrong currency for an Indian account.",
+    "8024\t659\tWebsite carts",
+    "8024\t1115\tWebsite carts",
+    "8068\t281\tZero: show 0",
+    "8070\t615\t0",
+    "8070\t1071\t—",
+    "8130\t627\t0 is a real answer.",
+    "8130\t1083\tA dash reads as \"no data\".",
+    "8312\t264\t08",
+    "8342\t264\tUsage",
+    "8362\t808\tUse it for the few numbers that matter most on a screen, in one row, each linking to its list.",
+    "8430\t264\tWhich control",
+    "8487\t281\tSituation",
+    "8487\t761\tUse",
+    "8530\t281\tOne headline number that links to a list",
+    "8530\t761\tWizStatCard",
+    "8575\t281\tA group of small status counts",
+    "8575\t761\tWizStatTile",
+    "8620\t281\tA number with a change, a split or a footnote",
+    "8620\t761\tWizSummaryCard",
+    "8665\t281\tA small number next to a label, inline",
+    "8665\t761\tWizMetricChip",
+    "8710\t281\tSomething WizPilot found, with actions",
+    "8710\t761\tWizPilotInsightCard",
+    "8783\t264\tDo and don't",
+    "8938\t470\tTotal revenue",
+    "8938\t624\tTotal orders",
+    "8938\t1138\tTotal revenue",
+    "8938\t1292\tTotal revenue",
+    "8964\t445\t₹4.24L",
+    "8964\t599\t128",
+    "8964\t1113\t₹4.24L",
+    "8964\t1267\t₹3.10L",
+    "9105\t313\tDo",
+    "9105\t981\tDon't",
+    "9133\t289\tGive each metric its own colour",
+    "9133\t957\tDon't use colour for good or bad",
+    "9165\t289\tRevenue is always green, orders always teal, on every screen.",
+    "9165\t957\tThe same metric changes colour and people stop trusting it.",
+    "9261\t1239\tTotal orders this month",
+    "9321\t506\tTotal orders",
+    "9367\t462\t128",
+    "9421\t1195\t128",
+    "9504\t313\tDo",
+    "9504\t981\tDon't",
+    "9532\t289\tGive each card at least 220",
+    "9532\t957\tDon't squeeze it narrower",
+    "9564\t289\tFive or fewer per row keeps them wide enough.",
+    "9564\t957\tUnder 220 the label gets cut off.",
+    "9725\t1325\tCompleted",
+    "9728\t1136\tTotal revenue",
+    "9736\t470\tTotal revenue",
+    "9736\t624\tTotal orders",
+    "9748\t1313\t39",
+    "9762\t445\t₹4.24L",
+    "9762\t599\t128",
+    "9764\t1102\t₹4.24L",
+    "9903\t313\tDo",
+    "9903\t981\tDon't",
+    "9931\t289\tUse one card type per row",
+    "9931\t957\tDon't mix cards and tiles",
+    "9963\t289\tSame height, same rhythm.",
+    "9963\t957\tDifferent heights and type sizes in one row.",
+    "10101\t449\tOutstanding balance",
+    "10119\t1184\tTotal revenue",
+    "10126\t449\t₹202.4K",
+    "10135\t556\t12 Overdue",
+    "10165\t1140\t₹4.24L ↑12%",
+    "10170\t462\tPaid",
+    "10170\t488\t₹4.24M",
+    "10170\t542\tOutstanding",
+    "10170\t606\t₹202.4K",
+    "10170\t664\tOverdue",
+    "10170\t709\t12",
+    "10198\t449\t312 confirmed · 14 unfulfilled",
+    "10302\t313\tDo",
+    "10302\t981\tDon't",
+    "10330\t289\tPut trends in WizSummaryCard",
+    "10330\t957\tDon't write the trend into the value",
+    "10362\t289\tIt has a badge for the change and a legend for the split.",
+    "10362\t957\tThe value gets long and the change has no colour or context.",
+    "10552\t264\tChangelog",
+    "10609\t281\tDate",
+    "10609\t461\tChange",
+    "10651\t461\tSplit into three components: WizStatCard, WizStatTile and WizSummaryCard. Type is now Color (Success, Warning, Info, Primary, Secondary); added State (Hover, Focus) and Show chevron. Label, Value and Icon work on every Color. Value uses Display/XS/Regular. Warning and Primary icons now pass contrast. Docs v2.",
+    "10661\t281\t25 Nov, 2026",
+    "10716\t281\t17 Nov, 2026",
+    "10716\t461\tDocs v1."
+  ]
+}
