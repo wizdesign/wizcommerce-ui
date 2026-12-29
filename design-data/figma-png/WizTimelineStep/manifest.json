@@ -1,0 +1,29 @@
+[
+  {
+    "variant": "Position=first",
+    "nodeId": "1326:199",
+    "file": "position-first.png",
+    "story": {
+      "title": "Molecules/WizTimelineStep/Figma variants",
+      "name": "Position=first"
+    }
+  },
+  {
+    "variant": "Position=middle",
+    "nodeId": "1326:205",
+    "file": "position-middle.png",
+    "story": {
+      "title": "Molecules/WizTimelineStep/Figma variants",
+      "name": "Position=middle"
+    }
+  },
+  {
+    "variant": "Position=last",
+    "nodeId": "1326:211",
+    "file": "position-last.png",
+    "story": {
+      "title": "Molecules/WizTimelineStep/Figma variants",
+      "name": "Position=last"
+    }
+  }
+]
