@@ -12,6 +12,7 @@ import {
   WizCardBrand,
   WizFilterTree,
   WizGraphLines,
+  WizInlineNote,
   WizGroupHeader,
   WizInput,
   WizPipelineStepper,
@@ -103,6 +104,7 @@ const cases: [string, ReactElement][] = [
   ["WizMultiCartButton", <WizMultiCartButton count={-1} />],
   ["WizStatusIcon", <WizStatusIcon state={bad} />],
   ["WizStepperDot", <WizStepperDot state={bad} color={bad} />],
+  ["WizInlineNote", <WizInlineNote type={bad}>Note</WizInlineNote>],
   [
     "WizTimelineStep",
     <ol>
