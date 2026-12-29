@@ -1,0 +1,3491 @@
+{
+  "name": "WizStatCard",
+  "id": "53551:572064",
+  "page": "2589:29905",
+  "docsId": "60131:527109",
+  "description": "One headline number with its label and a category icon. The whole card links to the list behind the number. Color = category; State = Default, Hover, Focus.",
+  "defs": {
+    "Label": {
+      "type": "TEXT",
+      "default": "Total revenue"
+    },
+    "Value": {
+      "type": "TEXT",
+      "default": "₹4.24L"
+    },
+    "Icon": {
+      "type": "INSTANCE_SWAP",
+      "default": "760:3511",
+      "defaultName": "currency-dollar"
+    },
+    "Show chevron": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "Color": {
+      "type": "VARIANT",
+      "default": "Success",
+      "options": [
+        "Success",
+        "Warning",
+        "Info",
+        "Primary",
+        "Secondary"
+      ]
+    },
+    "State": {
+      "type": "VARIANT",
+      "default": "Default",
+      "options": [
+        "Default",
+        "Hover",
+        "Focus"
+      ]
+    }
+  },
+  "variants": [
+    {
+      "name": "Color=Success, State=Default",
+      "id": "53551:571976",
+      "props": {
+        "Color": "Success",
+        "State": "Default"
+      },
+      "tree": {
+        "n": "Color=Success, State=Default",
+        "t": "COMPONENT",
+        "w": 260,
+        "h": 120,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/lg",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "Header",
+            "t": "FRAME",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Icon tile",
+                "t": "FRAME",
+                "w": 36,
+                "h": 36,
+                "x": 16,
+                "y": 16,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "topLeftRadius": "shape/radius/full"
+                },
+                "radius": 999,
+                "clip": true,
+                "fills": [
+                  {
+                    "type": "GRADIENT_LINEAR",
+                    "stops": [
+                      [
+                        "#b9e3d2",
+                        1,
+                        0
+                      ],
+                      [
+                        "#63be93",
+                        1,
+                        1
+                      ]
+                    ]
+                  }
+                ],
+                "c": [
+                  {
+                    "n": "Icon",
+                    "t": "INSTANCE",
+                    "w": 18,
+                    "h": 18,
+                    "x": 25,
+                    "y": 25,
+                    "props": {
+                      "mainComponent": "Icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "main": "currency-dollar"
+                  }
+                ]
+              },
+              {
+                "n": "Label",
+                "t": "TEXT",
+                "w": 158,
+                "h": 24,
+                "x": 60,
+                "y": 22,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "Total revenue",
+                "style": "Text/MD/Medium"
+              },
+              {
+                "n": "Chevron",
+                "t": "INSTANCE",
+                "w": 18,
+                "h": 18,
+                "x": 226,
+                "y": 25,
+                "props": {
+                  "visible": "Show chevron"
+                },
+                "sizing": "FIXED/FIXED",
+                "clip": true,
+                "main": "chevron-right"
+              }
+            ]
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 68,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "FILL/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹4.24L",
+            "style": "Display/XS/Regular"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Color=Warning, State=Default",
+      "id": "53551:572128",
+      "props": {
+        "Color": "Warning",
+        "State": "Default"
+      },
+      "tree": {
+        "n": "Color=Warning, State=Default",
+        "t": "COMPONENT",
+        "w": 260,
+        "h": 120,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/lg",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "Header",
+            "t": "FRAME",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Icon tile",
+                "t": "FRAME",
+                "w": 36,
+                "h": 36,
+                "x": 16,
+                "y": 16,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "topLeftRadius": "shape/radius/full"
+                },
+                "radius": 999,
+                "clip": true,
+                "fills": [
+                  {
+                    "type": "GRADIENT_LINEAR",
+                    "stops": [
+                      [
+                        "#fff8e6",
+                        1,
+                        0
+                      ],
+                      [
+                        "#fde38a",
+                        1,
+                        1
+                      ]
+                    ]
+                  }
+                ],
+                "c": [
+                  {
+                    "n": "Icon",
+                    "t": "INSTANCE",
+                    "w": 18,
+                    "h": 18,
+                    "x": 25,
+                    "y": 25,
+                    "props": {
+                      "mainComponent": "Icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "main": "currency-dollar"
+                  }
+                ]
+              },
+              {
+                "n": "Label",
+                "t": "TEXT",
+                "w": 158,
+                "h": 24,
+                "x": 60,
+                "y": 22,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "Total revenue",
+                "style": "Text/MD/Medium"
+              },
+              {
+                "n": "Chevron",
+                "t": "INSTANCE",
+                "w": 18,
+                "h": 18,
+                "x": 226,
+                "y": 25,
+                "props": {
+                  "visible": "Show chevron"
+                },
+                "sizing": "FIXED/FIXED",
+                "clip": true,
+                "main": "chevron-right"
+              }
+            ]
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 68,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "FILL/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹4.24L",
+            "style": "Display/XS/Regular"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Color=Info, State=Default",
+      "id": "53551:572129",
+      "props": {
+        "Color": "Info",
+        "State": "Default"
+      },
+      "tree": {
+        "n": "Color=Info, State=Default",
+        "t": "COMPONENT",
+        "w": 260,
+        "h": 120,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/lg",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "Header",
+            "t": "FRAME",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Icon tile",
+                "t": "FRAME",
+                "w": 36,
+                "h": 36,
+                "x": 16,
+                "y": 16,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "topLeftRadius": "shape/radius/full"
+                },
+                "radius": 999,
+                "clip": true,
+                "fills": [
+                  {
+                    "type": "GRADIENT_LINEAR",
+                    "stops": [
+                      [
+                        "#eff6f7",
+                        1,
+                        0
+                      ],
+                      [
+                        "#a6dde5",
+                        1,
+                        1
+                      ]
+                    ]
+                  }
+                ],
+                "c": [
+                  {
+                    "n": "Icon",
+                    "t": "INSTANCE",
+                    "w": 18,
+                    "h": 18,
+                    "x": 25,
+                    "y": 25,
+                    "props": {
+                      "mainComponent": "Icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "main": "currency-dollar"
+                  }
+                ]
+              },
+              {
+                "n": "Label",
+                "t": "TEXT",
+                "w": 158,
+                "h": 24,
+                "x": 60,
+                "y": 22,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "Total revenue",
+                "style": "Text/MD/Medium"
+              },
+              {
+                "n": "Chevron",
+                "t": "INSTANCE",
+                "w": 18,
+                "h": 18,
+                "x": 226,
+                "y": 25,
+                "props": {
+                  "visible": "Show chevron"
+                },
+                "sizing": "FIXED/FIXED",
+                "clip": true,
+                "main": "chevron-right"
+              }
+            ]
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 68,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "FILL/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹4.24L",
+            "style": "Display/XS/Regular"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Color=Primary, State=Default",
+      "id": "53551:572130",
+      "props": {
+        "Color": "Primary",
+        "State": "Default"
+      },
+      "tree": {
+        "n": "Color=Primary, State=Default",
+        "t": "COMPONENT",
+        "w": 260,
+        "h": 120,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/lg",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "Header",
+            "t": "FRAME",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Icon tile",
+                "t": "FRAME",
+                "w": 36,
+                "h": 36,
+                "x": 16,
+                "y": 16,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "topLeftRadius": "shape/radius/full"
+                },
+                "radius": 999,
+                "clip": true,
+                "fills": [
+                  {
+                    "type": "GRADIENT_LINEAR",
+                    "stops": [
+                      [
+                        "#fcf2ee",
+                        1,
+                        0
+                      ],
+                      [
+                        "#ff7e3d",
+                        1,
+                        1
+                      ]
+                    ]
+                  }
+                ],
+                "c": [
+                  {
+                    "n": "Icon",
+                    "t": "INSTANCE",
+                    "w": 18,
+                    "h": 18,
+                    "x": 25,
+                    "y": 25,
+                    "props": {
+                      "mainComponent": "Icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "main": "currency-dollar"
+                  }
+                ]
+              },
+              {
+                "n": "Label",
+                "t": "TEXT",
+                "w": 158,
+                "h": 24,
+                "x": 60,
+                "y": 22,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "Total revenue",
+                "style": "Text/MD/Medium"
+              },
+              {
+                "n": "Chevron",
+                "t": "INSTANCE",
+                "w": 18,
+                "h": 18,
+                "x": 226,
+                "y": 25,
+                "props": {
+                  "visible": "Show chevron"
+                },
+                "sizing": "FIXED/FIXED",
+                "clip": true,
+                "main": "chevron-right"
+              }
+            ]
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 68,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "FILL/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹4.24L",
+            "style": "Display/XS/Regular"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Color=Secondary, State=Default",
+      "id": "53551:572131",
+      "props": {
+        "Color": "Secondary",
+        "State": "Default"
+      },
+      "tree": {
+        "n": "Color=Secondary, State=Default",
+        "t": "COMPONENT",
+        "w": 260,
+        "h": 120,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/lg",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "Header",
+            "t": "FRAME",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Icon tile",
+                "t": "FRAME",
+                "w": 36,
+                "h": 36,
+                "x": 16,
+                "y": 16,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "topLeftRadius": "shape/radius/full"
+                },
+                "radius": 999,
+                "clip": true,
+                "fills": [
+                  {
+                    "type": "GRADIENT_LINEAR",
+                    "stops": [
+                      [
+                        "#f8eaff",
+                        1,
+                        0
+                      ],
+                      [
+                        "#d384ff",
+                        1,
+                        1
+                      ]
+                    ]
+                  }
+                ],
+                "c": [
+                  {
+                    "n": "Icon",
+                    "t": "INSTANCE",
+                    "w": 18,
+                    "h": 18,
+                    "x": 25,
+                    "y": 25,
+                    "props": {
+                      "mainComponent": "Icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "main": "currency-dollar"
+                  }
+                ]
+              },
+              {
+                "n": "Label",
+                "t": "TEXT",
+                "w": 158,
+                "h": 24,
+                "x": 60,
+                "y": 22,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "Total revenue",
+                "style": "Text/MD/Medium"
+              },
+              {
+                "n": "Chevron",
+                "t": "INSTANCE",
+                "w": 18,
+                "h": 18,
+                "x": 226,
+                "y": 25,
+                "props": {
+                  "visible": "Show chevron"
+                },
+                "sizing": "FIXED/FIXED",
+                "clip": true,
+                "main": "chevron-right"
+              }
+            ]
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 68,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "FILL/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹4.24L",
+            "style": "Display/XS/Regular"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Color=Success, State=Hover",
+      "id": "60626:411135",
+      "props": {
+        "Color": "Success",
+        "State": "Hover"
+      },
+      "tree": {
+        "n": "Color=Success, State=Hover",
+        "t": "COMPONENT",
+        "w": 260,
+        "h": 120,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/lg",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#f0f0ef",
+            "v": "palette/background/hover"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "Header",
+            "t": "FRAME",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Icon tile",
+                "t": "FRAME",
+                "w": 36,
+                "h": 36,
+                "x": 16,
+                "y": 16,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "topLeftRadius": "shape/radius/full"
+                },
+                "radius": 999,
+                "clip": true,
+                "fills": [
+                  {
+                    "type": "GRADIENT_LINEAR",
+                    "stops": [
+                      [
+                        "#b9e3d2",
+                        1,
+                        0
+                      ],
+                      [
+                        "#63be93",
+                        1,
+                        1
+                      ]
+                    ]
+                  }
+                ],
+                "c": [
+                  {
+                    "n": "Icon",
+                    "t": "INSTANCE",
+                    "w": 18,
+                    "h": 18,
+                    "x": 25,
+                    "y": 25,
+                    "props": {
+                      "mainComponent": "Icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "main": "currency-dollar"
+                  }
+                ]
+              },
+              {
+                "n": "Label",
+                "t": "TEXT",
+                "w": 158,
+                "h": 24,
+                "x": 60,
+                "y": 22,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "Total revenue",
+                "style": "Text/MD/Medium"
+              },
+              {
+                "n": "Chevron",
+                "t": "INSTANCE",
+                "w": 18,
+                "h": 18,
+                "x": 226,
+                "y": 25,
+                "props": {
+                  "visible": "Show chevron"
+                },
+                "sizing": "FIXED/FIXED",
+                "clip": true,
+                "main": "chevron-right"
+              }
+            ]
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 68,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "FILL/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹4.24L",
+            "style": "Display/XS/Regular"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Color=Warning, State=Hover",
+      "id": "60626:411160",
+      "props": {
+        "Color": "Warning",
+        "State": "Hover"
+      },
+      "tree": {
+        "n": "Color=Warning, State=Hover",
+        "t": "COMPONENT",
+        "w": 260,
+        "h": 120,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/lg",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#f0f0ef",
+            "v": "palette/background/hover"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "Header",
+            "t": "FRAME",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Icon tile",
+                "t": "FRAME",
+                "w": 36,
+                "h": 36,
+                "x": 16,
+                "y": 16,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "topLeftRadius": "shape/radius/full"
+                },
+                "radius": 999,
+                "clip": true,
+                "fills": [
+                  {
+                    "type": "GRADIENT_LINEAR",
+                    "stops": [
+                      [
+                        "#fff8e6",
+                        1,
+                        0
+                      ],
+                      [
+                        "#fde38a",
+                        1,
+                        1
+                      ]
+                    ]
+                  }
+                ],
+                "c": [
+                  {
+                    "n": "Icon",
+                    "t": "INSTANCE",
+                    "w": 18,
+                    "h": 18,
+                    "x": 25,
+                    "y": 25,
+                    "props": {
+                      "mainComponent": "Icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "main": "currency-dollar"
+                  }
+                ]
+              },
+              {
+                "n": "Label",
+                "t": "TEXT",
+                "w": 158,
+                "h": 24,
+                "x": 60,
+                "y": 22,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "Total revenue",
+                "style": "Text/MD/Medium"
+              },
+              {
+                "n": "Chevron",
+                "t": "INSTANCE",
+                "w": 18,
+                "h": 18,
+                "x": 226,
+                "y": 25,
+                "props": {
+                  "visible": "Show chevron"
+                },
+                "sizing": "FIXED/FIXED",
+                "clip": true,
+                "main": "chevron-right"
+              }
+            ]
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 68,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "FILL/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹4.24L",
+            "style": "Display/XS/Regular"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Color=Info, State=Hover",
+      "id": "60626:411185",
+      "props": {
+        "Color": "Info",
+        "State": "Hover"
+      },
+      "tree": {
+        "n": "Color=Info, State=Hover",
+        "t": "COMPONENT",
+        "w": 260,
+        "h": 120,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/lg",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#f0f0ef",
+            "v": "palette/background/hover"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "Header",
+            "t": "FRAME",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Icon tile",
+                "t": "FRAME",
+                "w": 36,
+                "h": 36,
+                "x": 16,
+                "y": 16,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "topLeftRadius": "shape/radius/full"
+                },
+                "radius": 999,
+                "clip": true,
+                "fills": [
+                  {
+                    "type": "GRADIENT_LINEAR",
+                    "stops": [
+                      [
+                        "#eff6f7",
+                        1,
+                        0
+                      ],
+                      [
+                        "#a6dde5",
+                        1,
+                        1
+                      ]
+                    ]
+                  }
+                ],
+                "c": [
+                  {
+                    "n": "Icon",
+                    "t": "INSTANCE",
+                    "w": 18,
+                    "h": 18,
+                    "x": 25,
+                    "y": 25,
+                    "props": {
+                      "mainComponent": "Icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "main": "currency-dollar"
+                  }
+                ]
+              },
+              {
+                "n": "Label",
+                "t": "TEXT",
+                "w": 158,
+                "h": 24,
+                "x": 60,
+                "y": 22,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "Total revenue",
+                "style": "Text/MD/Medium"
+              },
+              {
+                "n": "Chevron",
+                "t": "INSTANCE",
+                "w": 18,
+                "h": 18,
+                "x": 226,
+                "y": 25,
+                "props": {
+                  "visible": "Show chevron"
+                },
+                "sizing": "FIXED/FIXED",
+                "clip": true,
+                "main": "chevron-right"
+              }
+            ]
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 68,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "FILL/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹4.24L",
+            "style": "Display/XS/Regular"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Color=Primary, State=Hover",
+      "id": "60626:411210",
+      "props": {
+        "Color": "Primary",
+        "State": "Hover"
+      },
+      "tree": {
+        "n": "Color=Primary, State=Hover",
+        "t": "COMPONENT",
+        "w": 260,
+        "h": 120,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/lg",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#f0f0ef",
+            "v": "palette/background/hover"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "Header",
+            "t": "FRAME",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Icon tile",
+                "t": "FRAME",
+                "w": 36,
+                "h": 36,
+                "x": 16,
+                "y": 16,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "topLeftRadius": "shape/radius/full"
+                },
+                "radius": 999,
+                "clip": true,
+                "fills": [
+                  {
+                    "type": "GRADIENT_LINEAR",
+                    "stops": [
+                      [
+                        "#fcf2ee",
+                        1,
+                        0
+                      ],
+                      [
+                        "#ff7e3d",
+                        1,
+                        1
+                      ]
+                    ]
+                  }
+                ],
+                "c": [
+                  {
+                    "n": "Icon",
+                    "t": "INSTANCE",
+                    "w": 18,
+                    "h": 18,
+                    "x": 25,
+                    "y": 25,
+                    "props": {
+                      "mainComponent": "Icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "main": "currency-dollar"
+                  }
+                ]
+              },
+              {
+                "n": "Label",
+                "t": "TEXT",
+                "w": 158,
+                "h": 24,
+                "x": 60,
+                "y": 22,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "Total revenue",
+                "style": "Text/MD/Medium"
+              },
+              {
+                "n": "Chevron",
+                "t": "INSTANCE",
+                "w": 18,
+                "h": 18,
+                "x": 226,
+                "y": 25,
+                "props": {
+                  "visible": "Show chevron"
+                },
+                "sizing": "FIXED/FIXED",
+                "clip": true,
+                "main": "chevron-right"
+              }
+            ]
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 68,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "FILL/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹4.24L",
+            "style": "Display/XS/Regular"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Color=Secondary, State=Hover",
+      "id": "60626:411235",
+      "props": {
+        "Color": "Secondary",
+        "State": "Hover"
+      },
+      "tree": {
+        "n": "Color=Secondary, State=Hover",
+        "t": "COMPONENT",
+        "w": 260,
+        "h": 120,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/lg",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#f0f0ef",
+            "v": "palette/background/hover"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "Header",
+            "t": "FRAME",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Icon tile",
+                "t": "FRAME",
+                "w": 36,
+                "h": 36,
+                "x": 16,
+                "y": 16,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "topLeftRadius": "shape/radius/full"
+                },
+                "radius": 999,
+                "clip": true,
+                "fills": [
+                  {
+                    "type": "GRADIENT_LINEAR",
+                    "stops": [
+                      [
+                        "#f8eaff",
+                        1,
+                        0
+                      ],
+                      [
+                        "#d384ff",
+                        1,
+                        1
+                      ]
+                    ]
+                  }
+                ],
+                "c": [
+                  {
+                    "n": "Icon",
+                    "t": "INSTANCE",
+                    "w": 18,
+                    "h": 18,
+                    "x": 25,
+                    "y": 25,
+                    "props": {
+                      "mainComponent": "Icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "main": "currency-dollar"
+                  }
+                ]
+              },
+              {
+                "n": "Label",
+                "t": "TEXT",
+                "w": 158,
+                "h": 24,
+                "x": 60,
+                "y": 22,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "Total revenue",
+                "style": "Text/MD/Medium"
+              },
+              {
+                "n": "Chevron",
+                "t": "INSTANCE",
+                "w": 18,
+                "h": 18,
+                "x": 226,
+                "y": 25,
+                "props": {
+                  "visible": "Show chevron"
+                },
+                "sizing": "FIXED/FIXED",
+                "clip": true,
+                "main": "chevron-right"
+              }
+            ]
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 68,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "FILL/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹4.24L",
+            "style": "Display/XS/Regular"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Color=Success, State=Focus",
+      "id": "60626:411147",
+      "props": {
+        "Color": "Success",
+        "State": "Focus"
+      },
+      "tree": {
+        "n": "Color=Success, State=Focus",
+        "t": "COMPONENT",
+        "w": 260,
+        "h": 120,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/lg",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "Header",
+            "t": "FRAME",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Icon tile",
+                "t": "FRAME",
+                "w": 36,
+                "h": 36,
+                "x": 16,
+                "y": 16,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "topLeftRadius": "shape/radius/full"
+                },
+                "radius": 999,
+                "clip": true,
+                "fills": [
+                  {
+                    "type": "GRADIENT_LINEAR",
+                    "stops": [
+                      [
+                        "#b9e3d2",
+                        1,
+                        0
+                      ],
+                      [
+                        "#63be93",
+                        1,
+                        1
+                      ]
+                    ]
+                  }
+                ],
+                "c": [
+                  {
+                    "n": "Icon",
+                    "t": "INSTANCE",
+                    "w": 18,
+                    "h": 18,
+                    "x": 25,
+                    "y": 25,
+                    "props": {
+                      "mainComponent": "Icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "main": "currency-dollar"
+                  }
+                ]
+              },
+              {
+                "n": "Label",
+                "t": "TEXT",
+                "w": 158,
+                "h": 24,
+                "x": 60,
+                "y": 22,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "Total revenue",
+                "style": "Text/MD/Medium"
+              },
+              {
+                "n": "Chevron",
+                "t": "INSTANCE",
+                "w": 18,
+                "h": 18,
+                "x": 226,
+                "y": 25,
+                "props": {
+                  "visible": "Show chevron"
+                },
+                "sizing": "FIXED/FIXED",
+                "clip": true,
+                "main": "chevron-right"
+              }
+            ]
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 68,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "FILL/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹4.24L",
+            "style": "Display/XS/Regular"
+          },
+          {
+            "n": "focus-ring",
+            "t": "RECTANGLE",
+            "w": 268,
+            "h": 128,
+            "x": -4,
+            "y": -4,
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "bound": {
+              "topLeftRadius": "shape/radius/md"
+            },
+            "radius": 8,
+            "strokes": [
+              {
+                "c": "#1450d2",
+                "v": "palette/border/focus"
+              }
+            ],
+            "stroke": {
+              "w": 2,
+              "align": "INSIDE"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Color=Warning, State=Focus",
+      "id": "60626:411172",
+      "props": {
+        "Color": "Warning",
+        "State": "Focus"
+      },
+      "tree": {
+        "n": "Color=Warning, State=Focus",
+        "t": "COMPONENT",
+        "w": 260,
+        "h": 120,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/lg",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "Header",
+            "t": "FRAME",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Icon tile",
+                "t": "FRAME",
+                "w": 36,
+                "h": 36,
+                "x": 16,
+                "y": 16,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "topLeftRadius": "shape/radius/full"
+                },
+                "radius": 999,
+                "clip": true,
+                "fills": [
+                  {
+                    "type": "GRADIENT_LINEAR",
+                    "stops": [
+                      [
+                        "#fff8e6",
+                        1,
+                        0
+                      ],
+                      [
+                        "#fde38a",
+                        1,
+                        1
+                      ]
+                    ]
+                  }
+                ],
+                "c": [
+                  {
+                    "n": "Icon",
+                    "t": "INSTANCE",
+                    "w": 18,
+                    "h": 18,
+                    "x": 25,
+                    "y": 25,
+                    "props": {
+                      "mainComponent": "Icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "main": "currency-dollar"
+                  }
+                ]
+              },
+              {
+                "n": "Label",
+                "t": "TEXT",
+                "w": 158,
+                "h": 24,
+                "x": 60,
+                "y": 22,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "Total revenue",
+                "style": "Text/MD/Medium"
+              },
+              {
+                "n": "Chevron",
+                "t": "INSTANCE",
+                "w": 18,
+                "h": 18,
+                "x": 226,
+                "y": 25,
+                "props": {
+                  "visible": "Show chevron"
+                },
+                "sizing": "FIXED/FIXED",
+                "clip": true,
+                "main": "chevron-right"
+              }
+            ]
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 68,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "FILL/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹4.24L",
+            "style": "Display/XS/Regular"
+          },
+          {
+            "n": "focus-ring",
+            "t": "RECTANGLE",
+            "w": 268,
+            "h": 128,
+            "x": -4,
+            "y": -4,
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "bound": {
+              "topLeftRadius": "shape/radius/md"
+            },
+            "radius": 8,
+            "strokes": [
+              {
+                "c": "#1450d2",
+                "v": "palette/border/focus"
+              }
+            ],
+            "stroke": {
+              "w": 2,
+              "align": "INSIDE"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Color=Info, State=Focus",
+      "id": "60626:411197",
+      "props": {
+        "Color": "Info",
+        "State": "Focus"
+      },
+      "tree": {
+        "n": "Color=Info, State=Focus",
+        "t": "COMPONENT",
+        "w": 260,
+        "h": 120,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/lg",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "Header",
+            "t": "FRAME",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Icon tile",
+                "t": "FRAME",
+                "w": 36,
+                "h": 36,
+                "x": 16,
+                "y": 16,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "topLeftRadius": "shape/radius/full"
+                },
+                "radius": 999,
+                "clip": true,
+                "fills": [
+                  {
+                    "type": "GRADIENT_LINEAR",
+                    "stops": [
+                      [
+                        "#eff6f7",
+                        1,
+                        0
+                      ],
+                      [
+                        "#a6dde5",
+                        1,
+                        1
+                      ]
+                    ]
+                  }
+                ],
+                "c": [
+                  {
+                    "n": "Icon",
+                    "t": "INSTANCE",
+                    "w": 18,
+                    "h": 18,
+                    "x": 25,
+                    "y": 25,
+                    "props": {
+                      "mainComponent": "Icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "main": "currency-dollar"
+                  }
+                ]
+              },
+              {
+                "n": "Label",
+                "t": "TEXT",
+                "w": 158,
+                "h": 24,
+                "x": 60,
+                "y": 22,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "Total revenue",
+                "style": "Text/MD/Medium"
+              },
+              {
+                "n": "Chevron",
+                "t": "INSTANCE",
+                "w": 18,
+                "h": 18,
+                "x": 226,
+                "y": 25,
+                "props": {
+                  "visible": "Show chevron"
+                },
+                "sizing": "FIXED/FIXED",
+                "clip": true,
+                "main": "chevron-right"
+              }
+            ]
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 68,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "FILL/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹4.24L",
+            "style": "Display/XS/Regular"
+          },
+          {
+            "n": "focus-ring",
+            "t": "RECTANGLE",
+            "w": 268,
+            "h": 128,
+            "x": -4,
+            "y": -4,
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "bound": {
+              "topLeftRadius": "shape/radius/md"
+            },
+            "radius": 8,
+            "strokes": [
+              {
+                "c": "#1450d2",
+                "v": "palette/border/focus"
+              }
+            ],
+            "stroke": {
+              "w": 2,
+              "align": "INSIDE"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Color=Primary, State=Focus",
+      "id": "60626:411222",
+      "props": {
+        "Color": "Primary",
+        "State": "Focus"
+      },
+      "tree": {
+        "n": "Color=Primary, State=Focus",
+        "t": "COMPONENT",
+        "w": 260,
+        "h": 120,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/lg",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "Header",
+            "t": "FRAME",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Icon tile",
+                "t": "FRAME",
+                "w": 36,
+                "h": 36,
+                "x": 16,
+                "y": 16,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "topLeftRadius": "shape/radius/full"
+                },
+                "radius": 999,
+                "clip": true,
+                "fills": [
+                  {
+                    "type": "GRADIENT_LINEAR",
+                    "stops": [
+                      [
+                        "#fcf2ee",
+                        1,
+                        0
+                      ],
+                      [
+                        "#ff7e3d",
+                        1,
+                        1
+                      ]
+                    ]
+                  }
+                ],
+                "c": [
+                  {
+                    "n": "Icon",
+                    "t": "INSTANCE",
+                    "w": 18,
+                    "h": 18,
+                    "x": 25,
+                    "y": 25,
+                    "props": {
+                      "mainComponent": "Icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "main": "currency-dollar"
+                  }
+                ]
+              },
+              {
+                "n": "Label",
+                "t": "TEXT",
+                "w": 158,
+                "h": 24,
+                "x": 60,
+                "y": 22,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "Total revenue",
+                "style": "Text/MD/Medium"
+              },
+              {
+                "n": "Chevron",
+                "t": "INSTANCE",
+                "w": 18,
+                "h": 18,
+                "x": 226,
+                "y": 25,
+                "props": {
+                  "visible": "Show chevron"
+                },
+                "sizing": "FIXED/FIXED",
+                "clip": true,
+                "main": "chevron-right"
+              }
+            ]
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 68,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "FILL/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹4.24L",
+            "style": "Display/XS/Regular"
+          },
+          {
+            "n": "focus-ring",
+            "t": "RECTANGLE",
+            "w": 268,
+            "h": 128,
+            "x": -4,
+            "y": -4,
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "bound": {
+              "topLeftRadius": "shape/radius/md"
+            },
+            "radius": 8,
+            "strokes": [
+              {
+                "c": "#1450d2",
+                "v": "palette/border/focus"
+              }
+            ],
+            "stroke": {
+              "w": 2,
+              "align": "INSIDE"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "Color=Secondary, State=Focus",
+      "id": "60626:411247",
+      "props": {
+        "Color": "Secondary",
+        "State": "Focus"
+      },
+      "tree": {
+        "n": "Color=Secondary, State=Focus",
+        "t": "COMPONENT",
+        "w": 260,
+        "h": 120,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "gap": 16,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/lg",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ebebe9",
+            "v": "palette/border/hairline"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "Header",
+            "t": "FRAME",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 16,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "CENTER"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Icon tile",
+                "t": "FRAME",
+                "w": 36,
+                "h": 36,
+                "x": 16,
+                "y": 16,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "topLeftRadius": "shape/radius/full"
+                },
+                "radius": 999,
+                "clip": true,
+                "fills": [
+                  {
+                    "type": "GRADIENT_LINEAR",
+                    "stops": [
+                      [
+                        "#f8eaff",
+                        1,
+                        0
+                      ],
+                      [
+                        "#d384ff",
+                        1,
+                        1
+                      ]
+                    ]
+                  }
+                ],
+                "c": [
+                  {
+                    "n": "Icon",
+                    "t": "INSTANCE",
+                    "w": 18,
+                    "h": 18,
+                    "x": 25,
+                    "y": 25,
+                    "props": {
+                      "mainComponent": "Icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "main": "currency-dollar"
+                  }
+                ]
+              },
+              {
+                "n": "Label",
+                "t": "TEXT",
+                "w": 158,
+                "h": 24,
+                "x": 60,
+                "y": 22,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "Total revenue",
+                "style": "Text/MD/Medium"
+              },
+              {
+                "n": "Chevron",
+                "t": "INSTANCE",
+                "w": 18,
+                "h": 18,
+                "x": 226,
+                "y": 25,
+                "props": {
+                  "visible": "Show chevron"
+                },
+                "sizing": "FIXED/FIXED",
+                "clip": true,
+                "main": "chevron-right"
+              }
+            ]
+          },
+          {
+            "n": "Value",
+            "t": "TEXT",
+            "w": 228,
+            "h": 36,
+            "x": 16,
+            "y": 68,
+            "props": {
+              "characters": "Value"
+            },
+            "sizing": "FILL/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "₹4.24L",
+            "style": "Display/XS/Regular"
+          },
+          {
+            "n": "focus-ring",
+            "t": "RECTANGLE",
+            "w": 268,
+            "h": 128,
+            "x": -4,
+            "y": -4,
+            "sizing": "FIXED/FIXED",
+            "abs": true,
+            "bound": {
+              "topLeftRadius": "shape/radius/md"
+            },
+            "radius": 8,
+            "strokes": [
+              {
+                "c": "#1450d2",
+                "v": "palette/border/focus"
+              }
+            ],
+            "stroke": {
+              "w": 2,
+              "align": "INSIDE"
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "docs": [
+    "785\t236\tTotal revenue",
+    "785\t512\tTotal orders",
+    "785\t788\tDrafts",
+    "785\t1064\tWebsite carts",
+    "831\t192\t₹4.24L",
+    "831\t468\t128",
+    "831\t744\t5",
+    "831\t1020\t12",
+    "976\t88\tFour WizStatCards (Color=Success, Info, Warning, Primary) at 1×, the way they sit at the top of the sales dashboard.",
+    "1081\t97\tUse it when",
+    "1081\t765\tDon't use it for",
+    "1129\t125\tA headline number links to a list, like orders or quotes.",
+    "1129\t793\tA number with a breakdown or a trend: use WizSummaryCard.",
+    "1173\t125\tA dashboard needs a row of key counts.",
+    "1173\t793\tA group of small status counts: use WizStatTile.",
+    "1217\t125\tThe number makes sense with just a label.",
+    "1217\t793\tA number inside a table or a sentence: use WizMetricChip.",
+    "1261\t125\tPeople will click through for the detail.",
+    "1261\t793\tSomething WizPilot found on its own: use WizPilotInsightCard.",
+    "1374\t116\tColour is the category, not the status",
+    "1398\t116\tGive each metric one colour and keep it on every screen. Don't use colour to mean good or bad.",
+    "1579\t64\t02",
+    "1601\t608\tColor (Success, Warning, Info, Primary, Secondary) × State (Default, Hover, Focus). Label, Value and Icon are properties; the chevron can be hidden.",
+    "1609\t64\tVariants",
+    "1753\t38\tColor=Success",
+    "1753\t314\tColor=Warning",
+    "1753\t590\tColor=Info",
+    "1753\t866\tColor=Primary",
+    "1753\t1142\tColor=Secondary",
+    "1805\t98\tTotal revenue",
+    "1805\t374\tDrafts",
+    "1805\t650\tTotal orders",
+    "1805\t926\tWebsite carts",
+    "1805\t1202\tTotal quotes",
+    "1851\t54\t₹4.24L",
+    "1851\t330\t5",
+    "1851\t606\t128",
+    "1851\t882\t12",
+    "1851\t1158\t34",
+    "1972\t88\tEach Color at 1×, with the icon it's usually paired with.",
+    "2100\t152\tState=Default",
+    "2100\t444\tState=Hover",
+    "2100\t736\tState=Focus",
+    "2100\t1028\tShow chevron=Off",
+    "2152\t212\tTotal revenue",
+    "2152\t504\tTotal revenue",
+    "2152\t796\tTotal revenue",
+    "2152\t1088\tTotal revenue",
+    "2198\t168\t₹4.24L",
+    "2198\t460\t₹4.24L",
+    "2198\t752\t₹4.24L",
+    "2198\t1044\t₹4.24L",
+    "2319\t88\tStates at 1×. Hover is pointer only; Focus is keyboard. Hide the chevron when the card doesn't link anywhere.",
+    "2496\t64\t03",
+    "2526\t64\tAnatomy",
+    "2546\t608\tFive parts. Everything is always there except the chevron.",
+    "2746\t580\tTotal revenue",
+    "2765\t1084\t4",
+    "2797\t349\t2",
+    "2801\t1085\t3",
+    "2838\t492\t₹4.24L",
+    "2901\t349\t5",
+    "2909\t1086\t1",
+    "3043\t88\tWizStatCard at 2×: Color=Success, State=Default.",
+    "3140\t89\tWIZSTATCARD · PARTS",
+    "3176\t125\tCard",
+    "3177\t167\tRequired",
+    "3179\t99\t1",
+    "3200\t125\tbackground/surface, border/hairline, shape/radius/sm, padding spacing/4, 16 between header and value. 260 wide in the component; stretches to its grid column.",
+    "3240\t125\tIcon tile",
+    "3241\t187\tRequired",
+    "3243\t98\t2",
+    "3264\t125\t36 round tile with a gradient from {color}/bg to {color}/light. The Icon property sets the 18px icon.",
+    "3304\t125\tLabel",
+    "3305\t170\tRequired",
+    "3307\t98\t3",
+    "3328\t125\tText/MD/Medium, text/secondary. One line; truncates with \"…\".",
+    "3368\t125\tChevron",
+    "3369\t191\tOptional",
+    "3371\t97\t4",
+    "3392\t125\tShow chevron. 18px chevron-right in icon/secondary. Hide it when the card doesn't link anywhere.",
+    "3432\t125\tValue",
+    "3433\t170\tRequired",
+    "3435\t98\t5",
+    "3456\t125\tDisplay/XS/Regular, text/primary. The number, formatted for you.",
+    "3646\t64\t04",
+    "3676\t64\tProperties",
+    "3696\t608\tEvery Figma property and what it does. State follows interaction.",
+    "3777\t81\tProperty",
+    "3777\t301\tDefault",
+    "3777\t541\tWhat it does",
+    "3823\t81\tColor",
+    "3823\t541\tThe category colour of the icon tile. Keep one colour per metric.",
+    "3824\t309\tSuccess",
+    "3874\t81\tState",
+    "3874\t541\tHover on pointer, Focus on keyboard. Set by the component.",
+    "3875\t309\tDefault",
+    "3925\t81\tLabel",
+    "3925\t541\tWhat the number counts.",
+    "3926\t309\tTotal revenue",
+    "3976\t81\tValue",
+    "3976\t541\tThe number. Pass a number and a format; the card writes it.",
+    "3977\t309\t₹4.24L",
+    "4027\t81\tIcon",
+    "4027\t541\tThe 18px icon in the tile.",
+    "4028\t309\tcurrency-dollar",
+    "4078\t81\tShow chevron",
+    "4078\t541\tShows the card opens something. Off when there's no link.",
+    "4079\t309\tOn",
+    "4259\t64\t05",
+    "4281\t608\tSizes, spacing and colour tokens. The Color property only changes the icon tile; the card itself is always neutral.",
+    "4289\t64\tSpecs",
+    "4377\t64\tSize",
+    "4434\t81\tPart",
+    "4434\t321\tSize",
+    "4434\t541\tPadding",
+    "4434\t761\tGap",
+    "4434\t961\tText",
+    "4477\t321\t260 in the component; stretches to its grid column. Hugs its height (120).",
+    "4487\t761\t16 header to value; 8 inside the header",
+    "4497\t81\tCard",
+    "4497\t541\tspacing/4 all sides",
+    "4497\t961\tLabel Text/MD/Medium; value Display/XS/Regular",
+    "4562\t81\tIcon tile",
+    "4562\t321\t36 × 36, round",
+    "4562\t541\t—",
+    "4562\t761\tIcon 18 centred",
+    "4562\t961\t—",
+    "4606\t761\tPushed to the right by the label",
+    "4616\t81\tChevron",
+    "4616\t321\t18 × 18",
+    "4616\t541\t—",
+    "4616\t961\t—",
+    "4699\t64\tColours",
+    "4756\t81\tPart",
+    "4756\t321\tToken",
+    "4756\t589\tOn",
+    "4756\t857\tRatio",
+    "4756\t1125\tNote",
+    "4799\t81\tValue",
+    "4799\t337\ttext/primary",
+    "4799\t589\tbackground/surface",
+    "4799\t857\t19.80 : 1",
+    "4799\t1125\t17.36 on Hover (background/hover)",
+    "4844\t81\tLabel",
+    "4844\t337\ttext/secondary",
+    "4844\t589\tbackground/surface",
+    "4844\t857\t7.80 : 1",
+    "4844\t1125\t6.84 on Hover",
+    "4889\t81\tChevron",
+    "4889\t337\ticon/secondary",
+    "4889\t589\tbackground/surface",
+    "4889\t857\t7.80 : 1",
+    "4889\t1125\t6.84 on Hover",
+    "4934\t81\tIcon, Success",
+    "4934\t337\tsuccess/dark",
+    "4934\t589\tsuccess/light",
+    "4934\t857\t4.93 : 1",
+    "4934\t1125\tTile end colour, the worst case",
+    "4979\t81\tIcon, Warning",
+    "4979\t337\twarning/text",
+    "4979\t589\twarning/light",
+    "4979\t857\t5.29 : 1",
+    "4979\t1125\tWas warning/dark, 1.99 : 1",
+    "5023\t81\tIcon, Info",
+    "5023\t337\tinfo/dark",
+    "5023\t589\tinfo/light",
+    "5023\t857\t3.57 : 1",
+    "5023\t1125\tPasses 3 : 1 for graphics",
+    "5067\t81\tIcon, Primary",
+    "5067\t337\tprimary/on",
+    "5067\t589\tprimary/light",
+    "5067\t857\t7.83 : 1",
+    "5067\t1125\tWas primary/dark, 2.17 : 1",
+    "5111\t81\tIcon, Secondary",
+    "5111\t337\tsecondary/dark",
+    "5111\t589\tsecondary/light",
+    "5111\t857\t3.70 : 1",
+    "5111\t1125\tPasses 3 : 1 for graphics",
+    "5184\t64\tParts",
+    "5241\t81\tPart",
+    "5241\t341\tSpec",
+    "5284\t81\tRadius",
+    "5284\t341\tCard shape/radius/sm. Icon tile shape/radius/full. Focus ring shape/radius/md.",
+    "5329\t81\tHover",
+    "5329\t341\tbackground/hover fill. Pointer only, inside @media (hover: hover).",
+    "5374\t81\tFocus",
+    "5374\t341\t2px border/focus ring, 4px outside the card.",
+    "5419\t81\tTruncation",
+    "5419\t341\tLabel is one line and ends in \"…\". The value never truncates; give the card more room instead.",
+    "5492\t64\tColour tokens",
+    "5552\t125\tbackground/surface",
+    "5552\t457\tborder/hairline",
+    "5552\t789\tbackground/hover",
+    "5552\t1121\tborder/focus",
+    "5574\t125\tCard fill",
+    "5574\t457\tCard border",
+    "5574\t789\tHover fill",
+    "5574\t1121\tFocus ring",
+    "5753\t64\t06",
+    "5775\t608\tThe whole card is one link. Text passes AA in every state; the icon is decorative because the label says the same thing.",
+    "5783\t64\tAccessibility",
+    "5871\t64\tContrast",
+    "5928\t81\tPair",
+    "5928\t393\tForeground",
+    "5928\t613\tBackground",
+    "5928\t833\tRatio",
+    "5928\t993\tNeeds",
+    "5928\t1153\tResult",
+    "5974\t81\tValue",
+    "5974\t833\t17.36 : 1",
+    "5974\t993\t4.5 : 1",
+    "5975\t401\ttext/primary",
+    "5975\t621\tbackground/hover",
+    "5975\t1161\tPass",
+    "6023\t81\tLabel",
+    "6023\t833\t6.84 : 1",
+    "6023\t993\t4.5 : 1",
+    "6024\t401\ttext/secondary",
+    "6024\t621\tbackground/hover",
+    "6024\t1161\tPass",
+    "6072\t81\tChevron",
+    "6072\t833\t6.84 : 1",
+    "6072\t993\t3 : 1",
+    "6073\t401\ticon/secondary",
+    "6073\t621\tbackground/hover",
+    "6073\t1161\tPass",
+    "6121\t81\tFocus ring",
+    "6121\t833\t6.77 : 1",
+    "6121\t993\t3 : 1",
+    "6122\t401\tborder/focus",
+    "6122\t621\tbackground/surface",
+    "6122\t1161\tPass",
+    "6170\t81\tIcon, Info",
+    "6170\t833\t3.57 : 1",
+    "6170\t993\t3 : 1",
+    "6171\t401\tinfo/dark",
+    "6171\t621\tinfo/light",
+    "6171\t1161\tPass",
+    "6219\t81\tCard border",
+    "6219\t833\t1.19 : 1",
+    "6219\t993\t—",
+    "6220\t401\tborder/hairline",
+    "6220\t621\tbackground/surface",
+    "6220\t1161\tDecorative",
+    "6293\t64\tTarget size",
+    "6350\t81\tTarget",
+    "6350\t393\tSize",
+    "6350\t653\tNeeds (2.5.8)",
+    "6350\t913\tResult",
+    "6350\t1153\tNote",
+    "6395\t81\tCard",
+    "6395\t393\t260 × 120",
+    "6395\t653\t24 × 24",
+    "6395\t1153\tThe whole card is the target",
+    "6397\t921\tPass",
+    "6471\t64\tScreen readers and keyboard",
+    "6540\t89\tOne link, one name.",
+    "6540\t423\tHide the icon.",
+    "6540\t757\tSay the full number.",
+    "6540\t1091\tNo link, no chevron.",
+    "6572\t89\tThe card is a single link. Its name is the label and the value: \"Total revenue, ₹4.24 lakh\". Don't nest other buttons inside.",
+    "6572\t423\tThe icon tile is decorative (aria-hidden). The label already says what the number is.",
+    "6572\t757\tWrite the short form on screen and the full one for screen readers: \"₹4.24L\" reads as \"4.24 lakh rupees\".",
+    "6572\t1091\tIf the card doesn't open anything, hide the chevron and render it as plain text, not a link.",
+    "6802\t64\t07",
+    "6832\t64\tContent",
+    "6852\t608\tShort labels, short numbers, the account's currency. No em dashes in copy.",
+    "6933\t81\tRule",
+    "6933\t399\tDo",
+    "6933\t855\tDon’t",
+    "6992\t915\tNumber of orders placed (all time)",
+    "7004\t459\tTotal orders",
+    "7048\t81\tLabel: name what's counted",
+    "7050\t415\t128",
+    "7056\t871\t128",
+    "7110\t427\tTwo or three words.",
+    "7116\t883\tToo long, so it gets cut off.",
+    "7187\t459\tTotal revenue",
+    "7187\t915\tTotal revenue",
+    "7231\t81\tValue: short Indian format",
+    "7233\t415\t₹4.24L",
+    "7233\t871\t₹4,24,000.00",
+    "7293\t427\t₹ with L or Cr, two decimals at most.",
+    "7293\t883\tToo long; the paise add noise.",
+    "7364\t459\tTotal revenue",
+    "7364\t915\tTotal revenue",
+    "7408\t81\tCurrency: the account's",
+    "7410\t415\t₹656.68",
+    "7410\t871\t$656.68",
+    "7470\t427\tUse the account's currency.",
+    "7470\t883\tWrong currency for an Indian account.",
+    "7540\t459\tWebsite carts",
+    "7540\t915\tWebsite carts",
+    "7584\t81\tZero: show 0",
+    "7586\t415\t0",
+    "7586\t871\t—",
+    "7646\t427\t0 is a real answer.",
+    "7646\t883\tA dash reads as \"no data\".",
+    "7828\t64\t08",
+    "7858\t64\tUsage",
+    "7878\t608\tUse it for the few numbers that matter most on a screen, in one row, each linking to its list.",
+    "7946\t64\tWhich control",
+    "8003\t81\tSituation",
+    "8003\t561\tUse",
+    "8046\t81\tOne headline number that links to a list",
+    "8046\t561\tWizStatCard",
+    "8091\t81\tA group of small status counts",
+    "8091\t561\tWizStatTile",
+    "8136\t81\tA number with a change, a split or a footnote",
+    "8136\t561\tWizSummaryCard",
+    "8181\t81\tA small number next to a label, inline",
+    "8181\t561\tWizMetricChip",
+    "8226\t81\tSomething WizPilot found, with actions",
+    "8226\t561\tWizPilotInsightCard",
+    "8299\t64\tDo and don't",
+    "8454\t270\tTotal revenue",
+    "8454\t424\tTotal orders",
+    "8454\t938\tTotal revenue",
+    "8454\t1092\tTotal revenue",
+    "8480\t245\t₹4.24L",
+    "8480\t399\t128",
+    "8480\t913\t₹4.24L",
+    "8480\t1067\t₹3.10L",
+    "8621\t113\tDo",
+    "8621\t781\tDon't",
+    "8649\t89\tGive each metric its own colour",
+    "8649\t757\tDon't use colour for good or bad",
+    "8681\t89\tRevenue is always green, orders always teal, on every screen.",
+    "8681\t757\tThe same metric changes colour and people stop trusting it.",
+    "8777\t1039\tTotal orders this month",
+    "8837\t306\tTotal orders",
+    "8883\t262\t128",
+    "8937\t995\t128",
+    "9020\t113\tDo",
+    "9020\t781\tDon't",
+    "9048\t89\tGive each card at least 220",
+    "9048\t757\tDon't squeeze it narrower",
+    "9080\t89\tFive or fewer per row keeps them wide enough.",
+    "9080\t757\tUnder 220 the label gets cut off.",
+    "9241\t1125\tCompleted",
+    "9244\t936\tTotal revenue",
+    "9252\t270\tTotal revenue",
+    "9252\t424\tTotal orders",
+    "9264\t1113\t39",
+    "9278\t245\t₹4.24L",
+    "9278\t399\t128",
+    "9280\t902\t₹4.24L",
+    "9419\t113\tDo",
+    "9419\t781\tDon't",
+    "9447\t89\tUse one card type per row",
+    "9447\t757\tDon't mix cards and tiles",
+    "9479\t89\tSame height, same rhythm.",
+    "9479\t757\tDifferent heights and type sizes in one row.",
+    "9617\t249\tOutstanding balance",
+    "9635\t984\tTotal revenue",
+    "9642\t249\t₹202.4K",
+    "9651\t356\t12 Overdue",
+    "9681\t940\t₹4.24L ↑12%",
+    "9686\t262\tPaid",
+    "9686\t288\t₹4.24M",
+    "9686\t342\tOutstanding",
+    "9686\t406\t₹202.4K",
+    "9686\t464\tOverdue",
+    "9686\t509\t12",
+    "9714\t249\t312 confirmed · 14 unfulfilled",
+    "9818\t113\tDo",
+    "9818\t781\tDon't",
+    "9846\t89\tPut trends in WizSummaryCard",
+    "9846\t757\tDon't write the trend into the value",
+    "9878\t89\tIt has a badge for the change and a legend for the split.",
+    "9878\t757\tThe value gets long and the change has no colour or context.",
+    "10068\t64\tChangelog",
+    "10125\t81\tDate",
+    "10125\t261\tChange",
+    "10167\t261\tSplit into three components: WizStatCard, WizStatTile and WizSummaryCard. Type is now Color (Success, Warning, Info, Primary, Secondary); added State (Hover, Focus) and Show chevron. Label, Value and Icon work on every Color. Value uses Display/XS/Regular. Warning and Primary icons now pass contrast. Docs v2.",
+    "10177\t81\t25 Nov, 2026",
+    "10232\t81\t17 Nov, 2026",
+    "10232\t261\tDocs v1."
+  ],
+  "renderOverflow": {
+    "Color=Success, State=Focus": {
+      "dx": -4,
+      "dy": -4,
+      "w": 268,
+      "h": 128
+    },
+    "Color=Warning, State=Focus": {
+      "dx": -4,
+      "dy": -4,
+      "w": 268,
+      "h": 128
+    },
+    "Color=Info, State=Focus": {
+      "dx": -4,
+      "dy": -4,
+      "w": 268,
+      "h": 128
+    },
+    "Color=Primary, State=Focus": {
+      "dx": -4,
+      "dy": -4,
+      "w": 268,
+      "h": 128
+    },
+    "Color=Secondary, State=Focus": {
+      "dx": -4,
+      "dy": -4,
+      "w": 268,
+      "h": 128
+    }
+  }
+}
