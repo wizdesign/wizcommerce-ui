@@ -18,10 +18,14 @@ import {
   WizDropdownMenu,
   WizMenuItem,
   WizProgressBar,
+  WizMultiCartButton,
+  WizViewToggle,
   WizQuantityStepper,
   WizSearchBar,
+  WizSearchFilter,
   WizStatusIcon,
   WizStepperDot,
+  WizTimelineStep,
   WizTooltip,
 } from "./index";
 
@@ -60,6 +64,15 @@ const cases: [string, ReactElement][] = [
   ],
   ["WizProgressBar", <WizProgressBar value={50} variant={bad} size={bad} aria-label="Done" />],
   [
+    "WizViewToggle",
+    <WizViewToggle
+      aria-label="View"
+      type={bad}
+      size={bad}
+      items={[{ value: "a", label: "A" }]}
+    />,
+  ],
+  [
     "WizQuantityStepper",
     <WizQuantityStepper
       value={3}
@@ -81,8 +94,16 @@ const cases: [string, ReactElement][] = [
   ],
   ["WizGroupHeader", <WizGroupHeader label="Today" count={bad} headingLevel={bad} />],
   ["WizSearchBar", <WizSearchBar placeholder="Search" size={bad} />],
+  ["WizSearchFilter", <WizSearchFilter filtersApplied={-3} placeholder="Search" />],
+  ["WizMultiCartButton", <WizMultiCartButton count={-1} />],
   ["WizStatusIcon", <WizStatusIcon state={bad} />],
   ["WizStepperDot", <WizStepperDot state={bad} color={bad} />],
+  [
+    "WizTimelineStep",
+    <ol>
+      <WizTimelineStep position={bad} label="Shipped" />
+    </ol>,
+  ],
   [
     "WizTooltip",
     <WizTooltip text="Hint" size={bad} open>
