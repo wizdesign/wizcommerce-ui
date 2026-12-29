@@ -1,0 +1,92 @@
+[
+  {
+    "variant": "State=Expanded, Device=Web, Interaction=Default",
+    "nodeId": "1012:4",
+    "file": "state-expanded-device-web-interaction-default.png",
+    "story": {
+      "title": "Molecules/WizAccordion/Figma variants",
+      "name": "State=Expanded, Device=Web, Interaction=Default"
+    }
+  },
+  {
+    "variant": "State=Expanded, Device=Web, Interaction=Hover",
+    "nodeId": "60572:785266",
+    "file": "state-expanded-device-web-interaction-hover.png",
+    "story": {
+      "title": "Molecules/WizAccordion/Figma variants",
+      "name": "State=Expanded, Device=Web, Interaction=Hover"
+    }
+  },
+  {
+    "variant": "State=Expanded, Device=Web, Interaction=Focus",
+    "nodeId": "60572:785294",
+    "file": "state-expanded-device-web-interaction-focus.png",
+    "story": {
+      "title": "Molecules/WizAccordion/Figma variants",
+      "name": "State=Expanded, Device=Web, Interaction=Focus"
+    }
+  },
+  {
+    "variant": "State=Collapsed, Device=Web, Interaction=Default",
+    "nodeId": "1011:2",
+    "file": "state-collapsed-device-web-interaction-default.png",
+    "story": {
+      "title": "Molecules/WizAccordion/Figma variants",
+      "name": "State=Collapsed, Device=Web, Interaction=Default"
+    }
+  },
+  {
+    "variant": "State=Collapsed, Device=Web, Interaction=Hover",
+    "nodeId": "60572:785323",
+    "file": "state-collapsed-device-web-interaction-hover.png",
+    "story": {
+      "title": "Molecules/WizAccordion/Figma variants",
+      "name": "State=Collapsed, Device=Web, Interaction=Hover"
+    }
+  },
+  {
+    "variant": "State=Collapsed, Device=Web, Interaction=Focus",
+    "nodeId": "60572:785343",
+    "file": "state-collapsed-device-web-interaction-focus.png",
+    "story": {
+      "title": "Molecules/WizAccordion/Figma variants",
+      "name": "State=Collapsed, Device=Web, Interaction=Focus"
+    }
+  },
+  {
+    "variant": "State=Expanded, Device=Mobile, Interaction=Default",
+    "nodeId": "55452:327120",
+    "file": "state-expanded-device-mobile-interaction-default.png",
+    "story": {
+      "title": "Molecules/WizAccordion/Figma variants",
+      "name": "State=Expanded, Device=Mobile, Interaction=Default"
+    }
+  },
+  {
+    "variant": "State=Expanded, Device=Mobile, Interaction=Focus",
+    "nodeId": "60572:785393",
+    "file": "state-expanded-device-mobile-interaction-focus.png",
+    "story": {
+      "title": "Molecules/WizAccordion/Figma variants",
+      "name": "State=Expanded, Device=Mobile, Interaction=Focus"
+    }
+  },
+  {
+    "variant": "State=Collapsed, Device=Mobile, Interaction=Default",
+    "nodeId": "60572:785244",
+    "file": "state-collapsed-device-mobile-interaction-default.png",
+    "story": {
+      "title": "Molecules/WizAccordion/Figma variants",
+      "name": "State=Collapsed, Device=Mobile, Interaction=Default"
+    }
+  },
+  {
+    "variant": "State=Collapsed, Device=Mobile, Interaction=Focus",
+    "nodeId": "60572:785443",
+    "file": "state-collapsed-device-mobile-interaction-focus.png",
+    "story": {
+      "title": "Molecules/WizAccordion/Figma variants",
+      "name": "State=Collapsed, Device=Mobile, Interaction=Focus"
+    }
+  }
+]
