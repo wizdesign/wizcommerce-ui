@@ -1,5 +1,20 @@
 # @wizdesign/ui
 
+## 0.3.0
+
+### Minor Changes
+
+- 9b5c009: WizNavIconButton follows Figma's new sizes: `xs` 24 px (16 px icon, the old `sm`), `sm` 32 px (new, 24 px icon) and `md` 40 px. Corners are now `radius/xs` on xs and sm and `radius/sm` on md, with the focus ring one radius step up. **Breaking:** rename `size="sm"` to `size="xs"`.
+- f3647f8: Add WizSearchFilter (a WizSearchBar sm plus a filter button that opens the column-filter menu, with a "Filters, 2 applied" dot) and WizMultiCartButton (the store-header cart control: open the active cart, or switch carts from a menu; count badge capped at 9+).
+- 62e8039: Add WizAccordion (collapsible section with title bar, badge, search and action) and WizGroupHeader (collapsible header for groups of rows in a list).
+- 02e612e: Add `WizFilterTree` (Figma `WizFilterTree`): the category tree inside one filter of the filter side panel, built from WizTreeNode rows. Pass the categories as `items`; parents show ticked or the dash from their leaves, ticking a parent ticks or clears every leaf under it, and branches holding a ticked leaf start open. One tab stop with the tree keys (Up/Down, Right/Left, Home/End, Space), and counts read out as "Candles, 8 products".
+- 6ca8452: Add WizPipelineStepper: where a deal sits in the sales pipeline, for CRM record headers (default) and feed cards (compact). Supports skipped stages and won/lost outcomes; renders the "Current stage" label as text and the stages as an `<ol>` with `aria-current="step"`.
+- 6587b80: Add WizQuantityStepper: Add → − / quantity / + with delete at the minimum, Read-only, sm/md, Square/Round, `min`/`step`/`max` for packs and order minimums, a spinbutton with Up/Down/Home/End, buttons named after the product, and announced changes.
+- f3033b2: WizStepperDot gets a `lost` state: error/main with an ×, the same in both colours, for where a deal stopped. WizPipelineStepper uses it for a lost deal.
+- 9220dc7: Add WizStepper: a step indicator for short linear flows (checkout, setup), built on WizStepperDot and WizDivider. Renders a named `<ol>` with `aria-current="step"` on the current step.
+- 359fb62: Add WizTimelineStep: one event in a vertical timeline (order tracking, shipment status, activity feeds), with a dot-and-line rail beside the label. Steps render as list items, newest first, and the rail stays joined when a label wraps.
+- bd6a0ed: Add WizViewToggle: a segmented control that switches how one set of data is shown (grid or list, order status, segments). Icon, text and segmented types at md and sm, built from WizTab segments, as a group of `aria-pressed` buttons.
+
 ## 0.2.0
 
 ### Minor Changes
