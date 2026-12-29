@@ -25,7 +25,17 @@ type Story = StoryObj<typeof WizVariantBar>;
 export const Playground: Story = {};
 
 /** Mobile: a compact pill; the whole bar is the button. */
-export const Mobile: Story = { args: { layout: "mobile" } };
+/** Mobile fills its container, as across WizBottomNav (402 px in Figma). */
+export const Mobile: Story = {
+  args: { layout: "mobile" },
+  decorators: [(Story) => <div style={{ width: 402 }}>{Story()}</div>],
+};
+
+/** Mobile with Show link off: plain text, no chevron, no control. */
+export const MobileNoLink: Story = {
+  args: { layout: "mobile", showLink: false },
+  decorators: [(Story) => <div style={{ width: 402 }}>{Story()}</div>],
+};
 
 /** Complete: a check and "All variants added", no link. Show briefly, then remove the bar. */
 export const Complete: Story = { args: { status: "complete" } };

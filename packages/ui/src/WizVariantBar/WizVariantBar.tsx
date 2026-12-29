@@ -10,15 +10,16 @@ import type { WizVariantBarProps } from "./WizVariantBar.types";
 
 type Layout = NonNullable<WizVariantBarProps["layout"]>;
 
-// Measured from the Figma variants (56067:395314). Web: 48 px, padding 12 / 16, stretches.
-// Mobile: 36 px, padding 8 / 16, hugs. success/bg fill, no radius, no hover or pressed style.
+// Measured from the Figma variants (56067:395314, republished 29 Dec). Web: 48 px, padding
+// 12 / 16. Mobile: 36 px, padding 8 / 16, a chevron on the right. Both fill their container.
+// success/bg fill, no radius, no hover or pressed style.
 const bar = (theme: Theme, layout: Layout) =>
   ({
-    display: layout === "web" ? "flex" : "inline-flex",
+    display: "flex",
     alignItems: "center",
     gap: space(theme, "desktop", "component/sm"),
     boxSizing: "border-box",
-    width: layout === "web" ? "100%" : undefined,
+    width: "100%",
     minHeight: layout === "web" ? 48 : 36,
     padding: `${space(theme, "desktop", layout === "web" ? "component/md" : "component/sm")} ${space(theme, "desktop", "component/lg")}`,
     margin: 0,
@@ -52,6 +53,10 @@ const BarAction = styled("button", { shouldForwardProp: omitProps("layout") })<{
   "& .sr": visuallyHidden,
   "& svg": { flexShrink: 0, color: color(theme, "icon/primary") },
 }));
+
+// Mobile keeps the live text outside the button, in one element that stays for as long as the bar
+// does: only its text changes, so "All variants added" is announced.
+const MobileWrap = styled("div")({ width: "100%", "& > .sr": visuallyHidden });
 
 const Count = styled("span", { shouldForwardProp: omitProps("grow") })<{ grow: boolean }>(
   ({ theme, grow }) => ({
@@ -102,47 +107,45 @@ export const WizVariantBar = forwardRef<HTMLDivElement, WizVariantBarProps>(
   ) {
     const layout: Layout = layoutProp === "mobile" ? "mobile" : "web";
     const complete = status === "complete";
-    const live = { "aria-live": "polite" as const };
+    const actionable = !complete && showLink && !!(href || onAddVariants);
+    const text = complete ? completeLabel : count;
+    const action = href
+      ? { as: "a" as const, href, onClick: onAddVariants }
+      : { as: "button" as const, type: "button" as const, onClick: onAddVariants };
 
-    if (complete) {
+    if (layout === "mobile") {
       return (
-        <Root ref={ref} layout={layout} {...rest}>
-          <CheckIcon size={16} aria-hidden />
-          <Count grow={layout === "web"} {...live}>
-            {completeLabel}
-          </Count>
-        </Root>
+        <MobileWrap ref={ref} {...rest}>
+          <span className="sr" aria-live="polite">
+            {text}
+          </span>
+          {actionable ? (
+            // The whole bar is the control, named by its destination plus the count.
+            <BarAction layout={layout} {...action}>
+              <span className="sr">{linkLabel}: </span>
+              <Count grow>{count}</Count>
+              <ChevronRightIcon size={16} aria-hidden />
+            </BarAction>
+          ) : (
+            <Root layout={layout} aria-hidden>
+              {complete ? <CheckIcon size={16} /> : null}
+              <Count grow>{text}</Count>
+            </Root>
+          )}
+        </MobileWrap>
       );
     }
 
-    // Mobile: the whole bar is the button (or link), named by its destination plus the count.
-    if (layout === "mobile" && (href || onAddVariants)) {
-      return (
-        <div ref={ref} {...rest}>
-          <BarAction
-            layout={layout}
-            {...(href ? { as: "a" as const, href } : { type: "button" as const })}
-            onClick={onAddVariants}
-          >
-            <span className="sr">{linkLabel}: </span>
-            <Count grow={false} {...live}>
-              {count}
-            </Count>
-          </BarAction>
-        </div>
-      );
-    }
-
+    // Web: the visible text is the live element; it keeps its place in the tree across status
+    // changes, so it is the same element before and after.
     return (
       <Root ref={ref} layout={layout} {...rest}>
-        <Count grow={layout === "web"} {...live}>
-          {count}
+        {complete ? <CheckIcon size={16} aria-hidden /> : null}
+        <Count grow aria-live="polite">
+          {text}
         </Count>
-        {layout === "web" && showLink ? (
-          <Link
-            {...(href ? { href } : { as: "button" as const, type: "button" as const })}
-            onClick={onAddVariants}
-          >
+        {actionable ? (
+          <Link {...action}>
             <span>{linkLabel}</span>
             <ChevronRightIcon size={16} aria-hidden />
           </Link>

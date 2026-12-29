@@ -34,7 +34,7 @@ export const LayoutMobileStatusInProgress: StoryObj = {
       Layout: "Mobile",
       Status: "In progress",
     },
-    { w: 153, h: 36 },
+    { w: 402, h: 36 },
   ),
   name: "Layout=Mobile, Status=In progress",
 };
@@ -62,7 +62,7 @@ export const LayoutMobileStatusComplete: StoryObj = {
       Layout: "Mobile",
       Status: "Complete",
     },
-    { w: 172, h: 36 },
+    { w: 402, h: 36 },
   ),
   name: "Layout=Mobile, Status=Complete",
 };
