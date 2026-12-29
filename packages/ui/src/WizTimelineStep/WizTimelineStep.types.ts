@@ -15,7 +15,7 @@ export interface WizTimelineStepProps extends Omit<
   position: WizTimelineStepPosition;
   /**
    * Figma `Label · First` / `· Middle` / `· Last`: what happened, then when, as one sentence,
-   * e.g. "Delivered on 10/01/2023". Keep one date format down the rail.
+   * in the DS date format, e.g. "Delivered on 1 Oct, 2023", the same down the rail.
    */
   label: ReactNode;
 }

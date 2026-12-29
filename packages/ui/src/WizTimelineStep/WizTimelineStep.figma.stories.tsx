@@ -14,12 +14,12 @@ export const PositionFirst: StoryObj = {
   ...figmaStory(
     mapping,
     {
-      "Label · First": "Delivered on 10/01/2023",
-      "Label · Middle": "Out for delivery on 09/30/2023",
-      "Label · Last": "Tracking number added on 09/27/2023",
+      "Label · First": "Delivered on 1 Oct, 2023",
+      "Label · Middle": "Out for delivery on 30 Sep, 2023",
+      "Label · Last": "Tracking number added on 27 Sep, 2023",
       Position: "first",
     },
-    { w: 600, h: 34 },
+    { w: 600, h: 40 },
   ),
   name: "Position=first",
 };
@@ -27,12 +27,12 @@ export const PositionMiddle: StoryObj = {
   ...figmaStory(
     mapping,
     {
-      "Label · First": "Delivered on 10/01/2023",
-      "Label · Middle": "Out for delivery on 09/30/2023",
-      "Label · Last": "Tracking number added on 09/27/2023",
+      "Label · First": "Delivered on 1 Oct, 2023",
+      "Label · Middle": "Out for delivery on 30 Sep, 2023",
+      "Label · Last": "Tracking number added on 27 Sep, 2023",
       Position: "middle",
     },
-    { w: 600, h: 34 },
+    { w: 600, h: 40 },
   ),
   name: "Position=middle",
 };
@@ -40,12 +40,12 @@ export const PositionLast: StoryObj = {
   ...figmaStory(
     mapping,
     {
-      "Label · First": "Delivered on 10/01/2023",
-      "Label · Middle": "Out for delivery on 09/30/2023",
-      "Label · Last": "Tracking number added on 09/27/2023",
+      "Label · First": "Delivered on 1 Oct, 2023",
+      "Label · Middle": "Out for delivery on 30 Sep, 2023",
+      "Label · Last": "Tracking number added on 27 Sep, 2023",
       Position: "last",
     },
-    { w: 600, h: 34 },
+    { w: 600, h: 20 },
   ),
   name: "Position=last",
 };

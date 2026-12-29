@@ -37,12 +37,12 @@ export const Playground: StoryObj<typeof WizTimelineStep> = {
   argTypes: {
     position: pick(["first", "middle", "last"]),
     label: pick([
-      "Delivered on 10/01/2023",
-      "Out for delivery on 09/30/2023",
-      "Tracking number added on 09/27/2023",
+      "Delivered on 1 Oct, 2023",
+      "Out for delivery on 30 Sep, 2023",
+      "Tracking number added on 27 Sep, 2023",
     ]),
   },
-  args: { position: "first", label: "Delivered on 10/01/2023" },
+  args: { position: "first", label: "Delivered on 1 Oct, 2023" },
   render: (args) => (
     <Timeline>
       <WizTimelineStep {...args} />
@@ -55,9 +55,9 @@ export const FirstMiddleLast: StoryObj = {
   render: () => (
     <Events
       events={[
-        "Delivered on 10/01/2023",
-        "Out for delivery on 09/30/2023",
-        "Tracking number added on 09/27/2023",
+        "Delivered on 1 Oct, 2023",
+        "Out for delivery on 30 Sep, 2023",
+        "Tracking number added on 27 Sep, 2023",
       ]}
     />
   ),
@@ -68,10 +68,10 @@ export const OrderHistory: StoryObj = {
   render: () => (
     <Events
       events={[
-        "Delivered on 12/01/2026",
-        "Out for delivery on 11/30/2026",
-        "Shipped from Atlanta on 11/28/2026",
-        "Order confirmed on 11/26/2026",
+        "Delivered on 1 Dec, 2026",
+        "Out for delivery on 30 Nov, 2026",
+        "Shipped from Atlanta on 28 Nov, 2026",
+        "Order confirmed on 26 Nov, 2026",
       ]}
     />
   ),
@@ -83,10 +83,10 @@ export const ActivityFeed: StoryObj = {
     <Events
       events={[
         "Quote approved today",
-        "Quote sent on 11/28/2026",
-        "Follow-up call on 11/26/2026",
-        "Samples shipped on 11/21/2026",
-        "Deal created on 11/14/2026",
+        "Quote sent on 28 Nov, 2026",
+        "Follow-up call on 26 Nov, 2026",
+        "Samples shipped on 21 Nov, 2026",
+        "Deal created on 14 Nov, 2026",
       ]}
     />
   ),
@@ -94,7 +94,7 @@ export const ActivityFeed: StoryObj = {
 
 /** Two steps, first and last, still make a clean rail. */
 export const TwoSteps: StoryObj = {
-  render: () => <Events events={["Order placed today", "Quote created on 11/28/2026"]} />,
+  render: () => <Events events={["Order placed today", "Quote created on 28 Nov, 2026"]} />,
 };
 
 /** In a narrow column the labels wrap; the line below each dot grows so the rail stays joined. */
@@ -103,18 +103,18 @@ export const LongLabels: StoryObj = {
     <Events
       width={240}
       events={[
-        "Delivered to the loading dock at Hollis Home on 12/01/2026",
-        "Out for delivery from the Atlanta distribution centre on 11/30/2026",
-        "Tracking number added on 11/28/2026",
+        "Delivered to the loading dock at Hollis Home on 1 Dec, 2026",
+        "Out for delivery from the Atlanta distribution centre on 30 Nov, 2026",
+        "Tracking number added on 28 Nov, 2026",
       ]}
     />
   ),
 };
 
 const NEW_EVENTS = [
-  "Payment received on 12/03/2026",
-  "Invoice sent on 12/02/2026",
-  "Delivered on 12/01/2026",
+  "Payment received on 3 Dec, 2026",
+  "Invoice sent on 2 Dec, 2026",
+  "Delivered on 1 Dec, 2026",
 ];
 
 /**
@@ -124,9 +124,9 @@ const NEW_EVENTS = [
 export const LiveFeed: StoryObj = {
   render: function LiveFeedStory() {
     const [events, setEvents] = useState([
-      "Out for delivery on 11/30/2026",
-      "Shipped from Atlanta on 11/28/2026",
-      "Order confirmed on 11/26/2026",
+      "Out for delivery on 30 Nov, 2026",
+      "Shipped from Atlanta on 28 Nov, 2026",
+      "Order confirmed on 26 Nov, 2026",
     ]);
     const next = NEW_EVENTS[NEW_EVENTS.length - 1 - (events.length - 3)];
     return (
