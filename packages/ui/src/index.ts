@@ -36,6 +36,7 @@ export * from "./WizStatusIcon";
 export * from "./WizStepperDot";
 export * from "./WizSwitch";
 export * from "./WizTab";
+export * from "./WizTimelineStep";
 export * from "./WizTooltip";
 export * from "./WizTreeNode";
 export * from "./WizUsageMeter";

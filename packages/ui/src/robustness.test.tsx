@@ -24,6 +24,7 @@ import {
   WizSearchFilter,
   WizStatusIcon,
   WizStepperDot,
+  WizTimelineStep,
   WizTooltip,
 } from "./index";
 
@@ -95,6 +96,12 @@ const cases: [string, ReactElement][] = [
   ["WizMultiCartButton", <WizMultiCartButton count={-1} />],
   ["WizStatusIcon", <WizStatusIcon state={bad} />],
   ["WizStepperDot", <WizStepperDot state={bad} color={bad} />],
+  [
+    "WizTimelineStep",
+    <ol>
+      <WizTimelineStep position={bad} label="Shipped" />
+    </ol>,
+  ],
   [
     "WizTooltip",
     <WizTooltip text="Hint" size={bad} open>
