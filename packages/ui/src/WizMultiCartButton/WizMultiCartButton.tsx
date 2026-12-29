@@ -5,7 +5,7 @@ import { styled } from "@mui/material/styles";
 import { CartIcon } from "@wizdesign/icons/CartIcon";
 import { ChevronDownIcon } from "@wizdesign/icons/ChevronDownIcon";
 import { ChevronUpIcon } from "@wizdesign/icons/ChevronUpIcon";
-import { color as c, corner, ease, focusRing, omitProps, textStyle, wizSpace } from "../theme";
+import { color as c, corner, ease, focusRing, omitProps, space, textStyle } from "../theme";
 import { WizDropdownMenu } from "../WizDropdownMenu";
 import type { WizFilterDropdownOpenReason } from "../WizFilterDropdown";
 import type { WizMultiCartButtonProps } from "./WizMultiCartButton.types";
@@ -44,8 +44,10 @@ const Root = styled("div", { shouldForwardProp: omitProps("isOpen") })<{ isOpen:
       background: "transparent",
       borderRadius: corner(theme, "xs"),
     },
-    "& > .cart": { padding: `0 ${wizSpace(2)} 0 ${wizSpace(3)}` },
-    "& > .switch": { padding: `0 ${wizSpace(2)}` },
+    "& > .cart": {
+      padding: `0 ${space(theme, "desktop", "component/sm")} 0 ${space(theme, "desktop", "component/md")}`,
+    },
+    "& > .switch": { padding: `0 ${space(theme, "desktop", "component/sm")}` },
     "& > .divider": { width: 1, flexShrink: 0, background: c(theme, "border/default") },
     // Figma: a 16 px pill on the cart's top-right corner, touching the inner edge.
     "& .badge": {
@@ -56,7 +58,7 @@ const Root = styled("div", { shouldForwardProp: omitProps("isOpen") })<{ isOpen:
       boxSizing: "border-box",
       minWidth: 16,
       height: 16,
-      padding: `0 ${wizSpace(1)}`,
+      padding: `0 ${space(theme, "desktop", "component/xs")}`,
       display: "inline-flex",
       alignItems: "center",
       justifyContent: "center",

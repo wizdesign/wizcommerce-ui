@@ -2,7 +2,7 @@
 
 import { forwardRef, useState } from "react";
 import { styled } from "@mui/material/styles";
-import { color as c, corner, insideStroke, omitProps, wizSpace } from "../theme";
+import { color as c, corner, insideStroke, omitProps, space } from "../theme";
 import { WizTab } from "../WizTab";
 import type { WizTabVariant } from "../WizTab";
 import type { WizViewToggleProps } from "./WizViewToggle.types";
@@ -30,8 +30,8 @@ const Root = styled("div", { shouldForwardProp: omitProps("kind", "size") })<{
     justifySelf: "start",
     flexShrink: 0,
     height: size === "md" ? 40 : 32,
-    padding: wizSpace(1),
-    gap: segmented ? wizSpace(1) : 0,
+    padding: space(theme, "desktop", "component/xs"),
+    gap: segmented ? space(theme, "desktop", "component/xs") : 0,
     borderRadius: corner(theme, "xs"),
     background: c(theme, "background/muted"),
     // Icon sm: 32 × 24 items. WizTab's Segment - icon is 36 × 32.

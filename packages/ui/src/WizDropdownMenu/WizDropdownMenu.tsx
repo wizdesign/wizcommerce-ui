@@ -5,7 +5,7 @@ import type { FocusEvent, KeyboardEvent } from "react";
 import ClickAwayListener from "@mui/material/ClickAwayListener";
 import MenuList from "@mui/material/MenuList";
 import Popper from "@mui/material/Popper";
-import { styled } from "@mui/material/styles";
+import { styled, useTheme } from "@mui/material/styles";
 import type { CSSObject } from "@mui/material/styles";
 import {
   color as c,
@@ -13,8 +13,9 @@ import {
   insideStroke,
   omitProps,
   shadow,
+  space,
   textStyle,
-  wizSpace,
+  spaceValue,
 } from "../theme";
 import type { WizDropdownMenuLayout, WizDropdownMenuProps } from "./WizDropdownMenu.types";
 
@@ -55,7 +56,10 @@ const Panel = styled("div", {
     maxHeight: panelMaxHeight
       ? `min(${cssLength(panelMaxHeight)}, var(${ROOM}, ${cssLength(panelMaxHeight)}))`
       : `var(${ROOM}, none)`,
-    padding: layout === "inset" ? wizSpace(2) : `${wizSpace(2)} 0`,
+    padding:
+      layout === "inset"
+        ? space(theme, "desktop", "component/sm")
+        : `${space(theme, "desktop", "component/sm")} 0`,
     background: c(theme, "background/surface"),
     borderRadius: corner(theme, filter ? "xs" : "sm"),
     boxShadow: shadow(theme, "2"),
@@ -64,10 +68,12 @@ const Panel = styled("div", {
     "& .header": {
       ...textStyle(theme, "Text/XS/Medium"),
       margin: 0,
-      padding: wizSpace(2),
+      padding: space(theme, "desktop", "component/sm"),
       color: c(theme, "text/secondary"),
     },
-    "& .search": { padding: `${wizSpace(1)} ${wizSpace(4)} ${wizSpace(3)}` },
+    "& .search": {
+      padding: `${space(theme, "desktop", "component/xs")} ${space(theme, "desktop", "component/lg")} ${space(theme, "desktop", "component/md")}`,
+    },
     "& .divider": {
       flexShrink: 0,
       height: 1,
@@ -82,7 +88,7 @@ const Panel = styled("div", {
       flex: "1 1 auto",
       minHeight: 0,
       overflowY: "auto",
-      gap: layout === "spaced" ? wizSpace(1) : 0,
+      gap: layout === "spaced" ? space(theme, "desktop", "component/xs") : 0,
       padding: 0,
       outline: "none",
     },
@@ -90,10 +96,10 @@ const Panel = styled("div", {
     // with 12 px labels. The bare tile is WizMenuItem's own tileBackground={false}.
     ...(layout === "inset" && {
       "& .list > .MuiMenuItem-root": {
-        padding: wizSpace(2),
+        padding: space(theme, "desktop", "component/sm"),
         borderRadius: corner(theme, "md"),
       },
-      "& .list .content": { gap: wizSpace(2) },
+      "& .list .content": { gap: space(theme, "desktop", "component/sm") },
       "& .list .text": { gap: 0 },
       "& .list .label": textStyle(theme, "Text/XS/Medium"),
     }),
@@ -101,8 +107,8 @@ const Panel = styled("div", {
       display: "flex",
       alignItems: "center",
       justifyContent: "space-between",
-      gap: wizSpace(3),
-      padding: `${wizSpace(3)} ${wizSpace(4)} ${wizSpace(2)}`,
+      gap: space(theme, "desktop", "component/md"),
+      padding: `${space(theme, "desktop", "component/md")} ${space(theme, "desktop", "component/lg")} ${space(theme, "desktop", "component/sm")}`,
     },
   };
 });
@@ -277,12 +283,15 @@ export const WizDropdownMenu = forwardRef<HTMLDivElement, WizDropdownMenuProps>(
       anchorEl,
       onClose,
       placement = "bottom-start",
-      offset = 4,
+      offset: offsetProp,
       disablePortal = false,
       ...panel
     },
     ref,
   ) {
+    const theme = useTheme();
+    // Default gap: component/xs (4 px on desktop), the token Figma binds.
+    const offset = offsetProp ?? spaceValue(theme, "desktop", "component/xs");
     const close = (reason: "escapeKeyDown" | "tabKeyDown" | "focusOut") => {
       onClose(reason);
       anchorEl?.focus();
