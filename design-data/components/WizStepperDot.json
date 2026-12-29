@@ -9,7 +9,8 @@
    "options": [
     "Active",
     "Upcoming",
-    "Completed"
+    "Completed",
+    "Lost"
    ]
   },
   "Color": {
@@ -358,6 +359,112 @@
       "sizing": "FIXED/FIXED",
       "clip": true,
       "main": "check"
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Lost, Color=Success",
+   "id": "61873:3356",
+   "props": {
+    "State": "Lost",
+    "Color": "Success"
+   },
+   "tree": {
+    "n": "State=Lost, Color=Success",
+    "t": "COMPONENT",
+    "w": 20,
+    "h": 20,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#d32020",
+      "v": "palette/error/main"
+     }
+    ],
+    "c": [
+     {
+      "n": "X",
+      "t": "INSTANCE",
+      "w": 12,
+      "h": 12,
+      "x": 4,
+      "y": 4,
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "x"
+     }
+    ]
+   }
+  },
+  {
+   "name": "State=Lost, Color=Brand",
+   "id": "61873:3363",
+   "props": {
+    "State": "Lost",
+    "Color": "Brand"
+   },
+   "tree": {
+    "n": "State=Lost, Color=Brand",
+    "t": "COMPONENT",
+    "w": 20,
+    "h": 20,
+    "layout": {
+     "mode": "HORIZONTAL",
+     "pad": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "gap": 0,
+     "main": "CENTER",
+     "cross": "CENTER"
+    },
+    "sizing": "FIXED/FIXED",
+    "bound": {
+     "topLeftRadius": "shape/radius/full",
+     "topRightRadius": "shape/radius/full",
+     "bottomLeftRadius": "shape/radius/full",
+     "bottomRightRadius": "shape/radius/full"
+    },
+    "radius": 999,
+    "fills": [
+     {
+      "c": "#d32020",
+      "v": "palette/error/main"
+     }
+    ],
+    "c": [
+     {
+      "n": "X",
+      "t": "INSTANCE",
+      "w": 12,
+      "h": 12,
+      "x": 4,
+      "y": 4,
+      "sizing": "FIXED/FIXED",
+      "clip": true,
+      "main": "x"
      }
     ]
    }

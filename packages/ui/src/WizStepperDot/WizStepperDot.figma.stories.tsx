@@ -34,3 +34,11 @@ export const StateCompletedColorBrand: StoryObj = {
   ...figmaStory(mapping, { State: "Completed", Color: "Brand" }, { w: 20, h: 20 }),
   name: "State=Completed, Color=Brand",
 };
+export const StateLostColorSuccess: StoryObj = {
+  ...figmaStory(mapping, { State: "Lost", Color: "Success" }, { w: 20, h: 20 }),
+  name: "State=Lost, Color=Success",
+};
+export const StateLostColorBrand: StoryObj = {
+  ...figmaStory(mapping, { State: "Lost", Color: "Brand" }, { w: 20, h: 20 }),
+  name: "State=Lost, Color=Brand",
+};

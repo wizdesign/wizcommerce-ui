@@ -52,5 +52,23 @@
       "title": "Atoms/WizStepperDot/Figma variants",
       "name": "State=Completed, Color=Brand"
     }
+  },
+  {
+    "variant": "State=Lost, Color=Success",
+    "nodeId": "61873:3356",
+    "file": "state-lost-color-success.png",
+    "story": {
+      "title": "Atoms/WizStepperDot/Figma variants",
+      "name": "State=Lost, Color=Success"
+    }
+  },
+  {
+    "variant": "State=Lost, Color=Brand",
+    "nodeId": "61873:3363",
+    "file": "state-lost-color-brand.png",
+    "story": {
+      "title": "Atoms/WizStepperDot/Figma variants",
+      "name": "State=Lost, Color=Brand"
+    }
   }
 ]
