@@ -141,6 +141,9 @@ const Bar = styled("div")(({ theme }) => ({
   borderLeft: `2px solid ${color(theme, "primary/main")}`,
 }));
 
+const GROUPS = ["component", "layout", "page"];
+const group = (token: string) => token.split("/")[0] ?? "";
+
 export const SpacingAndRadius: Story = {
   name: "Spacing & radius",
   render: function SpacingAndRadius() {
@@ -153,14 +156,19 @@ export const SpacingAndRadius: Story = {
           Components use these only, never the raw spacing/0–10 scale.
         </Note>
         <H>Spacing</H>
-        {Object.entries(spacing[density]).map(([k, v]) => (
-          <Row key={k}>
-            <div>
-              <Code>{k}</Code> <Muted>{v}px</Muted>
-            </div>
-            <Bar style={{ width: v }} />
-          </Row>
-        ))}
+        {Object.entries(spacing[density])
+          // Grouped (component, layout, page) and smallest first, whatever Figma's order is.
+          .sort(
+            ([a, x], [b, y]) => GROUPS.indexOf(group(a)) - GROUPS.indexOf(group(b)) || x - y,
+          )
+          .map(([k, v]) => (
+            <Row key={k}>
+              <div>
+                <Code>{k}</Code> <Muted>{v}px</Muted>
+              </div>
+              <Bar style={{ width: v }} />
+            </Row>
+          ))}
         <H>Radius</H>
         <SwatchGrid>
           {Object.entries(radius[density]).map(([k, v]) => (

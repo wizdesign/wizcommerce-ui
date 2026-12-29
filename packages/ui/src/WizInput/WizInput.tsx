@@ -28,7 +28,7 @@ const GAP_ICON: Record<WizInputSize, number> = { sm: 2, md: 3, lg: 3 };
 /** Padding X, spacing/n. */
 const PAD_X: Record<WizInputVariant, Record<WizInputSize, number>> = {
   outlined: { sm: 3, md: 3, lg: 3 },
-  filled: { sm: 4, md: 4, lg: 5 },
+  filled: { sm: 4, md: 4, lg: 4 },
 };
 const TEXT: Record<WizInputSize, TextStyleName> = {
   sm: "Text/SM/Regular",
