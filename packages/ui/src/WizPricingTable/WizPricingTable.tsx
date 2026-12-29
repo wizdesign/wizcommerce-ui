@@ -13,7 +13,7 @@ import {
   type ReactNode,
 } from "react";
 import { styled } from "@mui/material/styles";
-import { color, corner, textStyle, visuallyHidden, wizSpace } from "../theme";
+import { color, corner, space, textStyle, visuallyHidden } from "../theme";
 import { WizPricingTier } from "../WizPricingTier/WizPricingTier";
 import type { WizPricingTierProps } from "../WizPricingTier/WizPricingTier.types";
 import type { WizPricingTableProps } from "./WizPricingTable.types";
@@ -51,21 +51,21 @@ const Table = styled("table")(({ theme }) => {
     "& th, & td": {
       textAlign: "center",
       whiteSpace: "nowrap",
-      paddingLeft: wizSpace(4),
-      paddingRight: wizSpace(4),
+      paddingLeft: space(theme, "desktop", "component/lg"),
+      paddingRight: space(theme, "desktop", "component/lg"),
     },
     "& th": {
       ...textStyle(theme, "Text/XS/Regular"),
       color: color(theme, "text/tertiary"),
-      paddingTop: wizSpace(2),
-      paddingBottom: wizSpace(1),
+      paddingTop: space(theme, "desktop", "component/sm"),
+      paddingBottom: space(theme, "desktop", "component/xs"),
       boxShadow: line("border/default", "top", "right"),
     },
     "& td": {
       ...textStyle(theme, "Text/SM/Regular"),
       color: color(theme, "text/primary"),
       paddingTop: 0,
-      paddingBottom: wizSpace(2),
+      paddingBottom: space(theme, "desktop", "component/sm"),
       boxShadow: line("border/default", "bottom", "right"),
     },
     // Each tier draws its right divider; the first also closes the table's left edge.
