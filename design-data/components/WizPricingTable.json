@@ -1,0 +1,1727 @@
+{
+  "name": "WizPricingTable",
+  "id": "1031:2",
+  "page": "1028:3",
+  "docsId": "60103:658579",
+  "description": "Volume pricing for a product: one WizPricingTier per quantity range, left to right from smallest to largest. Tiers is a slot that takes WizPricingTier only; set the tier that matches the current quantity to State=Active.",
+  "note": "Lone component with a Tiers slot. Tiers=3 and Tiers=6 are the doc instances \"3 tiers\" and \"6 tiers, last Active\".",
+  "defs": {
+    "Tiers": {
+      "type": "VARIANT",
+      "default": "5",
+      "options": [
+        "5",
+        "3",
+        "6"
+      ]
+    }
+  },
+  "variants": [
+    {
+      "name": "Tiers=5",
+      "id": "1031:2",
+      "props": {
+        "Tiers": "5"
+      },
+      "tree": {
+        "n": "WizPricingTable",
+        "t": "COMPONENT",
+        "w": 375,
+        "h": 58,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 0,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "HUG/HUG",
+        "bound": {
+          "itemSpacing": "spacing/component/none",
+          "topLeftRadius": "shape/radius/xs",
+          "topRightRadius": "shape/radius/xs",
+          "bottomLeftRadius": "shape/radius/xs",
+          "bottomRightRadius": "shape/radius/xs"
+        },
+        "radius": 2,
+        "clip": true,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "Tiers",
+            "t": "SLOT",
+            "w": 375,
+            "h": 58,
+            "x": 0,
+            "y": 0,
+            "props": {
+              "slotContentId": "Tiers"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/none"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "WizPricingTier",
+                "t": "INSTANCE",
+                "w": 75,
+                "h": 58,
+                "x": 0,
+                "y": 0,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    16,
+                    8,
+                    16
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "paddingTop": "spacing/component/sm",
+                  "paddingRight": "spacing/component/lg",
+                  "paddingBottom": "spacing/component/sm",
+                  "paddingLeft": "spacing/component/lg",
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "clip": true,
+                "fills": [
+                  {
+                    "c": "#fafaf9",
+                    "v": "palette/background/canvas"
+                  }
+                ],
+                "strokes": [
+                  {
+                    "c": "#333333",
+                    "v": "palette/border/bold"
+                  }
+                ],
+                "stroke": {
+                  "w": 1,
+                  "align": "INSIDE"
+                },
+                "main": "WizPricingTier / State=Active",
+                "cprops": {
+                  "First tier": false,
+                  "Price": "$12.00",
+                  "Range": "1\u2013200",
+                  "State": "Active"
+                },
+                "c": [
+                  {
+                    "n": "Range",
+                    "t": "TEXT",
+                    "w": 31,
+                    "h": 18,
+                    "x": 22,
+                    "y": 8,
+                    "props": {
+                      "characters": "Range"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "1\u2013200",
+                    "style": "Text/XS/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Price",
+                    "t": "TEXT",
+                    "w": 43,
+                    "h": 20,
+                    "x": 16,
+                    "y": 30,
+                    "props": {
+                      "characters": "Price"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "$12.00",
+                    "style": "Text/SM/Semibold",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              },
+              {
+                "n": "WizPricingTier",
+                "t": "INSTANCE",
+                "w": 77,
+                "h": 58,
+                "x": 75,
+                "y": 0,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    16,
+                    8,
+                    16
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "paddingTop": "spacing/component/sm",
+                  "paddingRight": "spacing/component/lg",
+                  "paddingBottom": "spacing/component/sm",
+                  "paddingLeft": "spacing/component/lg",
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "clip": true,
+                "strokes": [
+                  {
+                    "c": "#e2e2e0",
+                    "v": "palette/border/default"
+                  }
+                ],
+                "stroke": {
+                  "w": [
+                    1,
+                    1,
+                    1,
+                    0
+                  ],
+                  "align": "INSIDE"
+                },
+                "main": "WizPricingTier / State=Default",
+                "cprops": {
+                  "First tier": false,
+                  "Price": "$11.40",
+                  "Range": "201\u2013300",
+                  "State": "Default"
+                },
+                "c": [
+                  {
+                    "n": "Range",
+                    "t": "TEXT",
+                    "w": 45,
+                    "h": 18,
+                    "x": 91,
+                    "y": 8,
+                    "props": {
+                      "characters": "Range"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#6f6f6d",
+                        "v": "palette/text/tertiary"
+                      }
+                    ],
+                    "text": "201\u2013300",
+                    "style": "Text/XS/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Price",
+                    "t": "TEXT",
+                    "w": 37,
+                    "h": 20,
+                    "x": 95,
+                    "y": 30,
+                    "props": {
+                      "characters": "Price"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "$11.40",
+                    "style": "Text/SM/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              },
+              {
+                "n": "WizPricingTier",
+                "t": "INSTANCE",
+                "w": 78,
+                "h": 58,
+                "x": 152,
+                "y": 0,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    16,
+                    8,
+                    16
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "paddingTop": "spacing/component/sm",
+                  "paddingRight": "spacing/component/lg",
+                  "paddingBottom": "spacing/component/sm",
+                  "paddingLeft": "spacing/component/lg",
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "clip": true,
+                "strokes": [
+                  {
+                    "c": "#e2e2e0",
+                    "v": "palette/border/default"
+                  }
+                ],
+                "stroke": {
+                  "w": [
+                    1,
+                    1,
+                    1,
+                    0
+                  ],
+                  "align": "INSIDE"
+                },
+                "main": "WizPricingTier / State=Default",
+                "cprops": {
+                  "First tier": false,
+                  "Price": "$10.80",
+                  "Range": "301\u2013400",
+                  "State": "Default"
+                },
+                "c": [
+                  {
+                    "n": "Range",
+                    "t": "TEXT",
+                    "w": 46,
+                    "h": 18,
+                    "x": 168,
+                    "y": 8,
+                    "props": {
+                      "characters": "Range"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#6f6f6d",
+                        "v": "palette/text/tertiary"
+                      }
+                    ],
+                    "text": "301\u2013400",
+                    "style": "Text/XS/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Price",
+                    "t": "TEXT",
+                    "w": 41,
+                    "h": 20,
+                    "x": 170.5,
+                    "y": 30,
+                    "props": {
+                      "characters": "Price"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "$10.80",
+                    "style": "Text/SM/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              },
+              {
+                "n": "WizPricingTier",
+                "t": "INSTANCE",
+                "w": 78,
+                "h": 58,
+                "x": 230,
+                "y": 0,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    16,
+                    8,
+                    16
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "paddingTop": "spacing/component/sm",
+                  "paddingRight": "spacing/component/lg",
+                  "paddingBottom": "spacing/component/sm",
+                  "paddingLeft": "spacing/component/lg",
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "clip": true,
+                "strokes": [
+                  {
+                    "c": "#e2e2e0",
+                    "v": "palette/border/default"
+                  }
+                ],
+                "stroke": {
+                  "w": [
+                    1,
+                    1,
+                    1,
+                    0
+                  ],
+                  "align": "INSIDE"
+                },
+                "main": "WizPricingTier / State=Default",
+                "cprops": {
+                  "First tier": false,
+                  "Price": "$10.20",
+                  "Range": "401\u2013500",
+                  "State": "Default"
+                },
+                "c": [
+                  {
+                    "n": "Range",
+                    "t": "TEXT",
+                    "w": 46,
+                    "h": 18,
+                    "x": 246,
+                    "y": 8,
+                    "props": {
+                      "characters": "Range"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#6f6f6d",
+                        "v": "palette/text/tertiary"
+                      }
+                    ],
+                    "text": "401\u2013500",
+                    "style": "Text/XS/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Price",
+                    "t": "TEXT",
+                    "w": 40,
+                    "h": 20,
+                    "x": 249,
+                    "y": 30,
+                    "props": {
+                      "characters": "Price"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "$10.20",
+                    "style": "Text/SM/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              },
+              {
+                "n": "WizPricingTier",
+                "t": "INSTANCE",
+                "w": 67,
+                "h": 58,
+                "x": 308,
+                "y": 0,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    16,
+                    8,
+                    16
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "paddingTop": "spacing/component/sm",
+                  "paddingRight": "spacing/component/lg",
+                  "paddingBottom": "spacing/component/sm",
+                  "paddingLeft": "spacing/component/lg",
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "clip": true,
+                "strokes": [
+                  {
+                    "c": "#e2e2e0",
+                    "v": "palette/border/default"
+                  }
+                ],
+                "stroke": {
+                  "w": [
+                    1,
+                    1,
+                    1,
+                    0
+                  ],
+                  "align": "INSIDE"
+                },
+                "main": "WizPricingTier / State=Default",
+                "cprops": {
+                  "First tier": false,
+                  "Price": "$9.60",
+                  "Range": "501+",
+                  "State": "Default"
+                },
+                "c": [
+                  {
+                    "n": "Range",
+                    "t": "TEXT",
+                    "w": 26,
+                    "h": 18,
+                    "x": 328.5,
+                    "y": 8,
+                    "props": {
+                      "characters": "Range"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#6f6f6d",
+                        "v": "palette/text/tertiary"
+                      }
+                    ],
+                    "text": "501+",
+                    "style": "Text/XS/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Price",
+                    "t": "TEXT",
+                    "w": 35,
+                    "h": 20,
+                    "x": 324,
+                    "y": 30,
+                    "props": {
+                      "characters": "Price"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "$9.60",
+                    "style": "Text/SM/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "tiers": [
+        {
+          "First tier": false,
+          "Price": "$12.00",
+          "Range": "1\u2013200",
+          "State": "Active"
+        },
+        {
+          "First tier": false,
+          "Price": "$11.40",
+          "Range": "201\u2013300",
+          "State": "Default"
+        },
+        {
+          "First tier": false,
+          "Price": "$10.80",
+          "Range": "301\u2013400",
+          "State": "Default"
+        },
+        {
+          "First tier": false,
+          "Price": "$10.20",
+          "Range": "401\u2013500",
+          "State": "Default"
+        },
+        {
+          "First tier": false,
+          "Price": "$9.60",
+          "Range": "501+",
+          "State": "Default"
+        }
+      ]
+    },
+    {
+      "name": "Tiers=3",
+      "id": "I60691:618439;60468:235;60691:619549",
+      "props": {
+        "Tiers": "3"
+      },
+      "tree": {
+        "n": "WizPricingTable",
+        "t": "INSTANCE",
+        "w": 215,
+        "h": 58,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 0,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "HUG/HUG",
+        "bound": {
+          "itemSpacing": "spacing/component/none",
+          "topLeftRadius": "shape/radius/xs",
+          "topRightRadius": "shape/radius/xs",
+          "bottomLeftRadius": "shape/radius/xs",
+          "bottomRightRadius": "shape/radius/xs"
+        },
+        "radius": 2,
+        "clip": true,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "main": "WizPricingTable",
+        "cprops": {},
+        "c": [
+          {
+            "n": "Tiers",
+            "t": "SLOT",
+            "w": 215,
+            "h": 58,
+            "x": 0,
+            "y": 0,
+            "props": {
+              "slotContentId": "Tiers"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/none"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "WizPricingTier",
+                "t": "INSTANCE",
+                "w": 75,
+                "h": 58,
+                "x": 0,
+                "y": 0,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    16,
+                    8,
+                    16
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "paddingTop": "spacing/component/sm",
+                  "paddingRight": "spacing/component/lg",
+                  "paddingBottom": "spacing/component/sm",
+                  "paddingLeft": "spacing/component/lg",
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "clip": true,
+                "fills": [
+                  {
+                    "c": "#fafaf9",
+                    "v": "palette/background/canvas"
+                  }
+                ],
+                "strokes": [
+                  {
+                    "c": "#333333",
+                    "v": "palette/border/bold"
+                  }
+                ],
+                "stroke": {
+                  "w": 1,
+                  "align": "INSIDE"
+                },
+                "main": "WizPricingTier / State=Active",
+                "cprops": {
+                  "First tier": false,
+                  "Price": "$14.00",
+                  "Range": "1\u201349",
+                  "State": "Active"
+                },
+                "c": [
+                  {
+                    "n": "Range",
+                    "t": "TEXT",
+                    "w": 24,
+                    "h": 18,
+                    "x": 25.5,
+                    "y": 8,
+                    "props": {
+                      "characters": "Range"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "1\u201349",
+                    "style": "Text/XS/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Price",
+                    "t": "TEXT",
+                    "w": 43,
+                    "h": 20,
+                    "x": 16,
+                    "y": 30,
+                    "props": {
+                      "characters": "Price"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "$14.00",
+                    "style": "Text/SM/Semibold",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              },
+              {
+                "n": "WizPricingTier",
+                "t": "INSTANCE",
+                "w": 71,
+                "h": 58,
+                "x": 75,
+                "y": 0,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    16,
+                    8,
+                    16
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "paddingTop": "spacing/component/sm",
+                  "paddingRight": "spacing/component/lg",
+                  "paddingBottom": "spacing/component/sm",
+                  "paddingLeft": "spacing/component/lg",
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "clip": true,
+                "strokes": [
+                  {
+                    "c": "#e2e2e0",
+                    "v": "palette/border/default"
+                  }
+                ],
+                "stroke": {
+                  "w": [
+                    1,
+                    1,
+                    1,
+                    0
+                  ],
+                  "align": "INSIDE"
+                },
+                "main": "WizPricingTier / State=Default",
+                "cprops": {
+                  "First tier": false,
+                  "Price": "$12.50",
+                  "Range": "50\u2013199",
+                  "State": "Default"
+                },
+                "c": [
+                  {
+                    "n": "Range",
+                    "t": "TEXT",
+                    "w": 38,
+                    "h": 18,
+                    "x": 91.5,
+                    "y": 8,
+                    "props": {
+                      "characters": "Range"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#6f6f6d",
+                        "v": "palette/text/tertiary"
+                      }
+                    ],
+                    "text": "50\u2013199",
+                    "style": "Text/XS/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Price",
+                    "t": "TEXT",
+                    "w": 39,
+                    "h": 20,
+                    "x": 91,
+                    "y": 30,
+                    "props": {
+                      "characters": "Price"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "$12.50",
+                    "style": "Text/SM/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              },
+              {
+                "n": "WizPricingTier",
+                "t": "INSTANCE",
+                "w": 69,
+                "h": 58,
+                "x": 146,
+                "y": 0,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    16,
+                    8,
+                    16
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "paddingTop": "spacing/component/sm",
+                  "paddingRight": "spacing/component/lg",
+                  "paddingBottom": "spacing/component/sm",
+                  "paddingLeft": "spacing/component/lg",
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "clip": true,
+                "strokes": [
+                  {
+                    "c": "#e2e2e0",
+                    "v": "palette/border/default"
+                  }
+                ],
+                "stroke": {
+                  "w": [
+                    1,
+                    1,
+                    1,
+                    0
+                  ],
+                  "align": "INSIDE"
+                },
+                "main": "WizPricingTier / State=Default",
+                "cprops": {
+                  "First tier": false,
+                  "Price": "$11.00",
+                  "Range": "200+",
+                  "State": "Default"
+                },
+                "c": [
+                  {
+                    "n": "Range",
+                    "t": "TEXT",
+                    "w": 29,
+                    "h": 18,
+                    "x": 166,
+                    "y": 8,
+                    "props": {
+                      "characters": "Range"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#6f6f6d",
+                        "v": "palette/text/tertiary"
+                      }
+                    ],
+                    "text": "200+",
+                    "style": "Text/XS/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Price",
+                    "t": "TEXT",
+                    "w": 37,
+                    "h": 20,
+                    "x": 162,
+                    "y": 30,
+                    "props": {
+                      "characters": "Price"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "$11.00",
+                    "style": "Text/SM/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "tiers": [
+        {
+          "First tier": false,
+          "Price": "$14.00",
+          "Range": "1\u201349",
+          "State": "Active"
+        },
+        {
+          "First tier": false,
+          "Price": "$12.50",
+          "Range": "50\u2013199",
+          "State": "Default"
+        },
+        {
+          "First tier": false,
+          "Price": "$11.00",
+          "Range": "200+",
+          "State": "Default"
+        }
+      ]
+    },
+    {
+      "name": "Tiers=6",
+      "id": "I60691:618439;60468:235;60691:619841",
+      "props": {
+        "Tiers": "6"
+      },
+      "tree": {
+        "n": "WizPricingTable",
+        "t": "INSTANCE",
+        "w": 451,
+        "h": 58,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            0,
+            0,
+            0,
+            0
+          ],
+          "gap": 0,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "HUG/HUG",
+        "bound": {
+          "itemSpacing": "spacing/component/none",
+          "topLeftRadius": "shape/radius/xs",
+          "topRightRadius": "shape/radius/xs",
+          "bottomLeftRadius": "shape/radius/xs",
+          "bottomRightRadius": "shape/radius/xs"
+        },
+        "radius": 2,
+        "clip": true,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "main": "WizPricingTable",
+        "cprops": {},
+        "c": [
+          {
+            "n": "Tiers",
+            "t": "SLOT",
+            "w": 451,
+            "h": 58,
+            "x": 0,
+            "y": 0,
+            "props": {
+              "slotContentId": "Tiers"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "HUG/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/none"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "WizPricingTier",
+                "t": "INSTANCE",
+                "w": 72,
+                "h": 58,
+                "x": 0,
+                "y": 0,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    16,
+                    8,
+                    16
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "paddingTop": "spacing/component/sm",
+                  "paddingRight": "spacing/component/lg",
+                  "paddingBottom": "spacing/component/sm",
+                  "paddingLeft": "spacing/component/lg",
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "clip": true,
+                "strokes": [
+                  {
+                    "c": "#e2e2e0",
+                    "v": "palette/border/default"
+                  }
+                ],
+                "stroke": {
+                  "w": [
+                    1,
+                    1,
+                    1,
+                    0
+                  ],
+                  "align": "INSIDE"
+                },
+                "main": "WizPricingTier / State=Default",
+                "cprops": {
+                  "First tier": true,
+                  "Price": "$16.00",
+                  "Range": "1\u201324",
+                  "State": "Default"
+                },
+                "c": [
+                  {
+                    "n": "Range",
+                    "t": "TEXT",
+                    "w": 23,
+                    "h": 18,
+                    "x": 24.5,
+                    "y": 8,
+                    "props": {
+                      "characters": "Range"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#6f6f6d",
+                        "v": "palette/text/tertiary"
+                      }
+                    ],
+                    "text": "1\u201324",
+                    "style": "Text/XS/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Price",
+                    "t": "TEXT",
+                    "w": 40,
+                    "h": 20,
+                    "x": 16,
+                    "y": 30,
+                    "props": {
+                      "characters": "Price"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "$16.00",
+                    "style": "Text/SM/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Left edge",
+                    "t": "RECTANGLE",
+                    "w": 1,
+                    "h": 58,
+                    "x": 0,
+                    "y": 0,
+                    "props": {
+                      "visible": "First tier"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "abs": true,
+                    "fills": [
+                      {
+                        "c": "#e2e2e0",
+                        "v": "palette/border/default"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "n": "WizPricingTier",
+                "t": "INSTANCE",
+                "w": 72,
+                "h": 58,
+                "x": 72,
+                "y": 0,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    16,
+                    8,
+                    16
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "paddingTop": "spacing/component/sm",
+                  "paddingRight": "spacing/component/lg",
+                  "paddingBottom": "spacing/component/sm",
+                  "paddingLeft": "spacing/component/lg",
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "clip": true,
+                "strokes": [
+                  {
+                    "c": "#e2e2e0",
+                    "v": "palette/border/default"
+                  }
+                ],
+                "stroke": {
+                  "w": [
+                    1,
+                    1,
+                    1,
+                    0
+                  ],
+                  "align": "INSIDE"
+                },
+                "main": "WizPricingTier / State=Default",
+                "cprops": {
+                  "First tier": false,
+                  "Price": "$15.00",
+                  "Range": "25\u201399",
+                  "State": "Default"
+                },
+                "c": [
+                  {
+                    "n": "Range",
+                    "t": "TEXT",
+                    "w": 33,
+                    "h": 18,
+                    "x": 91.5,
+                    "y": 8,
+                    "props": {
+                      "characters": "Range"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#6f6f6d",
+                        "v": "palette/text/tertiary"
+                      }
+                    ],
+                    "text": "25\u201399",
+                    "style": "Text/XS/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Price",
+                    "t": "TEXT",
+                    "w": 40,
+                    "h": 20,
+                    "x": 88,
+                    "y": 30,
+                    "props": {
+                      "characters": "Price"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "$15.00",
+                    "style": "Text/SM/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              },
+              {
+                "n": "WizPricingTier",
+                "t": "INSTANCE",
+                "w": 74,
+                "h": 58,
+                "x": 144,
+                "y": 0,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    16,
+                    8,
+                    16
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "paddingTop": "spacing/component/sm",
+                  "paddingRight": "spacing/component/lg",
+                  "paddingBottom": "spacing/component/sm",
+                  "paddingLeft": "spacing/component/lg",
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "clip": true,
+                "strokes": [
+                  {
+                    "c": "#e2e2e0",
+                    "v": "palette/border/default"
+                  }
+                ],
+                "stroke": {
+                  "w": [
+                    1,
+                    1,
+                    1,
+                    0
+                  ],
+                  "align": "INSIDE"
+                },
+                "main": "WizPricingTier / State=Default",
+                "cprops": {
+                  "First tier": false,
+                  "Price": "$13.80",
+                  "Range": "100\u2013199",
+                  "State": "Default"
+                },
+                "c": [
+                  {
+                    "n": "Range",
+                    "t": "TEXT",
+                    "w": 42,
+                    "h": 18,
+                    "x": 160,
+                    "y": 8,
+                    "props": {
+                      "characters": "Range"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#6f6f6d",
+                        "v": "palette/text/tertiary"
+                      }
+                    ],
+                    "text": "100\u2013199",
+                    "style": "Text/XS/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Price",
+                    "t": "TEXT",
+                    "w": 40,
+                    "h": 20,
+                    "x": 161,
+                    "y": 30,
+                    "props": {
+                      "characters": "Price"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "$13.80",
+                    "style": "Text/SM/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              },
+              {
+                "n": "WizPricingTier",
+                "t": "INSTANCE",
+                "w": 80,
+                "h": 58,
+                "x": 218,
+                "y": 0,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    16,
+                    8,
+                    16
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "paddingTop": "spacing/component/sm",
+                  "paddingRight": "spacing/component/lg",
+                  "paddingBottom": "spacing/component/sm",
+                  "paddingLeft": "spacing/component/lg",
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "clip": true,
+                "strokes": [
+                  {
+                    "c": "#e2e2e0",
+                    "v": "palette/border/default"
+                  }
+                ],
+                "stroke": {
+                  "w": [
+                    1,
+                    1,
+                    1,
+                    0
+                  ],
+                  "align": "INSIDE"
+                },
+                "main": "WizPricingTier / State=Default",
+                "cprops": {
+                  "First tier": false,
+                  "Price": "$12.60",
+                  "Range": "200\u2013399",
+                  "State": "Default"
+                },
+                "c": [
+                  {
+                    "n": "Range",
+                    "t": "TEXT",
+                    "w": 48,
+                    "h": 18,
+                    "x": 234,
+                    "y": 8,
+                    "props": {
+                      "characters": "Range"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#6f6f6d",
+                        "v": "palette/text/tertiary"
+                      }
+                    ],
+                    "text": "200\u2013399",
+                    "style": "Text/XS/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Price",
+                    "t": "TEXT",
+                    "w": 39,
+                    "h": 20,
+                    "x": 238.5,
+                    "y": 30,
+                    "props": {
+                      "characters": "Price"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "$12.60",
+                    "style": "Text/SM/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              },
+              {
+                "n": "WizPricingTier",
+                "t": "INSTANCE",
+                "w": 79,
+                "h": 58,
+                "x": 298,
+                "y": 0,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    16,
+                    8,
+                    16
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "paddingTop": "spacing/component/sm",
+                  "paddingRight": "spacing/component/lg",
+                  "paddingBottom": "spacing/component/sm",
+                  "paddingLeft": "spacing/component/lg",
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "clip": true,
+                "strokes": [
+                  {
+                    "c": "#e2e2e0",
+                    "v": "palette/border/default"
+                  }
+                ],
+                "stroke": {
+                  "w": [
+                    1,
+                    1,
+                    1,
+                    0
+                  ],
+                  "align": "INSIDE"
+                },
+                "main": "WizPricingTier / State=Default",
+                "cprops": {
+                  "First tier": false,
+                  "Price": "$11.40",
+                  "Range": "400\u2013799",
+                  "State": "Default"
+                },
+                "c": [
+                  {
+                    "n": "Range",
+                    "t": "TEXT",
+                    "w": 47,
+                    "h": 18,
+                    "x": 314,
+                    "y": 8,
+                    "props": {
+                      "characters": "Range"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#6f6f6d",
+                        "v": "palette/text/tertiary"
+                      }
+                    ],
+                    "text": "400\u2013799",
+                    "style": "Text/XS/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Price",
+                    "t": "TEXT",
+                    "w": 37,
+                    "h": 20,
+                    "x": 319,
+                    "y": 30,
+                    "props": {
+                      "characters": "Price"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "$11.40",
+                    "style": "Text/SM/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              },
+              {
+                "n": "WizPricingTier",
+                "t": "INSTANCE",
+                "w": 74,
+                "h": 58,
+                "x": 377,
+                "y": 0,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    16,
+                    8,
+                    16
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "HUG/HUG",
+                "bound": {
+                  "paddingTop": "spacing/component/sm",
+                  "paddingRight": "spacing/component/lg",
+                  "paddingBottom": "spacing/component/sm",
+                  "paddingLeft": "spacing/component/lg",
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "clip": true,
+                "fills": [
+                  {
+                    "c": "#fafaf9",
+                    "v": "palette/background/canvas"
+                  }
+                ],
+                "strokes": [
+                  {
+                    "c": "#333333",
+                    "v": "palette/border/bold"
+                  }
+                ],
+                "stroke": {
+                  "w": 1,
+                  "align": "INSIDE"
+                },
+                "main": "WizPricingTier / State=Active",
+                "cprops": {
+                  "First tier": false,
+                  "Price": "$10.20",
+                  "Range": "800+",
+                  "State": "Active"
+                },
+                "c": [
+                  {
+                    "n": "Range",
+                    "t": "TEXT",
+                    "w": 30,
+                    "h": 18,
+                    "x": 399,
+                    "y": 8,
+                    "props": {
+                      "characters": "Range"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "800+",
+                    "style": "Text/XS/Regular",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Price",
+                    "t": "TEXT",
+                    "w": 42,
+                    "h": 20,
+                    "x": 393,
+                    "y": 30,
+                    "props": {
+                      "characters": "Price"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "$10.20",
+                    "style": "Text/SM/Semibold",
+                    "align": "LEFT",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "tiers": [
+        {
+          "First tier": true,
+          "Price": "$16.00",
+          "Range": "1\u201324",
+          "State": "Default"
+        },
+        {
+          "First tier": false,
+          "Price": "$15.00",
+          "Range": "25\u201399",
+          "State": "Default"
+        },
+        {
+          "First tier": false,
+          "Price": "$13.80",
+          "Range": "100\u2013199",
+          "State": "Default"
+        },
+        {
+          "First tier": false,
+          "Price": "$12.60",
+          "Range": "200\u2013399",
+          "State": "Default"
+        },
+        {
+          "First tier": false,
+          "Price": "$11.40",
+          "Range": "400\u2013799",
+          "State": "Default"
+        },
+        {
+          "First tier": false,
+          "Price": "$10.20",
+          "Range": "800+",
+          "State": "Active"
+        }
+      ]
+    }
+  ],
+  "docs": null
+}

@@ -1,0 +1,29 @@
+[
+  {
+    "variant": "Tiers=5",
+    "nodeId": "1031:2",
+    "file": "tiers-5.png",
+    "story": {
+      "title": "Molecules/WizPricingTable/Figma variants",
+      "name": "Tiers=5"
+    }
+  },
+  {
+    "variant": "Tiers=3",
+    "nodeId": "I60691:618439;60468:235;60691:619549",
+    "file": "tiers-3.png",
+    "story": {
+      "title": "Molecules/WizPricingTable/Figma variants",
+      "name": "Tiers=3"
+    }
+  },
+  {
+    "variant": "Tiers=6",
+    "nodeId": "I60691:618439;60468:235;60691:619841",
+    "file": "tiers-6.png",
+    "story": {
+      "title": "Molecules/WizPricingTable/Figma variants",
+      "name": "Tiers=6"
+    }
+  }
+]

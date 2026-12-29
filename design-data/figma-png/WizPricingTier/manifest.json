@@ -1,0 +1,20 @@
+[
+  {
+    "variant": "State=Default",
+    "nodeId": "60682:617094",
+    "file": "state-default.png",
+    "story": {
+      "title": "Molecules/WizPricingTier/Figma variants",
+      "name": "State=Default"
+    }
+  },
+  {
+    "variant": "State=Active",
+    "nodeId": "60682:617093",
+    "file": "state-active.png",
+    "story": {
+      "title": "Molecules/WizPricingTier/Figma variants",
+      "name": "State=Active"
+    }
+  }
+]
