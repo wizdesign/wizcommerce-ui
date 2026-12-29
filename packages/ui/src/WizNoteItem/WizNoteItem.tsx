@@ -8,7 +8,7 @@ import { DotsVerticalIcon } from "@wizdesign/icons/DotsVerticalIcon";
 import { PencilIcon } from "@wizdesign/icons/PencilIcon";
 import { TrashIcon } from "@wizdesign/icons/TrashIcon";
 import { XIcon } from "@wizdesign/icons/XIcon";
-import { color as c, corner, ease, space, textStyle, wizSpace } from "../theme";
+import { color as c, corner, ease, space, textStyle } from "../theme";
 import { WizAvatar } from "../WizAvatar";
 import { WizButton } from "../WizButton";
 import { WizDropdownMenu } from "../WizDropdownMenu";
@@ -46,7 +46,11 @@ const Root = styled("li")(({ theme }) => ({
     flexDirection: "column",
     gap: space(theme, "desktop", "component/md"),
   },
-  "& .header": { display: "flex", flexDirection: "column", gap: wizSpace(1) },
+  "& .header": {
+    display: "flex",
+    flexDirection: "column",
+    gap: space(theme, "desktop", "component/xs"),
+  },
   "& .author": {
     ...textStyle(theme, "Text/SM/Medium"),
     color: c(theme, "text/primary"),
