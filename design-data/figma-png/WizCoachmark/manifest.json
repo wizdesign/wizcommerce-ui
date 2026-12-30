@@ -1,0 +1,20 @@
+[
+  {
+    "variant": "Type=Tip",
+    "nodeId": "56416:225270",
+    "file": "type-tip.png",
+    "story": {
+      "title": "Molecules/WizCoachmark/Figma variants",
+      "name": "Type=Tip"
+    }
+  },
+  {
+    "variant": "Type=Source label",
+    "nodeId": "56416:225279",
+    "file": "type-source-label.png",
+    "story": {
+      "title": "Molecules/WizCoachmark/Figma variants",
+      "name": "Type=Source label"
+    }
+  }
+]
