@@ -84,3 +84,62 @@ export const WithAgenda: Story = {
     );
   },
 };
+
+/**
+ * Phone: with `pager` on and less than 388 px, the strip shows the month above and the days
+ * scroll sideways, 4 weeks back and 8 ahead. Scrolling never changes the selection.
+ */
+export const Phone: Story = {
+  render: function Phone(args) {
+    const [selected, setSelected] = useState<Date>(TODAY);
+    return (
+      <div style={{ width: 343 }}>
+        <WizWeekStrip
+          {...args}
+          pager
+          weekStart={new Date(2026, 6, 26)}
+          selected={selected}
+          onSelect={setSelected}
+        />
+      </div>
+    );
+  },
+};
+
+/** Phone, with the selection near a month's end: the month follows the day in the middle. */
+export const PhoneNearMonthEnd: Story = {
+  render: function PhoneNearMonthEnd(args) {
+    const [selected, setSelected] = useState<Date>(new Date(2026, 6, 31));
+    return (
+      <div style={{ width: 343 }}>
+        <WizWeekStrip
+          {...args}
+          pager
+          weekStart={new Date(2026, 6, 26)}
+          selected={selected}
+          onSelect={setSelected}
+        />
+      </div>
+    );
+  },
+};
+
+/** Phone with a custom range: 1 week back and 2 ahead. */
+export const PhoneCustomRange: Story = {
+  render: function PhoneCustomRange(args) {
+    const [selected, setSelected] = useState<Date>(TODAY);
+    return (
+      <div style={{ width: 343 }}>
+        <WizWeekStrip
+          {...args}
+          pager
+          weekStart={new Date(2026, 6, 26)}
+          weeksBefore={1}
+          weeksAfter={2}
+          selected={selected}
+          onSelect={setSelected}
+        />
+      </div>
+    );
+  },
+};

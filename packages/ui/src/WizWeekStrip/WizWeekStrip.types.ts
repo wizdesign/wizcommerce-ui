@@ -17,11 +17,29 @@ export interface WizWeekStripProps extends Omit<
   today?: Date;
   /** Days that can't be picked: drawn disabled and skipped by the arrow keys. */
   isDayDisabled?: (date: Date) => boolean;
-  /** Figma `Show pager`: previous / next-week buttons at both ends. Default false. */
+  /**
+   * Figma `Show pager`: previous / next-week buttons at both ends. Default false.
+   *
+   * With `pager` on, the strip switches by itself to Figma Layout=Phone when it has less than
+   * 388 px (its own width, not the screen's): no buttons, the month above, and the days scroll
+   * sideways across `weeksBefore` + `weeksAfter` weeks. With `pager` off it stays one week.
+   */
   pager?: boolean;
+  /** Called by the previous-week button. Not called in the phone layout, which has no buttons. */
   onPreviousWeek?: () => void;
+  /** Called by the next-week button. Not called in the phone layout, which has no buttons. */
   onNextWeek?: () => void;
-  /** The day list's name for screen readers. Default "Week of 26 Jul". */
+  /**
+   * Phone layout: how many weeks before `weekStart`'s week it covers. Default 4. The range grows
+   * to include `selected` when it falls outside.
+   */
+  weeksBefore?: number;
+  /** Phone layout: how many weeks after `weekStart`'s week it covers. Default 8. */
+  weeksAfter?: number;
+  /**
+   * The day list's name for screen readers. Default "Week of 26 Jul", or "Choose a day" in the
+   * phone layout, which covers many weeks.
+   */
   label?: string;
   /** Locale for the weekday labels and the full dates screen readers hear. Default "en-GB". */
   locale?: string;
