@@ -1,0 +1,56 @@
+[
+  {
+    "variant": "State=Success, Platform=Web",
+    "nodeId": "56321:73537",
+    "file": "state-success-platform-web.png",
+    "story": {
+      "title": "Molecules/WizAgentStatusBanner/Figma variants",
+      "name": "State=Success, Platform=Web"
+    }
+  },
+  {
+    "variant": "State=Warning, Platform=Web",
+    "nodeId": "56321:73560",
+    "file": "state-warning-platform-web.png",
+    "story": {
+      "title": "Molecules/WizAgentStatusBanner/Figma variants",
+      "name": "State=Warning, Platform=Web"
+    }
+  },
+  {
+    "variant": "State=Error, Platform=Web",
+    "nodeId": "56321:73559",
+    "file": "state-error-platform-web.png",
+    "story": {
+      "title": "Molecules/WizAgentStatusBanner/Figma variants",
+      "name": "State=Error, Platform=Web"
+    }
+  },
+  {
+    "variant": "State=Success, Platform=Mobile",
+    "nodeId": "59750:584104",
+    "file": "state-success-platform-mobile.png",
+    "story": {
+      "title": "Molecules/WizAgentStatusBanner/Figma variants",
+      "name": "State=Success, Platform=Mobile"
+    }
+  },
+  {
+    "variant": "State=Warning, Platform=Mobile",
+    "nodeId": "59750:584123",
+    "file": "state-warning-platform-mobile.png",
+    "story": {
+      "title": "Molecules/WizAgentStatusBanner/Figma variants",
+      "name": "State=Warning, Platform=Mobile"
+    }
+  },
+  {
+    "variant": "State=Error, Platform=Mobile",
+    "nodeId": "59750:584114",
+    "file": "state-error-platform-mobile.png",
+    "story": {
+      "title": "Molecules/WizAgentStatusBanner/Figma variants",
+      "name": "State=Error, Platform=Mobile"
+    }
+  }
+]
