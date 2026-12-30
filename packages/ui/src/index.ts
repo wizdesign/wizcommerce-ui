@@ -14,6 +14,7 @@ export * from "./WizCalendarDay";
 export * from "./WizCategoryPill";
 export * from "./WizCheckbox";
 export * from "./WizDivider";
+export * from "./WizDownloadNudge";
 export * from "./WizDropdownMenu";
 export * from "./WizFilterDropdown";
 export * from "./WizFilterTabItem";

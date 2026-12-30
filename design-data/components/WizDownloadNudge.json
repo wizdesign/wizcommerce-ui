@@ -1,0 +1,1257 @@
+{
+  "name": "WizDownloadNudge",
+  "id": "58501:539573",
+  "page": "54691:4081",
+  "docsId": "60103:638485",
+  "description": "WizDownloadNudge — floating card (bottom-right) that follows a file export: Downloading → Success or Error.\nState: Downloading (WizProgressBar), Success (Open file), Error (Retry download).\nText: File name. Booleans: Action (WizButton Tertiary sm; edit the label on the nested button), Dismissible (WizButton Tertiary · Icon only · sm).\nFor the step-by-step list inside a panel, use WizDownloadProgress.",
+  "defs": {
+    "File name": {
+      "type": "TEXT",
+      "default": "Deals_Export.xlsx"
+    },
+    "Action": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "Dismissible": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "State": {
+      "type": "VARIANT",
+      "default": "Downloading",
+      "options": [
+        "Downloading",
+        "Success",
+        "Error"
+      ]
+    }
+  },
+  "variants": [
+    {
+      "name": "State=Downloading",
+      "id": "58501:539537",
+      "props": {
+        "State": "Downloading"
+      },
+      "tree": {
+        "n": "State=Downloading",
+        "t": "COMPONENT",
+        "w": 360,
+        "h": 90,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/lg"
+        },
+        "radius": 12,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#e2e2e0",
+            "v": "palette/border/default"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "effects": "elevation/3",
+        "c": [
+          {
+            "n": "Row",
+            "t": "FRAME",
+            "w": 326,
+            "h": 44,
+            "x": 17,
+            "y": 17,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "c": [
+              {
+                "n": "IconBadge",
+                "t": "FRAME",
+                "w": 32,
+                "h": 32,
+                "x": 17,
+                "y": 17,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "topLeftRadius": "shape/radius/full"
+                },
+                "radius": 999,
+                "fills": [
+                  {
+                    "c": "#eff6f7",
+                    "v": "palette/info/bg"
+                  }
+                ],
+                "c": [
+                  {
+                    "n": "cloud-download",
+                    "t": "INSTANCE",
+                    "w": 18,
+                    "h": 18,
+                    "x": 24,
+                    "y": 24,
+                    "sizing": "FIXED/FIXED",
+                    "main": "cloud-download"
+                  }
+                ]
+              },
+              {
+                "n": "TextBlock",
+                "t": "FRAME",
+                "w": 246,
+                "h": 44,
+                "x": 57,
+                "y": 17,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "bound": {
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "c": [
+                  {
+                    "n": "Title",
+                    "t": "TEXT",
+                    "w": 246,
+                    "h": 20,
+                    "x": 57,
+                    "y": 17,
+                    "sizing": "FILL/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Downloading export…",
+                    "style": "Text/SM/Semibold 14/20",
+                    "resize": "HEIGHT"
+                  },
+                  {
+                    "n": "Body",
+                    "t": "TEXT",
+                    "w": 246,
+                    "h": 20,
+                    "x": 57,
+                    "y": 41,
+                    "props": {
+                      "characters": "File name"
+                    },
+                    "sizing": "FILL/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "Deals_Export.xlsx",
+                    "style": "Text/SM/Regular 14/20",
+                    "resize": "HEIGHT"
+                  }
+                ]
+              },
+              {
+                "n": "Close",
+                "t": "INSTANCE",
+                "w": 32,
+                "h": 32,
+                "x": 311,
+                "y": 17,
+                "props": {
+                  "visible": "Dismissible"
+                },
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "itemSpacing": "spacing/component/xs",
+                  "topLeftRadius": "shape/radius/none"
+                },
+                "main": "WizButton / Type=Tertiary, Surface=Default, Size=sm, State=Default, Icon only=True",
+                "c": [
+                  {
+                    "n": "icon-left",
+                    "t": "INSTANCE",
+                    "w": 16,
+                    "h": 16,
+                    "x": 319,
+                    "y": 25,
+                    "props": {
+                      "mainComponent": "Left icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "main": "x"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "n": "WizProgressBar",
+            "t": "INSTANCE",
+            "w": 328,
+            "h": 4,
+            "x": 17,
+            "y": 69,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                138,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FIXED/FIXED",
+            "bound": {
+              "topLeftRadius": "shape/radius/full"
+            },
+            "radius": 999,
+            "fills": [
+              {
+                "c": "#fafaf9",
+                "v": "palette/background/canvas"
+              }
+            ],
+            "stroke": {
+              "w": 1,
+              "align": "INSIDE"
+            },
+            "main": "WizProgressBar / Variant=Default, Size=sm",
+            "c": [
+              {
+                "n": "fill",
+                "t": "FRAME",
+                "w": 190,
+                "h": 4,
+                "x": 17,
+                "y": 69,
+                "sizing": "FILL/FILL",
+                "grow": 1,
+                "bound": {
+                  "topLeftRadius": "shape/radius/full"
+                },
+                "radius": 999,
+                "fills": [
+                  {
+                    "c": "#49a479",
+                    "v": "palette/success/main"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Success",
+      "id": "58501:539522",
+      "props": {
+        "State": "Success"
+      },
+      "tree": {
+        "n": "State=Success",
+        "t": "COMPONENT",
+        "w": 360,
+        "h": 106,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/lg"
+        },
+        "radius": 12,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#e2e2e0",
+            "v": "palette/border/default"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "effects": "elevation/3",
+        "c": [
+          {
+            "n": "Row",
+            "t": "FRAME",
+            "w": 326,
+            "h": 72,
+            "x": 17,
+            "y": 17,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "c": [
+              {
+                "n": "IconBadge",
+                "t": "FRAME",
+                "w": 32,
+                "h": 32,
+                "x": 17,
+                "y": 17,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "topLeftRadius": "shape/radius/full"
+                },
+                "radius": 999,
+                "fills": [
+                  {
+                    "c": "#b9e3d2",
+                    "v": "palette/success/bg"
+                  }
+                ],
+                "c": [
+                  {
+                    "n": "check",
+                    "t": "INSTANCE",
+                    "w": 18,
+                    "h": 18,
+                    "x": 24,
+                    "y": 24,
+                    "sizing": "FIXED/FIXED",
+                    "main": "check"
+                  }
+                ]
+              },
+              {
+                "n": "TextBlock",
+                "t": "FRAME",
+                "w": 246,
+                "h": 72,
+                "x": 57,
+                "y": 17,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "bound": {
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "c": [
+                  {
+                    "n": "Title",
+                    "t": "TEXT",
+                    "w": 246,
+                    "h": 20,
+                    "x": 57,
+                    "y": 17,
+                    "sizing": "FILL/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Download complete",
+                    "style": "Text/SM/Semibold 14/20",
+                    "resize": "HEIGHT"
+                  },
+                  {
+                    "n": "Body",
+                    "t": "TEXT",
+                    "w": 246,
+                    "h": 20,
+                    "x": 57,
+                    "y": 41,
+                    "props": {
+                      "characters": "File name"
+                    },
+                    "sizing": "FILL/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "Deals_Export.xlsx",
+                    "style": "Text/SM/Regular 14/20",
+                    "resize": "HEIGHT"
+                  },
+                  {
+                    "n": "Action",
+                    "t": "INSTANCE",
+                    "w": 61,
+                    "h": 24,
+                    "x": 57,
+                    "y": 65,
+                    "props": {
+                      "visible": "Action"
+                    },
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        0,
+                        4,
+                        0,
+                        4
+                      ],
+                      "gap": 4,
+                      "main": "CENTER",
+                      "cross": "CENTER"
+                    },
+                    "sizing": "HUG/FIXED",
+                    "bound": {
+                      "paddingRight": "spacing/component/xs",
+                      "paddingLeft": "spacing/component/xs",
+                      "itemSpacing": "spacing/component/xs",
+                      "topLeftRadius": "shape/radius/xs"
+                    },
+                    "radius": 2,
+                    "main": "WizButton / Type=Tertiary, Surface=Default, Size=sm, State=Default, Icon only=False",
+                    "c": [
+                      {
+                        "n": "label",
+                        "t": "TEXT",
+                        "w": 53,
+                        "h": 18,
+                        "x": 61,
+                        "y": 68,
+                        "props": {
+                          "characters": "Label"
+                        },
+                        "sizing": "HUG/HUG",
+                        "fills": [
+                          {
+                            "c": "#b94100",
+                            "v": "palette/primary/text"
+                          }
+                        ],
+                        "text": "Open file",
+                        "style": "Text/XS/Medium 12/18",
+                        "resize": "WIDTH_AND_HEIGHT"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "n": "Close",
+                "t": "INSTANCE",
+                "w": 32,
+                "h": 32,
+                "x": 311,
+                "y": 17,
+                "props": {
+                  "visible": "Dismissible"
+                },
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "itemSpacing": "spacing/component/xs",
+                  "topLeftRadius": "shape/radius/none"
+                },
+                "main": "WizButton / Type=Tertiary, Surface=Default, Size=sm, State=Default, Icon only=True",
+                "c": [
+                  {
+                    "n": "icon-left",
+                    "t": "INSTANCE",
+                    "w": 16,
+                    "h": 16,
+                    "x": 319,
+                    "y": 25,
+                    "props": {
+                      "mainComponent": "Left icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "main": "x"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Error",
+      "id": "58501:539556",
+      "props": {
+        "State": "Error"
+      },
+      "tree": {
+        "n": "State=Error",
+        "t": "COMPONENT",
+        "w": 360,
+        "h": 106,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            16,
+            16,
+            16,
+            16
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/lg",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/lg",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/sm",
+          "topLeftRadius": "shape/radius/lg"
+        },
+        "radius": 12,
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#e2e2e0",
+            "v": "palette/border/default"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "effects": "elevation/3",
+        "c": [
+          {
+            "n": "Row",
+            "t": "FRAME",
+            "w": 326,
+            "h": 72,
+            "x": 17,
+            "y": 17,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "c": [
+              {
+                "n": "IconBadge",
+                "t": "FRAME",
+                "w": 32,
+                "h": 32,
+                "x": 17,
+                "y": 17,
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "topLeftRadius": "shape/radius/full"
+                },
+                "radius": 999,
+                "fills": [
+                  {
+                    "c": "#ffeaea",
+                    "v": "palette/error/bg"
+                  }
+                ],
+                "c": [
+                  {
+                    "n": "alert-circle",
+                    "t": "INSTANCE",
+                    "w": 18,
+                    "h": 18,
+                    "x": 24,
+                    "y": 24,
+                    "sizing": "FIXED/FIXED",
+                    "main": "alert-circle"
+                  }
+                ]
+              },
+              {
+                "n": "TextBlock",
+                "t": "FRAME",
+                "w": 246,
+                "h": 72,
+                "x": 57,
+                "y": 17,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "bound": {
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "c": [
+                  {
+                    "n": "Title",
+                    "t": "TEXT",
+                    "w": 246,
+                    "h": 20,
+                    "x": 57,
+                    "y": 17,
+                    "sizing": "FILL/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Download failed",
+                    "style": "Text/SM/Semibold 14/20",
+                    "resize": "HEIGHT"
+                  },
+                  {
+                    "n": "Body",
+                    "t": "TEXT",
+                    "w": 246,
+                    "h": 20,
+                    "x": 57,
+                    "y": 41,
+                    "props": {
+                      "characters": "File name"
+                    },
+                    "sizing": "FILL/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "Deals_Export.xlsx",
+                    "style": "Text/SM/Regular 14/20",
+                    "resize": "HEIGHT"
+                  },
+                  {
+                    "n": "Action",
+                    "t": "INSTANCE",
+                    "w": 98,
+                    "h": 24,
+                    "x": 57,
+                    "y": 65,
+                    "props": {
+                      "visible": "Action"
+                    },
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        0,
+                        4,
+                        0,
+                        4
+                      ],
+                      "gap": 4,
+                      "main": "CENTER",
+                      "cross": "CENTER"
+                    },
+                    "sizing": "HUG/FIXED",
+                    "bound": {
+                      "paddingRight": "spacing/component/xs",
+                      "paddingLeft": "spacing/component/xs",
+                      "itemSpacing": "spacing/component/xs",
+                      "topLeftRadius": "shape/radius/xs"
+                    },
+                    "radius": 2,
+                    "main": "WizButton / Type=Tertiary, Surface=Default, Size=sm, State=Default, Icon only=False",
+                    "c": [
+                      {
+                        "n": "label",
+                        "t": "TEXT",
+                        "w": 90,
+                        "h": 18,
+                        "x": 61,
+                        "y": 68,
+                        "props": {
+                          "characters": "Label"
+                        },
+                        "sizing": "HUG/HUG",
+                        "fills": [
+                          {
+                            "c": "#b94100",
+                            "v": "palette/primary/text"
+                          }
+                        ],
+                        "text": "Retry download",
+                        "style": "Text/XS/Medium 12/18",
+                        "resize": "WIDTH_AND_HEIGHT"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "n": "Close",
+                "t": "INSTANCE",
+                "w": 32,
+                "h": 32,
+                "x": 311,
+                "y": 17,
+                "props": {
+                  "visible": "Dismissible"
+                },
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "bound": {
+                  "itemSpacing": "spacing/component/xs",
+                  "topLeftRadius": "shape/radius/none"
+                },
+                "main": "WizButton / Type=Tertiary, Surface=Default, Size=sm, State=Default, Icon only=True",
+                "c": [
+                  {
+                    "n": "icon-left",
+                    "t": "INSTANCE",
+                    "w": 16,
+                    "h": 16,
+                    "x": 319,
+                    "y": 25,
+                    "props": {
+                      "mainComponent": "Left icon"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "main": "x"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "docs": [
+    "765\t808\tWizDownloadNudge is a floating card that follows one file export from start to finish: Downloading, then Success with Open file, or Error with Retry download. People keep working while it runs.",
+    "771\t264\t01",
+    "801\t264\tOverview",
+    "986\t405\tDownloading export…",
+    "986\t797\tDownload complete",
+    "986\t1189\tDownload failed",
+    "1010\t405\tDeals_Export.xlsx",
+    "1010\t797\tDeals_Export.xlsx",
+    "1010\t1189\tDeals_Export.xlsx",
+    "1037\t801\tOpen file",
+    "1037\t1193\tRetry download",
+    "1168\t288\tReal WizDownloadNudge instances at 1×: the three States one file moves through.",
+    "1273\t297\tUse it when",
+    "1273\t965\tDon't use it for",
+    "1321\t325\tA file export takes more than a second to prepare.",
+    "1321\t993\tInstant downloads: let the browser handle them.",
+    "1365\t325\tPeople need to know the file is ready, and open it.",
+    "1365\t993\tSteps inside a panel: use WizDownloadProgress.",
+    "1409\t325\tThe export failed and can be tried again.",
+    "1409\t993\tGeneral news: use WizToast.",
+    "1453\t325\tThe export runs in the background while people keep working.",
+    "1453\t993\tAgent status on a record: use AgentStatusBanner.",
+    "1566\t316\tBottom-right, one per file",
+    "1590\t316\tShow the nudge bottom-right, 24 px from the edges. One nudge per file; it changes from Downloading to Success or Error in place.",
+    "1771\t264\t02",
+    "1793\t808\tOne property, State: Downloading, Success, Error. File name is the only text; Action and Dismissible switch the buttons. No hover on the card itself.",
+    "1801\t264\tVariants",
+    "1945\t348\tState=Downloading",
+    "1945\t740\tState=Success",
+    "1945\t1132\tState=Error",
+    "1988\t405\tDownloading export…",
+    "1988\t797\tDownload complete",
+    "1988\t1189\tDownload failed",
+    "2012\t405\tDeals_Export.xlsx",
+    "2012\t797\tDeals_Export.xlsx",
+    "2012\t1189\tDeals_Export.xlsx",
+    "2039\t801\tOpen file",
+    "2039\t1193\tRetry download",
+    "2146\t288\tAll three variants at 1×, 360 px wide. Downloading shows a WizProgressBar; Success and Error show an action.",
+    "2274\t536\tAction + Dismissible (default)",
+    "2274\t944\tDismissible only",
+    "2317\t593\tDownload complete",
+    "2317\t1001\tDownload complete",
+    "2341\t593\tDeals_Export.xlsx",
+    "2341\t1001\tDeals_Export.xlsx",
+    "2368\t597\tOpen file",
+    "2402\t944\tLong file name",
+    "2430\t536\tAction only",
+    "2445\t1001\tDownload complete",
+    "2469\t1001\tQ3_Forecast_Wholesale_Accounts_by_Region_v2.xlsx",
+    "2473\t593\tDownload complete",
+    "2497\t593\tDeals_Export.xlsx",
+    "2516\t1005\tOpen file",
+    "2524\t597\tOpen file",
+    "2631\t288\tAction, Dismissible and a long file name on Success at 1×. Long names wrap; keep the extension visible.",
+    "2808\t264\t03",
+    "2830\t808\tA white card with a status badge, a fixed title, the file name, one action and a close button. Downloading swaps the action for a WizProgressBar.",
+    "2838\t264\tAnatomy",
+    "3001\t697\t2",
+    "3001\t823\t3",
+    "3001\t1048\t1",
+    "3001\t1138\t6",
+    "3096\t736\tDownload complete",
+    "3132\t736\tDeals_Export.xlsx",
+    "3172\t742\tOpen file",
+    "3280\t778\t5",
+    "3280\t957\t4",
+    "3386\t288\tWizDownloadNudge State=Success at 1.5×.",
+    "3483\t289\tWIZDOWNLOADNUDGE · PARTS",
+    "3519\t325\tCard",
+    "3520\t367\tRequired",
+    "3522\t299\t1",
+    "3543\t325\tbackground/surface, 1 px border/default, shape/radius/lg (12), elevation/3. 360 px wide, padding 16, gap 8. Downloading adds a WizProgressBar sm under the text.",
+    "3583\t325\tStatus badge",
+    "3584\t423\tRequired",
+    "3586\t298\t2",
+    "3607\t325\t32 px circle, shape/radius/full. Downloading info/bg + info/text cloud; Success success/bg + success/text check; Error error/bg + icon/error alert.",
+    "3647\t325\tTitle",
+    "3648\t364\tRequired",
+    "3650\t298\t3",
+    "3671\t325\tText/SM/Semibold, text/primary. Fixed per State: Downloading export…, Download complete, Download failed.",
+    "3711\t325\tFile name",
+    "3712\t397\tRequired",
+    "3714\t297\t4",
+    "3735\t325\tText/SM/Regular, text/secondary. The File name property; wraps when long.",
+    "3775\t325\tAction",
+    "3776\t378\tOptional · Action",
+    "3778\t298\t5",
+    "3799\t325\tWizButton Tertiary sm, unmodified. Open file on Success, Retry download on Error. Edit the label on the nested button.",
+    "3839\t325\tClose",
+    "3840\t372\tOptional · Dismissible",
+    "3842\t298\t6",
+    "3863\t325\tWizButton Tertiary · Icon only · sm (32 × 32) with the x icon. Needs aria-label=\"Dismiss\".",
+    "4053\t264\t04",
+    "4075\t808\tOne variant property, one text property and two switches. Titles are fixed per State; the action label lives on the nested WizButton.",
+    "4083\t264\tProperties",
+    "4184\t281\tProperty",
+    "4184\t501\tDefault",
+    "4184\t741\tWhat it does",
+    "4230\t281\tState",
+    "4230\t741\tDownloading shows progress; Success offers Open file; Error offers Retry download.",
+    "4231\t509\tDownloading",
+    "4281\t281\tFile name",
+    "4281\t741\tThe exported file’s name, with its extension.",
+    "4282\t509\tDeals_Export.xlsx",
+    "4332\t281\tAction",
+    "4332\t741\tShows Open file or Retry download. Set the label on the nested WizButton.",
+    "4333\t509\tTrue",
+    "4383\t281\tDismissible",
+    "4383\t741\tShows the close button.",
+    "4384\t509\tTrue",
+    "4565\t264\t05",
+    "4587\t808\tMeasured from the component. Every colour, radius, padding and gap is bound to a semantic token or spacing variable.",
+    "4595\t264\tSpecs",
+    "4683\t264\tSize",
+    "4740\t281\tPart",
+    "4740\t521\tSize",
+    "4740\t741\tPadding",
+    "4740\t961\tGap",
+    "4740\t1161\tText",
+    "4783\t521\t360 wide; 90 tall Downloading, 106 Success and Error",
+    "4793\t1161\tTitle Text/SM/Semibold 14/20; file name Text/SM/Regular 14/20",
+    "4803\t281\tCard",
+    "4803\t741\t16",
+    "4803\t961\t8 (title to file name 4)",
+    "4868\t521\tBadge 32 × 32 with an 18 px icon; close 32 × 32",
+    "4878\t281\tBadge, close",
+    "4878\t741\t—",
+    "4878\t961\t—",
+    "4878\t1161\t—",
+    "4961\t264\tColours",
+    "5018\t281\tPart",
+    "5018\t521\tToken",
+    "5018\t789\tOn",
+    "5018\t1057\tRatio",
+    "5018\t1325\tNote",
+    "5061\t281\tCard",
+    "5061\t537\tbackground/surface",
+    "5061\t789\t—",
+    "5061\t1057\t—",
+    "5061\t1325\t1 px border/default",
+    "5106\t281\tTitle",
+    "5106\t537\ttext/primary",
+    "5106\t789\tbackground/surface",
+    "5106\t1057\t19.80 : 1",
+    "5106\t1325\t—",
+    "5151\t281\tFile name",
+    "5151\t537\ttext/secondary",
+    "5151\t789\tbackground/surface",
+    "5151\t1057\t7.80 : 1",
+    "5151\t1325\t—",
+    "5196\t1325\tSuccess success/text 4.71; Error icon/error 4.56",
+    "5206\t281\tBadge icon",
+    "5206\t537\tinfo/text",
+    "5206\t789\tinfo/bg",
+    "5206\t1057\t4.86 : 1",
+    "5261\t1325\tWizProgressBar default; just under 3 : 1",
+    "5271\t281\tProgress fill",
+    "5271\t537\tsuccess/main",
+    "5271\t789\tbackground/canvas",
+    "5271\t1057\t2.93 : 1",
+    "5354\t264\tParts",
+    "5411\t281\tPart",
+    "5411\t541\tSpec",
+    "5454\t281\tRadius",
+    "5454\t541\tshape/radius/lg (12) on the card; badge shape/radius/full.",
+    "5499\t281\tShadow",
+    "5499\t541\televation/3: 0 · 4 · 16, black 12 %.",
+    "5544\t281\tPlacement",
+    "5544\t541\tBottom-right, 24 px from the viewport edges. On mobile, bottom, 16 px side margins.",
+    "5589\t281\tStacking",
+    "5589\t541\tOne nudge per file. Several files stack upwards with 8 px between, three at most.",
+    "5662\t264\tColour tokens",
+    "5722\t325\tbackground/surface",
+    "5722\t657\tborder/default",
+    "5722\t989\ttext/secondary",
+    "5722\t1321\tinfo/text",
+    "5744\t325\tCard",
+    "5744\t657\tCard border",
+    "5744\t989\tFile name",
+    "5744\t1321\tDownloading icon",
+    "5923\t264\t06",
+    "5945\t808\tText, badge icons and buttons pass. The progress fill sits just under 3 : 1 against its track. The nudge announces each change and never takes focus.",
+    "5953\t264\tAccessibility",
+    "6041\t264\tContrast",
+    "6098\t281\tPair",
+    "6098\t593\tForeground",
+    "6098\t813\tBackground",
+    "6098\t1033\tRatio",
+    "6098\t1193\tNeeds",
+    "6098\t1353\tResult",
+    "6144\t281\tTitle",
+    "6144\t1033\t19.80 : 1",
+    "6144\t1193\t4.5 : 1",
+    "6145\t601\ttext/primary",
+    "6145\t821\tbackground/surface",
+    "6145\t1377\tPass",
+    "6193\t281\tFile name",
+    "6193\t1033\t7.80 : 1",
+    "6193\t1193\t4.5 : 1",
+    "6194\t601\ttext/secondary",
+    "6194\t821\tbackground/surface",
+    "6194\t1377\tPass",
+    "6242\t281\tBadge icon (lowest: Error)",
+    "6242\t1033\t4.56 : 1",
+    "6242\t1193\t3 : 1",
+    "6243\t601\ticon/error",
+    "6243\t821\terror/bg",
+    "6243\t1377\tPass",
+    "6291\t281\tOpen file, Retry download",
+    "6291\t1033\t5.50 : 1",
+    "6291\t1193\t4.5 : 1",
+    "6292\t601\tprimary/text",
+    "6292\t821\tbackground/surface",
+    "6292\t1377\tPass",
+    "6340\t281\tClose icon",
+    "6340\t1033\t5.50 : 1",
+    "6340\t1193\t3 : 1",
+    "6341\t601\tprimary/text",
+    "6341\t821\tbackground/surface",
+    "6341\t1377\tPass",
+    "6389\t281\tProgress fill",
+    "6389\t1033\t2.93 : 1",
+    "6389\t1193\t3 : 1",
+    "6390\t601\tsuccess/main",
+    "6390\t821\tbackground/canvas",
+    "6390\t1377\tFail",
+    "6463\t264\tTarget size",
+    "6520\t281\tTarget",
+    "6520\t593\tSize",
+    "6520\t853\tNeeds (2.5.8)",
+    "6520\t1113\tResult",
+    "6520\t1353\tNote",
+    "6565\t281\tOpen file, Retry download (Tertiary sm)",
+    "6565\t593\t24 tall, label width",
+    "6565\t853\t24 × 24",
+    "6565\t1353\tMeets 24 px height",
+    "6567\t1137\tPass",
+    "6614\t281\tClose (Icon only · sm)",
+    "6614\t593\t32 × 32",
+    "6614\t853\t24 × 24",
+    "6614\t1353\t8 px from the text",
+    "6616\t1137\tPass",
+    "6689\t264\tScreen readers and keyboard",
+    "6758\t289\tAnnounced, not focused.",
+    "6758\t623\tA readable progress bar.",
+    "6758\t957\tTime to act.",
+    "6758\t1291\tNever the only way.",
+    "6790\t289\tDownloading and Success use role=\"status\"; Error uses role=\"alert\". Focus stays where the person was working.",
+    "6790\t623\tThe bar is role=\"progressbar\" with aria-valuenow and a label that names the file.",
+    "6790\t957\tSuccess hides after 8 s and pauses while hovered or focused. Error stays until dismissed (WCAG 2.2.1).",
+    "6790\t1291\tThe file must also be reachable from the exports list, because the nudge goes away.",
+    "7040\t264\t07",
+    "7062\t808\tTitles are fixed. What you write is the file name and, rarely, the action label: use the real name with its extension, and a verb that says what happens.",
+    "7070\t264\tContent",
+    "7171\t281\tRule",
+    "7171\t599\tDo",
+    "7171\t1055\tDon’t",
+    "7231\t656\tDownload complete",
+    "7231\t1112\tDownload complete",
+    "7255\t656\tDeals_Export.xlsx",
+    "7255\t1112\texport (3).xlsx",
+    "7273\t281\tFile name: the real one",
+    "7282\t660\tOpen file",
+    "7282\t1116\tOpen file",
+    "7328\t627\tPeople recognise their own export.",
+    "7328\t1083\tA generic name is hard to find later.",
+    "7394\t656\tDownload complete",
+    "7394\t1112\tDownload complete",
+    "7418\t656\tQ3_Forecast.xlsx",
+    "7418\t1112\tQ3_Forecast",
+    "7436\t281\tKeep the extension",
+    "7445\t660\tOpen file",
+    "7445\t1116\tOpen file",
+    "7491\t627\tShows the format at a glance.",
+    "7491\t1083\tCSV or Excel? People can’t tell.",
+    "7557\t656\tDownload failed",
+    "7557\t1112\tDownload failed",
+    "7581\t656\tDeals_Export.xlsx",
+    "7581\t1112\tDeals_Export.xlsx",
+    "7599\t281\tAction: say what happens",
+    "7608\t660\tRetry download",
+    "7608\t1116\tOK",
+    "7654\t627\tRetry download says what the button does.",
+    "7654\t1083\tOK doesn’t say anything.",
+    "7836\t264\t08",
+    "7858\t808\tUse the nudge for one file export that takes a moment. Keep it bottom-right, one per file, and always let people find the file again.",
+    "7866\t264\tUsage",
+    "7954\t264\tWhich control",
+    "8011\t281\tSituation",
+    "8011\t761\tUse",
+    "8054\t281\tA file export is running in the background",
+    "8054\t761\tWizDownloadNudge",
+    "8099\t281\tDownload steps inside a panel or dialog",
+    "8099\t761\tWizDownloadProgress",
+    "8144\t281\tSomething just happened and needs no reply",
+    "8144\t761\tWizToast",
+    "8189\t281\tThe state of a record or an agent",
+    "8189\t761\tAgentStatusBanner",
+    "8234\t281\tA decision before the export starts",
+    "8234\t761\tDialog",
+    "8307\t264\tDo and don't",
+    "8399\t1131\tDownloading export…",
+    "8423\t1131\tDeals_Export.xlsx",
+    "8448\t463\tDownload complete",
+    "8472\t463\tDeals_Export.xlsx",
+    "8497\t1131\tDownload complete",
+    "8499\t467\tOpen file",
+    "8521\t1131\tDeals_Export.xlsx",
+    "8548\t1135\tOpen file",
+    "8629\t313\tDo",
+    "8629\t981\tDon't",
+    "8657\t289\tUpdate one nudge in place.",
+    "8657\t957\tDon’t add a new nudge per state.",
+    "8689\t289\tDownloading turns into Success or Error.",
+    "8689\t957\tTwo cards for one file is noise.",
+    "8847\t463\tDownload complete",
+    "8861\t1131\tDownload complete",
+    "8871\t463\tDeals_Export.xlsx",
+    "8885\t1131\tDeals_Export.xlsx",
+    "8898\t467\tOpen file",
+    "9028\t313\tDo",
+    "9028\t981\tDon't",
+    "9056\t289\tOffer Open file on Success.",
+    "9056\t957\tDon’t hide the way to the file.",
+    "9088\t289\tOne click to the file people asked for.",
+    "9088\t957\tWithout Open file people hunt for it.",
+    "9246\t463\tDownload failed",
+    "9260\t1131\tDownload failed",
+    "9270\t463\tDeals_Export.xlsx",
+    "9284\t1131\tDeals_Export.xlsx",
+    "9297\t467\tRetry download",
+    "9427\t313\tDo",
+    "9427\t981\tDon't",
+    "9455\t289\tKeep Error until dismissed.",
+    "9455\t957\tDon’t auto-hide errors.",
+    "9487\t289\tPeople need time to read it and retry.",
+    "9487\t957\tA failure that disappears looks like success.",
+    "9645\t1131\tDownload complete",
+    "9653\t463\tDownloading export…",
+    "9669\t1131\tlogo.png",
+    "9677\t463\tDeals_Export.xlsx",
+    "9696\t1135\tOpen file",
+    "9826\t313\tDo",
+    "9826\t981\tDon't",
+    "9854\t289\tUse it for background exports.",
+    "9854\t957\tDon’t use it for instant downloads.",
+    "9886\t289\tPeople keep working while it runs.",
+    "9886\t957\tA card that flashes for 200 ms is noise.",
+    "10076\t264\tChangelog",
+    "10133\t281\tDate",
+    "10133\t461\tChange",
+    "10175\t461\tSplit in two. Type=Inline moved to a new component, WizDownloadProgress; this set keeps the floating card with State Downloading, Success, Error. 18 text properties replaced by File name; titles fixed per State. Open file and Retry download are WizButton Tertiary sm (Action switch); close is WizButton Tertiary · Icon only · sm (Dismissible switch). Downloading and Success badge icons moved to info/text and success/text (now 4.86 and 4.71 : 1). Docs v2 created.",
+    "10195\t281\t25 Nov, 2026",
+    "10260\t281\t17 Nov, 2026",
+    "10260\t461\tComponent created with Nudge and Inline types."
+  ]
+}
