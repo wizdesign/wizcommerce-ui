@@ -80,6 +80,37 @@ describe("WizNoteItem", () => {
     expect(document.activeElement).toBe(screen.getByRole("button", { name: "Note options" }));
   });
 
+  it("keeps focus in the upper note's field when editing moves up from the lower note", () => {
+    function Two() {
+      const [editingId, setEditingId] = useState<string | null>(null);
+      return (
+        <ul aria-label="Customer notes">
+          {["upper", "lower"].map((id) => (
+            <WizNoteItem
+              key={id}
+              {...base}
+              note={`${id} note`}
+              editing={editingId === id}
+              onEdit={() => setEditingId(id)}
+              onCancel={() => setEditingId(null)}
+              onSave={() => setEditingId(null)}
+            />
+          ))}
+        </ul>
+      );
+    }
+    render(<Two />);
+    const [upperMenu, lowerMenu] = screen.getAllByRole("button", { name: "Note options" });
+    fireEvent.click(lowerMenu!);
+    fireEvent.click(screen.getByRole("menuitem", { name: "Edit" }));
+    expect((document.activeElement as HTMLTextAreaElement).value).toBe("lower note");
+    fireEvent.click(upperMenu!);
+    fireEvent.click(screen.getByRole("menuitem", { name: "Edit" }));
+    const field = screen.getByRole("textbox", { name: "Edit note" }) as HTMLTextAreaElement;
+    expect(field.value).toBe("upper note");
+    expect(document.activeElement).toBe(field);
+  });
+
   it("cancels with Esc and keeps the note", () => {
     inList(<Editable />);
     fireEvent.click(screen.getByRole("button", { name: "Note options" }));

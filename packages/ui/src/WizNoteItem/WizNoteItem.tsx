@@ -84,7 +84,7 @@ const Root = styled("li")(({ theme }) => ({
     flex: "none",
     borderRadius: 0,
     opacity: 0,
-    transition: `opacity ${ease(theme, "fast")}`,
+    transition: ease(theme, "opacity"),
   },
   "&:hover .menu, &:focus-within .menu, & .menu[aria-expanded='true']": { opacity: 1 },
   "@media (hover: none)": { "& .menu": { opacity: 1 } },
@@ -157,6 +157,7 @@ export const WizNoteItem = forwardRef<HTMLLIElement, WizNoteItemProps>(function 
   ref,
 ) {
   const menuId = useId();
+  const rootRef = useRef<HTMLLIElement | null>(null);
   const menuRef = useRef<HTMLButtonElement>(null);
   const fieldRef = useRef<HTMLTextAreaElement>(null);
   const [menuOpen, setMenuOpen] = useState(false);
@@ -165,7 +166,8 @@ export const WizNoteItem = forwardRef<HTMLLIElement, WizNoteItemProps>(function 
   const hasMenu = Boolean(onEdit || onDelete);
 
   // Edit puts focus in the field with the caret at the end; Save or Cancel returns it to the
-  // menu button.
+  // menu button, but only if focus was lost (on body) or is still in this note. When another
+  // note opens for editing in the same update, its field keeps focus.
   useLayoutEffect(() => {
     if (editing && !wasEditing.current) {
       setDraft(note);
@@ -177,7 +179,9 @@ export const WizNoteItem = forwardRef<HTMLLIElement, WizNoteItemProps>(function 
         el.setSelectionRange(note.length, note.length);
       }
     } else if (!editing && wasEditing.current) {
-      menuRef.current?.focus();
+      const active = document.activeElement;
+      const lost = !active || active === document.body;
+      if (lost || rootRef.current?.contains(active)) menuRef.current?.focus();
     }
     wasEditing.current = editing;
   }, [editing, note]);
@@ -202,7 +206,14 @@ export const WizNoteItem = forwardRef<HTMLLIElement, WizNoteItemProps>(function 
   };
 
   return (
-    <Root ref={ref} {...rest}>
+    <Root
+      ref={(el: HTMLLIElement | null) => {
+        rootRef.current = el;
+        if (typeof ref === "function") ref(el);
+        else if (ref) ref.current = el;
+      }}
+      {...rest}
+    >
       <span className="avatar">
         {avatar ?? <WizAvatar name={author} size="md" decorative />}
       </span>
