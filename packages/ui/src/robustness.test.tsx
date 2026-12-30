@@ -14,6 +14,7 @@ import {
   WizGraphLines,
   WizGroupHeader,
   WizInput,
+  WizListItem,
   WizPipelineStepper,
   WizStepper,
   WizDropdownMenu,
@@ -53,6 +54,12 @@ const cases: [string, ReactElement][] = [
   ],
   ["WizStepper", <WizStepper label="Checkout" steps={["Details", "Review"]} current={bad} />],
   ["WizInput", <WizInput label="Company" variant={bad} size={bad} labelPlacement={bad} />],
+  [
+    "WizListItem",
+    <ul>
+      <WizListItem title="Riya Sharma" format={bad} badge="Active" badgeColor={bad} />
+    </ul>,
+  ],
   [
     "WizDropdownMenu",
     <WizDropdownMenu open anchorEl={document.body} onClose={() => {}} label="Menu" layout={bad}>

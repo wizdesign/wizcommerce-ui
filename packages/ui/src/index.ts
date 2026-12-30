@@ -22,6 +22,7 @@ export * from "./WizGraphLines";
 export * from "./WizGroupHeader";
 export * from "./WizInput";
 export * from "./WizKeyValueRow";
+export * from "./WizListItem";
 export * from "./WizMenuItem";
 export * from "./WizModeSwitch";
 export * from "./WizMultiCartButton";
