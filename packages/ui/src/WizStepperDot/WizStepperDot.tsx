@@ -4,6 +4,7 @@ import { forwardRef } from "react";
 import { styled } from "@mui/material/styles";
 import { color as c, corner, insideStroke, omitProps } from "../theme";
 import { CheckIcon } from "@wizdesign/icons/CheckIcon";
+import { XIcon } from "@wizdesign/icons/XIcon";
 import type { WizStepperDotProps } from "./WizStepperDot.types";
 
 type State = NonNullable<WizStepperDotProps["state"]>;
@@ -14,8 +15,9 @@ const Dot = styled("span", { shouldForwardProp: omitProps("state", "tone") })<{
   tone: Tone;
 }>(({ theme, state, tone }) => {
   const main = c(theme, tone === "success" ? "success/main" : "primary/main");
+  const filled = state === "completed" || state === "lost";
   return {
-    ...(state === "completed"
+    ...(filled
       ? {}
       : insideStroke(
           theme,
@@ -33,7 +35,13 @@ const Dot = styled("span", { shouldForwardProp: omitProps("state", "tone") })<{
     width: 20,
     height: 20,
     borderRadius: corner(theme, "full"),
-    background: state === "completed" ? main : c(theme, "background/surface"),
+    // Lost is error/main in both colours: the deal stopped at this stage.
+    background:
+      state === "lost"
+        ? c(theme, "error/main")
+        : state === "completed"
+          ? main
+          : c(theme, "background/surface"),
     color: c(theme, "icon/inverse"),
     "& > i": { width: 10, height: 10, borderRadius: corner(theme, "full"), background: main },
   };
@@ -49,6 +57,7 @@ export const WizStepperDot = forwardRef<HTMLSpanElement, WizStepperDotProps>(
       <Dot ref={ref} state={state} tone={color} aria-hidden {...rest}>
         {state === "active" ? <i /> : null}
         {state === "completed" ? <CheckIcon size={12} /> : null}
+        {state === "lost" ? <XIcon size={12} /> : null}
       </Dot>
     );
   },

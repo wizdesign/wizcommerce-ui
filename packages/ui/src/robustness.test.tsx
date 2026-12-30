@@ -14,14 +14,20 @@ import {
   WizGraphLines,
   WizGroupHeader,
   WizInput,
+  WizPipelineStepper,
+  WizStepper,
   WizDropdownMenu,
   WizMenuItem,
   WizPaymentMethod,
   WizProgressBar,
+  WizMultiCartButton,
+  WizViewToggle,
   WizQuantityStepper,
   WizSearchBar,
+  WizSearchFilter,
   WizStatusIcon,
   WizStepperDot,
+  WizTimelineStep,
   WizTooltip,
 } from "./index";
 
@@ -42,6 +48,11 @@ const cases: [string, ReactElement][] = [
     />,
   ],
   ["WizGraphLines", <WizGraphLines trend={bad} tone={bad} />],
+  [
+    "WizPipelineStepper",
+    <WizPipelineStepper stages={["Lead", "Won"]} current={bad} outcome={bad} size={bad} />,
+  ],
+  ["WizStepper", <WizStepper label="Checkout" steps={["Details", "Review"]} current={bad} />],
   ["WizInput", <WizInput label="Company" variant={bad} size={bad} labelPlacement={bad} />],
   [
     "WizDropdownMenu",
@@ -59,6 +70,15 @@ const cases: [string, ReactElement][] = [
   ],
   ["WizPaymentMethod", <WizPaymentMethod last4="0940" brand={bad} name="pay" />],
   ["WizProgressBar", <WizProgressBar value={50} variant={bad} size={bad} aria-label="Done" />],
+  [
+    "WizViewToggle",
+    <WizViewToggle
+      aria-label="View"
+      type={bad}
+      size={bad}
+      items={[{ value: "a", label: "A" }]}
+    />,
+  ],
   [
     "WizQuantityStepper",
     <WizQuantityStepper
@@ -81,8 +101,16 @@ const cases: [string, ReactElement][] = [
   ],
   ["WizGroupHeader", <WizGroupHeader label="Today" count={bad} headingLevel={bad} />],
   ["WizSearchBar", <WizSearchBar placeholder="Search" size={bad} />],
+  ["WizSearchFilter", <WizSearchFilter filtersApplied={-3} placeholder="Search" />],
+  ["WizMultiCartButton", <WizMultiCartButton count={-1} />],
   ["WizStatusIcon", <WizStatusIcon state={bad} />],
   ["WizStepperDot", <WizStepperDot state={bad} color={bad} />],
+  [
+    "WizTimelineStep",
+    <ol>
+      <WizTimelineStep position={bad} label="Shipped" />
+    </ol>,
+  ],
   [
     "WizTooltip",
     <WizTooltip text="Hint" size={bad} open>
