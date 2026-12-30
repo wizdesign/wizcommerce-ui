@@ -10,6 +10,7 @@ import {
   WizBadge,
   WizButton,
   WizCardBrand,
+  WizDownloadNudge,
   WizFilterTree,
   WizGraphLines,
   WizGroupHeader,
@@ -88,6 +89,7 @@ const cases: [string, ReactElement][] = [
       step={0}
     />,
   ],
+  ["WizDownloadNudge", <WizDownloadNudge state={bad} fileName="Deals_Export.xlsx" />],
   [
     "WizAccordion",
     <WizAccordion

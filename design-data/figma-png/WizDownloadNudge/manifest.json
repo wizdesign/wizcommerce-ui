@@ -1,0 +1,29 @@
+[
+  {
+    "variant": "State=Downloading",
+    "nodeId": "58501:539537",
+    "file": "state-downloading.png",
+    "story": {
+      "title": "Molecules/WizDownloadNudge/Figma variants",
+      "name": "State=Downloading"
+    }
+  },
+  {
+    "variant": "State=Success",
+    "nodeId": "58501:539522",
+    "file": "state-success.png",
+    "story": {
+      "title": "Molecules/WizDownloadNudge/Figma variants",
+      "name": "State=Success"
+    }
+  },
+  {
+    "variant": "State=Error",
+    "nodeId": "58501:539556",
+    "file": "state-error.png",
+    "story": {
+      "title": "Molecules/WizDownloadNudge/Figma variants",
+      "name": "State=Error"
+    }
+  }
+]
