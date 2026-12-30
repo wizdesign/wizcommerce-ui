@@ -1,0 +1,235 @@
+{
+  "name": "WizPilotNudge",
+  "figmaName": "WizPilot Nudges",
+  "id": "57190:173078",
+  "page": "54691:4081",
+  "docsId": "60103:639367",
+  "description": "WizPilot Nudges — contextual WizPilot prompts: Insight nudge, Friction nudge, Query strip and Suggestions.\nType × Device (Web / Mobile). Text properties per type: Title, Body, Label.",
+  "defs": {
+    "Title (WizPilotInsightNudge · Web)": {
+      "type": "TEXT",
+      "default": "Want me to analyse sales for this?"
+    },
+    "Title (WizPilotFrictionNudge · Web)": {
+      "type": "TEXT",
+      "default": "Four filter changes in a row — want me to just build the view?"
+    },
+    "Title (WizPilotQueryStrip · Mobile)": {
+      "type": "TEXT",
+      "default": "WizPilot for Orders"
+    },
+    "Title (WizPilotSuggestions · Mobile)": {
+      "type": "TEXT",
+      "default": "Close"
+    },
+    "Body (WizPilotInsightNudge · Web)": {
+      "type": "TEXT",
+      "default": "I can help you find insights for the product."
+    },
+    "Body (WizPilotFrictionNudge · Web)": {
+      "type": "TEXT",
+      "default": "Tell me what you're looking for in a sentence."
+    },
+    "Body (WizPilotQueryStrip · Mobile)": {
+      "type": "TEXT",
+      "default": "Try these prompts"
+    },
+    "Body (WizPilotSuggestions · Mobile)": {
+      "type": "TEXT",
+      "default": "Want me to analyse sales for this?"
+    },
+    "Label": {
+      "type": "TEXT",
+      "default": "WizPilot for Orders"
+    },
+    "Body 2": {
+      "type": "TEXT",
+      "default": "Prompts"
+    },
+    "Type": {
+      "type": "VARIANT",
+      "default": "WizPilotInsightNudge",
+      "options": [
+        "WizPilotInsightNudge",
+        "WizPilotFrictionNudge",
+        "WizPilotQueryStrip",
+        "WizPilotSuggestions"
+      ]
+    },
+    "Device": {
+      "type": "VARIANT",
+      "default": "Web",
+      "options": [
+        "Web",
+        "Mobile"
+      ]
+    }
+  },
+  "variants": [
+    {
+      "name": "Type=WizPilotInsightNudge, Device=Web",
+      "id": "56901:436647",
+      "props": {
+        "Type": "WizPilotInsightNudge",
+        "Device": "Web"
+      },
+      "tree": {
+        "w": 1168,
+        "h": 74,
+        "outline": [
+          "COMPONENT Type=WizPilotInsightNudge, Device=Web 1168x74 @40,40 HORIZONTAL pad 16/24/16/24 gap 24 MIN/CENTER sz FIXED/HUG CLIP fill palette/background/surface stroke palette/border/hairline w1 INSIDE r4 fx DROP_SHADOW(24)[0,8] efs elevation/4",
+          " FRAME content 302x40 @25,17 HORIZONTAL pad 0/0/0/0 gap 12 MIN/CENTER sz HUG/HUG",
+          "  FRAME iconBadge 28x28 @0,6 HORIZONTAL pad 0/0/0/0 gap 0 CENTER/CENTER sz FIXED/FIXED CLIP fill palette/background/bold r4",
+          "   FRAME KAI 1 14x15.75 @7,6.13 sz FIXED/FIXED CLIP",
+          "    VECTOR container 13.64x15.75 @0,0 sz FIXED/FIXED fill GRADIENT_LINEAR[#9d8bff/1@0,#f899f2/1@0.33,#f9c597/1@0.73,#ff9c5e/1@1] T[[0.38,0.77,-0.14],[-0.66,0.44,0.61]]",
+          "  FRAME Blob Text 262x40 @40,0 VERTICAL pad 0/0/0/0 gap 2 MIN/MIN sz FIXED/HUG CLIP",
+          "   TEXT Title 219x20 @0,0 sz HUG/HUG fill palette/text/primary \"Want me to analyse sales for this?\" Text/SM/Medium WIDTH_AND_HEIGHT",
+          "   TEXT Body 240x18 @0,22 sz HUG/HUG fill palette/text/secondary \"I can help you find insights for the product.\" Text/XS/Regular WIDTH_AND_HEIGHT",
+          " INSTANCE WizDivider 1x40 @351,17 VERTICAL pad 0/0/0/0 gap 0 MIN/MIN sz FIXED/FILL fill palette/border/hairline <WizDivider|Orientation=Vertical>",
+          " FRAME Prompt Chips 727x32 @376,21 HORIZONTAL pad 0/0/0/0 gap 10 MIN/CENTER sz FILL/HUG CLIP",
+          "  INSTANCE WizButton 237x32 @0,0 HORIZONTAL pad 0/16/0/16 gap 4 CENTER/CENTER sz HUG/FIXED fill palette/background/bold <WizButton|Type=Primary, Surface=Default, Size=sm, State=Default, Icon only=False>",
+          "   label \"Who ordered this and how often\"",
+          "  INSTANCE WizButton 161x32 @247,0 HORIZONTAL pad 0/16/0/16 gap 4 CENTER/CENTER sz HUG/FIXED stroke palette/border/bold w1 INSIDE <WizButton|Type=Secondary, Surface=Default, Size=sm, State=Default, Icon only=False>",
+          "   label \"Whatâs bought with it?\"",
+          "  INSTANCE WizButton 203x32 @418,0 HORIZONTAL pad 0/16/0/16 gap 4 CENTER/CENTER sz HUG/FIXED stroke palette/border/bold w1 INSIDE <WizButton|Type=Secondary, Surface=Default, Size=sm, State=Default, Icon only=False>",
+          "   label \"Open orders holding this SKU\"",
+          " INSTANCE x 16x16 @1127,29 sz FIXED/FIXED CLIP <x>",
+          " ELLIPSE glow / warm 711.59x380.95 @436.77,151.94 ABS sz FIXED/FIXED fill GRADIENT_RADIAL[#b85fe3/0.16@0,#8a2fc8/0.07@0.55,#8a2fc8/0@1] T[[1,0,0],[0,1,0]] op0.4 rot-169.81",
+          " ELLIPSE glow / primary 448.43x465.99 @1318.8,-66.84 ABS sz FIXED/FIXED fill GRADIENT_RADIAL[#fc6b1f/0.13@0,#fc6b1f/0.08@0.55,#fc6b1f/0@1] T[[1,0,0],[0,1,0]] op0.4 rot-108.65"
+        ]
+      }
+    },
+    {
+      "name": "Type=WizPilotFrictionNudge, Device=Web",
+      "id": "56901:436645",
+      "props": {
+        "Type": "WizPilotFrictionNudge",
+        "Device": "Web"
+      },
+      "tree": {
+        "w": 663,
+        "h": 74,
+        "outline": [
+          "COMPONENT Type=WizPilotFrictionNudge, Device=Web 663x74 @40,154 HORIZONTAL pad 16/24/16/24 gap 24 MIN/CENTER sz FIXED/HUG CLIP fill palette/background/surface stroke palette/border/hairline w1 INSIDE r4 fx DROP_SHADOW(24)[0,8] efs elevation/4",
+          " ELLIPSE glow / primary 448.43x407.75 @852.69,66.62 ABS sz FIXED/FIXED fill GRADIENT_RADIAL[#fc6b1f/0.13@0,#fc6b1f/0.08@0.55,#fc6b1f/0@1] T[[1,0,0],[0,1,0]] op0.4 rot-124.54",
+          " ELLIPSE glow / warm 416.37x380.95 @377.88,-184.99 ABS sz FIXED/FIXED fill GRADIENT_RADIAL[#b85fe3/0.16@0,#8a2fc8/0.07@0.55,#8a2fc8/0@1] T[[1,0,0],[0,1,0]] op0.4 rot-124.54",
+          " FRAME content 434x40 @25,17 HORIZONTAL pad 0/0/0/0 gap 12 MIN/CENTER sz FILL/HUG",
+          "  FRAME iconBadge 28x28 @0,6 HORIZONTAL pad 0/0/0/0 gap 0 CENTER/CENTER sz FIXED/FIXED CLIP fill palette/background/bold r4",
+          "   FRAME KAI 1 14x15.75 @7,6.13 sz FIXED/FIXED CLIP",
+          "    VECTOR container 13.64x15.75 @0,0 sz FIXED/FIXED fill GRADIENT_LINEAR[#9d8bff/1@0,#f899f2/1@0.33,#f9c597/1@0.73,#ff9c5e/1@1] T[[0.38,0.77,-0.14],[-0.66,0.44,0.61]]",
+          "  FRAME content 394x40 @40,0 VERTICAL pad 0/0/0/0 gap 2 MIN/MIN sz FILL/HUG CLIP",
+          "   TEXT Title 387x20 @0,0 sz HUG/HUG fill palette/text/primary \"Four filter changes in a row â want me to just build the view?\" Text/SM/Medium WIDTH_AND_HEIGHT",
+          "   TEXT Body 251x18 @0,22 sz HUG/HUG fill palette/text/secondary \"Tell me what you're looking for in a sentence.\" Text/XS/Regular WIDTH_AND_HEIGHT",
+          " INSTANCE WizButton 115x32 @483,21 HORIZONTAL pad 0/16/0/16 gap 4 CENTER/CENTER sz HUG/FIXED fill palette/background/bold <WizButton|Type=Primary, Surface=Default, Size=sm, State=Default, Icon only=False>",
+          "  label \"Describe it\"",
+          " INSTANCE x 16x16 @622,29 sz FIXED/FIXED CLIP <x>"
+        ]
+      }
+    },
+    {
+      "name": "Type=WizPilotQueryStrip, Device=Web",
+      "id": "56901:436646",
+      "props": {
+        "Type": "WizPilotQueryStrip",
+        "Device": "Web"
+      },
+      "tree": {
+        "w": 1328,
+        "h": 66,
+        "outline": [
+          "COMPONENT Type=WizPilotQueryStrip, Device=Web 1328x66 @40,268 HORIZONTAL pad 16/24/16/24 gap 24 MIN/CENTER sz FIXED/HUG CLIP fill palette/background/surface stroke palette/border/hairline w1 INSIDE r4 fx DROP_SHADOW(24)[0,8] efs elevation/4",
+          " ELLIPSE glow / warm 711.59x380.95 @671.71,79.17 ABS sz FIXED/FIXED fill GRADIENT_RADIAL[#b85fe3/0.16@0,#8a2fc8/0.07@0.55,#8a2fc8/0@1] T[[1,0,0],[0,1,0]] op0.4 rot-169.81",
+          " FRAME content 163x28 @25,19 HORIZONTAL pad 0/0/0/0 gap 12 MIN/CENTER sz HUG/HUG",
+          "  FRAME iconBadge 28x28 @0,0 HORIZONTAL pad 0/0/0/0 gap 0 CENTER/CENTER sz FIXED/FIXED CLIP fill palette/background/bold r4",
+          "   FRAME KAI 1 14x15.75 @7,6.13 sz FIXED/FIXED CLIP",
+          "    VECTOR container 13.64x15.75 @0,0 sz FIXED/FIXED fill GRADIENT_LINEAR[#9d8bff/1@0,#f899f2/1@0.33,#f9c597/1@0.73,#ff9c5e/1@1] T[[0.38,0.77,-0.14],[-0.66,0.44,0.61]]",
+          "  TEXT Label 123x20 @40,4 sz HUG/HUG fill palette/text/primary \"WizPilot for Orders\" Text/SM/Medium WIDTH_AND_HEIGHT",
+          " INSTANCE WizDivider 1x32 @212,17 VERTICAL pad 0/0/0/0 gap 0 MIN/MIN sz FIXED/FILL fill palette/border/hairline <WizDivider|Orientation=Vertical>",
+          " FRAME Chips 1066x32 @237,17 HORIZONTAL pad 0/0/0/0 gap 10 MIN/CENTER sz FILL/HUG CLIP",
+          "  INSTANCE WizButton 329x32 @0,0 HORIZONTAL pad 0/16/0/16 gap 4 CENTER/CENTER sz HUG/FIXED fill palette/background/bold <WizButton|Type=Primary, Surface=Default, Size=sm, State=Default, Icon only=False>",
+          "   label \"Which of these 142 orders are at risk of slipping?\"",
+          "  INSTANCE WizButton 113x32 @339,0 HORIZONTAL pad 0/16/0/16 gap 4 CENTER/CENTER sz HUG/FIXED stroke palette/border/bold w1 INSIDE <WizButton|Type=Secondary, Surface=Default, Size=sm, State=Default, Icon only=False>",
+          "   label \"Group by ship\"",
+          "  INSTANCE WizButton 166x32 @462,0 HORIZONTAL pad 0/16/0/16 gap 4 CENTER/CENTER sz HUG/FIXED stroke palette/border/bold w1 INSIDE <WizButton|Type=Secondary, Surface=Default, Size=sm, State=Default, Icon only=False>",
+          "   label \"Compare to last month\"",
+          "  INSTANCE WizButton 281x32 @638,0 HORIZONTAL pad 0/16/0/16 gap 4 CENTER/CENTER sz HUG/FIXED stroke palette/border/bold w1 INSIDE <WizButton|Type=Secondary, Surface=Default, Size=sm, State=Default, Icon only=False>",
+          "   label \"Which customers are behind on payments?\"",
+          " ELLIPSE glow / primary 448.43x407.75 @1427.74,-67.61 ABS sz FIXED/FIXED fill GRADIENT_RADIAL[#fc6b1f/0.13@0,#fc6b1f/0.08@0.55,#fc6b1f/0@1] T[[1,0,0],[0,1,0]] op0.4 rot-108.65"
+        ]
+      }
+    },
+    {
+      "name": "Type=WizPilotQueryStrip, Device=Mobile",
+      "id": "57190:173107",
+      "props": {
+        "Type": "WizPilotQueryStrip",
+        "Device": "Mobile"
+      },
+      "tree": {
+        "w": 362,
+        "h": 120,
+        "outline": [
+          "COMPONENT Type=WizPilotQueryStrip, Device=Mobile 362x120 @40,374 VERTICAL pad 16/0/16/16 gap 12 MIN/MIN sz FIXED/HUG CLIP fill palette/background/surface stroke palette/border/hairline w1 INSIDE r4 fx DROP_SHADOW(24)[0,8] efs elevation/4",
+          " ELLIPSE glow / warm 460.72x246.65 @369.39,91.9 ABS sz FIXED/FIXED fill GRADIENT_RADIAL[#b85fe3/0.16@0,#8a2fc8/0.07@0.55,#8a2fc8/0@1] T[[1,0,0],[0,1,0]] op0.4 rot-169.81",
+          " ELLIPSE glow / primary 448.43x407.75 @578.74,-48.61 ABS sz FIXED/FIXED fill GRADIENT_RADIAL[#fc6b1f/0.13@0,#fc6b1f/0.08@0.55,#fc6b1f/0@1] T[[1,0,0],[0,1,0]] op0.4 rot-108.65",
+          " FRAME content 163x42 @17,17 HORIZONTAL pad 0/0/0/0 gap 12 MIN/CENTER sz HUG/HUG",
+          "  FRAME iconBadge 28x28 @0,7 HORIZONTAL pad 0/0/0/0 gap 0 CENTER/CENTER sz FIXED/FIXED CLIP fill palette/background/bold r4",
+          "   FRAME KAI 1 14x15.75 @7,6.13 sz FIXED/FIXED CLIP",
+          "    VECTOR container 13.64x15.75 @0,0 sz FIXED/FIXED fill GRADIENT_LINEAR[#9d8bff/1@0,#f899f2/1@0.33,#f9c597/1@0.73,#ff9c5e/1@1] T[[0.38,0.77,-0.14],[-0.66,0.44,0.61]]",
+          "  FRAME content 123x42 @40,0 VERTICAL pad 0/0/0/0 gap 4 MIN/MIN sz HUG/HUG",
+          "   TEXT Title 123x20 @0,0 sz HUG/HUG fill palette/text/primary \"WizPilot for Orders\" Text/SM/Medium WIDTH_AND_HEIGHT",
+          "   TEXT Body 104x18 @0,24 sz HUG/HUG fill palette/text/secondary \"Try these prompts\" Text/XS/Regular WIDTH_AND_HEIGHT",
+          " FRAME Chips 344x32 @17,71 HORIZONTAL pad 0/0/0/0 gap 8 MIN/CENTER sz FILL/HUG CLIP",
+          "  INSTANCE WizButton 229x32 @0,0 HORIZONTAL pad 0/16/0/16 gap 4 CENTER/CENTER sz HUG/FIXED stroke palette/border/bold w1 INSIDE <WizButton|Type=Secondary, Surface=Default, Size=sm, State=Default, Icon only=False>",
+          "   label \"Whic order is at risk of slipping\"",
+          "  INSTANCE WizButton 113x32 @237,0 HORIZONTAL pad 0/16/0/16 gap 4 CENTER/CENTER sz HUG/FIXED stroke palette/border/bold w1 INSIDE <WizButton|Type=Secondary, Surface=Default, Size=sm, State=Default, Icon only=False>",
+          "   label \"Group by ship\"",
+          "  INSTANCE WizButton 166x32 @358,0 HORIZONTAL pad 0/16/0/16 gap 4 CENTER/CENTER sz HUG/FIXED stroke palette/border/bold w1 INSIDE <WizButton|Type=Secondary, Surface=Default, Size=sm, State=Default, Icon only=False>",
+          "   label \"Compare to last month\"",
+          "  INSTANCE WizButton 281x32 @532,0 HORIZONTAL pad 0/16/0/16 gap 4 CENTER/CENTER sz HUG/FIXED stroke palette/border/bold w1 INSIDE <WizButton|Type=Secondary, Surface=Default, Size=sm, State=Default, Icon only=False>",
+          "   label \"Which customers are behind on payments?\""
+        ]
+      }
+    },
+    {
+      "name": "Type=WizPilotSuggestions, Device=Mobile",
+      "id": "59795:586768",
+      "props": {
+        "Type": "WizPilotSuggestions",
+        "Device": "Mobile"
+      },
+      "tree": {
+        "w": 402,
+        "h": 106,
+        "outline": [
+          "COMPONENT Type=WizPilotSuggestions, Device=Mobile 402x106 @40,534 VERTICAL pad 0/0/0/0 gap 0 MAX/MIN sz FIXED/FIXED",
+          " FRAME content 402x106 @0,0 VERTICAL pad 0/0/0/0 gap 24 MIN/MIN sz FILL/HUG fx DROP_SHADOW(16)[0,4] efs elevation/3",
+          "  FRAME WizPilot Nudges 402x106 @0,0 VERTICAL pad 16/24/16/24 gap 12 MIN/MIN sz FILL/HUG CLIP fill palette/background/surface stroke palette/border/hairline w1 INSIDE",
+          "   ELLIPSE glow / warm 460.72x246.65 @369.39,75.9 ABS sz FIXED/FIXED fill GRADIENT_RADIAL[#b85fe3/0.16@0,#8a2fc8/0.07@0.55,#8a2fc8/0@1] T[[1,0,0],[0,1,0]] op0.4 rot-169.81",
+          "   ELLIPSE glow / primary 448.43x407.75 @578.74,-64.61 ABS sz FIXED/FIXED fill GRADIENT_RADIAL[#fc6b1f/0.13@0,#fc6b1f/0.08@0.55,#fc6b1f/0@1] T[[1,0,0],[0,1,0]] op0.4 rot-108.65",
+          "   FRAME content 352x28 @25,17 HORIZONTAL pad 0/0/0/0 gap 12 CENTER/MIN sz FILL/HUG",
+          "    FRAME content 352x28 @0,0 HORIZONTAL pad 0/0/0/0 gap 12 MIN/CENTER sz FILL/HUG",
+          "     FRAME iconBadge 28x28 @0,0 HORIZONTAL pad 0/0/0/0 gap 0 CENTER/CENTER sz FIXED/FIXED CLIP fill palette/background/bold r24",
+          "      FRAME KAI 1 14x15.75 @7,6.13 sz FIXED/FIXED CLIP",
+          "       VECTOR container 13.64x15.75 @0,-0.12 sz FIXED/FIXED fill GRADIENT_LINEAR[#9d8bff/1@0,#f899f2/1@0.33,#f9c597/1@0.73,#ff9c5e/1@1] T[[0.38,0.77,-0.14],[-0.66,0.44,0.61]]",
+          "     FRAME content 312x18 @40,5 HORIZONTAL pad 0/0/0/0 gap 0 SPACE_BETWEEN/CENTER sz FILL/HUG",
+          "      TEXT Body 196x18 @0,0 sz HUG/HUG fill palette/text/primary \"Want me to analyse sales for this?\" Text/XS/Medium WIDTH_AND_HEIGHT",
+          "      FRAME content 68x18 @244,0 HORIZONTAL pad 0/0/0/0 gap 4 MIN/CENTER sz HUG/HUG",
+          "       TEXT Body 2 50x18 @0,0 sz HUG/HUG fill palette/text/primary \"Prompts\" Text/XS/Medium WIDTH_AND_HEIGHT",
+          "       INSTANCE chevron-down 14x14 @54,2 sz FIXED/FIXED CLIP <chevron-down>",
+          "   FRAME Chips 360x32 @25,57 VERTICAL pad 0/0/0/0 gap 8 CENTER/MIN sz FIXED/HUG",
+          "    FRAME actions 584x32 @0,0 HORIZONTAL pad 0/0/0/0 gap 8 MIN/MIN sz HUG/HUG",
+          "     INSTANCE WizButton 212x32 @0,0 HORIZONTAL pad 0/16/0/16 gap 4 CENTER/CENTER sz HUG/FIXED fill palette/background/bold <WizButton|Type=Primary, Surface=Default, Size=sm, State=Default, Icon only=False>",
+          "      label \"Who ordered this and how often\"",
+          "     INSTANCE WizButton 158x32 @220,0 HORIZONTAL pad 0/16/0/16 gap 4 CENTER/CENTER sz HUG/FIXED stroke palette/border/bold w1 INSIDE <WizButton|Type=Secondary, Surface=Default, Size=sm, State=Default, Icon only=False>",
+          "      label \"Whatâs bought with it?\"",
+          "     INSTANCE WizButton 198x32 @386,0 HORIZONTAL pad 0/16/0/16 gap 4 CENTER/CENTER sz HUG/FIXED stroke palette/border/bold w1 INSIDE <WizButton|Type=Secondary, Surface=Default, Size=sm, State=Default, Icon only=False>",
+          "      label \"Open orders holding this SKU\"",
+          " FRAME content 76x26 @301,-14 ABS sz FIXED/FIXED",
+          "  VECTOR Close Tab 75.75x26 @0.12,0 sz FIXED/FIXED fill GRADIENT_LINEAR[palette/secondary/main@0,palette/secondary/light@0.48,palette/secondary/main@1] T[[0.92,0,0.05],[0,0.19,0.41]] rmixed",
+          "  TEXT Title 34x18 @21,3 sz FIXED/FIXED fill palette/text/inverse \"Close\" Text/XS/Medium WIDTH_AND_HEIGHT"
+        ]
+      }
+    }
+  ]
+}
