@@ -13,6 +13,7 @@ import {
   WizFilterTree,
   WizGraphLines,
   WizGroupHeader,
+  WizImage,
   WizInput,
   WizPipelineStepper,
   WizStepper,
@@ -47,6 +48,7 @@ const cases: [string, ReactElement][] = [
     />,
   ],
   ["WizGraphLines", <WizGraphLines trend={bad} tone={bad} />],
+  ["WizImage", <WizImage alt="Lamp" src="/x.jpg" type={bad} fit={bad} />],
   [
     "WizPipelineStepper",
     <WizPipelineStepper stages={["Lead", "Won"]} current={bad} outcome={bad} size={bad} />,

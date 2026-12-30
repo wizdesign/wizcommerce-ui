@@ -20,6 +20,7 @@ export * from "./WizFilterTabItem";
 export * from "./WizFilterTree";
 export * from "./WizGraphLines";
 export * from "./WizGroupHeader";
+export * from "./WizImage";
 export * from "./WizInput";
 export * from "./WizKeyValueRow";
 export * from "./WizMenuItem";

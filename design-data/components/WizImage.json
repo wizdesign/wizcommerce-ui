@@ -1,0 +1,1301 @@
+{
+ "name": "WizImage",
+ "id": "1103:80",
+ "page": "1085:2",
+ "docsId": "60530:300701",
+ "description": "WizImage — fixed-size product image frame. Type is where it is used: Thumbnail (56 × 56), Row (88 × 88, default), Category Card (168 × 140), Card (288 × 240), WizPilot Card (312 × 168), Main (672 × 504). Product picks a sample photo only.\nPhotos FILL the frame; Logo uses FIT. Base fill palette/background/muted shows while an image loads. Empty (boolean) shows a muted empty state with an image icon. Border (boolean) adds a 1 px palette/border/hairline inside edge for light photos on white.",
+ "defs": {
+  "Empty": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Border": {
+   "type": "BOOLEAN",
+   "default": false
+  },
+  "Type": {
+   "type": "VARIANT",
+   "default": "Thumbnail",
+   "options": [
+    "Row",
+    "Thumbnail",
+    "Category Card",
+    "Card",
+    "WizPilot Card",
+    "Main"
+   ]
+  },
+  "Product": {
+   "type": "VARIANT",
+   "default": "Lighting-1",
+   "options": [
+    "Lighting-1",
+    "Lighting-2",
+    "Lighting-3",
+    "Fashion-1",
+    "Fashion-2",
+    "Fashion-3",
+    "Electronics-1",
+    "Electronics-2",
+    "Electronics-3",
+    "Beauty-1",
+    "Beauty-2",
+    "Beauty-3",
+    "Decor-1",
+    "Decor-2",
+    "Decor-3",
+    "Kitchen-1",
+    "Kitchen-2",
+    "Kitchen-3",
+    "Furniture-1",
+    "Furniture-2",
+    "Footwear-1",
+    "Footwear-2",
+    "Stationery-1",
+    "Stationery-2",
+    "Tools-1",
+    "Tools-2",
+    "Logo"
+   ]
+  }
+ },
+ "note": "12 of 162 variants: each Type with the Lighting-1 photo and the Logo. The other Product options only swap the sample photo.",
+ "variants": [
+  {
+   "name": "Type=Thumbnail, Product=Lighting-1",
+   "id": "1103:54",
+   "props": {
+    "Type": "Thumbnail",
+    "Product": "Lighting-1"
+   },
+   "tree": {
+    "n": "Type=Thumbnail, Product=Lighting-1",
+    "t": "COMPONENT",
+    "w": 56,
+    "h": 56,
+    "clip": true,
+    "fills": [
+     {
+      "type": "SOLID",
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     },
+     {
+      "type": "IMAGE",
+      "mode": "FILL",
+      "hash": "fb712de1bceb4c1c6f8f1b3e72a67173700865ea"
+     }
+    ],
+    "bound": {
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "refs": {},
+    "c": [
+     {
+      "n": "empty-state",
+      "t": "FRAME",
+      "w": 56,
+      "h": 56,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "type": "SOLID",
+        "c": "#f5f5f4",
+        "v": "palette/background/muted"
+       }
+      ],
+      "refs": {
+       "visible": "Empty#60530:14"
+      },
+      "c": [
+       {
+        "n": "photo",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 20,
+        "y": 20,
+        "clip": true,
+        "refs": {},
+        "main": "photo",
+        "mainId": "52561:1635"
+       }
+      ]
+     },
+     {
+      "n": "border",
+      "t": "RECTANGLE",
+      "w": 56,
+      "h": 56,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "strokes": [
+       {
+        "type": "SOLID",
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "sw": 1,
+      "align": "INSIDE",
+      "refs": {
+       "visible": "Border#60530:177"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Thumbnail, Product=Logo",
+   "id": "54971:261534",
+   "props": {
+    "Type": "Thumbnail",
+    "Product": "Logo"
+   },
+   "tree": {
+    "n": "Type=Thumbnail, Product=Logo",
+    "t": "COMPONENT",
+    "w": 56,
+    "h": 56,
+    "clip": true,
+    "fills": [
+     {
+      "type": "SOLID",
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     },
+     {
+      "type": "IMAGE",
+      "mode": "FIT",
+      "hash": "0c8894a4d3e317e86908a25f20e03f880d149827"
+     }
+    ],
+    "bound": {
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "refs": {},
+    "c": [
+     {
+      "n": "empty-state",
+      "t": "FRAME",
+      "w": 56,
+      "h": 56,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "type": "SOLID",
+        "c": "#f5f5f4",
+        "v": "palette/background/muted"
+       }
+      ],
+      "refs": {
+       "visible": "Empty#60530:14"
+      },
+      "c": [
+       {
+        "n": "photo",
+        "t": "INSTANCE",
+        "w": 16,
+        "h": 16,
+        "x": 20,
+        "y": 20,
+        "clip": true,
+        "refs": {},
+        "main": "photo",
+        "mainId": "52561:1635"
+       }
+      ]
+     },
+     {
+      "n": "border",
+      "t": "RECTANGLE",
+      "w": 56,
+      "h": 56,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "strokes": [
+       {
+        "type": "SOLID",
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "sw": 1,
+      "align": "INSIDE",
+      "refs": {
+       "visible": "Border#60530:177"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Row, Product=Lighting-1",
+   "id": "1288:2",
+   "props": {
+    "Type": "Row",
+    "Product": "Lighting-1"
+   },
+   "tree": {
+    "n": "Type=Row, Product=Lighting-1",
+    "t": "COMPONENT",
+    "w": 88,
+    "h": 88,
+    "clip": true,
+    "fills": [
+     {
+      "type": "SOLID",
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     },
+     {
+      "type": "IMAGE",
+      "mode": "FILL",
+      "hash": "fb712de1bceb4c1c6f8f1b3e72a67173700865ea"
+     }
+    ],
+    "bound": {
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "refs": {},
+    "c": [
+     {
+      "n": "empty-state",
+      "t": "FRAME",
+      "w": 88,
+      "h": 88,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "type": "SOLID",
+        "c": "#f5f5f4",
+        "v": "palette/background/muted"
+       }
+      ],
+      "refs": {
+       "visible": "Empty#60530:14"
+      },
+      "c": [
+       {
+        "n": "photo",
+        "t": "INSTANCE",
+        "w": 24,
+        "h": 24,
+        "x": 32,
+        "y": 32,
+        "clip": true,
+        "refs": {},
+        "main": "photo",
+        "mainId": "52561:1635"
+       }
+      ]
+     },
+     {
+      "n": "border",
+      "t": "RECTANGLE",
+      "w": 88,
+      "h": 88,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "strokes": [
+       {
+        "type": "SOLID",
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "sw": 1,
+      "align": "INSIDE",
+      "refs": {
+       "visible": "Border#60530:177"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Row, Product=Logo",
+   "id": "54971:261535",
+   "props": {
+    "Type": "Row",
+    "Product": "Logo"
+   },
+   "tree": {
+    "n": "Type=Row, Product=Logo",
+    "t": "COMPONENT",
+    "w": 88,
+    "h": 88,
+    "clip": true,
+    "fills": [
+     {
+      "type": "SOLID",
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     },
+     {
+      "type": "IMAGE",
+      "mode": "FIT",
+      "hash": "0c8894a4d3e317e86908a25f20e03f880d149827"
+     }
+    ],
+    "bound": {
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "refs": {},
+    "c": [
+     {
+      "n": "empty-state",
+      "t": "FRAME",
+      "w": 88,
+      "h": 88,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "type": "SOLID",
+        "c": "#f5f5f4",
+        "v": "palette/background/muted"
+       }
+      ],
+      "refs": {
+       "visible": "Empty#60530:14"
+      },
+      "c": [
+       {
+        "n": "photo",
+        "t": "INSTANCE",
+        "w": 24,
+        "h": 24,
+        "x": 32,
+        "y": 32,
+        "clip": true,
+        "refs": {},
+        "main": "photo",
+        "mainId": "52561:1635"
+       }
+      ]
+     },
+     {
+      "n": "border",
+      "t": "RECTANGLE",
+      "w": 88,
+      "h": 88,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "strokes": [
+       {
+        "type": "SOLID",
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "sw": 1,
+      "align": "INSIDE",
+      "refs": {
+       "visible": "Border#60530:177"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Category Card, Product=Lighting-1",
+   "id": "52593:8479",
+   "props": {
+    "Type": "Category Card",
+    "Product": "Lighting-1"
+   },
+   "tree": {
+    "n": "Type=Category Card, Product=Lighting-1",
+    "t": "COMPONENT",
+    "w": 168,
+    "h": 140,
+    "clip": true,
+    "fills": [
+     {
+      "type": "SOLID",
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     },
+     {
+      "type": "IMAGE",
+      "mode": "FILL",
+      "hash": "fb712de1bceb4c1c6f8f1b3e72a67173700865ea"
+     }
+    ],
+    "bound": {
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "refs": {},
+    "c": [
+     {
+      "n": "empty-state",
+      "t": "FRAME",
+      "w": 168,
+      "h": 140,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "type": "SOLID",
+        "c": "#f5f5f4",
+        "v": "palette/background/muted"
+       }
+      ],
+      "refs": {
+       "visible": "Empty#60530:14"
+      },
+      "c": [
+       {
+        "n": "photo",
+        "t": "INSTANCE",
+        "w": 40,
+        "h": 40,
+        "x": 64,
+        "y": 50,
+        "clip": true,
+        "refs": {},
+        "main": "photo",
+        "mainId": "52561:1635"
+       }
+      ]
+     },
+     {
+      "n": "border",
+      "t": "RECTANGLE",
+      "w": 168,
+      "h": 140,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "strokes": [
+       {
+        "type": "SOLID",
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "sw": 1,
+      "align": "INSIDE",
+      "refs": {
+       "visible": "Border#60530:177"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Category Card, Product=Logo",
+   "id": "54971:261532",
+   "props": {
+    "Type": "Category Card",
+    "Product": "Logo"
+   },
+   "tree": {
+    "n": "Type=Category Card, Product=Logo",
+    "t": "COMPONENT",
+    "w": 168,
+    "h": 140,
+    "clip": true,
+    "fills": [
+     {
+      "type": "SOLID",
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     },
+     {
+      "type": "IMAGE",
+      "mode": "FIT",
+      "hash": "0c8894a4d3e317e86908a25f20e03f880d149827"
+     }
+    ],
+    "bound": {
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "refs": {},
+    "c": [
+     {
+      "n": "empty-state",
+      "t": "FRAME",
+      "w": 168,
+      "h": 140,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "type": "SOLID",
+        "c": "#f5f5f4",
+        "v": "palette/background/muted"
+       }
+      ],
+      "refs": {
+       "visible": "Empty#60530:14"
+      },
+      "c": [
+       {
+        "n": "photo",
+        "t": "INSTANCE",
+        "w": 40,
+        "h": 40,
+        "x": 64,
+        "y": 50,
+        "clip": true,
+        "refs": {},
+        "main": "photo",
+        "mainId": "52561:1635"
+       }
+      ]
+     },
+     {
+      "n": "border",
+      "t": "RECTANGLE",
+      "w": 168,
+      "h": 140,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "strokes": [
+       {
+        "type": "SOLID",
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "sw": 1,
+      "align": "INSIDE",
+      "refs": {
+       "visible": "Border#60530:177"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Card, Product=Lighting-1",
+   "id": "1103:2",
+   "props": {
+    "Type": "Card",
+    "Product": "Lighting-1"
+   },
+   "tree": {
+    "n": "Type=Card, Product=Lighting-1",
+    "t": "COMPONENT",
+    "w": 288,
+    "h": 240,
+    "clip": true,
+    "fills": [
+     {
+      "type": "SOLID",
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     },
+     {
+      "type": "IMAGE",
+      "mode": "FILL",
+      "hash": "fb712de1bceb4c1c6f8f1b3e72a67173700865ea"
+     }
+    ],
+    "bound": {
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "refs": {},
+    "c": [
+     {
+      "n": "empty-state",
+      "t": "FRAME",
+      "w": 288,
+      "h": 240,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "type": "SOLID",
+        "c": "#f5f5f4",
+        "v": "palette/background/muted"
+       }
+      ],
+      "refs": {
+       "visible": "Empty#60530:14"
+      },
+      "c": [
+       {
+        "n": "photo",
+        "t": "INSTANCE",
+        "w": 48,
+        "h": 48,
+        "x": 120,
+        "y": 96,
+        "clip": true,
+        "refs": {},
+        "main": "photo",
+        "mainId": "52561:1635"
+       }
+      ]
+     },
+     {
+      "n": "border",
+      "t": "RECTANGLE",
+      "w": 288,
+      "h": 240,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "strokes": [
+       {
+        "type": "SOLID",
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "sw": 1,
+      "align": "INSIDE",
+      "refs": {
+       "visible": "Border#60530:177"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Card, Product=Logo",
+   "id": "54971:261530",
+   "props": {
+    "Type": "Card",
+    "Product": "Logo"
+   },
+   "tree": {
+    "n": "Type=Card, Product=Logo",
+    "t": "COMPONENT",
+    "w": 288,
+    "h": 240,
+    "clip": true,
+    "fills": [
+     {
+      "type": "SOLID",
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     },
+     {
+      "type": "IMAGE",
+      "mode": "FIT",
+      "hash": "0c8894a4d3e317e86908a25f20e03f880d149827"
+     }
+    ],
+    "bound": {
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "refs": {},
+    "c": [
+     {
+      "n": "empty-state",
+      "t": "FRAME",
+      "w": 288,
+      "h": 240,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "type": "SOLID",
+        "c": "#f5f5f4",
+        "v": "palette/background/muted"
+       }
+      ],
+      "refs": {
+       "visible": "Empty#60530:14"
+      },
+      "c": [
+       {
+        "n": "photo",
+        "t": "INSTANCE",
+        "w": 48,
+        "h": 48,
+        "x": 120,
+        "y": 96,
+        "clip": true,
+        "refs": {},
+        "main": "photo",
+        "mainId": "52561:1635"
+       }
+      ]
+     },
+     {
+      "n": "border",
+      "t": "RECTANGLE",
+      "w": 288,
+      "h": 240,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "strokes": [
+       {
+        "type": "SOLID",
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "sw": 1,
+      "align": "INSIDE",
+      "refs": {
+       "visible": "Border#60530:177"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=WizPilot Card, Product=Lighting-1",
+   "id": "52579:34857",
+   "props": {
+    "Type": "WizPilot Card",
+    "Product": "Lighting-1"
+   },
+   "tree": {
+    "n": "Type=WizPilot Card, Product=Lighting-1",
+    "t": "COMPONENT",
+    "w": 312,
+    "h": 168,
+    "clip": true,
+    "fills": [
+     {
+      "type": "SOLID",
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     },
+     {
+      "type": "IMAGE",
+      "mode": "FILL",
+      "hash": "fb712de1bceb4c1c6f8f1b3e72a67173700865ea"
+     }
+    ],
+    "bound": {
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "refs": {},
+    "c": [
+     {
+      "n": "empty-state",
+      "t": "FRAME",
+      "w": 312,
+      "h": 168,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "type": "SOLID",
+        "c": "#f5f5f4",
+        "v": "palette/background/muted"
+       }
+      ],
+      "refs": {
+       "visible": "Empty#60530:14"
+      },
+      "c": [
+       {
+        "n": "photo",
+        "t": "INSTANCE",
+        "w": 48,
+        "h": 48,
+        "x": 132,
+        "y": 60,
+        "clip": true,
+        "refs": {},
+        "main": "photo",
+        "mainId": "52561:1635"
+       }
+      ]
+     },
+     {
+      "n": "border",
+      "t": "RECTANGLE",
+      "w": 312,
+      "h": 168,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "strokes": [
+       {
+        "type": "SOLID",
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "sw": 1,
+      "align": "INSIDE",
+      "refs": {
+       "visible": "Border#60530:177"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=WizPilot Card, Product=Logo",
+   "id": "54971:261531",
+   "props": {
+    "Type": "WizPilot Card",
+    "Product": "Logo"
+   },
+   "tree": {
+    "n": "Type=WizPilot Card, Product=Logo",
+    "t": "COMPONENT",
+    "w": 312,
+    "h": 168,
+    "clip": true,
+    "fills": [
+     {
+      "type": "SOLID",
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     },
+     {
+      "type": "IMAGE",
+      "mode": "FIT",
+      "hash": "0c8894a4d3e317e86908a25f20e03f880d149827"
+     }
+    ],
+    "bound": {
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "refs": {},
+    "c": [
+     {
+      "n": "empty-state",
+      "t": "FRAME",
+      "w": 312,
+      "h": 168,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "type": "SOLID",
+        "c": "#f5f5f4",
+        "v": "palette/background/muted"
+       }
+      ],
+      "refs": {
+       "visible": "Empty#60530:14"
+      },
+      "c": [
+       {
+        "n": "photo",
+        "t": "INSTANCE",
+        "w": 48,
+        "h": 48,
+        "x": 132,
+        "y": 60,
+        "clip": true,
+        "refs": {},
+        "main": "photo",
+        "mainId": "52561:1635"
+       }
+      ]
+     },
+     {
+      "n": "border",
+      "t": "RECTANGLE",
+      "w": 312,
+      "h": 168,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "strokes": [
+       {
+        "type": "SOLID",
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "sw": 1,
+      "align": "INSIDE",
+      "refs": {
+       "visible": "Border#60530:177"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Main, Product=Lighting-1",
+   "id": "1103:28",
+   "props": {
+    "Type": "Main",
+    "Product": "Lighting-1"
+   },
+   "tree": {
+    "n": "Type=Main, Product=Lighting-1",
+    "t": "COMPONENT",
+    "w": 672,
+    "h": 504,
+    "clip": true,
+    "fills": [
+     {
+      "type": "SOLID",
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     },
+     {
+      "type": "IMAGE",
+      "mode": "FILL",
+      "hash": "fb712de1bceb4c1c6f8f1b3e72a67173700865ea"
+     }
+    ],
+    "bound": {
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "refs": {},
+    "c": [
+     {
+      "n": "empty-state",
+      "t": "FRAME",
+      "w": 672,
+      "h": 504,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "type": "SOLID",
+        "c": "#f5f5f4",
+        "v": "palette/background/muted"
+       }
+      ],
+      "refs": {
+       "visible": "Empty#60530:14"
+      },
+      "c": [
+       {
+        "n": "photo",
+        "t": "INSTANCE",
+        "w": 48,
+        "h": 48,
+        "x": 312,
+        "y": 228,
+        "clip": true,
+        "refs": {},
+        "main": "photo",
+        "mainId": "52561:1635"
+       }
+      ]
+     },
+     {
+      "n": "border",
+      "t": "RECTANGLE",
+      "w": 672,
+      "h": 504,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "strokes": [
+       {
+        "type": "SOLID",
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "sw": 1,
+      "align": "INSIDE",
+      "refs": {
+       "visible": "Border#60530:177"
+      }
+     }
+    ]
+   }
+  },
+  {
+   "name": "Type=Main, Product=Logo",
+   "id": "54971:261533",
+   "props": {
+    "Type": "Main",
+    "Product": "Logo"
+   },
+   "tree": {
+    "n": "Type=Main, Product=Logo",
+    "t": "COMPONENT",
+    "w": 672,
+    "h": 504,
+    "clip": true,
+    "fills": [
+     {
+      "type": "SOLID",
+      "c": "#f5f5f4",
+      "v": "palette/background/muted"
+     },
+     {
+      "type": "IMAGE",
+      "mode": "FIT",
+      "hash": "0c8894a4d3e317e86908a25f20e03f880d149827"
+     }
+    ],
+    "bound": {
+     "topLeftRadius": "shape/radius/none",
+     "topRightRadius": "shape/radius/none",
+     "bottomLeftRadius": "shape/radius/none",
+     "bottomRightRadius": "shape/radius/none"
+    },
+    "refs": {},
+    "c": [
+     {
+      "n": "empty-state",
+      "t": "FRAME",
+      "w": 672,
+      "h": 504,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "layout": {
+       "mode": "HORIZONTAL",
+       "pad": [
+        0,
+        0,
+        0,
+        0
+       ],
+       "gap": 0,
+       "main": "CENTER",
+       "cross": "CENTER"
+      },
+      "clip": true,
+      "fills": [
+       {
+        "type": "SOLID",
+        "c": "#f5f5f4",
+        "v": "palette/background/muted"
+       }
+      ],
+      "refs": {
+       "visible": "Empty#60530:14"
+      },
+      "c": [
+       {
+        "n": "photo",
+        "t": "INSTANCE",
+        "w": 48,
+        "h": 48,
+        "x": 312,
+        "y": 228,
+        "clip": true,
+        "refs": {},
+        "main": "photo",
+        "mainId": "52561:1635"
+       }
+      ]
+     },
+     {
+      "n": "border",
+      "t": "RECTANGLE",
+      "w": 672,
+      "h": 504,
+      "x": 0,
+      "y": 0,
+      "hidden": true,
+      "strokes": [
+       {
+        "type": "SOLID",
+        "c": "#ebebe9",
+        "v": "palette/border/hairline"
+       }
+      ],
+      "sw": 1,
+      "align": "INSIDE",
+      "refs": {
+       "visible": "Border#60530:177"
+      }
+     }
+    ]
+   }
+  }
+ ]
+}
