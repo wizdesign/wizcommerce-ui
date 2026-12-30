@@ -36,6 +36,25 @@ describe("WizListItem", () => {
     expect(onClick).toHaveBeenCalledTimes(1);
   });
 
+  it("marks the link or button with aria-current when selected", () => {
+    const { unmount } = inList(<WizListItem title="Riya Sharma" href="#riya" selected />);
+    expect(screen.getByRole("link", { name: "Riya Sharma" }).getAttribute("aria-current")).toBe(
+      "true",
+    );
+    unmount();
+    inList(<WizListItem format="detail" title="Brass House" onClick={() => {}} selected />);
+    expect(
+      screen.getByRole("button", { name: "Brass House" }).getAttribute("aria-current"),
+    ).toBe("true");
+  });
+
+  it("leaves aria-current off rows that aren't selected", () => {
+    inList(<WizListItem title="Riya Sharma" href="#riya" />);
+    expect(screen.getByRole("link", { name: "Riya Sharma" }).hasAttribute("aria-current")).toBe(
+      false,
+    );
+  });
+
   it("is an option with aria-selected in a picker, with no control inside it", () => {
     const onClick = vi.fn();
     render(

@@ -39,7 +39,8 @@ export interface WizListItemProps extends Omit<
   divider?: boolean;
   /**
    * Figma State=Selected: the current or picked row. The fill alone is too faint to show it, so
-   * pair it with `radio` in pickers (the row is then an option with aria-selected).
+   * pair it with `radio` in pickers (the row is then an option with aria-selected). On a row with
+   * `href` or `onClick`, the link or button gets `aria-current="true"`.
    */
   selected?: boolean;
   /**

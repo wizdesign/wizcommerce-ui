@@ -30,7 +30,7 @@ const Row = styled("li", {
     ...(format === "person"
       ? {
           gap: space(theme, "desktop", "component/md"),
-          padding: `${space(theme, "desktop", "component/sm")} ${space(theme, "desktop", "layout/xs")}`,
+          padding: `${space(theme, "desktop", "component/sm")} ${space(theme, "desktop", "component/lg")}`,
           borderRadius: corner(theme, "sm"),
         }
       : format === "detail"
@@ -182,11 +182,21 @@ export const WizListItem = forwardRef<HTMLLIElement, WizListItemProps>(function 
   // The title is the row's link or button text, so the whole row reads as one control.
   const titleText =
     !isOption && href !== undefined ? (
-      <a className="action" href={href} onClick={onClick}>
+      <a
+        className="action"
+        href={href}
+        onClick={onClick}
+        aria-current={selected ? true : undefined}
+      >
         {title}
       </a>
     ) : !isOption && onClick ? (
-      <button type="button" className="action" onClick={onClick}>
+      <button
+        type="button"
+        className="action"
+        onClick={onClick}
+        aria-current={selected ? true : undefined}
+      >
         {title}
       </button>
     ) : (
