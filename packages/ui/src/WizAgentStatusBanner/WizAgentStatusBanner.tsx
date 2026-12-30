@@ -5,6 +5,7 @@ import { styled } from "@mui/material/styles";
 import { InfoSquareRoundedIcon } from "@wizdesign/icons/InfoSquareRoundedIcon";
 import { color as c, corner, insideStroke, omitProps, space, textStyle } from "../theme";
 import type { Theme } from "@mui/material/styles";
+import type { PaletteToken } from "@wizdesign/tokens";
 import { WizButton } from "../WizButton";
 import type {
   WizAgentStatusBannerProps,
@@ -13,22 +14,19 @@ import type {
 
 const fade = (colour: string, percent: number) =>
   `color-mix(in srgb, ${colour} ${percent}%, transparent)`;
+const tint = (theme: Theme, token: PaletteToken, percent: number) =>
+  `color-mix(in srgb, ${c(theme, token)} ${percent}%, ${c(theme, "background/surface")})`;
 
-// Figma's backgrounds are vertical gradients, lighter at the top. Success and Error are painted
-// at 80 % opacity, Warning's first stop at 60 %. Where a stop is a palette colour the token is
-// used; the other three are raw colours in Figma ("kept as designed" in its doc) and have no
-// token yet.
-// eslint-disable-next-line no-restricted-syntax
-const SUCCESS_BOTTOM = "#e8fceb";
-// eslint-disable-next-line no-restricted-syntax
-const SUCCESS_TOP = "#f5fbf6";
-// eslint-disable-next-line no-restricted-syntax
-const ERROR_BOTTOM = "#ffcccc";
-
+// Figma's backgrounds are vertical gradients, lighter at the top; Success and Error are painted
+// at 80 % opacity, Warning's bottom stop at 60 %. Every colour is a palette token. Figma's
+// Success stops (#e8fceb, #f5fbf6) aren't variables, so they're success/bg tinted towards the
+// surface (34 % and 16 %, within 7/255 of Figma). Error's bottom stop is Figma's red/200
+// (#ffcccc), which is exactly error/light half-way to the surface. Tinting towards the surface
+// also keeps the banner readable in dark mode.
 const look = (theme: Theme, state: WizAgentStatusBannerState) =>
   ({
     success: {
-      background: `linear-gradient(to top, ${fade(SUCCESS_BOTTOM, 80)}, ${fade(SUCCESS_TOP, 80)})`,
+      background: `linear-gradient(to top, ${fade(tint(theme, "success/bg", 34), 80)}, ${fade(tint(theme, "success/bg", 16), 80)})`,
       border: "success/light",
       halo: "success/bg",
       dot: "success/main",
@@ -40,7 +38,7 @@ const look = (theme: Theme, state: WizAgentStatusBannerState) =>
       dot: null,
     },
     error: {
-      background: `linear-gradient(to top, ${fade(ERROR_BOTTOM, 80)}, ${fade(c(theme, "error/bg"), 80)})`,
+      background: `linear-gradient(to top, ${fade(tint(theme, "error/light", 50), 80)}, ${fade(c(theme, "error/bg"), 80)})`,
       border: "error/light",
       halo: "error/light",
       dot: "error/main",
