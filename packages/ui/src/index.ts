@@ -46,3 +46,4 @@ export * from "./WizVariantSwatch";
 export * from "./WizViewToggle";
 export * from "./WizWaveform";
 export * from "./WizWeekDay";
+export * from "./WizWeekStrip";

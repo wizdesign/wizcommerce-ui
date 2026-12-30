@@ -1,0 +1,2062 @@
+{
+  "name": "WizWeekStrip",
+  "id": "61899:1290",
+  "page": "54435:34798",
+  "docsId": "60103:666890",
+  "description": "Seven-day week strip built from WizWeekDay (all exposed: set State and date per day; Today and Today selected mark the current day).\nLayout=Default: seven days that grow equally when stretched. Show pager adds previous/next-week buttons.\nLayout=Phone: no pager. Days keep their 52 px width and scroll sideways, the selected day opens in the middle, and the month shows above.",
+  "defs": {
+    "Show pager": {
+      "type": "BOOLEAN",
+      "default": false
+    },
+    "Month": {
+      "type": "TEXT",
+      "default": "July 2026"
+    },
+    "Layout": {
+      "type": "VARIANT",
+      "default": "Default",
+      "options": [
+        "Default",
+        "Phone"
+      ]
+    }
+  },
+  "variants": [
+    {
+      "name": "Layout=Default",
+      "id": "54435:34797",
+      "props": {
+        "Layout": "Default"
+      },
+      "tree": {
+        "n": "Layout=Default",
+        "t": "COMPONENT",
+        "w": 388,
+        "h": 76,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            8,
+            0,
+            8,
+            0
+          ],
+          "gap": 4,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/sm",
+          "paddingRight": "spacing/component/none",
+          "paddingBottom": "spacing/component/sm",
+          "paddingLeft": "spacing/component/none",
+          "itemSpacing": "spacing/component/xs"
+        },
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "c": [
+          {
+            "n": "Previous week",
+            "t": "INSTANCE",
+            "hidden": true,
+            "w": 24,
+            "h": 24,
+            "x": 0,
+            "y": 26,
+            "props": {
+              "visible": "Show pager"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/FIXED",
+            "bound": {
+              "paddingTop": "spacing/component/none",
+              "paddingRight": "spacing/component/none",
+              "paddingBottom": "spacing/component/none",
+              "paddingLeft": "spacing/component/none",
+              "itemSpacing": "spacing/component/none",
+              "topLeftRadius": "shape/radius/xs",
+              "topRightRadius": "shape/radius/xs",
+              "bottomLeftRadius": "shape/radius/xs",
+              "bottomRightRadius": "shape/radius/xs"
+            },
+            "radius": 2,
+            "fills": [
+              {
+                "c": "#ffffff",
+                "v": "palette/background/surface"
+              }
+            ],
+            "stroke": {
+              "w": 0.6000000238418579,
+              "align": "INSIDE"
+            },
+            "main": "WizNavIconButton / State=default, Size=xs",
+            "c": [
+              {
+                "n": "icon-slot (swap Icon= variant)",
+                "t": "INSTANCE",
+                "w": 16,
+                "h": 16,
+                "x": 4,
+                "y": 30,
+                "sizing": "FIXED/FIXED",
+                "clip": true,
+                "main": "chevron-left"
+              }
+            ]
+          },
+          {
+            "n": "Day 1",
+            "t": "INSTANCE",
+            "w": 52,
+            "h": 60,
+            "x": 0,
+            "y": 8,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                8,
+                0,
+                8,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/HUG",
+            "minW": 52,
+            "bound": {
+              "topLeftRadius": "shape/radius/sm",
+              "topRightRadius": "shape/radius/sm",
+              "bottomLeftRadius": "shape/radius/sm",
+              "bottomRightRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "fills": [
+              {
+                "c": "#ffffff",
+                "v": "palette/background/surface"
+              }
+            ],
+            "main": "WizWeekDay / State=Default",
+            "c": [
+              {
+                "n": "Weekday",
+                "t": "TEXT",
+                "w": 23,
+                "h": 16,
+                "x": 14.5,
+                "y": 16,
+                "props": {
+                  "characters": "Weekday"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "SUN",
+                "style": "Text/2XS/Caps",
+                "align": "CENTER",
+                "resize": "WIDTH_AND_HEIGHT"
+              },
+              {
+                "n": "Date",
+                "t": "TEXT",
+                "w": 18,
+                "h": 24,
+                "x": 17,
+                "y": 36,
+                "props": {
+                  "characters": "Date"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#0a0a0a",
+                    "v": "palette/text/primary"
+                  }
+                ],
+                "text": "26",
+                "style": "Text/MD/Semibold",
+                "align": "CENTER",
+                "resize": "WIDTH_AND_HEIGHT"
+              }
+            ]
+          },
+          {
+            "n": "Day 2",
+            "t": "INSTANCE",
+            "w": 52,
+            "h": 60,
+            "x": 56,
+            "y": 8,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                8,
+                0,
+                8,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/HUG",
+            "minW": 52,
+            "bound": {
+              "topLeftRadius": "shape/radius/sm",
+              "topRightRadius": "shape/radius/sm",
+              "bottomLeftRadius": "shape/radius/sm",
+              "bottomRightRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "fills": [
+              {
+                "c": "#ffffff",
+                "v": "palette/background/surface"
+              }
+            ],
+            "main": "WizWeekDay / State=Default",
+            "c": [
+              {
+                "n": "Weekday",
+                "t": "TEXT",
+                "w": 26,
+                "h": 16,
+                "x": 69,
+                "y": 16,
+                "props": {
+                  "characters": "Weekday"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "MON",
+                "style": "Text/2XS/Caps",
+                "align": "CENTER",
+                "resize": "WIDTH_AND_HEIGHT"
+              },
+              {
+                "n": "Date",
+                "t": "TEXT",
+                "w": 18,
+                "h": 24,
+                "x": 73,
+                "y": 36,
+                "props": {
+                  "characters": "Date"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#0a0a0a",
+                    "v": "palette/text/primary"
+                  }
+                ],
+                "text": "27",
+                "style": "Text/MD/Semibold",
+                "align": "CENTER",
+                "resize": "WIDTH_AND_HEIGHT"
+              }
+            ]
+          },
+          {
+            "n": "Day 3",
+            "t": "INSTANCE",
+            "w": 52,
+            "h": 60,
+            "x": 112,
+            "y": 8,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                8,
+                0,
+                8,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/HUG",
+            "minW": 52,
+            "bound": {
+              "topLeftRadius": "shape/radius/sm",
+              "topRightRadius": "shape/radius/sm",
+              "bottomLeftRadius": "shape/radius/sm",
+              "bottomRightRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "fills": [
+              {
+                "c": "#ffffff",
+                "v": "palette/background/surface"
+              }
+            ],
+            "main": "WizWeekDay / State=Default",
+            "c": [
+              {
+                "n": "Weekday",
+                "t": "TEXT",
+                "w": 21,
+                "h": 16,
+                "x": 127.5,
+                "y": 16,
+                "props": {
+                  "characters": "Weekday"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "TUE",
+                "style": "Text/2XS/Caps",
+                "align": "CENTER",
+                "resize": "WIDTH_AND_HEIGHT"
+              },
+              {
+                "n": "Date",
+                "t": "TEXT",
+                "w": 19,
+                "h": 24,
+                "x": 128.5,
+                "y": 36,
+                "props": {
+                  "characters": "Date"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#0a0a0a",
+                    "v": "palette/text/primary"
+                  }
+                ],
+                "text": "28",
+                "style": "Text/MD/Semibold",
+                "align": "CENTER",
+                "resize": "WIDTH_AND_HEIGHT"
+              }
+            ]
+          },
+          {
+            "n": "Day 4",
+            "t": "INSTANCE",
+            "w": 52,
+            "h": 60,
+            "x": 168,
+            "y": 8,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                8,
+                0,
+                8,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/HUG",
+            "minW": 52,
+            "bound": {
+              "topLeftRadius": "shape/radius/sm",
+              "topRightRadius": "shape/radius/sm",
+              "bottomLeftRadius": "shape/radius/sm",
+              "bottomRightRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/background/bold"
+              }
+            ],
+            "effects": [],
+            "main": "WizWeekDay / State=Today selected",
+            "c": [
+              {
+                "n": "Weekday",
+                "t": "TEXT",
+                "w": 24,
+                "h": 16,
+                "x": 182,
+                "y": 16,
+                "props": {
+                  "characters": "Weekday"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#ffffff",
+                    "v": "palette/text/inverse"
+                  }
+                ],
+                "text": "WED",
+                "style": "Text/2XS/Caps",
+                "align": "CENTER",
+                "resize": "WIDTH_AND_HEIGHT"
+              },
+              {
+                "n": "Date",
+                "t": "TEXT",
+                "w": 19,
+                "h": 24,
+                "x": 184.5,
+                "y": 36,
+                "props": {
+                  "characters": "Date"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#ffffff",
+                    "v": "palette/text/inverse"
+                  }
+                ],
+                "text": "29",
+                "style": "Text/MD/Semibold",
+                "align": "CENTER",
+                "resize": "WIDTH_AND_HEIGHT"
+              },
+              {
+                "n": "today-dot",
+                "t": "ELLIPSE",
+                "w": 4,
+                "h": 4,
+                "x": 192,
+                "y": 61,
+                "sizing": "FIXED/FIXED",
+                "abs": true,
+                "fills": [
+                  {
+                    "c": "#ffffff",
+                    "v": "palette/icon/inverse"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "n": "Day 5",
+            "t": "INSTANCE",
+            "w": 52,
+            "h": 60,
+            "x": 224,
+            "y": 8,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                8,
+                0,
+                8,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/HUG",
+            "minW": 52,
+            "bound": {
+              "topLeftRadius": "shape/radius/sm",
+              "topRightRadius": "shape/radius/sm",
+              "bottomLeftRadius": "shape/radius/sm",
+              "bottomRightRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "fills": [
+              {
+                "c": "#ffffff",
+                "v": "palette/background/surface"
+              }
+            ],
+            "main": "WizWeekDay / State=Default",
+            "c": [
+              {
+                "n": "Weekday",
+                "t": "TEXT",
+                "w": 23,
+                "h": 16,
+                "x": 238.5,
+                "y": 16,
+                "props": {
+                  "characters": "Weekday"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "THU",
+                "style": "Text/2XS/Caps",
+                "align": "CENTER",
+                "resize": "WIDTH_AND_HEIGHT"
+              },
+              {
+                "n": "Date",
+                "t": "TEXT",
+                "w": 20,
+                "h": 24,
+                "x": 240,
+                "y": 36,
+                "props": {
+                  "characters": "Date"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#0a0a0a",
+                    "v": "palette/text/primary"
+                  }
+                ],
+                "text": "30",
+                "style": "Text/MD/Semibold",
+                "align": "CENTER",
+                "resize": "WIDTH_AND_HEIGHT"
+              }
+            ]
+          },
+          {
+            "n": "Day 6",
+            "t": "INSTANCE",
+            "w": 52,
+            "h": 60,
+            "x": 280,
+            "y": 8,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                8,
+                0,
+                8,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/HUG",
+            "minW": 52,
+            "bound": {
+              "topLeftRadius": "shape/radius/sm",
+              "topRightRadius": "shape/radius/sm",
+              "bottomLeftRadius": "shape/radius/sm",
+              "bottomRightRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "fills": [
+              {
+                "c": "#ffffff",
+                "v": "palette/background/surface"
+              }
+            ],
+            "main": "WizWeekDay / State=Default",
+            "c": [
+              {
+                "n": "Weekday",
+                "t": "TEXT",
+                "w": 17,
+                "h": 16,
+                "x": 297.5,
+                "y": 16,
+                "props": {
+                  "characters": "Weekday"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "FRI",
+                "style": "Text/2XS/Caps",
+                "align": "CENTER",
+                "resize": "WIDTH_AND_HEIGHT"
+              },
+              {
+                "n": "Date",
+                "t": "TEXT",
+                "w": 15,
+                "h": 24,
+                "x": 298.5,
+                "y": 36,
+                "props": {
+                  "characters": "Date"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#0a0a0a",
+                    "v": "palette/text/primary"
+                  }
+                ],
+                "text": "31",
+                "style": "Text/MD/Semibold",
+                "align": "CENTER",
+                "resize": "WIDTH_AND_HEIGHT"
+              }
+            ]
+          },
+          {
+            "n": "Day 7",
+            "t": "INSTANCE",
+            "w": 52,
+            "h": 60,
+            "x": 336,
+            "y": 8,
+            "layout": {
+              "mode": "VERTICAL",
+              "pad": [
+                8,
+                0,
+                8,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/HUG",
+            "minW": 52,
+            "bound": {
+              "topLeftRadius": "shape/radius/sm",
+              "topRightRadius": "shape/radius/sm",
+              "bottomLeftRadius": "shape/radius/sm",
+              "bottomRightRadius": "shape/radius/sm"
+            },
+            "radius": 4,
+            "fills": [
+              {
+                "c": "#ffffff",
+                "v": "palette/background/surface"
+              }
+            ],
+            "main": "WizWeekDay / State=Default",
+            "c": [
+              {
+                "n": "Weekday",
+                "t": "TEXT",
+                "w": 21,
+                "h": 16,
+                "x": 351.5,
+                "y": 16,
+                "props": {
+                  "characters": "Weekday"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#535251",
+                    "v": "palette/text/secondary"
+                  }
+                ],
+                "text": "SAT",
+                "style": "Text/2XS/Caps",
+                "align": "CENTER",
+                "resize": "WIDTH_AND_HEIGHT"
+              },
+              {
+                "n": "Date",
+                "t": "TEXT",
+                "w": 16,
+                "h": 24,
+                "x": 354,
+                "y": 36,
+                "props": {
+                  "characters": "Date"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#0a0a0a",
+                    "v": "palette/text/primary"
+                  }
+                ],
+                "text": "01",
+                "style": "Text/MD/Semibold",
+                "align": "CENTER",
+                "resize": "WIDTH_AND_HEIGHT"
+              }
+            ]
+          },
+          {
+            "n": "Next week",
+            "t": "INSTANCE",
+            "hidden": true,
+            "w": 24,
+            "h": 24,
+            "x": 354.67,
+            "y": 26,
+            "props": {
+              "visible": "Show pager"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 0,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "FIXED/FIXED",
+            "bound": {
+              "paddingTop": "spacing/component/none",
+              "paddingRight": "spacing/component/none",
+              "paddingBottom": "spacing/component/none",
+              "paddingLeft": "spacing/component/none",
+              "itemSpacing": "spacing/component/none",
+              "topLeftRadius": "shape/radius/xs",
+              "topRightRadius": "shape/radius/xs",
+              "bottomLeftRadius": "shape/radius/xs",
+              "bottomRightRadius": "shape/radius/xs"
+            },
+            "radius": 2,
+            "fills": [
+              {
+                "c": "#ffffff",
+                "v": "palette/background/surface"
+              }
+            ],
+            "stroke": {
+              "w": 0.6000000238418579,
+              "align": "INSIDE"
+            },
+            "main": "WizNavIconButton / State=default, Size=xs",
+            "c": [
+              {
+                "n": "icon-slot (swap Icon= variant)",
+                "t": "INSTANCE",
+                "w": 16,
+                "h": 16,
+                "x": 358.67,
+                "y": 30,
+                "sizing": "FIXED/FIXED",
+                "clip": true,
+                "main": "chevron-right"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "Layout=Default, Show pager=True",
+      "id": "I60723:803117;60468:243;60727:604504",
+      "props": {
+        "Layout": "Default",
+        "Show pager": true
+      },
+      "tree": {
+        "n": "WeekStrip",
+        "t": "INSTANCE",
+        "w": 444,
+        "h": 76,
+        "iprops": {
+          "Show pager": true
+        },
+        "main": "WeekStrip",
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            8,
+            0,
+            8,
+            0
+          ],
+          "gap": 4,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "HUG/HUG",
+        "bound": {
+          "itemSpacing": "spacing/component/xs",
+          "paddingLeft": "spacing/component/none",
+          "paddingTop": "spacing/component/sm"
+        },
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ]
+      }
+    },
+    {
+      "name": "Layout=Phone",
+      "id": "61899:1263",
+      "props": {
+        "Layout": "Phone"
+      },
+      "tree": {
+        "n": "Layout=Phone",
+        "t": "COMPONENT",
+        "w": 343,
+        "h": 104,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            8,
+            0,
+            8,
+            0
+          ],
+          "gap": 8,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/sm",
+          "paddingRight": "spacing/component/none",
+          "paddingBottom": "spacing/component/sm",
+          "paddingLeft": "spacing/component/none",
+          "itemSpacing": "spacing/component/sm"
+        },
+        "fills": [
+          {
+            "c": "#ffffff",
+            "v": "palette/background/surface"
+          }
+        ],
+        "c": [
+          {
+            "n": "Month",
+            "t": "TEXT",
+            "w": 64,
+            "h": 20,
+            "x": 0,
+            "y": 8,
+            "props": {
+              "characters": "Month"
+            },
+            "sizing": "HUG/HUG",
+            "fills": [
+              {
+                "c": "#0a0a0a",
+                "v": "palette/text/primary"
+              }
+            ],
+            "text": "July 2026",
+            "style": "Text/SM/Semibold",
+            "align": "LEFT",
+            "resize": "WIDTH_AND_HEIGHT"
+          },
+          {
+            "n": "Days",
+            "t": "FRAME",
+            "w": 343,
+            "h": 60,
+            "x": 0,
+            "y": 36,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/xs"
+            },
+            "clip": true,
+            "c": [
+              {
+                "n": "Day 1",
+                "t": "INSTANCE",
+                "w": 52,
+                "h": 60,
+                "x": -22.5,
+                "y": 36,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    0,
+                    8,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/HUG",
+                "minW": 52,
+                "bound": {
+                  "topLeftRadius": "shape/radius/sm",
+                  "topRightRadius": "shape/radius/sm",
+                  "bottomLeftRadius": "shape/radius/sm",
+                  "bottomRightRadius": "shape/radius/sm"
+                },
+                "radius": 4,
+                "fills": [
+                  {
+                    "c": "#ffffff",
+                    "v": "palette/background/surface"
+                  }
+                ],
+                "main": "WizWeekDay / State=Default",
+                "c": [
+                  {
+                    "n": "Weekday",
+                    "t": "TEXT",
+                    "w": 23,
+                    "h": 16,
+                    "x": -8,
+                    "y": 44,
+                    "props": {
+                      "characters": "Weekday"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "SUN",
+                    "style": "Text/2XS/Caps",
+                    "align": "CENTER",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Date",
+                    "t": "TEXT",
+                    "w": 18,
+                    "h": 24,
+                    "x": -5.5,
+                    "y": 64,
+                    "props": {
+                      "characters": "Date"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "26",
+                    "style": "Text/MD/Semibold",
+                    "align": "CENTER",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              },
+              {
+                "n": "Day 2",
+                "t": "INSTANCE",
+                "w": 52,
+                "h": 60,
+                "x": 33.5,
+                "y": 36,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    0,
+                    8,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/HUG",
+                "minW": 52,
+                "bound": {
+                  "topLeftRadius": "shape/radius/sm",
+                  "topRightRadius": "shape/radius/sm",
+                  "bottomLeftRadius": "shape/radius/sm",
+                  "bottomRightRadius": "shape/radius/sm"
+                },
+                "radius": 4,
+                "fills": [
+                  {
+                    "c": "#ffffff",
+                    "v": "palette/background/surface"
+                  }
+                ],
+                "main": "WizWeekDay / State=Default",
+                "c": [
+                  {
+                    "n": "Weekday",
+                    "t": "TEXT",
+                    "w": 26,
+                    "h": 16,
+                    "x": 46.5,
+                    "y": 44,
+                    "props": {
+                      "characters": "Weekday"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "MON",
+                    "style": "Text/2XS/Caps",
+                    "align": "CENTER",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Date",
+                    "t": "TEXT",
+                    "w": 18,
+                    "h": 24,
+                    "x": 50.5,
+                    "y": 64,
+                    "props": {
+                      "characters": "Date"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "27",
+                    "style": "Text/MD/Semibold",
+                    "align": "CENTER",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              },
+              {
+                "n": "Day 3",
+                "t": "INSTANCE",
+                "w": 52,
+                "h": 60,
+                "x": 89.5,
+                "y": 36,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    0,
+                    8,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/HUG",
+                "minW": 52,
+                "bound": {
+                  "topLeftRadius": "shape/radius/sm",
+                  "topRightRadius": "shape/radius/sm",
+                  "bottomLeftRadius": "shape/radius/sm",
+                  "bottomRightRadius": "shape/radius/sm"
+                },
+                "radius": 4,
+                "fills": [
+                  {
+                    "c": "#ffffff",
+                    "v": "palette/background/surface"
+                  }
+                ],
+                "main": "WizWeekDay / State=Default",
+                "c": [
+                  {
+                    "n": "Weekday",
+                    "t": "TEXT",
+                    "w": 21,
+                    "h": 16,
+                    "x": 105,
+                    "y": 44,
+                    "props": {
+                      "characters": "Weekday"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "TUE",
+                    "style": "Text/2XS/Caps",
+                    "align": "CENTER",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Date",
+                    "t": "TEXT",
+                    "w": 19,
+                    "h": 24,
+                    "x": 106,
+                    "y": 64,
+                    "props": {
+                      "characters": "Date"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "28",
+                    "style": "Text/MD/Semibold",
+                    "align": "CENTER",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              },
+              {
+                "n": "Day 4",
+                "t": "INSTANCE",
+                "w": 52,
+                "h": 60,
+                "x": 145.5,
+                "y": 36,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    0,
+                    8,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/HUG",
+                "minW": 52,
+                "bound": {
+                  "topLeftRadius": "shape/radius/sm",
+                  "topRightRadius": "shape/radius/sm",
+                  "bottomLeftRadius": "shape/radius/sm",
+                  "bottomRightRadius": "shape/radius/sm"
+                },
+                "radius": 4,
+                "fills": [
+                  {
+                    "c": "#0a0a0a",
+                    "v": "palette/background/bold"
+                  }
+                ],
+                "effects": [],
+                "main": "WizWeekDay / State=Today selected",
+                "c": [
+                  {
+                    "n": "Weekday",
+                    "t": "TEXT",
+                    "w": 24,
+                    "h": 16,
+                    "x": 159.5,
+                    "y": 44,
+                    "props": {
+                      "characters": "Weekday"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#ffffff",
+                        "v": "palette/text/inverse"
+                      }
+                    ],
+                    "text": "WED",
+                    "style": "Text/2XS/Caps",
+                    "align": "CENTER",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Date",
+                    "t": "TEXT",
+                    "w": 19,
+                    "h": 24,
+                    "x": 162,
+                    "y": 64,
+                    "props": {
+                      "characters": "Date"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#ffffff",
+                        "v": "palette/text/inverse"
+                      }
+                    ],
+                    "text": "29",
+                    "style": "Text/MD/Semibold",
+                    "align": "CENTER",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "today-dot",
+                    "t": "ELLIPSE",
+                    "w": 4,
+                    "h": 4,
+                    "x": 169.5,
+                    "y": 89,
+                    "sizing": "FIXED/FIXED",
+                    "abs": true,
+                    "fills": [
+                      {
+                        "c": "#ffffff",
+                        "v": "palette/icon/inverse"
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "n": "Day 5",
+                "t": "INSTANCE",
+                "w": 52,
+                "h": 60,
+                "x": 201.5,
+                "y": 36,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    0,
+                    8,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/HUG",
+                "minW": 52,
+                "bound": {
+                  "topLeftRadius": "shape/radius/sm",
+                  "topRightRadius": "shape/radius/sm",
+                  "bottomLeftRadius": "shape/radius/sm",
+                  "bottomRightRadius": "shape/radius/sm"
+                },
+                "radius": 4,
+                "fills": [
+                  {
+                    "c": "#ffffff",
+                    "v": "palette/background/surface"
+                  }
+                ],
+                "main": "WizWeekDay / State=Default",
+                "c": [
+                  {
+                    "n": "Weekday",
+                    "t": "TEXT",
+                    "w": 23,
+                    "h": 16,
+                    "x": 216,
+                    "y": 44,
+                    "props": {
+                      "characters": "Weekday"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "THU",
+                    "style": "Text/2XS/Caps",
+                    "align": "CENTER",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Date",
+                    "t": "TEXT",
+                    "w": 20,
+                    "h": 24,
+                    "x": 217.5,
+                    "y": 64,
+                    "props": {
+                      "characters": "Date"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "30",
+                    "style": "Text/MD/Semibold",
+                    "align": "CENTER",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              },
+              {
+                "n": "Day 6",
+                "t": "INSTANCE",
+                "w": 52,
+                "h": 60,
+                "x": 257.5,
+                "y": 36,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    0,
+                    8,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/HUG",
+                "minW": 52,
+                "bound": {
+                  "topLeftRadius": "shape/radius/sm",
+                  "topRightRadius": "shape/radius/sm",
+                  "bottomLeftRadius": "shape/radius/sm",
+                  "bottomRightRadius": "shape/radius/sm"
+                },
+                "radius": 4,
+                "fills": [
+                  {
+                    "c": "#ffffff",
+                    "v": "palette/background/surface"
+                  }
+                ],
+                "main": "WizWeekDay / State=Default",
+                "c": [
+                  {
+                    "n": "Weekday",
+                    "t": "TEXT",
+                    "w": 17,
+                    "h": 16,
+                    "x": 275,
+                    "y": 44,
+                    "props": {
+                      "characters": "Weekday"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "FRI",
+                    "style": "Text/2XS/Caps",
+                    "align": "CENTER",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Date",
+                    "t": "TEXT",
+                    "w": 15,
+                    "h": 24,
+                    "x": 276,
+                    "y": 64,
+                    "props": {
+                      "characters": "Date"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "31",
+                    "style": "Text/MD/Semibold",
+                    "align": "CENTER",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              },
+              {
+                "n": "Day 7",
+                "t": "INSTANCE",
+                "w": 52,
+                "h": 60,
+                "x": 313.5,
+                "y": 36,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    8,
+                    0,
+                    8,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/HUG",
+                "minW": 52,
+                "bound": {
+                  "topLeftRadius": "shape/radius/sm",
+                  "topRightRadius": "shape/radius/sm",
+                  "bottomLeftRadius": "shape/radius/sm",
+                  "bottomRightRadius": "shape/radius/sm"
+                },
+                "radius": 4,
+                "fills": [
+                  {
+                    "c": "#ffffff",
+                    "v": "palette/background/surface"
+                  }
+                ],
+                "main": "WizWeekDay / State=Default",
+                "c": [
+                  {
+                    "n": "Weekday",
+                    "t": "TEXT",
+                    "w": 21,
+                    "h": 16,
+                    "x": 329,
+                    "y": 44,
+                    "props": {
+                      "characters": "Weekday"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#535251",
+                        "v": "palette/text/secondary"
+                      }
+                    ],
+                    "text": "SAT",
+                    "style": "Text/2XS/Caps",
+                    "align": "CENTER",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  },
+                  {
+                    "n": "Date",
+                    "t": "TEXT",
+                    "w": 16,
+                    "h": 24,
+                    "x": 331.5,
+                    "y": 64,
+                    "props": {
+                      "characters": "Date"
+                    },
+                    "sizing": "HUG/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "01",
+                    "style": "Text/MD/Semibold",
+                    "align": "CENTER",
+                    "resize": "WIDTH_AND_HEIGHT"
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ],
+  "docs": [
+    "200\t1840\tMAIN COMPONENT",
+    "256\t280\tComposed › Calendar",
+    "270\t1879\tSUN",
+    "270\t1933\tMON",
+    "270\t1992\tTUE",
+    "270\t2046\tWED",
+    "270\t2103\tTHU",
+    "270\t2162\tFRI",
+    "270\t2216\tSAT",
+    "290\t1881\t26",
+    "290\t1937\t27",
+    "290\t1993\t28",
+    "290\t2049\t29",
+    "290\t2104\t30",
+    "290\t2163\t31",
+    "290\t2218\t01",
+    "330\t264\tWizWeekStrip",
+    "340\t1058\tThis week",
+    "362\t1864\tJuly 2026",
+    "372\t1058\t26 Jul – 1 Aug · 6 visits planned",
+    "398\t1856\tSUN",
+    "398\t1911\tMON",
+    "398\t1969\tTUE",
+    "398\t2024\tWED",
+    "398\t2080\tTHU",
+    "398\t2139\tFRI",
+    "398\t2193\tSAT",
+    "416\t264\tSeven-day navigation strip built from WizWeekDay: weekday + date per cell, today marked, one day selected. Show pager adds previous/next-week buttons; all seven days are exposed instances.",
+    "418\t1859\t26",
+    "418\t1915\t27",
+    "418\t1970\t28",
+    "418\t2026\t29",
+    "418\t2082\t30",
+    "418\t2140\t31",
+    "418\t2196\t01",
+    "422\t1101\tSUN",
+    "422\t1155\tMON",
+    "422\t1214\tTUE",
+    "422\t1268\tWED",
+    "422\t1325\tTHU",
+    "422\t1384\tFRI",
+    "422\t1438\tSAT",
+    "442\t1103\t26",
+    "442\t1159\t27",
+    "442\t1215\t28",
+    "442\t1271\t29",
+    "442\t1326\t30",
+    "442\t1385\t31",
+    "442\t1440\t01",
+    "602\t264\tProps",
+    "602\t444\tUses",
+    "602\t521\tMUI",
+    "602\t590\tUpdated",
+    "624\t264\tShow pager + 7 days",
+    "624\t444\t15",
+    "624\t521\t—",
+    "624\t590\t29 Dec, 2026",
+    "765\t264\t01",
+    "787\t808\tWizWeekStrip is the seven-day picker on dashboards and agendas: weekday and date per cell, one day selected. Turn on Show pager to add previous / next-week buttons.",
+    "795\t264\tOverview",
+    "981\t741\tSUN",
+    "981\t795\tMON",
+    "981\t854\tTUE",
+    "981\t908\tWED",
+    "981\t965\tTHU",
+    "981\t1024\tFRI",
+    "981\t1078\tSAT",
+    "1001\t743\t26",
+    "1001\t799\t27",
+    "1001\t855\t28",
+    "1001\t911\t29",
+    "1001\t966\t30",
+    "1001\t1025\t31",
+    "1001\t1080\t01",
+    "1136\t288\tThe strip at rest — WED 29 selected.",
+    "1241\t297\tUse it when",
+    "1241\t965\tDon't use it for",
+    "1289\t325\tDay-level navigation on dashboards, agendas and route plans.",
+    "1289\t993\tMonth-level navigation: use a calendar, not seven cells.",
+    "1333\t325\tWith exactly one Selected day — the view below follows it.",
+    "1333\t993\tMulti-select of days: the strip is single-select by design.",
+    "1377\t325\tWith real dates — all seven days are exposed WizWeekDay instances.",
+    "1377\t993\tAs a range picker — selection is one day, not a span.",
+    "1421\t325\tStretched to its container — days grow equally.",
+    "1421\t993\tHiding days — a week is always seven cells.",
+    "1534\t316\tSelection is state, not structure",
+    "1558\t316\tMove the Selected state between WizWeekDay instances — never reorder or restyle cells to fake a selection.",
+    "1739\t264\t02",
+    "1761\t808\tTwo layouts: Default, with a Show pager boolean, and Phone. The rest lives in the seven exposed WizWeekDay cells (Weekday, Date, State incl. Today).",
+    "1769\t264\tVariants",
+    "1955\t741\tSUN",
+    "1955\t795\tMON",
+    "1955\t854\tTUE",
+    "1955\t908\tWED",
+    "1955\t965\tTHU",
+    "1955\t1024\tFRI",
+    "1955\t1078\tSAT",
+    "1975\t743\t26",
+    "1975\t799\t27",
+    "1975\t855\t28",
+    "1975\t911\t29",
+    "1975\t966\t30",
+    "1975\t1025\t31",
+    "1975\t1080\t01",
+    "2110\t288\tDefault — today (WED 29) is selected; the dot marks today.",
+    "2280\t741\tSUN",
+    "2280\t795\tMON",
+    "2280\t854\tTUE",
+    "2280\t908\tWED",
+    "2280\t965\tTHU",
+    "2280\t1024\tFRI",
+    "2280\t1078\tSAT",
+    "2300\t744\t01",
+    "2300\t799\t02",
+    "2300\t854\t03",
+    "2300\t910\t04",
+    "2300\t967\t05",
+    "2300\t1022\t06",
+    "2300\t1079\t07",
+    "2435\t288\tShow pager on; today (MON) outlined while FRI is selected.",
+    "2583\t749\tJuly 2026",
+    "2619\t741\tSUN",
+    "2619\t795\tMON",
+    "2619\t854\tTUE",
+    "2619\t908\tWED",
+    "2619\t965\tTHU",
+    "2619\t1024\tFRI",
+    "2619\t1078\tSAT",
+    "2639\t743\t26",
+    "2639\t799\t27",
+    "2639\t855\t28",
+    "2639\t911\t29",
+    "2639\t966\t30",
+    "2639\t1025\t31",
+    "2639\t1080\t01",
+    "2760\t288\tLayout=Phone at 343 px, the space on a 375 px phone. The days scroll sideways; the ones cut off at the edges show there is more.",
+    "2937\t264\t03",
+    "2959\t808\tA container and seven WizWeekDay cells. Each cell: weekday label over date, surface fill, radius 4; the selected cell swaps to the bold fill.",
+    "2967\t264\tAnatomy",
+    "3232\t753\t2",
+    "3299\t745\tSUN",
+    "3299\t799\tMON",
+    "3299\t858\tTUE",
+    "3299\t912\tWED",
+    "3299\t969\tTHU",
+    "3299\t1028\tFRI",
+    "3299\t1082\tSAT",
+    "3312\t668\t1",
+    "3319\t747\t26",
+    "3319\t803\t27",
+    "3319\t859\t28",
+    "3319\t915\t29",
+    "3319\t970\t30",
+    "3319\t1029\t31",
+    "3319\t1084\t01",
+    "3392\t921\t3",
+    "3600\t288\tAll seven days are exposed — select any cell and change Weekday, Date or State.",
+    "3697\t289\tWIZWEEKSTRIP · PARTS",
+    "3733\t325\tContainer",
+    "3734\t401\tRequired",
+    "3736\t299\t1",
+    "3757\t325\tbackground/surface, 8 px vertical padding, 4 px gap",
+    "3797\t325\tDay cell ×7",
+    "3798\t405\tRequired",
+    "3800\t298\t2",
+    "3821\t325\tWizWeekDay — Weekday + Date props, grows when stretched",
+    "3861\t325\tSelected / today",
+    "3862\t444\tExactly one selected",
+    "3864\t298\t3",
+    "3885\t325\tSelected = background/bold; Today = primary/main outline; Today selected adds a dot",
+    "3925\t325\t— · Pager",
+    "3926\t393\tShow pager",
+    "3928\t298\t3",
+    "3949\t325\tWizNavIconButton xs (24 px) with chevron-left / chevron-right at both ends",
+    "4139\t264\t04",
+    "4161\t808\tLayout, a pager boolean and the phone’s month label. Everything else is configured on the seven exposed WizWeekDay cells.",
+    "4169\t264\tProperties",
+    "4270\t281\tProperty",
+    "4270\t501\tDefault",
+    "4270\t881\tWhat it does",
+    "4313\t881\tPhone hides the pager and scrolls the days. In code, the strip switches by itself when its pager doesn’t fit (under 388 px)",
+    "4323\t281\tLayout",
+    "4324\t509\tDefault · Phone",
+    "4381\t281\tShow pager",
+    "4381\t881\tPrevious / next-week WizNavIconButtons at both ends. Default layout only",
+    "4382\t509\tOff",
+    "4432\t281\tMonth",
+    "4432\t881\tPhone only. The month of the day in the middle of the strip, so it changes as people scroll",
+    "4433\t509\tJuly 2026",
+    "4483\t281\tDay 1–7 (exposed)",
+    "4483\t881\tEach cell is a WizWeekDay instance",
+    "4484\t509\tSUN 26 … SAT 01",
+    "4534\t281\t↳ Weekday · Date",
+    "4534\t881\tThree-letter weekday, day-of-month",
+    "4535\t509\tSUN · 26",
+    "4585\t281\t↳ State",
+    "4585\t881\tToday outlines the current day; Today selected adds a dot",
+    "4586\t509\tDefault · Selected · Today · Today selected",
+    "4767\t264\t05",
+    "4789\t808\tMeasured from the main component. Cell states come from WizWeekDay — the strip adds layout only.",
+    "4797\t264\tSpecs",
+    "4885\t264\tSize",
+    "4942\t281\tPart",
+    "4942\t481\tHeight · width",
+    "4942\t601\tPadding (V / H)",
+    "4942\t781\tGap",
+    "4942\t881\tRadius",
+    "4942\t1161\tText styles",
+    "4942\t1361\tPreview",
+    "4985\t481\t76 · 388 — stretches",
+    "4995\t281\tStrip",
+    "4995\t601\t8 / 0",
+    "4995\t781\t4",
+    "4995\t881\t0",
+    "4995\t1161\tfrom WizWeekDay",
+    "4995\t1361\t—",
+    "5050\t481\t60 · 52 — grows",
+    "5060\t281\tDay cell",
+    "5060\t601\t8 / 0",
+    "5060\t781\t4",
+    "5060\t881\t4",
+    "5060\t1161\tweekday + date",
+    "5060\t1361\t—",
+    "5144\t264\tColours by state",
+    "5201\t281\tCell · state",
+    "5201\t521\tPreview",
+    "5201\t753\tFill",
+    "5201\t1033\tWeekday",
+    "5201\t1313\tDate",
+    "5244\t281\tDefault",
+    "5244\t521\t—",
+    "5244\t753\tbackground/surface",
+    "5244\t1033\ttext/secondary",
+    "5244\t1313\ttext/primary",
+    "5289\t281\tSelected",
+    "5289\t521\t—",
+    "5289\t753\tbackground/bold",
+    "5289\t1033\ttext/inverse",
+    "5289\t1313\ttext/inverse",
+    "5363\t264\tStates",
+    "5420\t281\tState",
+    "5420\t521\tPreview",
+    "5420\t753\tFill",
+    "5420\t1033\tText",
+    "5420\t1313\tNotes",
+    "5463\t281\tDefault",
+    "5463\t521\t—",
+    "5463\t753\tbackground/surface",
+    "5463\t1033\tsecondary / primary",
+    "5463\t1313\tmost cells",
+    "5508\t281\tSelected",
+    "5508\t521\t—",
+    "5508\t753\tbackground/bold",
+    "5508\t1033\ttext/inverse",
+    "5508\t1313\texactly one",
+    "5553\t281\tToday",
+    "5553\t521\t—",
+    "5553\t753\tsurface + primary/main outline",
+    "5553\t1033\tsecondary / primary",
+    "5553\t1313\ttoday, when not selected",
+    "5597\t281\tToday selected",
+    "5597\t521\t—",
+    "5597\t753\tbackground/bold + dot",
+    "5597\t1033\ttext/inverse",
+    "5597\t1313\ttoday is the selection",
+    "5646\t264\tHover, Focus and Disabled also ship on WizWeekDay; set them per cell for prototypes.",
+    "5706\t264\tColour tokens",
+    "5766\t325\tbackground/surface",
+    "5766\t657\tbackground/bold",
+    "5766\t989\ttext/secondary",
+    "5766\t1321\ttext/primary",
+    "5788\t325\tStrip + default cells",
+    "5788\t657\tSelected cell",
+    "5788\t989\tWeekday label",
+    "5788\t1321\tDate",
+    "5854\t325\ttext/inverse",
+    "5876\t325\tSelected text",
+    "6055\t264\t06",
+    "6077\t808\tComputed from the file tokens. Every pairing clears 4.5 : 1 — the work is in roles and the 52 px touch target.",
+    "6085\t264\tAccessibility",
+    "6173\t264\tContrast",
+    "6230\t281\tPair",
+    "6230\t593\tForeground",
+    "6230\t813\tBackground",
+    "6230\t1033\tRatio",
+    "6230\t1193\tNeeds",
+    "6230\t1353\tResult",
+    "6276\t281\tWeekday label",
+    "6276\t1033\t7.80 : 1",
+    "6276\t1193\t4.5 : 1",
+    "6277\t601\ttext/secondary",
+    "6277\t821\tbackground/surface",
+    "6277\t1361\tPass",
+    "6325\t281\tDate",
+    "6325\t1033\t19.80 : 1",
+    "6325\t1193\t4.5 : 1",
+    "6326\t601\ttext/primary",
+    "6326\t821\tbackground/surface",
+    "6326\t1361\tPass",
+    "6374\t281\tSelected text",
+    "6374\t1033\t19.80 : 1",
+    "6374\t1193\t4.5 : 1",
+    "6375\t601\ttext/inverse",
+    "6375\t821\tbackground/bold",
+    "6375\t1361\tPass",
+    "6423\t281\tSelected cell vs strip",
+    "6423\t1033\t19.80 : 1",
+    "6423\t1193\t3 : 1 (non-text)",
+    "6424\t601\tbackground/bold",
+    "6424\t821\tbackground/surface",
+    "6424\t1361\tPass",
+    "6474\t264\tThe selected cell is identified by its bold fill AND its state — not colour alone, since the date stays visible.",
+    "6534\t264\tTarget size",
+    "6591\t281\tType",
+    "6591\t593\tSize",
+    "6591\t853\tNeeds (2.5.8)",
+    "6591\t1113\tResult",
+    "6591\t1353\tNote",
+    "6636\t281\tDay cell",
+    "6636\t593\t52 × 60 — grows",
+    "6636\t853\t24 × 24",
+    "6636\t1353\tcomfortable touch target",
+    "6638\t1121\tPass",
+    "6712\t264\tScreen readers and keyboard",
+    "6781\t289\tIt’s a listbox.",
+    "6781\t623\tFull date in the name.",
+    "6781\t957\tArrow keys move days.",
+    "6781\t1291\tAnnounce the view change.",
+    "6813\t289\tSeven options, one selected: role=\"listbox\" with aria-label \"Week of 26 Jul\", each day an option with its full date as the name.",
+    "6813\t623\t“Wednesday 29 July”, not “WED 29” — screen readers shouldn’t read abbreviations.",
+    "6813\t957\tLeft/Right move through the days, one tab stop for the strip; selection follows focus. On phones they carry on into the next week.",
+    "6813\t1291\tSelecting a day updates the agenda below — announce it politely so the connection is heard.",
+    "7063\t264\t07",
+    "7093\t264\tContent",
+    "7113\t808\tWeekday and date formats — short in the cell, full for assistive tech.",
+    "7194\t281\tRule",
+    "7194\t681\tDo",
+    "7194\t1137\tDon’t",
+    "7237\t709\tWED",
+    "7237\t1165\tWednesday · wed",
+    "7239\t281\tThree-letter weekday, caps",
+    "7286\t709\t29",
+    "7286\t1165\tNov 29 · 29th",
+    "7288\t281\tDate is the day number only",
+    "7335\t709\t… FRI 31 · SAT 01",
+    "7335\t1165\trestarting labels mid-strip",
+    "7337\t281\tCross-month weeks keep counting",
+    "7518\t264\t08",
+    "7548\t264\tUsage",
+    "7568\t808\tWhen a week strip beats its neighbours, and ten rules from the agenda screens.",
+    "7636\t264\tWhich control",
+    "7693\t281\tYou need to",
+    "7693\t761\tUse",
+    "7736\t281\tPick a day within the visible week",
+    "7736\t761\tWizWeekStrip",
+    "7781\t281\tPick any date, any month",
+    "7781\t761\tA calendar / date picker",
+    "7826\t281\tPage between weeks",
+    "7826\t761\tWizWeekStrip · Show pager",
+    "7871\t281\tShow a schedule, not pick a day",
+    "7871\t761\tA plain agenda header",
+    "7945\t264\tDo and don't",
+    "8100\t407\tSUN",
+    "8100\t461\tMON",
+    "8100\t520\tTUE",
+    "8100\t574\tWED",
+    "8100\t631\tTHU",
+    "8100\t690\tFRI",
+    "8100\t744\tSAT",
+    "8100\t1075\tSUN",
+    "8100\t1129\tMON",
+    "8100\t1188\tTUE",
+    "8100\t1242\tWED",
+    "8100\t1299\tTHU",
+    "8100\t1358\tFRI",
+    "8100\t1412\tSAT",
+    "8120\t409\t26",
+    "8120\t465\t27",
+    "8120\t521\t28",
+    "8120\t577\t29",
+    "8120\t632\t30",
+    "8120\t691\t31",
+    "8120\t746\t01",
+    "8120\t1077\t26",
+    "8120\t1133\t27",
+    "8120\t1189\t28",
+    "8120\t1245\t29",
+    "8120\t1300\t30",
+    "8120\t1359\t31",
+    "8120\t1414\t01",
+    "8267\t313\tDo",
+    "8267\t981\tDon't",
+    "8295\t289\tExactly one day selected",
+    "8295\t957\tDon’t select two days",
+    "8327\t289\tThe agenda below follows the Selected cell — it is the strip’s whole output.",
+    "8327\t957\tTwo bold cells read as a range picker, which this is not.",
+    "8499\t407\tSUN",
+    "8499\t461\tMON",
+    "8499\t520\tTUE",
+    "8499\t574\tWED",
+    "8499\t631\tTHU",
+    "8499\t690\tFRI",
+    "8499\t744\tSAT",
+    "8499\t1075\tSUN",
+    "8499\t1129\tMON",
+    "8499\t1188\tTUE",
+    "8499\t1242\tWED",
+    "8499\t1299\tTHU",
+    "8499\t1358\tFRI",
+    "8499\t1412\tSAT",
+    "8519\t409\t26",
+    "8519\t465\t27",
+    "8519\t521\t28",
+    "8519\t577\t29",
+    "8519\t632\t30",
+    "8519\t691\t31",
+    "8519\t746\t01",
+    "8519\t1077\t26",
+    "8519\t1133\t27",
+    "8519\t1189\t28",
+    "8519\t1245\t29",
+    "8519\t1300\t30",
+    "8519\t1359\t31",
+    "8519\t1414\t01",
+    "8666\t313\tDo",
+    "8666\t981\tDon't",
+    "8694\t289\tReal dates, in order",
+    "8694\t957\tDon’t leave the week unselected",
+    "8726\t289\tCross-month weeks keep counting: FRI 31 → SAT 01.",
+    "8726\t957\tNo Selected cell means the agenda has no anchor — default to today.",
+    "8898\t407\tSUN",
+    "8898\t461\tMON",
+    "8898\t520\tTUE",
+    "8898\t574\tWED",
+    "8898\t631\tTHU",
+    "8898\t690\tFRI",
+    "8898\t744\tSAT",
+    "8898\t1075\tSUN",
+    "8898\t1129\tMON",
+    "8898\t1188\tTUE",
+    "8898\t1242\tWED",
+    "8898\t1299\tTHU",
+    "8898\t1358\tFRI",
+    "8898\t1412\tSAT",
+    "8918\t409\t26",
+    "8918\t465\t27",
+    "8918\t521\t28",
+    "8918\t577\t29",
+    "8918\t632\t30",
+    "8918\t691\t31",
+    "8918\t746\t01",
+    "8918\t1077\t26",
+    "8918\t1133\t27",
+    "8918\t1189\t28",
+    "8918\t1245\t29",
+    "8918\t1300\t30",
+    "8918\t1359\t31",
+    "8918\t1414\t01",
+    "9065\t313\tDo",
+    "9065\t981\tDon't",
+    "9093\t289\tMark today with the Today state",
+    "9093\t957\tDon’t restyle cells by hand",
+    "9125\t289\tToday outlines the current day; when it is also the selection, Today selected adds a dot.",
+    "9125\t957\tState, Weekday and Date are props on the exposed cells — no detaching, no manual fills.",
+    "9297\t407\tSUN",
+    "9297\t461\tMON",
+    "9297\t520\tTUE",
+    "9297\t574\tWED",
+    "9297\t631\tTHU",
+    "9297\t690\tFRI",
+    "9297\t744\tSAT",
+    "9297\t1075\tSUN",
+    "9297\t1129\tMON",
+    "9297\t1188\tTUE",
+    "9297\t1242\tWED",
+    "9297\t1299\tTHU",
+    "9297\t1358\tFRI",
+    "9297\t1412\tSAT",
+    "9317\t409\t26",
+    "9317\t465\t27",
+    "9317\t521\t28",
+    "9317\t577\t29",
+    "9317\t632\t30",
+    "9317\t691\t31",
+    "9317\t746\t01",
+    "9317\t1077\t26",
+    "9317\t1133\t27",
+    "9317\t1189\t28",
+    "9317\t1245\t29",
+    "9317\t1300\t30",
+    "9317\t1359\t31",
+    "9317\t1414\t01",
+    "9464\t313\tDo",
+    "9464\t981\tDon't",
+    "9492\t289\tStretch it to the content column",
+    "9492\t957\tDon’t squeeze below ~340 px",
+    "9524\t289\tCells grow equally, so the strip lines up with the agenda below.",
+    "9524\t957\tKeep room for seven 44 px targets (332 px), or 388 px with the pager. On phones, use Layout=Phone.",
+    "9716\t407\tSUN",
+    "9716\t461\tMON",
+    "9716\t520\tTUE",
+    "9716\t574\tWED",
+    "9716\t631\tTHU",
+    "9716\t690\tFRI",
+    "9716\t744\tSAT",
+    "9716\t1075\tSUN",
+    "9716\t1129\tMON",
+    "9716\t1188\tTUE",
+    "9716\t1242\tWED",
+    "9716\t1299\tTHU",
+    "9716\t1358\tFRI",
+    "9716\t1412\tSAT",
+    "9736\t409\t26",
+    "9736\t465\t27",
+    "9736\t521\t28",
+    "9736\t577\t29",
+    "9736\t632\t30",
+    "9736\t691\t31",
+    "9736\t746\t01",
+    "9736\t1077\t26",
+    "9736\t1133\t27",
+    "9736\t1189\t28",
+    "9736\t1245\t29",
+    "9736\t1300\t30",
+    "9736\t1359\t31",
+    "9736\t1414\t01",
+    "9883\t313\tDo",
+    "9883\t981\tDon't",
+    "9911\t289\tTurn on Show pager to change weeks",
+    "9911\t957\tDon’t use it as a calendar",
+    "9943\t289\tPrevious / next-week buttons sit at the strip’s ends. On phones, use Layout=Phone; people scroll the days sideways.",
+    "9943\t957\tMonth navigation needs a real date picker — seven cells cannot carry it.",
+    "10153\t264\t09",
+    "10183\t264\tKnown issues",
+    "10203\t808\tFound in the 2 Dec, 2026 review — all fixed. Details live in the changelog.",
+    "10287\t316\tNo open issues",
+    "10311\t316\tEvery finding from the review was fixed in the component — see the changelog below.",
+    "10387\t264\tChangelog",
+    "10444\t281\tDate",
+    "10444\t461\tChange",
+    "10486\t461\tLayout=Phone added: no pager, 52 px days that scroll sideways, the selected day in the middle and the month above. Scrolling never changes the selected day; only picking one does. It scrolls 4 weeks back and 8 weeks ahead unless a screen sets something else.",
+    "10496\t281\t29 Dec, 2026",
+    "10551\t461\tRenamed from WeekStrip to WizWeekStrip, to match the code. Doc corrected: it’s a listbox, not a radio group; the pager buttons are WizNavIconButton xs; the default width is 388 px; dates use the DS format. Phones hide the pager and the days scroll sideways.",
+    "10561\t281\t29 Dec, 2026",
+    "10616\t281\t2 Dec, 2026",
+    "10616\t461\tRoot fill bound to background/surface (was raw #fff); description added.",
+    "10661\t281\t2 Dec, 2026",
+    "10661\t461\tCells renamed Day 1–7, all exposed as instances, and set to grow — the strip now stretches.",
+    "10706\t281\t2 Dec, 2026",
+    "10706\t461\tDoc rebuilt as Docs v2 with a dashboard agenda scene.",
+    "10750\t281\t2 Dec, 2026",
+    "10750\t461\tShow pager boolean added — previous/next-week WizNavIconButtons (chevron-left/right) at both ends; days shrink to fit.",
+    "10794\t281\t2 Dec, 2026",
+    "10794\t461\tDefault Day 4 set to Today selected; doc now shows the existing WizWeekDay Today / Today selected states (the “no Today marker” finding was wrong — the atom had it).",
+    "10838\t461\t04 split into API (props contract + usage — what product teams write) and Source (packages/ui/src/WeekStrip/WeekStrip.tsx — React + MUI v5 + TypeScript, built from DS atoms + theme tokens, type-checked strict).",
+    "10848\t281\t2 Dec, 2026"
+  ]
+}

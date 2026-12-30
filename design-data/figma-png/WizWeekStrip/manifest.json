@@ -1,0 +1,29 @@
+[
+  {
+    "variant": "Layout=Default",
+    "nodeId": "54435:34797",
+    "file": "layout-default.png",
+    "story": {
+      "title": "Molecules/WizWeekStrip/Figma variants",
+      "name": "Layout=Default"
+    }
+  },
+  {
+    "variant": "Layout=Default, Show pager=True",
+    "nodeId": "I60723:803117;60468:243;60727:604504",
+    "file": "show-pager-true.png",
+    "story": {
+      "title": "Molecules/WizWeekStrip/Figma variants",
+      "name": "Layout=Default, Show pager=True"
+    }
+  },
+  {
+    "variant": "Layout=Phone",
+    "nodeId": "61899:1263",
+    "file": "layout-phone.png",
+    "story": {
+      "title": "Molecules/WizWeekStrip/Figma variants",
+      "name": "Layout=Phone"
+    }
+  }
+]

@@ -43,7 +43,8 @@ const Root = styled("button", { shouldForwardProp: omitProps("on", "isToday") })
   "& .date": textStyle(theme, "Text/MD/Semibold"),
   "& .dot": {
     position: "absolute",
-    left: 24,
+    // Centred, so it stays under the date when the strip stretches its cells.
+    left: "calc(50% - 2px)",
     top: 53,
     width: 4,
     height: 4,
