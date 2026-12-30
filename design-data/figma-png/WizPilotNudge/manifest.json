@@ -1,0 +1,7 @@
+[
+  { "variant": "Type=WizPilotInsightNudge, Device=Web", "nodeId": "56901:436647", "file": "type-insight-device-web.png", "story": { "title": "Molecules/WizPilotNudge/Figma variants", "name": "Type=WizPilotInsightNudge, Device=Web" } },
+  { "variant": "Type=WizPilotFrictionNudge, Device=Web", "nodeId": "56901:436645", "file": "type-friction-device-web.png", "story": { "title": "Molecules/WizPilotNudge/Figma variants", "name": "Type=WizPilotFrictionNudge, Device=Web" } },
+  { "variant": "Type=WizPilotQueryStrip, Device=Web", "nodeId": "56901:436646", "file": "type-query-strip-device-web.png", "story": { "title": "Molecules/WizPilotNudge/Figma variants", "name": "Type=WizPilotQueryStrip, Device=Web" } },
+  { "variant": "Type=WizPilotQueryStrip, Device=Mobile", "nodeId": "57190:173107", "file": "type-query-strip-device-mobile.png", "story": { "title": "Molecules/WizPilotNudge/Figma variants", "name": "Type=WizPilotQueryStrip, Device=Mobile" } },
+  { "variant": "Type=WizPilotSuggestions, Device=Mobile", "nodeId": "59795:586768", "file": "type-suggestions-device-mobile.png", "story": { "title": "Molecules/WizPilotNudge/Figma variants", "name": "Type=WizPilotSuggestions, Device=Mobile" } }
+]

@@ -14,6 +14,7 @@ import {
   WizGraphLines,
   WizGroupHeader,
   WizInput,
+  WizPilotNudge,
   WizPipelineStepper,
   WizStepper,
   WizDropdownMenu,
@@ -47,6 +48,10 @@ const cases: [string, ReactElement][] = [
     />,
   ],
   ["WizGraphLines", <WizGraphLines trend={bad} tone={bad} />],
+  [
+    "WizPilotNudge",
+    <WizPilotNudge type={bad} device={bad} title="t" prompts={[{ label: "p" }]} />,
+  ],
   [
     "WizPipelineStepper",
     <WizPipelineStepper stages={["Lead", "Won"]} current={bad} outcome={bad} size={bad} />,
