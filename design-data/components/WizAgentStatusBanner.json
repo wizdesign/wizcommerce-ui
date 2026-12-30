@@ -1,0 +1,2061 @@
+{
+  "name": "AgentStatusBanner",
+  "id": "56321:73539",
+  "page": "54691:4081",
+  "docsId": "60103:637735",
+  "description": "AgentStatusBanner — full-width banner that tells people the state of a record or an agent working on it.\nState: Success (default), Warning, Error. Platform: Web (fills its container), Mobile (343 px).\nText: Title, Body. Booleans: Icon, Show body, CTA (WizButton Tertiary sm; edit the label on the nested button).",
+  "defs": {
+    "Icon": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "CTA": {
+      "type": "BOOLEAN",
+      "default": false
+    },
+    "Title": {
+      "type": "TEXT",
+      "default": "Status title"
+    },
+    "Body": {
+      "type": "TEXT",
+      "default": "One line of supporting detail."
+    },
+    "Show body": {
+      "type": "BOOLEAN",
+      "default": true
+    },
+    "State": {
+      "type": "VARIANT",
+      "default": "Success",
+      "options": [
+        "Success",
+        "Warning",
+        "Error"
+      ]
+    },
+    "Platform": {
+      "type": "VARIANT",
+      "default": "Web",
+      "options": [
+        "Web",
+        "Mobile"
+      ]
+    }
+  },
+  "variants": [
+    {
+      "name": "State=Success, Platform=Web",
+      "id": "56321:73537",
+      "props": {
+        "State": "Success",
+        "Platform": "Web"
+      },
+      "tree": {
+        "n": "State=Success, Platform=Web",
+        "t": "COMPONENT",
+        "w": 836,
+        "h": 66,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            12,
+            16,
+            12,
+            16
+          ],
+          "gap": 12,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/md",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/md",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/md",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "clip": true,
+        "fills": [
+          {
+            "type": "GRADIENT_LINEAR",
+            "stops": [
+              [
+                "#e8fceb",
+                1,
+                0
+              ],
+              [
+                "#f5fbf6",
+                1,
+                1
+              ]
+            ]
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#63be93",
+            "v": "palette/success/light"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "content",
+            "t": "FRAME",
+            "w": 804,
+            "h": 42,
+            "x": 16,
+            "y": 12,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/FILL",
+            "grow": 1,
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "c": [
+              {
+                "n": "indicator",
+                "t": "FRAME",
+                "w": 16,
+                "h": 20,
+                "x": 16,
+                "y": 12,
+                "props": {
+                  "visible": "Icon"
+                },
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 10,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "c": [
+                  {
+                    "n": "halo",
+                    "t": "FRAME",
+                    "w": 12,
+                    "h": 12,
+                    "x": 18,
+                    "y": 16,
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        2,
+                        2,
+                        2,
+                        2
+                      ],
+                      "gap": 10,
+                      "main": "MIN",
+                      "cross": "MIN"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "radius": 6,
+                    "fills": [
+                      {
+                        "c": "#b9e3d2",
+                        "v": "palette/success/bg"
+                      }
+                    ],
+                    "c": [
+                      {
+                        "n": "dot",
+                        "t": "ELLIPSE",
+                        "w": 8,
+                        "h": 8,
+                        "x": 20,
+                        "y": 18,
+                        "sizing": "FIXED/FIXED",
+                        "fills": [
+                          {
+                            "c": "#49a479",
+                            "v": "palette/success/main"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "n": "text",
+                "t": "FRAME",
+                "w": 780,
+                "h": 42,
+                "x": 40,
+                "y": 12,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "bound": {
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "c": [
+                  {
+                    "n": "Title",
+                    "t": "TEXT",
+                    "w": 780,
+                    "h": 20,
+                    "x": 40,
+                    "y": 12,
+                    "props": {
+                      "characters": "Title"
+                    },
+                    "sizing": "FILL/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Status title",
+                    "style": "Text/SM/Semibold",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  },
+                  {
+                    "n": "Body",
+                    "t": "TEXT",
+                    "w": 780,
+                    "h": 18,
+                    "x": 40,
+                    "y": 36,
+                    "props": {
+                      "visible": "Show body",
+                      "characters": "Body"
+                    },
+                    "sizing": "FILL/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "One line of supporting detail.",
+                    "style": "Text/XS/Regular",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "n": "CTA",
+            "t": "INSTANCE",
+            "hidden": true,
+            "w": 48,
+            "h": 24,
+            "x": 779,
+            "y": 23,
+            "props": {
+              "visible": "CTA"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                4,
+                0,
+                4
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/FIXED",
+            "bound": {
+              "paddingRight": "spacing/component/xs",
+              "paddingLeft": "spacing/component/xs",
+              "itemSpacing": "spacing/component/xs",
+              "topLeftRadius": "shape/radius/xs"
+            },
+            "radius": 2,
+            "main": "WizButton / Type=Tertiary, Surface=Default, Size=sm, State=Default, Icon only=False",
+            "c": [
+              {
+                "n": "label",
+                "t": "TEXT",
+                "w": 70,
+                "h": 18,
+                "x": 768,
+                "y": 26,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#b94100",
+                    "v": "palette/primary/text"
+                  }
+                ],
+                "text": "View details",
+                "style": "Text/XS/Medium",
+                "align": "CENTER",
+                "resize": "WIDTH_AND_HEIGHT"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Success, Platform=Mobile",
+      "id": "59750:584104",
+      "props": {
+        "State": "Success",
+        "Platform": "Mobile"
+      },
+      "tree": {
+        "n": "State=Success, Platform=Mobile",
+        "t": "COMPONENT",
+        "w": 343,
+        "h": 66,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            12,
+            16,
+            12,
+            16
+          ],
+          "gap": 12,
+          "main": "CENTER",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/md",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/md",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/md",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "clip": true,
+        "fills": [
+          {
+            "type": "GRADIENT_LINEAR",
+            "stops": [
+              [
+                "#e8fceb",
+                1,
+                0
+              ],
+              [
+                "#f5fbf6",
+                1,
+                1
+              ]
+            ]
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#63be93",
+            "v": "palette/success/light"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "content",
+            "t": "FRAME",
+            "w": 311,
+            "h": 42,
+            "x": 16,
+            "y": 12,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "c": [
+              {
+                "n": "indicator",
+                "t": "FRAME",
+                "w": 16,
+                "h": 20,
+                "x": 16,
+                "y": 12,
+                "props": {
+                  "visible": "Icon"
+                },
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 10,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "c": [
+                  {
+                    "n": "halo",
+                    "t": "FRAME",
+                    "w": 12,
+                    "h": 12,
+                    "x": 18,
+                    "y": 16,
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        2,
+                        2,
+                        2,
+                        2
+                      ],
+                      "gap": 10,
+                      "main": "MIN",
+                      "cross": "MIN"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "radius": 6,
+                    "fills": [
+                      {
+                        "c": "#b9e3d2",
+                        "v": "palette/success/bg"
+                      }
+                    ],
+                    "c": [
+                      {
+                        "n": "dot",
+                        "t": "ELLIPSE",
+                        "w": 8,
+                        "h": 8,
+                        "x": 20,
+                        "y": 18,
+                        "sizing": "FIXED/FIXED",
+                        "fills": [
+                          {
+                            "c": "#49a479",
+                            "v": "palette/success/main"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "n": "text",
+                "t": "FRAME",
+                "w": 287,
+                "h": 42,
+                "x": 40,
+                "y": 12,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "bound": {
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "c": [
+                  {
+                    "n": "Title",
+                    "t": "TEXT",
+                    "w": 287,
+                    "h": 20,
+                    "x": 40,
+                    "y": 12,
+                    "props": {
+                      "characters": "Title"
+                    },
+                    "sizing": "FILL/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Status title",
+                    "style": "Text/SM/Semibold",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  },
+                  {
+                    "n": "Body",
+                    "t": "TEXT",
+                    "w": 287,
+                    "h": 18,
+                    "x": 40,
+                    "y": 36,
+                    "props": {
+                      "visible": "Show body",
+                      "characters": "Body"
+                    },
+                    "sizing": "FILL/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "One line of supporting detail.",
+                    "style": "Text/XS/Regular",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "n": "CTA",
+            "t": "INSTANCE",
+            "hidden": true,
+            "w": 60,
+            "h": 24,
+            "x": 285,
+            "y": 95,
+            "props": {
+              "visible": "CTA"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                4,
+                0,
+                4
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/FIXED",
+            "bound": {
+              "paddingRight": "spacing/component/xs",
+              "paddingLeft": "spacing/component/xs",
+              "itemSpacing": "spacing/component/xs",
+              "topLeftRadius": "shape/radius/xs"
+            },
+            "radius": 2,
+            "main": "WizButton / Type=Tertiary, Surface=Default, Size=sm, State=Default, Icon only=False"
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Warning, Platform=Web",
+      "id": "56321:73560",
+      "props": {
+        "State": "Warning",
+        "Platform": "Web"
+      },
+      "tree": {
+        "n": "State=Warning, Platform=Web",
+        "t": "COMPONENT",
+        "w": 836,
+        "h": 66,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            12,
+            16,
+            12,
+            16
+          ],
+          "gap": 12,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/HUG",
+        "grow": 1,
+        "bound": {
+          "paddingTop": "spacing/component/md",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/md",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/md",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "clip": true,
+        "fills": [
+          {
+            "type": "GRADIENT_LINEAR",
+            "stops": [
+              [
+                "#fde38a",
+                0.6,
+                0
+              ],
+              [
+                "#fff8e6",
+                1,
+                1
+              ]
+            ]
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#fde38a",
+            "v": "palette/warning/light"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "content",
+            "t": "FRAME",
+            "w": 804,
+            "h": 42,
+            "x": 16,
+            "y": 12,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "c": [
+              {
+                "n": "indicator",
+                "t": "FRAME",
+                "w": 16,
+                "h": 20,
+                "x": 16,
+                "y": 12,
+                "props": {
+                  "visible": "Icon"
+                },
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "clip": true,
+                "c": [
+                  {
+                    "n": "info-square-rounded",
+                    "t": "INSTANCE",
+                    "w": 16,
+                    "h": 16,
+                    "x": 16,
+                    "y": 14,
+                    "sizing": "FIXED/FIXED",
+                    "clip": true,
+                    "main": "info-square-rounded"
+                  }
+                ]
+              },
+              {
+                "n": "text",
+                "t": "FRAME",
+                "w": 780,
+                "h": 42,
+                "x": 40,
+                "y": 12,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "bound": {
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "clip": true,
+                "c": [
+                  {
+                    "n": "Title",
+                    "t": "TEXT",
+                    "w": 780,
+                    "h": 20,
+                    "x": 40,
+                    "y": 12,
+                    "props": {
+                      "characters": "Title"
+                    },
+                    "sizing": "FILL/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Status title",
+                    "style": "Text/SM/Semibold",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  },
+                  {
+                    "n": "Body",
+                    "t": "TEXT",
+                    "w": 780,
+                    "h": 18,
+                    "x": 40,
+                    "y": 36,
+                    "props": {
+                      "visible": "Show body",
+                      "characters": "Body"
+                    },
+                    "sizing": "FILL/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "One line of supporting detail.",
+                    "style": "Text/XS/Regular",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "n": "CTA",
+            "t": "INSTANCE",
+            "hidden": true,
+            "w": 48,
+            "h": 24,
+            "x": 780,
+            "y": 22,
+            "props": {
+              "visible": "CTA"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                4,
+                0,
+                4
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/FIXED",
+            "bound": {
+              "paddingRight": "spacing/component/xs",
+              "paddingLeft": "spacing/component/xs",
+              "itemSpacing": "spacing/component/xs",
+              "topLeftRadius": "shape/radius/xs"
+            },
+            "radius": 2,
+            "main": "WizButton / Type=Tertiary, Surface=Default, Size=sm, State=Default, Icon only=False",
+            "c": [
+              {
+                "n": "label",
+                "t": "TEXT",
+                "w": 70,
+                "h": 18,
+                "x": 769,
+                "y": 25,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#b94100",
+                    "v": "palette/primary/text"
+                  }
+                ],
+                "text": "View details",
+                "style": "Text/XS/Medium",
+                "align": "CENTER",
+                "resize": "WIDTH_AND_HEIGHT"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Warning, Platform=Mobile",
+      "id": "59750:584123",
+      "props": {
+        "State": "Warning",
+        "Platform": "Mobile"
+      },
+      "tree": {
+        "n": "State=Warning, Platform=Mobile",
+        "t": "COMPONENT",
+        "w": 343,
+        "h": 66,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            12,
+            16,
+            12,
+            16
+          ],
+          "gap": 12,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "grow": 1,
+        "bound": {
+          "paddingTop": "spacing/component/md",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/md",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/md",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "clip": true,
+        "fills": [
+          {
+            "type": "GRADIENT_LINEAR",
+            "stops": [
+              [
+                "#fde38a",
+                0.6,
+                0
+              ],
+              [
+                "#fff8e6",
+                1,
+                1
+              ]
+            ]
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#fde38a",
+            "v": "palette/warning/light"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "content",
+            "t": "FRAME",
+            "w": 311,
+            "h": 42,
+            "x": 16,
+            "y": 12,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "c": [
+              {
+                "n": "indicator",
+                "t": "FRAME",
+                "w": 16,
+                "h": 20,
+                "x": 16,
+                "y": 12,
+                "props": {
+                  "visible": "Icon"
+                },
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 0,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "clip": true,
+                "c": [
+                  {
+                    "n": "info-square-rounded",
+                    "t": "INSTANCE",
+                    "w": 16,
+                    "h": 16,
+                    "x": 16,
+                    "y": 14,
+                    "sizing": "FIXED/FIXED",
+                    "clip": true,
+                    "main": "info-square-rounded"
+                  }
+                ]
+              },
+              {
+                "n": "text",
+                "t": "FRAME",
+                "w": 287,
+                "h": 42,
+                "x": 40,
+                "y": 12,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "bound": {
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "clip": true,
+                "c": [
+                  {
+                    "n": "Title",
+                    "t": "TEXT",
+                    "w": 287,
+                    "h": 20,
+                    "x": 40,
+                    "y": 12,
+                    "props": {
+                      "characters": "Title"
+                    },
+                    "sizing": "FILL/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Status title",
+                    "style": "Text/SM/Semibold",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  },
+                  {
+                    "n": "Body",
+                    "t": "TEXT",
+                    "w": 287,
+                    "h": 18,
+                    "x": 40,
+                    "y": 36,
+                    "props": {
+                      "visible": "Show body",
+                      "characters": "Body"
+                    },
+                    "sizing": "FILL/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "One line of supporting detail.",
+                    "style": "Text/XS/Regular",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "n": "CTA",
+            "t": "INSTANCE",
+            "hidden": true,
+            "w": 60,
+            "h": 24,
+            "x": 286,
+            "y": 78,
+            "props": {
+              "visible": "CTA"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                4,
+                0,
+                4
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/FIXED",
+            "bound": {
+              "paddingRight": "spacing/component/xs",
+              "paddingLeft": "spacing/component/xs",
+              "itemSpacing": "spacing/component/xs",
+              "topLeftRadius": "shape/radius/xs"
+            },
+            "radius": 2,
+            "main": "WizButton / Type=Tertiary, Surface=Default, Size=sm, State=Default, Icon only=False"
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Error, Platform=Web",
+      "id": "56321:73559",
+      "props": {
+        "State": "Error",
+        "Platform": "Web"
+      },
+      "tree": {
+        "n": "State=Error, Platform=Web",
+        "t": "COMPONENT",
+        "w": 836,
+        "h": 66,
+        "layout": {
+          "mode": "HORIZONTAL",
+          "pad": [
+            12,
+            16,
+            12,
+            16
+          ],
+          "gap": 12,
+          "main": "MIN",
+          "cross": "CENTER"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/md",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/md",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/md",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "clip": true,
+        "fills": [
+          {
+            "type": "GRADIENT_LINEAR",
+            "stops": [
+              [
+                "#ffcccc",
+                1,
+                0
+              ],
+              [
+                "#ffeaea",
+                1,
+                1
+              ]
+            ]
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ff9999",
+            "v": "palette/error/light"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "content",
+            "t": "FRAME",
+            "w": 804,
+            "h": 42,
+            "x": 16,
+            "y": 12,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "grow": 1,
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "c": [
+              {
+                "n": "indicator",
+                "t": "FRAME",
+                "w": 16,
+                "h": 20,
+                "x": 16,
+                "y": 12,
+                "props": {
+                  "visible": "Icon"
+                },
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 10,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "c": [
+                  {
+                    "n": "halo",
+                    "t": "FRAME",
+                    "w": 12,
+                    "h": 12,
+                    "x": 18,
+                    "y": 16,
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        2,
+                        2,
+                        2,
+                        2
+                      ],
+                      "gap": 10,
+                      "main": "MIN",
+                      "cross": "MIN"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "radius": 6,
+                    "fills": [
+                      {
+                        "c": "#ff9999",
+                        "v": "palette/error/light"
+                      }
+                    ],
+                    "c": [
+                      {
+                        "n": "dot",
+                        "t": "ELLIPSE",
+                        "w": 8,
+                        "h": 8,
+                        "x": 20,
+                        "y": 18,
+                        "sizing": "FIXED/FIXED",
+                        "fills": [
+                          {
+                            "c": "#d32020",
+                            "v": "palette/error/main"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "n": "text",
+                "t": "FRAME",
+                "w": 780,
+                "h": 42,
+                "x": 40,
+                "y": 12,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "bound": {
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "c": [
+                  {
+                    "n": "Title",
+                    "t": "TEXT",
+                    "w": 780,
+                    "h": 20,
+                    "x": 40,
+                    "y": 12,
+                    "props": {
+                      "characters": "Title"
+                    },
+                    "sizing": "FILL/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Status title",
+                    "style": "Text/SM/Semibold",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  },
+                  {
+                    "n": "Body",
+                    "t": "TEXT",
+                    "w": 780,
+                    "h": 18,
+                    "x": 40,
+                    "y": 36,
+                    "props": {
+                      "visible": "Show body",
+                      "characters": "Body"
+                    },
+                    "sizing": "FILL/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "One line of supporting detail.",
+                    "style": "Text/XS/Regular",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "n": "CTA",
+            "t": "INSTANCE",
+            "hidden": true,
+            "w": 48,
+            "h": 24,
+            "x": 779,
+            "y": 23,
+            "props": {
+              "visible": "CTA"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                4,
+                0,
+                4
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/FIXED",
+            "bound": {
+              "paddingRight": "spacing/component/xs",
+              "paddingLeft": "spacing/component/xs",
+              "itemSpacing": "spacing/component/xs",
+              "topLeftRadius": "shape/radius/xs"
+            },
+            "radius": 2,
+            "main": "WizButton / Type=Tertiary, Surface=Default, Size=sm, State=Default, Icon only=False",
+            "c": [
+              {
+                "n": "label",
+                "t": "TEXT",
+                "w": 70,
+                "h": 18,
+                "x": 768,
+                "y": 26,
+                "props": {
+                  "characters": "Label"
+                },
+                "sizing": "HUG/HUG",
+                "fills": [
+                  {
+                    "c": "#b94100",
+                    "v": "palette/primary/text"
+                  }
+                ],
+                "text": "View details",
+                "style": "Text/XS/Medium",
+                "align": "CENTER",
+                "resize": "WIDTH_AND_HEIGHT"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "name": "State=Error, Platform=Mobile",
+      "id": "59750:584114",
+      "props": {
+        "State": "Error",
+        "Platform": "Mobile"
+      },
+      "tree": {
+        "n": "State=Error, Platform=Mobile",
+        "t": "COMPONENT",
+        "w": 343,
+        "h": 66,
+        "layout": {
+          "mode": "VERTICAL",
+          "pad": [
+            12,
+            16,
+            12,
+            16
+          ],
+          "gap": 12,
+          "main": "MIN",
+          "cross": "MIN"
+        },
+        "sizing": "FIXED/HUG",
+        "bound": {
+          "paddingTop": "spacing/component/md",
+          "paddingRight": "spacing/component/lg",
+          "paddingBottom": "spacing/component/md",
+          "paddingLeft": "spacing/component/lg",
+          "itemSpacing": "spacing/component/md",
+          "topLeftRadius": "shape/radius/sm"
+        },
+        "radius": 4,
+        "clip": true,
+        "fills": [
+          {
+            "type": "GRADIENT_LINEAR",
+            "stops": [
+              [
+                "#ffcccc",
+                1,
+                0
+              ],
+              [
+                "#ffeaea",
+                1,
+                1
+              ]
+            ]
+          }
+        ],
+        "strokes": [
+          {
+            "c": "#ff9999",
+            "v": "palette/error/light"
+          }
+        ],
+        "stroke": {
+          "w": 1,
+          "align": "INSIDE"
+        },
+        "c": [
+          {
+            "n": "content",
+            "t": "FRAME",
+            "w": 311,
+            "h": 42,
+            "x": 16,
+            "y": 12,
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                0,
+                0,
+                0
+              ],
+              "gap": 8,
+              "main": "MIN",
+              "cross": "MIN"
+            },
+            "sizing": "FILL/HUG",
+            "bound": {
+              "itemSpacing": "spacing/component/sm"
+            },
+            "c": [
+              {
+                "n": "indicator",
+                "t": "FRAME",
+                "w": 16,
+                "h": 20,
+                "x": 16,
+                "y": 12,
+                "props": {
+                  "visible": "Icon"
+                },
+                "layout": {
+                  "mode": "HORIZONTAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 10,
+                  "main": "CENTER",
+                  "cross": "CENTER"
+                },
+                "sizing": "FIXED/FIXED",
+                "c": [
+                  {
+                    "n": "halo",
+                    "t": "FRAME",
+                    "w": 12,
+                    "h": 12,
+                    "x": 18,
+                    "y": 16,
+                    "layout": {
+                      "mode": "HORIZONTAL",
+                      "pad": [
+                        2,
+                        2,
+                        2,
+                        2
+                      ],
+                      "gap": 10,
+                      "main": "MIN",
+                      "cross": "MIN"
+                    },
+                    "sizing": "FIXED/FIXED",
+                    "radius": 6,
+                    "fills": [
+                      {
+                        "c": "#ff9999",
+                        "v": "palette/error/light"
+                      }
+                    ],
+                    "c": [
+                      {
+                        "n": "dot",
+                        "t": "ELLIPSE",
+                        "w": 8,
+                        "h": 8,
+                        "x": 20,
+                        "y": 18,
+                        "sizing": "FIXED/FIXED",
+                        "fills": [
+                          {
+                            "c": "#d32020",
+                            "v": "palette/error/main"
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "n": "text",
+                "t": "FRAME",
+                "w": 287,
+                "h": 42,
+                "x": 40,
+                "y": 12,
+                "layout": {
+                  "mode": "VERTICAL",
+                  "pad": [
+                    0,
+                    0,
+                    0,
+                    0
+                  ],
+                  "gap": 4,
+                  "main": "MIN",
+                  "cross": "MIN"
+                },
+                "sizing": "FILL/HUG",
+                "grow": 1,
+                "bound": {
+                  "itemSpacing": "spacing/component/xs"
+                },
+                "c": [
+                  {
+                    "n": "Title",
+                    "t": "TEXT",
+                    "w": 287,
+                    "h": 20,
+                    "x": 40,
+                    "y": 12,
+                    "props": {
+                      "characters": "Title"
+                    },
+                    "sizing": "FILL/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "Status title",
+                    "style": "Text/SM/Semibold",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  },
+                  {
+                    "n": "Body",
+                    "t": "TEXT",
+                    "w": 287,
+                    "h": 18,
+                    "x": 40,
+                    "y": 36,
+                    "props": {
+                      "visible": "Show body",
+                      "characters": "Body"
+                    },
+                    "sizing": "FILL/HUG",
+                    "fills": [
+                      {
+                        "c": "#0a0a0a",
+                        "v": "palette/text/primary"
+                      }
+                    ],
+                    "text": "One line of supporting detail.",
+                    "style": "Text/XS/Regular",
+                    "align": "LEFT",
+                    "resize": "HEIGHT"
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "n": "CTA",
+            "t": "INSTANCE",
+            "hidden": true,
+            "w": 60,
+            "h": 24,
+            "x": 285,
+            "y": 95,
+            "props": {
+              "visible": "CTA"
+            },
+            "layout": {
+              "mode": "HORIZONTAL",
+              "pad": [
+                0,
+                4,
+                0,
+                4
+              ],
+              "gap": 4,
+              "main": "CENTER",
+              "cross": "CENTER"
+            },
+            "sizing": "HUG/FIXED",
+            "bound": {
+              "paddingRight": "spacing/component/xs",
+              "paddingLeft": "spacing/component/xs",
+              "itemSpacing": "spacing/component/xs",
+              "topLeftRadius": "shape/radius/xs"
+            },
+            "radius": 2,
+            "main": "WizButton / Type=Tertiary, Surface=Default, Size=sm, State=Default, Icon only=False"
+          }
+        ]
+      }
+    }
+  ],
+  "docs": [
+    "200\t1840\tMAIN COMPONENT",
+    "256\t280\tComposed › Alerts",
+    "282\t1920\tStatus title",
+    "282\t2796\tStatus title",
+    "296\t2648\tView details",
+    "302\t1123\tAgent disabled for this prospect.",
+    "306\t1920\tOne line of supporting detail.",
+    "306\t2796\tOne line of supporting detail.",
+    "344\t264\tAgentStatusBanner",
+    "345\t1123\tLeo Martin",
+    "347\t1111\tAgent paused: daily send limit reached",
+    "355\t1093\tLM",
+    "363\t1123\tBrightline Supply · Email 1 of 3",
+    "380\t1920\tStatus title",
+    "380\t2796\tStatus title",
+    "390\t1101\tSanya Patel",
+    "393\t1111\tPriya Shah",
+    "393\t2649\tView details",
+    "401\t1068\tSP",
+    "403\t1080\tPS",
+    "404\t1920\tOne line of supporting detail.",
+    "404\t2796\tOne line of supporting detail.",
+    "410\t1101\tHarbor Home Co. · Email 2 of 3",
+    "412\t1111\tOakridge Interiors · Email 3 of 3",
+    "430\t264\tFull-width banner that says what state a record is in, most often what a WizPilot agent is doing with it: Success, Warning or Error, with an optional CTA.",
+    "456\t1101\tAgent is managing this conversation",
+    "478\t1920\tStatus title",
+    "478\t2796\tStatus title",
+    "480\t1101\tWill auto-follow-up Nov 19 if no reply.",
+    "492\t2648\tView details",
+    "502\t1920\tOne line of supporting detail.",
+    "502\t2796\tOne line of supporting detail.",
+    "526\t1061\tYou · Nov 12",
+    "548\t1061\tFollowing up on the spring catalogue and wholesale pricing…",
+    "601\t1061\tSanya Patel · Nov 10",
+    "602\t264\tVariants",
+    "602\t368\tUses",
+    "602\t445\tMUI",
+    "602\t526\tUpdated",
+    "623\t1061\tThanks! Could you share minimums for the rattan line?",
+    "624\t264\t6",
+    "624\t368\t29",
+    "624\t445\tAlert",
+    "624\t526\t25 Nov, 2026",
+    "765\t264\t01",
+    "787\t808\tAgentStatusBanner is a full-width strip at the top of a record that says what state it is in, most often what a WizPilot agent is doing with it. It stays until the state changes.",
+    "795\t264\tOverview",
+    "975\t580\tAgent is managing this conversation — awaiting Sanya’s response to Email 2",
+    "999\t580\tWill auto-follow-up Nov 19 if no reply · Strategy: value-led follow-up applied",
+    "1053\t580\tAgent paused: daily send limit reached",
+    "1077\t580\tSending resumes tomorrow at 9:00. You can still reply yourself.",
+    "1131\t580\tAgent disabled for this prospect. You’re composing directly.",
+    "1143\t1200\tTurn on agent",
+    "1155\t580\tTurn the agent back on from the prospect’s settings to let it follow up.",
+    "1278\t288\tReal AgentStatusBanner instances at 1×, one per State. Error shows the optional CTA.",
+    "1383\t297\tUse it when",
+    "1383\t965\tDon't use it for",
+    "1431\t325\tAn agent is working on a record and people should know what it does next.",
+    "1431\t993\tNews that is over in a moment: use WizToast.",
+    "1475\t325\tA state that lasts until it changes: paused, disabled, partly imported.",
+    "1475\t993\tAn error on one field: use an inline error.",
+    "1519\t325\tAn import or sync finished with something to check (Warning).",
+    "1519\t993\tTeaching a feature: use Coachmark.",
+    "1563\t325\tSomething blocks the record and needs action (Error, with a CTA).",
+    "1563\t993\tAsking for a decision: use a dialog.",
+    "1676\t316\tAbove what it describes",
+    "1700\t316\tPut the banner full width at the top of the record, thread or table it talks about. Show one at a time; the most severe state wins.",
+    "1881\t808\tState (Success, Warning, Error) sets the colour and status mark; Platform (Web, Mobile) sets the width. Show body, Icon and CTA switch parts on and off. No hover or focus on the banner itself.",
+    "1887\t264\t02",
+    "1917\t264\tVariants",
+    "2061\t405\tState=Success · Platform=Web",
+    "2061\t1093\tState=Success · Platform=Mobile",
+    "2099\t445\tAgent is managing this conversation — awaiting Sanya’s response to Email 2",
+    "2099\t1133\tAgent is managing this conversation — awaiting Sanya’s response to Email 2",
+    "2123\t445\tWill auto-follow-up Nov 19 if no reply · Strategy: value-led follow-up applied",
+    "2143\t1133\tWill auto-follow-up Nov 19 if no reply · Strategy: value-led follow-up applied",
+    "2177\t405\tState=Warning · Platform=Web",
+    "2215\t445\tAgent paused: daily send limit reached",
+    "2215\t1093\tState=Warning · Platform=Mobile",
+    "2239\t445\tSending resumes tomorrow at 9:00. You can still reply yourself.",
+    "2253\t1133\tAgent paused: daily send limit reached",
+    "2277\t1133\tSending resumes tomorrow at 9:00. You can still reply yourself.",
+    "2293\t405\tState=Error · Platform=Web",
+    "2331\t445\tAgent disabled for this prospect. You’re composing directly.",
+    "2349\t1093\tState=Error · Platform=Mobile",
+    "2355\t445\tTurn the agent back on from the prospect’s settings to let it follow up.",
+    "2387\t1133\tAgent disabled for this prospect. You’re composing directly.",
+    "2431\t1133\tTurn the agent back on from the prospect’s settings to let it follow up.",
+    "2548\t288\tAll six variants at 1×. Web fills its container (shown at 640 px); Mobile is 343 px and the text wraps.",
+    "2676\t344\tDefault: icon and body",
+    "2676\t936\tWith CTA",
+    "2714\t384\tAgent is managing this conversation — awaiting Sanya’s response to Email 2",
+    "2714\t976\tAgent is managing this conversation — awaiting Sanya’s response to Email 2",
+    "2738\t384\tWill auto-follow-up Nov 19 if no reply · Strategy: value-led follow-up applied",
+    "2745\t1406\tView details",
+    "2758\t976\tWill auto-follow-up Nov 19 if no reply · Strategy: value-led follow-up applied",
+    "2792\t344\tShow body off",
+    "2830\t384\tAgent is managing this conversation — awaiting Sanya’s response to Email 2",
+    "2830\t936\tIcon off",
+    "2868\t952\tAgent is managing this conversation — awaiting Sanya’s response to Email 2",
+    "2892\t952\tWill auto-follow-up Nov 19 if no reply · Strategy: value-led follow-up applied",
+    "2991\t288\tShow body, CTA and Icon on Success · Web at 1×. Keep the icon on: it is the quickest way to tell states apart.",
+    "3168\t264\t03",
+    "3190\t808\tA tinted, bordered strip with a status mark, a title, an optional body line and an optional CTA. The CTA is a real WizButton Tertiary sm.",
+    "3198\t264\tAnatomy",
+    "3361\t623\t2",
+    "3361\t812\t3",
+    "3361\t1208\t1",
+    "3448\t650\tAgent disabled for this prospect.",
+    "3466\t1101\tTurn on agent",
+    "3484\t650\tTurn it back on to let it follow up.",
+    "3580\t766\t4",
+    "3580\t1165\t5",
+    "3686\t288\tAgentStatusBanner State=Error · Platform=Web with CTA on, at 1.5×.",
+    "3783\t289\tAGENTSTATUSBANNER · PARTS",
+    "3819\t325\tContainer",
+    "3820\t401\tRequired",
+    "3822\t299\t1",
+    "3843\t325\tFills its container on web, 343 px on mobile. Tinted gradient per State, 1 px border (success/light, warning/light, error/light), shape/radius/sm (4). Padding 12 · 16, gap 12.",
+    "3883\t325\tStatus mark",
+    "3884\t416\tOptional · Icon",
+    "3886\t298\t2",
+    "3907\t325\t16 × 20 slot. Success and Error: 8 px dot in a 12 px halo. Warning: info icon, icon/primary. 8 px to the text.",
+    "3947\t325\tTitle",
+    "3948\t364\tRequired",
+    "3950\t298\t3",
+    "3971\t325\tText/SM/Semibold, text/primary. What the agent is doing, or what happened.",
+    "4011\t325\tBody",
+    "4012\t367\tOptional · Show body",
+    "4014\t297\t4",
+    "4035\t325\tText/XS/Regular, text/primary. One line: what happens next, or what to do.",
+    "4075\t325\tCTA",
+    "4076\t363\tOptional · CTA",
+    "4078\t298\t5",
+    "4099\t325\tWizButton Tertiary sm, unmodified (24 px tall). Edit the label on the nested button. Right-aligned on web, under the text on mobile.",
+    "4289\t264\t04",
+    "4311\t808\tTwo variant properties, two text properties and three switches. The CTA label lives on the nested WizButton, so it stays a real, unmodified button.",
+    "4319\t264\tProperties",
+    "4420\t281\tProperty",
+    "4420\t501\tDefault",
+    "4420\t741\tWhat it does",
+    "4466\t281\tState",
+    "4466\t741\tSets the tint, border and status mark. Success: agent working or done. Warning: paused or partly done. Error: blocked.",
+    "4467\t509\tSuccess",
+    "4517\t281\tPlatform",
+    "4517\t741\tWeb fills its container. Mobile is 343 px; text wraps and the CTA moves under it.",
+    "4518\t509\tWeb",
+    "4568\t281\tTitle",
+    "4568\t741\tWhat the agent is doing, or what happened. One line on web.",
+    "4569\t509\tStatus title",
+    "4619\t281\tBody",
+    "4619\t741\tWhat happens next, or what to do.",
+    "4620\t509\tOne line of supporting detail.",
+    "4670\t281\tShow body",
+    "4670\t741\tHide the body when the title says it all.",
+    "4671\t509\tTrue",
+    "4721\t281\tIcon",
+    "4721\t741\tShows the status mark. Keep it on.",
+    "4722\t509\tTrue",
+    "4772\t281\tCTA",
+    "4772\t741\tShows a WizButton Tertiary sm. Set its label on the nested button.",
+    "4773\t509\tFalse",
+    "4953\t264\t05",
+    "4975\t808\tMeasured from the component. Text, borders, radius and spacing are bound to tokens; the three background gradients are raw colours and are kept as designed.",
+    "4983\t264\tSpecs",
+    "5071\t264\tSize",
+    "5128\t281\tPlatform",
+    "5128\t521\tSize",
+    "5128\t741\tPadding",
+    "5128\t961\tGap",
+    "5128\t1161\tText",
+    "5171\t521\tFills its container; 66 tall with body, 44 without",
+    "5171\t961\t12 (mark to text 8, title to body 4)",
+    "5181\t281\tWeb",
+    "5181\t741\t12 · 16",
+    "5181\t1161\tTitle Text/SM/Semibold 14/20; body Text/XS/Regular 12/18",
+    "5236\t281\tMobile",
+    "5236\t521\t343 wide, hugs height",
+    "5236\t741\t12 · 16",
+    "5236\t961\t12",
+    "5236\t1161\tText wraps; the CTA sits under the text",
+    "5309\t264\tColours",
+    "5366\t281\tPart",
+    "5366\t521\tToken",
+    "5366\t789\tOn",
+    "5366\t1057\tRatio",
+    "5366\t1325\tNote",
+    "5409\t1325\twarning/light and error/light on the other States. Backgrounds are raw gradients.",
+    "5429\t281\tContainer border",
+    "5429\t537\tsuccess/light",
+    "5429\t789\t—",
+    "5429\t1057\t—",
+    "5494\t281\tTitle, body",
+    "5494\t537\ttext/primary",
+    "5494\t789\tError gradient (lowest)",
+    "5494\t1057\t13.92 : 1",
+    "5494\t1325\t17.11 on Warning, 18.44 on Success",
+    "5539\t1325\tDecorative: the title carries the state. Error dot error/main, 3.69 : 1",
+    "5549\t281\tStatus dot",
+    "5549\t537\tsuccess/main",
+    "5549\t789\tSuccess gradient",
+    "5549\t1057\t2.85 : 1",
+    "5604\t281\tWarning icon",
+    "5604\t537\ticon/primary",
+    "5604\t789\tWarning gradient",
+    "5604\t1057\t17.11 : 1",
+    "5604\t1325\t—",
+    "5649\t1325\tFails 4.5 : 1 on Error only; 5.12 on Success, 4.75 on Warning",
+    "5659\t281\tCTA",
+    "5659\t537\tprimary/text",
+    "5659\t789\tError gradient",
+    "5659\t1057\t3.87 : 1",
+    "5742\t264\tParts",
+    "5799\t281\tPart",
+    "5799\t541\tSpec",
+    "5842\t281\tRadius",
+    "5842\t541\tshape/radius/sm (4).",
+    "5887\t281\tBorder",
+    "5887\t541\t1 px, inside, per State: success/light, warning/light, error/light.",
+    "5932\t281\tPlacement",
+    "5932\t541\tFull width at the top of the record, thread or table it describes.",
+    "5977\t281\tStacking",
+    "5977\t541\tOne at a time. If several apply, show the most severe State.",
+    "6050\t264\tColour tokens",
+    "6110\t325\tsuccess/light",
+    "6110\t657\twarning/light",
+    "6110\t989\terror/light",
+    "6110\t1321\ttext/primary",
+    "6132\t325\tSuccess border",
+    "6132\t657\tWarning border",
+    "6132\t989\tError border",
+    "6132\t1321\tTitle, body",
+    "6311\t264\t06",
+    "6333\t808\tText and the Warning icon pass on every State. The CTA fails on the Error gradient. The banner is a polite status region; the CTA is the only thing in the tab order.",
+    "6341\t264\tAccessibility",
+    "6429\t264\tContrast",
+    "6486\t281\tPair",
+    "6486\t593\tForeground",
+    "6486\t813\tBackground",
+    "6486\t1033\tRatio",
+    "6486\t1193\tNeeds",
+    "6486\t1353\tResult",
+    "6532\t281\tTitle, body",
+    "6532\t1033\t13.92 : 1",
+    "6532\t1193\t4.5 : 1",
+    "6533\t601\ttext/primary",
+    "6533\t821\tError gradient (lowest)",
+    "6533\t1377\tPass",
+    "6581\t281\tWarning icon",
+    "6581\t1033\t17.11 : 1",
+    "6581\t1193\t3 : 1",
+    "6582\t601\ticon/primary",
+    "6582\t821\tWarning gradient",
+    "6582\t1377\tPass",
+    "6630\t281\tStatus dot · Success",
+    "6630\t1033\t2.85 : 1",
+    "6630\t1193\t3 : 1",
+    "6631\t601\tsuccess/main",
+    "6631\t821\tSuccess gradient",
+    "6631\t1377\tDecorative",
+    "6679\t281\tCTA · Success, Warning",
+    "6679\t1033\t4.75 : 1",
+    "6679\t1193\t4.5 : 1",
+    "6680\t601\tprimary/text",
+    "6680\t821\tWarning gradient (lowest)",
+    "6680\t1377\tPass",
+    "6728\t281\tCTA · Error",
+    "6728\t1033\t3.87 : 1",
+    "6728\t1193\t4.5 : 1",
+    "6729\t601\tprimary/text",
+    "6729\t821\tError gradient",
+    "6729\t1377\tFail",
+    "6777\t281\tCTA focus ring",
+    "6777\t1033\t4.75 : 1",
+    "6777\t1193\t3 : 1",
+    "6778\t601\tborder/focus",
+    "6778\t821\tError gradient",
+    "6778\t1377\tPass",
+    "6851\t264\tTarget size",
+    "6908\t281\tTarget",
+    "6908\t593\tSize",
+    "6908\t853\tNeeds (2.5.8)",
+    "6908\t1113\tResult",
+    "6908\t1353\tNote",
+    "6953\t281\tCTA (Tertiary sm)",
+    "6953\t593\t24 tall, label width",
+    "6953\t853\t24 × 24",
+    "6953\t1353\tMeets 24 px height",
+    "6955\t1137\tPass",
+    "7002\t281\tThe banner itself",
+    "7002\t593\t—",
+    "7002\t853\t—",
+    "7002\t1353\tNot interactive",
+    "7004\t1137\tN/A",
+    "7077\t264\tScreen readers and keyboard",
+    "7146\t289\tA polite status.",
+    "7146\t623\tNot by colour alone.",
+    "7146\t957\tOnly the CTA takes focus.",
+    "7146\t1291\tUpdate in place.",
+    "7178\t289\tRender as role=\"status\". Use role=\"alert\" only when the banner appears because something just failed.",
+    "7178\t623\tThe title says the state. The tint, border and dot only back it up.",
+    "7178\t957\tThe banner is not focusable. Its CTA is a native button in the normal tab order.",
+    "7178\t1291\tChange the text where it is instead of swapping banners, so screen readers announce the new state once.",
+    "7408\t264\t07",
+    "7430\t808\tTitle says what the agent is doing or what happened. Body says what happens next. The CTA names the outcome. Plain words, no status codes.",
+    "7438\t264\tContent",
+    "7539\t281\tRule",
+    "7539\t599\tDo",
+    "7539\t1055\tDon’t",
+    "7594\t639\tAgent is managing this conversation",
+    "7594\t1095\tAgent status: ACTIVE (run 4f2a)",
+    "7610\t281\tTitle: what is happening",
+    "7634\t627\tPlain words a rep understands.",
+    "7634\t1083\tCodes and run IDs mean nothing.",
+    "7695\t1095\tAgent is managing this conversation",
+    "7704\t639\tAgent is managing this conversation",
+    "7719\t1095\tThe agent is currently running and will continue according to the configured strategy settings.",
+    "7728\t639\tWill auto-follow-up Nov 19 if no reply.",
+    "7731\t281\tBody: what happens next",
+    "7766\t627\tA date and a condition.",
+    "7775\t1083\tLong, vague and wraps.",
+    "7838\t639\tAgent disabled for this prospect.",
+    "7838\t1095\tAgent disabled for this prospect.",
+    "7839\t919\tTurn on agent",
+    "7839\t1396\tClick here",
+    "7854\t281\tCTA: name the outcome",
+    "7880\t627\tSays what will happen.",
+    "7880\t1083\tSays nothing about the result.",
+    "8062\t264\t08",
+    "8084\t808\tUse the banner for a state that lasts: an agent at work, paused or blocked, or an import that needs a look. One per record, above what it describes.",
+    "8092\t264\tUsage",
+    "8180\t264\tWhich control",
+    "8237\t281\tSituation",
+    "8237\t761\tUse",
+    "8280\t281\tAn agent is working on, paused on or blocked from a record",
+    "8280\t761\tAgentStatusBanner",
+    "8325\t281\tSomething just happened and needs no reply",
+    "8325\t761\tWizToast",
+    "8370\t281\tA field or form has a problem to fix",
+    "8370\t761\tInline error",
+    "8415\t281\tA decision or a risky action to confirm",
+    "8415\t761\tDialog",
+    "8460\t281\tTeaching a feature the first time",
+    "8460\t761\tCoachmark",
+    "8533\t264\tDo and don't",
+    "8648\t1054\tAgent is managing this conversation",
+    "8689\t386\tAgent disabled for this prospect. You’re composing directly.",
+    "8700\t1054\tAgent paused: daily send limit reached",
+    "8713\t386\tTurn the agent back on to let it follow up.",
+    "8752\t1054\tAgent disabled for this prospect.",
+    "8855\t313\tDo",
+    "8855\t981\tDon't",
+    "8883\t289\tShow one banner per record.",
+    "8883\t957\tDon’t stack banners.",
+    "8915\t289\tIf several apply, the most severe State wins.",
+    "8915\t957\tThree strips push the content down and compete.",
+    "9099\t386\tAgent disabled for this prospect.",
+    "9099\t1054\tAgent disabled for this prospect.",
+    "9100\t726\tTurn on agent",
+    "9254\t313\tDo",
+    "9254\t981\tDon't",
+    "9282\t289\tGive a blocker a way out.",
+    "9282\t957\tDon’t leave people stuck.",
+    "9314\t289\tError with a CTA tells people what to do.",
+    "9314\t957\tAn Error with no next step is a dead end.",
+    "9498\t386\tImported 24 of 30 rows. 6 failed.",
+    "9498\t1054\tImported 24 of 30 rows. 6 failed.",
+    "9499\t733\tView 6 failed",
+    "9653\t313\tDo",
+    "9653\t981\tDon't",
+    "9681\t289\tUse Warning for partial results.",
+    "9681\t957\tDon’t call a partial result an Error.",
+    "9713\t289\tSome rows failed, but the import worked.",
+    "9713\t957\tRed says nothing worked.",
+    "9886\t386\tAgent is managing this conversation",
+    "9897\t1054\tOrder #1042 saved.",
+    "9910\t386\tWill auto-follow-up Nov 19 if no reply.",
+    "10052\t313\tDo",
+    "10052\t981\tDon't",
+    "10080\t289\tUse it for a state that lasts.",
+    "10080\t957\tDon’t use it for passing news.",
+    "10112\t289\tIt stays until the state changes.",
+    "10112\t957\t“Saved” is over in a moment: use WizToast.",
+    "10302\t264\tChangelog",
+    "10359\t281\tDate",
+    "10359\t461\tChange",
+    "10401\t461\tRestructured. State Info renamed Warning (colours unchanged); Device renamed Platform. Five per-state text properties merged into Title and Body, plus a new Show body switch; this stops Error showing the Success body. Status mark in a 16 × 20 slot on every State (Warning icon 24 → 16 px). Title Text/SM/Semibold, body Text/XS/Regular. Stray hidden Secondary button removed; CTA is one WizButton Tertiary sm, 24 tall, label editable. Padding and gaps bound to spacing tokens; Mobile 343 px. Docs v2 created.",
+    "10421\t281\t25 Nov, 2026",
+    "10486\t281\t17 Nov, 2026",
+    "10486\t461\tComponent created with Info, Success and Error states for Web and Mobile."
+  ]
+}

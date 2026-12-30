@@ -6,6 +6,7 @@ import MenuList from "@mui/material/MenuList";
 import {
   WizAccordion,
   WizActionChip,
+  WizAgentStatusBanner,
   WizAvatar,
   WizBadge,
   WizButton,
@@ -87,6 +88,10 @@ const cases: [string, ReactElement][] = [
       min={-2}
       step={0}
     />,
+  ],
+  [
+    "WizAgentStatusBanner",
+    <WizAgentStatusBanner title="Agent paused" state={bad} platform={bad} />,
   ],
   [
     "WizAccordion",
