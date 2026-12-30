@@ -27,6 +27,7 @@ export * from "./WizModeSwitch";
 export * from "./WizMultiCartButton";
 export * from "./WizNavIconButton";
 export * from "./WizNoteItem";
+export * from "./WizPipelineStepper";
 export * from "./WizProgressBar";
 export * from "./WizQuantityStepper";
 export * from "./WizRadio";
