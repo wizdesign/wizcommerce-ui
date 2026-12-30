@@ -10,6 +10,7 @@ import {
   WizBadge,
   WizButton,
   WizCardBrand,
+  WizCoachmark,
   WizFilterTree,
   WizGraphLines,
   WizGroupHeader,
@@ -87,6 +88,10 @@ const cases: [string, ReactElement][] = [
       min={-2}
       step={0}
     />,
+  ],
+  [
+    "WizCoachmark",
+    <WizCoachmark type={bad} title="Try it" onNext={() => {}} onDismiss={() => {}} />,
   ],
   [
     "WizAccordion",
